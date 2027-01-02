@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "batch": "28-independent-review",
+  "inputFile": "docs/atlas-audience-research-28.json",
+  "recommendation": "accept six historical selected-row research observations with existing rights and activation holds",
+  "budget": {
+    "primaryOpens": 3,
+    "queries": 0,
+    "textFindCalls": 6,
+    "mediaFetches": 0
+  },
+  "sourceChecks": [
+    {
+      "url": "https://newsroom.ibm.com/image/IBM_Sport_Survey_Report_2025.pdf",
+      "resolvedUrl": "https://filecache.mediaroom.com/mr5mr_ibmnewsroom/199459/IBM_Sport_Survey_Report_2025.pdf",
+      "status": "readable",
+      "locators": [
+        "printed page3/PDF index2 lines12–47",
+        "printed page60/PDF index59 lines3623–3634",
+        "cover index0 lines1–3"
+      ]
+    },
+    {
+      "url": "https://newsroom.ibm.com/2026-08-24-ibm-study-sports-fans-want-streamlined-digital-experiences-as-platform-choices-expand",
+      "status": "readable",
+      "date": "2026-08-24",
+      "locator": "lines13,33–37",
+      "result": "Newer wave confirmed; not comparable following rows acquired."
+    },
+    {
+      "url": "https://newsroom.ibm.com/image/IBM+Sports+Intelligence+Report+August+2026.pdf",
+      "status": "failed",
+      "result": "Tool inaccessible; no2026 numeric table extracted and no source-absence inference."
+    }
+  ],
+  "methodAudit": {
+    "pass": true,
+    "fieldwork": [
+      "2025-06-23",
+      "2025-06-30"
+    ],
+    "reportMonth": "2025-08",
+    "mode": "online",
+    "weighting": "unweighted",
+    "population": "Screened UK adults18+: at least average sports fans, following at least one of12listed sports/properties.",
+    "UKdenominator": 2046,
+    "studyDenominator": 20864,
+    "measure": "Self-reported following, multiple selection; not measured viewing audience or all UK adults.",
+    "questionCode": "IBMdem3",
+    "exactQuestion": "What sports, if any, do you typically follow? Select all that apply.",
+    "publisherReportedUKMarginOfError": "+/-2%",
+    "uncertaintyCaution": "Publisher-reported margin is not an independently verified design-based confidence interval. Producer correctly leaves design-based margin null and significance untested."
+  },
+  "rowAudit": [
+    {
+      "id": "AUD28-UK-1",
+      "label": "Soccer",
+      "percent": 84,
+      "selectedSixRank": 1,
+      "pass": true
+    },
+    {
+      "id": "AUD28-UK-2",
+      "label": "Tennis",
+      "percent": 42,
+      "selectedSixRank": 2,
+      "pass": true
+    },
+    {
+      "id": "AUD28-UK-3",
+      "label": "F1 racing",
+      "percent": 36,
+      "selectedSixRank": 3,
+      "pass": true
+    },
+    {
+      "id": "AUD28-UK-4",
+      "label": "Rugby",
+      "percent": 30,
+      "selectedSixRank": 4,
+      "pass": true
+    },
+    {
+      "id": "AUD28-UK-5",
+      "label": "Cricket",
+      "percent": 28,
+      "selectedSixRank": 5,
+      "pass": true
+    },
+    {
+      "id": "AUD28-UK-6",
+      "label": "Basketball",
+      "percent": 14,
+      "selectedSixRank": 6,
+      "pass": true
+    }
+  ],
+  "comparisonAudit": {
+    "pass": true,
+    "scope": "same2025question/wave/market/denominator, six selected labels only",
+    "globalRankApproved": false,
+    "leastPopularClaimApproved": false,
+    "trendApproved": false,
+    "currentEventForecastApproved": false,
+    "note": "Omitted options are not zero; F1 is series-specific and Rugby code unspecified. No league inference accepted."
+  },
+  "rightsAudit": {
+    "passHold": true,
+    "cover": "2025Morning Consult all rights reserved",
+    "commercialDatasetReuseCleared": false,
+    "automatedExtractionCleared": false,
+    "publicVisibilityIsLicense": false,
+    "YouGovDataAcquired": false
+  },
+  "canonicalEntityIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "producerFilesEdited": false,
+  "inputSha256": "8033b40e26a96c179feda66f310f5fcec7485f95d50f2bde25e7885b8e9ed198",
+  "reviewedAt": "2026-12-17T11:35:11.611Z",
+  "mechanicalChecks": {
+    "rowsMatch": true,
+    "allTopGatesFalse": true
+  }
+}

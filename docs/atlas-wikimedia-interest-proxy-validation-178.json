@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "batch": 178,
+  "role": "independent_offline_qa",
+  "asOf": "2026-12-20T13:24:49.567Z",
+  "status": "method_only_hold_validated_offline_no_sample_acceptance",
+  "decision": "Original method metadata eligible for public Git only; retain all sampling, rights, identity and product gates. No publisher-truth replay or audience evidence acceptance.",
+  "publicGitPublicationEligible": true,
+  "publicReceiptScope": "Original QA metadata, local hashes and pointers only; no source passages, private payloads, sample values or rankings.",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "rankingEligible": false,
+  "scoringEligible": false,
+  "baselineEligible": false,
+  "crossMetricRankingEligible": false,
+  "recurringJobActivationEligible": false,
+  "twentyFourHourPostsActivationEligible": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "baselineCount": 0,
+  "observations": [],
+  "canonicalIds": null,
+  "producerReceiptHashes": [
+    {
+      "path": "docs/atlas-wikimedia-interest-proxy-178.md",
+      "sha256": "601eb10b0e23128c543d2717cd1d509b08001f7e737e6fa3a2a4eaada5e4d214"
+    },
+    {
+      "path": "docs/atlas-wikimedia-interest-proxy-178.json",
+      "sha256": "19cd8788b576faa4ff8d4d6fc0ad5a685adf3f9eb9f83faa6a9da5ff50d8b810"
+    }
+  ],
+  "inputHashChecks": [
+    {
+      "path": "AGENTS.md",
+      "expectedSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "actualSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-program.md",
+      "expectedSha256": "2394ead34ab452460e4bdd6f9fc30af610a73444ed2a82bf67ef3eacce9c8157",
+      "actualSha256": "2394ead34ab452460e4bdd6f9fc30af610a73444ed2a82bf67ef3eacce9c8157",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-popularity.md",
+      "expectedSha256": "9deedbbeb3ba56508f43936da10d12bd4a66dbae786fd422a6945a3f2adc56bf",
+      "actualSha256": "9deedbbeb3ba56508f43936da10d12bd4a66dbae786fd422a6945a3f2adc56bf",
+      "matches": true
+    },
+    {
+      "path": "docs/data/atlas-popularity.json",
+      "expectedSha256": "50ad2c883cc2665ad4fdb290fcb3086441b2d28a8d3b779ca3963a510d98aa28",
+      "actualSha256": "50ad2c883cc2665ad4fdb290fcb3086441b2d28a8d3b779ca3963a510d98aa28",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-audience-identity-join.md",
+      "expectedSha256": "7e8ec4596fd4473328c67c296675800ddecbebb4b3fc130685fb13fcea892baf",
+      "actualSha256": "7e8ec4596fd4473328c67c296675800ddecbebb4b3fc130685fb13fcea892baf",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-gb-sport-audience-114.md",
+      "expectedSha256": "5a16838dae924fb0a37322460adec78aaba10faa356f3275191d389505e2a1a6",
+      "actualSha256": "5a16838dae924fb0a37322460adec78aaba10faa356f3275191d389505e2a1a6",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-india-audience-91.md",
+      "expectedSha256": "8bfe18a41e9a9269b849cdb6323f8cc65010429f893afea75f27146163a0ac80",
+      "actualSha256": "8bfe18a41e9a9269b849cdb6323f8cc65010429f893afea75f27146163a0ac80",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-us-sport-audience-122.md",
+      "expectedSha256": "a91ed5af9ade42e5a8016c121c62dbee930cb49dca515bcd6fed0fe8482b7924",
+      "actualSha256": "a91ed5af9ade42e5a8016c121c62dbee930cb49dca515bcd6fed0fe8482b7924",
+      "matches": true
+    }
+  ],
+  "inputHashSummary": {
+    "claimed": 8,
+    "checked": 8,
+    "matches": 8,
+    "drift": 0,
+    "byteRule": "SHA256 of exact local file bytes; no newline/encoding normalization"
+  },
+  "pointerChecks": {
+    "eightInputPathsExist": true,
+    "producerCompanionPairExists": true,
+    "officialUrls": {
+      "count": 5,
+      "locallyConsistentWithMarkdown": true,
+      "dereferencedByQa": false,
+      "publisherTruthVerified": false
+    },
+    "audience91And122": "Sanitized public receipts read only. Archive keys not dereferenced; original private hashes and observations not replayed.",
+    "audience114": "Markdown private-retention statement and current companion JSON held observation/method fields are inconsistent. No values copied or joined; lead notified for separate export reconciliation.",
+    "unrequestedLocalPointer": "Attempted read of docs/atlas-us-sport-audience-validation-122.json returned file-not-found; not a claimed 178 input; no substitute sought."
+  },
+  "methodChecks": {
+    "metric": "English Wikipedia article page-request attention only",
+    "notMeasuresOf": [
+      "unique people",
+      "global followers",
+      "country audience",
+      "television viewers",
+      "current event demand",
+      "sport worth"
+    ],
+    "projectLanguage": "Proposed en.wikipedia.org / en; language bias and encyclopedic/news effects retained; no world-population extrapolation.",
+    "accessAgent": "Supported access channels and documented user category proposed only. Exact tokens unverified; repeat requests and residual automation remain possible.",
+    "window": "Proposed matching complete daily series, 2026-11-01 through 2026-11-30 UTC. Boundaries, completeness and lag unverified.",
+    "redirects": "No automatic redirect/alias summing; preserve requested/resolved titles, observation time and versioned moves; deduplicate logical article/window independently of league aliases.",
+    "missingness": "Null with reason for missing days/errors/unsupported/unavailable; zero only from explicit successful zero.",
+    "candidates": "Badminton, Basketball, Tennis are unverified title candidates beside existing research labels; not accepted mappings or canonicals.",
+    "separation": "No sport-to-league/event inference, merge or cross-ranking with public popularity seed, 114 viewing or private91/122 audience metrics.",
+    "immutability": "No response bytes or hash obtained. Future permitted-byte hashing rule is proposed, not evidence of values."
+  },
+  "budgetReview": {
+    "producerReportedSearchEntries": 0,
+    "producerSearchCap": 2,
+    "producerReportedOpenAttempts": 5,
+    "producerOpenCap": 5,
+    "producerReportedReadableDocuments": 4,
+    "producerReportedFailedAttempts": 1,
+    "producerReportedApiSamples": 0,
+    "arithmeticConsistent": true,
+    "failureCountsAgainstCap": true,
+    "machineSampleHeldAfterFiveOpens": true,
+    "attemptHistoryIndependentlyReplayed": false,
+    "qaSearches": 0,
+    "qaNetworkOpens": 0,
+    "qaApiCalls": 0,
+    "qaRetries": 0
+  },
+  "rightsReview": {
+    "sourceBodyReuseAssumed": false,
+    "apiRightsAssumed": false,
+    "documentationFooterIsDatasetLicense": false,
+    "analyticsAccessPolicyVerified": false,
+    "analyticsDatasetLicenseVerified": false,
+    "exactEndpointParametersVerified": false,
+    "utcBoundarySemanticsVerified": false,
+    "sampleExportCleared": false,
+    "restrictedPayloadCopied": false
+  },
+  "remainingBlockers": [
+    "Access-policy attempt failed; no retries in this batch.",
+    "Analytics dataset license and API/data reuse unverified.",
+    "Exact parameters, UTC boundaries, completeness and lag unverified.",
+    "All article identities unverified.",
+    "No observations/sample for QA; future values need independent review and lead acceptance."
+  ],
+  "limitations": [
+    "Local consistency only: no source bodies, responses or network authorized.",
+    "Budget/source-result descriptions checked for consistency, not independently established as publisher truth.",
+    "114 export inconsistency reported separately; private archives/original private hashes not verified.",
+    "Measured token cost, elapsed baseline comparison and performance credit unavailable."
+  ],
+  "scope": {
+    "writtenPaths": [
+      "docs/atlas-wikimedia-interest-proxy-validation-178.md",
+      "docs/atlas-wikimedia-interest-proxy-validation-178.json"
+    ],
+    "gitOperations": false,
+    "codeChanged": false,
+    "uiChanged": false,
+    "databaseChanged": false,
+    "imports": false,
+    "deploy": false,
+    "spend": 0,
+    "media": false,
+    "posts": false,
+    "jobs": false,
+    "privateArchivesDereferenced": false
+  }
+}

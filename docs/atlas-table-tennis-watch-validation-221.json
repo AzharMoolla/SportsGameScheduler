@@ -1,0 +1,37 @@
+{
+  "schemaVersion":1,
+  "batch":221,
+  "producerBatch":219,
+  "status":"pass_bounded_tournament_and_France_coverage_announcement_only",
+  "reviewedAtUtc":"2026-12-20T20:20:51Z",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "productionEligible":false,
+  "producerUnchanged":true,
+  "inputs":[
+    {"path":"docs/atlas-table-tennis-watch-delta-219.json","sha256":"403c62f9d4874a19f960424e50686d2efc0995f47eede8809c67c723fa32123d"},
+    {"path":"docs/atlas-table-tennis-watch-delta-219.md","sha256":"29513c7633295eecbf069fb92b34affdad1e801acb431b7e1a1e86277c28a569"}
+  ],
+  "checks":[
+    {"area":"calendar","result":"Official body confirms ITTF Singles World Cup Montpellier2027 at Sud de France Arena,29March–4April2027. Inclusive date-only tournament bounds, not fixture start times. World Cup distinct from World Championships and prior WTT Champions editions."},
+    {"area":"territory","result":"Explicit French coverage announcement through La chaîne L’Équipe and L’Équipe live on publisher website/app TV space. Exact player/destination, account/package entitlement, exact match inventory, live/replay split and playback remain unknown. No coverage inferred for other18G20markets."},
+    {"area":"source_policy","result":"Legal page reserves copyright and image/graphic rights; no open licence established. Selected producer notes are minimal original factual paraphrases, not copied source resources. This QA does not grant legal reuse/publication clearance."},
+    {"area":"request_accounting","result":"Producer arrays support3queries/3opens/2FINDs, including one failed ITTF article. Historical requests not independently replayed. QA made2officialopens, both readable;0searches/0FINDs/0retries."},
+    {"area":"export_boundary","result":"Selected producer JSON/MD review found no source bodies, media bytes or explicit private markers. Not all-repository DLP or semantic event deduplication."}
+  ],
+  "qaRequests":[
+    {"url":"https://www.fftt.com/actualites/competitions/la-coupe-du-monde-individuelle-ittf-de-tennis-de-table-2027-se-jouera-a-montpellier/","result":"readable","locators":"152,156–158,215–216"},
+    {"url":"https://www.fftt.com/mentions-legales/","result":"readable","locators":"164–176"}
+  ],
+  "qaOpenAttempts":2,
+  "qaOpenBudget":3,
+  "qaSearchQueries":0,
+  "qaFindRequests":0,
+  "requestMeaning":"Declared tool operations, not HTTP calls, unique-source efficiency, tokens or billed cost",
+  "remainingHolds":["Native edition identity and canonical dedup","Exact broadcaster destination, programme and country entitlement","Match inventory/live/replay/playback","Other18G20territories","Reuse and consumer publication"],
+  "completeCountryBaselines":0,
+  "verifiedConsumerWatchLinks":0,
+  "canonicalImports":0,
+  "mediaFetches":0,
+  "wholeQuestionClosure":false
+}

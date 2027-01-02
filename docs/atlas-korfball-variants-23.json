@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "batch": "23a",
+  "objective": "H05",
+  "guideId": "atlas-guide-korfball-standard",
+  "revision": "variant-comparison-2026-12-17-r1",
+  "sportArchiveRef": "SP-0054",
+  "canonicalSportId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "researchStatus": "bounded_comparison_ready_for_independent_review_with_document_conflicts_held",
+  "scope": "2026IKF adultstandard primer andbeach/urban contrasts; notexhaustivenational/youth/paraexceptions or tournamentadoptionaudit",
+  "budget": {
+    "primaryOpens": 11,
+    "searchQueries": 0,
+    "textFindOperations": 10
+  },
+  "sources": [
+    {
+      "id": "STD",
+      "url": "https://korfball.sport/rules",
+      "version": "2026",
+      "effectiveDate": "2026-09-01",
+      "pointer": "HTML §1.2,4.10,5.1,5.2,5.5,introduction",
+      "evidenceRef": "turn534view0;turn538view2",
+      "stagingSourceId": "atlas-url-196232403f1ea71bc8c3",
+      "retrievedAt": "2026-12-17T11:13:24.059Z",
+      "authority": "IKF official",
+      "reuse": "No rulebookcopy retained; factualresearchonly, media/publicationnotcleared"
+    },
+    {
+      "id": "BEACH",
+      "url": "https://korfball.sport/wp-content/uploads/2026/07/The-Rules-of-Beach-Korfball-2026.pdf",
+      "version": "2026",
+      "effectiveDate": "2026-07-01",
+      "pointer": "PDF pages1,8,14-16 (printed4,10-12), §1.2,4.10,5.1,5.2,5.4,5.6",
+      "evidenceRef": "turn535view0;turn538view0",
+      "stagingSourceId": "atlas-url-56a585e2601d62640ff4",
+      "retrievedAt": "2026-12-17T11:13:24.060Z",
+      "authority": "IKF official",
+      "reuse": "No rulebookcopy retained; factualresearchonly, media/publicationnotcleared"
+    },
+    {
+      "id": "URBAN",
+      "url": "https://korfball.sport/wp-content/uploads/2026/10/The-Rules-of-Urban-Korfball-2026.pdf",
+      "version": "2026",
+      "effectiveDate": "2026-11-01",
+      "pointer": "PDF pages1,9-10,14-17 (printed5-6,10-13),§1.2,2.1,4.9,5.1-5.7",
+      "evidenceRef": "turn535view1;turn537view0;turn537view1;turn537view2;turn539view1",
+      "stagingSourceId": "atlas-url-2c1e941ddfab1f00d4e1",
+      "retrievedAt": "2026-12-17T11:13:24.060Z",
+      "authority": "IKF official",
+      "reuse": "No rulebookcopy retained; factualresearchonly, media/publicationnotcleared"
+    },
+    {
+      "id": "STD-CR",
+      "url": "https://korfball.sport/wp-content/uploads/2026/07/The-Rules-of-Korfball-2026-Exceptions-and-Recommendations-CR.pdf",
+      "version": "2026",
+      "effectiveDate": "2026-09-01",
+      "pointer": "PDF pages4,7-8 (printed1,4-5),intro,§5.2,6.16",
+      "evidenceRef": "turn535view2;turn537view4;turn539view0",
+      "stagingSourceId": "atlas-url-d03c2c93c43daef490cb",
+      "retrievedAt": "2026-12-17T11:13:24.060Z",
+      "authority": "IKF official",
+      "reuse": "No rulebookcopy retained; factualresearchonly, media/publicationnotcleared"
+    },
+    {
+      "id": "BEACH-CR",
+      "url": "https://korfball.sport/wp-content/uploads/2026/07/The-Rules-of-Beach-Korfball_Exceptions-and-Recommendations-CR-2026.pdf",
+      "version": "2026",
+      "effectiveDate": "2026-07-01",
+      "pointer": "PDF pages4,7 (printed1,4),intro,§5.2",
+      "evidenceRef": "turn535view3;turn537view5;turn539view2",
+      "stagingSourceId": "atlas-url-4161060975347516024c",
+      "retrievedAt": "2026-12-17T11:13:24.060Z",
+      "authority": "IKF official",
+      "reuse": "No rulebookcopy retained; factualresearchonly, media/publicationnotcleared"
+    },
+    {
+      "id": "CAT",
+      "url": "https://korfball.korfballcloud.com/documents",
+      "version": "mutable current catalogue",
+      "effectiveDate": null,
+      "pointer": "rulesentries54-62,latestversionnotice",
+      "evidenceRef": "turn534view1",
+      "stagingSourceId": "atlas-url-d7dd968be87861c91d28",
+      "retrievedAt": "2026-12-17T11:13:24.060Z",
+      "authority": "IKF official",
+      "reuse": "No rulebookcopy retained; factualresearchonly, media/publicationnotcleared"
+    }
+  ],
+  "formats": [
+    {
+      "id": "K23-STANDARD",
+      "source": "STD",
+      "players": {
+        "total": 8,
+        "men": 4,
+        "women": 4
+      },
+      "field": "40x20m,twozones",
+      "playingTime": "2x25minutes real,technicalbreakwithineachhalf",
+      "attackClockSeconds": 25,
+      "scoring": "1pointpergoal",
+      "pointers": [
+        "§1.2",
+        "§4.10",
+        "§5.1-5.2",
+        "§5.5"
+      ],
+      "eventEndInference": false
+    },
+    {
+      "id": "K23-BEACH",
+      "source": "BEACH",
+      "sportArchiveRef": "SP-0055",
+      "canonicalSportId": null,
+      "players": {
+        "total": 4,
+        "men": 2,
+        "women": 2
+      },
+      "field": "20x10m sand,undivided",
+      "playingTime": "§5.2 two6minutesets,2mininterval; nonplayinterruptions excluded",
+      "attackClockSeconds": 18,
+      "attackClockPointer": "§4.10",
+      "scoring": "1pointnormally;2fromtwo-pointzones",
+      "winnerStatus": "conflictingpublishedtextheld",
+      "pointers": [
+        "§1.2",
+        "§4.10",
+        "§5.1-5.2",
+        "§5.6"
+      ],
+      "eventEndInference": false
+    },
+    {
+      "id": "K23-URBAN",
+      "source": "URBAN",
+      "canonicalSportId": null,
+      "players": {
+        "total": 4,
+        "men": 2,
+        "women": 2
+      },
+      "field": "18mdiametercircle,onecentralpost",
+      "playingTime": "2x5minutesrealsets,1mininterval; scorereseteachset",
+      "attackClockSeconds": 15,
+      "scoring": "1pointnormally;2from2PointArea",
+      "matchDecider": "1-1sets:maximum5minrealtimefirstteamatleast2points; unresolvedtofreeshots",
+      "pointers": [
+        "§1.2",
+        "§2.1",
+        "§4.9",
+        "§5.1-5.7"
+      ],
+      "eventEndInference": false
+    }
+  ],
+  "competitionAdaptations": [
+    {
+      "source": "STD-CR",
+      "pointer": "§5.2 printed4",
+      "claim": "Dense dailyprogrammerecommends2x20realminutes withtechnicalbreaks; other youth/lowerleveltimesandCRbreakspossible. Recommendationnotautomaticadoptededition."
+    },
+    {
+      "source": "STD-CR",
+      "pointer": "§6.16 printed5",
+      "claim": "ScopedCRshotclock20-40seconds,multiplesof5recommended; notalladultnationalleaguesdefault."
+    },
+    {
+      "source": "BEACH-CR",
+      "pointer": "§5.2 printed4",
+      "claim": "CRmayprescribedifferentplayingtimes/breaks; actualeventadoptionunknown"
+    }
+  ],
+  "holds": [
+    {
+      "id": "K23-HOLD-BEACH-WINNER",
+      "source": "BEACH",
+      "pointers": [
+        "§5.2 printed10",
+        "§5.4 printed11",
+        "§5.6 printed12"
+      ],
+      "conflict": "Setswinner/shootoutlanguage coexistswithmostgoalsmatchwinner/matchgoldengoallanguage. Do notpublishasdefinitivewinnerrulewithoutclarification."
+    },
+    {
+      "id": "K23-HOLD-OVERRIDE-AUTHORITY",
+      "sources": [
+        "STD",
+        "STD-CR"
+      ],
+      "pointers": [
+        "STDintroductionlines44-48",
+        "STD-CRintroprinted1"
+      ],
+      "conflict": "Maintextrequiresreporteddeviations/priorpermissionforexperiments; appendixrequirespriorIKFapprovalfortopnationaladjustmentsandfullruleswithout exceptionsinIKFevents. Noassumedpermissionfromrecommendation."
+    }
+  ],
+  "historicalException": {
+    "source": "docs/atlas-korfball-notables-22.json",
+    "claim": "2025WorldGamesreported4x10periods; historicalcompetitionevidencecannotreplace2026standard orprovewhich2027eventadoptswhichCR"
+  },
+  "adoptedEdition": {
+    "wkc2027": null,
+    "domesticLeagues": null,
+    "beach2027": null,
+    "urban2027": null
+  },
+  "refresh": {
+    "nextReviewBy": "2027-12-17",
+    "earlierTriggers": [
+      "IKFrulechange",
+      "mutabledocumentlinkchanged",
+      "competitionregulationspublished",
+      "publisherclarifiesconflictingclauses"
+    ],
+    "why": "Version/effectivedatesandactualcompetitionoverridesmustremainseparate"
+  },
+  "limitations": [
+    "No country-specificadoptionorallregionalrulescompletion",
+    "No fixedelapsedbroadcastdurationorUTC/endtimegenerated",
+    "Beachwinnerruleanddeviationapprovalwordingheld",
+    "Urbanlinkpathmentions2025butresolvedcover2026controlsidentity",
+    "No copiedrulebook/mediaorpublicguideapproval"
+  ]
+}

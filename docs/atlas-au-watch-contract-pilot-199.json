@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "batch": 199,
+  "title": "AU exact UCL 2026/27 existing-research projection into offline watch contract",
+  "status": "bounded_projection_complete_pending_independent_QA200; rights_access_playback_activation_HOLD",
+  "createdAt": "2026-12-20T14:10:39.436Z",
+  "scope": {
+    "country": "AU",
+    "countryName": "Australia",
+    "subjectRef": "UEFA-UCL-2026-27-104",
+    "subjectKind": "edition",
+    "edition": "2026/27",
+    "contentKind": "live",
+    "cases": 1,
+    "notAnIndividualMatch": true,
+    "meaning": "Projection of existing cleared153 facts only; no new rights, country conclusion, source, provider, feed or event."
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 6257,
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "path": "docs/atlas-ucl-australia-watch-153.md",
+      "bytes": 1833,
+      "sha256": "5732afcd9c42ad877ef971ff1156cd4b9cc7c5350775baa24ccacf87c5cc739d"
+    },
+    {
+      "path": "docs/atlas-ucl-australia-watch-153.json",
+      "bytes": 9391,
+      "sha256": "84ba264f8b06b024eaafb30c75a8236a57bf586d33b3f0e1e99b319ab4618e55"
+    },
+    {
+      "path": "docs/atlas-ucl-australia-watch-validation-153.md",
+      "bytes": 2006,
+      "sha256": "7b7338a48620936fde0568c157b932916cd8b39a6df4c649926c71d364f3af8a"
+    },
+    {
+      "path": "docs/atlas-ucl-australia-watch-validation-153.json",
+      "bytes": 11126,
+      "sha256": "ada64df4e2d588cefe8df2841fac67f0af4138fb7043282a5c441ee5547a6a8e"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "bytes": 61786,
+      "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "bytes": 11941,
+      "sha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8"
+    },
+    {
+      "path": "docs/atlas-watch-service-evidence-96.md",
+      "bytes": 6674,
+      "sha256": "b3b14fdcbbae8bca99bd8f63a5a8df04d8d3218b141077f9c8881dbd5c64277d"
+    },
+    {
+      "path": "docs/atlas-watch-offer-scope-105.md",
+      "bytes": 7749,
+      "sha256": "40588be1cc570e49a0ecfeb0e2e76474fc1c99529d0691312937d4160e2c504b"
+    },
+    {
+      "path": "docs/atlas-announced-route-contract-140.md",
+      "bytes": 4285,
+      "sha256": "38fe6d7dfd4ae1ee74da5783958d34b6376fa166269cb73f3a0e2d3066ebe7af"
+    },
+    {
+      "path": "docs/atlas-watch-rollout-methodology-167.md",
+      "bytes": 7828,
+      "sha256": "51b458bcdb30e9bbadb2f081e7bc2a26361d79cf51f1c9938e73cce55543a0db"
+    },
+    {
+      "path": "docs/atlas-watch-rollout-methodology-167.json",
+      "bytes": 30777,
+      "sha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76"
+    },
+    {
+      "path": "docs/atlas-watch-evidence.md",
+      "bytes": 6401,
+      "sha256": "013bb330ac6c5890033dde868e2b762b46384878a55fa108069cc8a3a4d4b919"
+    },
+    {
+      "path": "scripts/atlas/watch-evidence.mjs",
+      "bytes": 13710,
+      "sha256": "de1b9d91032b9f1a27db861c2325c0c6b997e285caf369810958b1f7155b2e85"
+    },
+    {
+      "path": "scripts/atlas/watch-evidence.node-test.mjs",
+      "bytes": 32672,
+      "sha256": "4b8754d3971110d330e70d62d0badcb54ec550c1087c8fe52b2bad0297093cd4"
+    }
+  ],
+  "baselinePointers": {
+    "subject": "/subject",
+    "market": "/markets/1",
+    "provider": "/providers/2",
+    "destination": "/destinations/2"
+  },
+  "retainedIdentity": {
+    "subjectRef": "UEFA-UCL-2026-27-104",
+    "baselineProviderRef": "P104-AU-1",
+    "baselineDestinationRef": "D104-AU-1",
+    "localProviderRef": "P153-STAN",
+    "serviceRef": null,
+    "packageRef": null,
+    "canonicalSportId": null,
+    "canonicalCompetitionId": null,
+    "canonicalSeasonId": null,
+    "canonicalEditionId": null,
+    "canonicalEventId": null,
+    "canonicalProviderId": null,
+    "reason": "No serviceRef exists in153/104 AU capsule; no new service/package identity minted. Baseline homepage destination identity is retained in sidecar, not conflated with153 competition collection."
+  },
+  "sourceProof": {
+    "producerSourcePointer": "/sources/1",
+    "id": "S153-STAN-UCL",
+    "url": "https://www.stan.com.au/watch/sport/football/uefa-champions-league",
+    "observedAt": "2026-12-20T12:18:59Z",
+    "locator": "line15 live package; line68 exact2026/27 programme label; lines564-566 and661-665 content headings; lines916-917 live/on-demand; lines934-944 Australia",
+    "toolReceipt": "turn1041view0; turn1042view2; turn1045view1",
+    "rawPageSha256": null,
+    "qaProofFile": "docs/atlas-ucl-australia-watch-validation-153.json",
+    "qaFindingsPointers": [
+      "/findings/0",
+      "/findings/1",
+      "/findings/2",
+      "/findings/3",
+      "/findings/4"
+    ],
+    "qaSourceReceiptPointer": "/network/receipts",
+    "noNewSourceObservation": true,
+    "bodyOrCorpusRetained": false
+  },
+  "destinationBoundary": {
+    "sourceUrl": "https://www.stan.com.au/watch/sport/football/uefa-champions-league",
+    "researchCandidateUrl": "https://www.stan.com.au/watch/sport/football/uefa-champions-league",
+    "approvedDestinationUrl": null,
+    "consumerPlaybackApproved": false,
+    "resultAnnouncementPlatformUrls": 0,
+    "resultVerifiedDestinations": 0,
+    "sourceMayEqualResearchUrlWithoutDestinationApproval": true
+  },
+  "fieldLineage": [
+    {
+      "target": "/rows/0/observationId",
+      "from": [
+        {
+          "file": "docs/atlas-ucl-australia-watch-153.json",
+          "jsonPointer": "/sources/1/id"
+        }
+      ],
+      "rule": "Reuse existing source observation ID; no new source identity."
+    },
+    {
+      "target": "/rows/0/subject",
+      "from": [
+        {
+          "file": "docs/atlas-ucl-australia-watch-153.json",
+          "jsonPointer": "/subject"
+        },
+        {
+          "file": "docs/atlas-uefa-g20-watch-104.json",
+          "jsonPointer": "/subject"
+        },
+        {
+          "file": "docs/atlas-ucl-australia-watch-153.json",
+          "jsonPointer": "/canonicalEditionId"
+        }
+      ],
+      "rule": "Exact 2026/27 edition, not event/individual match. Null canonical remains null."
+    },
+    {
+      "target": "/rows/0/sourceType",
+      "from": [
+        {
+          "file": "docs/atlas-ucl-australia-watch-153.json",
+          "jsonPointer": "/sources/1/sourceType"
+        }
+      ]
+    },
+    {
+      "target": "/rows/0/sourceUrl",
+      "from": [
+        {
+          "file": "docs/atlas-ucl-australia-watch-153.json",
+          "jsonPointer": "/sources/1/url"
+        }
+      ],
+      "rule": "Public official source observation URL, not an approved playback destination."
+    },
+    {
+      "target": "/rows/0/observedAt",
+      "from": [
+        {
+          "file": "docs/atlas-ucl-australia-watch-153.json",
+          "jsonPointer": "/sources/1/observedAt"
+        }
+      ],
+      "rule": "Unmodified historical source clock; no new fetch or freshness claim."
+    },
+    {
+      "target": "/rows/0/announcementStatus",
+      "from": [
+        {
+          "file": "docs/atlas-ucl-australia-watch-153.json",
+          "jsonPointer": "/australiaOverlay/rightsAnnouncementState"
+        },
+        {
+          "file": "docs/atlas-ucl-australia-watch-validation-153.json",
+          "jsonPointer": "/checks/exactEditionLabel"
+        },
+        {
+          "file": "docs/atlas-ucl-australia-watch-validation-153.json",
+          "jsonPointer": "/checks/allMatchLiveOnDemandAnnouncement"
+        }
+      ],
+      "rule": "Map only the cleared exact-edition official announcement into existing enum."
+    },
+    {
+      "target": "/rows/0/territory",
+      "from": [
+        {
+          "file": "docs/atlas-ucl-australia-watch-153.json",
+          "jsonPointer": "/australiaOverlay/country"
+        },
+        {
+          "file": "docs/atlas-ucl-australia-watch-153.json",
+          "jsonPointer": "/australiaOverlay/countryAllocationEvidenceRefs"
+        },
+        {
+          "file": "docs/atlas-ucl-australia-watch-153.json",
+          "jsonPointer": "/australiaOverlay/subnationalRestrictions"
+        },
+        {
+          "file": "docs/atlas-ucl-australia-watch-validation-153.json",
+          "jsonPointer": "/checks/australiaExplicit"
+        }
+      ],
+      "rule": "AU only; unknown restrictions stay unknown. No excluded-market inventory asserted."
+    },
+    {
+      "target": "/rows/0/contentKinds",
+      "from": [
+        {
+          "file": "docs/atlas-ucl-australia-watch-153.json",
+          "jsonPointer": "/australiaOverlay/live"
+        }
+      ],
+      "rule": "Only live announcement projected. No individual-match inventory implied."
+    },
+    {
+      "target": "/rows/0/legalRightsStart",
+      "from": [
+        {
+          "file": "docs/atlas-ucl-australia-watch-153.json",
+          "jsonPointer": "/subject/legalRightsStart"
+        }
+      ]
+    },
+    {
+      "target": "/rows/0/legalRightsEnd",
+      "from": [
+        {
+          "file": "docs/atlas-ucl-australia-watch-153.json",
+          "jsonPointer": "/subject/legalRightsEnd"
+        }
+      ]
+    },
+    {
+      "target": "/rows/0/blackoutStatus",
+      "from": [
+        {
+          "file": "docs/atlas-ucl-australia-watch-153.json",
+          "jsonPointer": "/australiaOverlay/blackouts"
+        }
+      ],
+      "rule": "UNKNOWN maps to unknown, never clear or blocked."
+    },
+    {
+      "target": "/rows/0/platforms/0",
+      "from": [
+        {
+          "file": "docs/atlas-ucl-australia-watch-153.json",
+          "jsonPointer": "/australiaOverlay/name"
+        },
+        {
+          "file": "docs/atlas-ucl-australia-watch-153.json",
+          "jsonPointer": "/australiaOverlay/researchDestinationUrl"
+        },
+        {
+          "file": "docs/atlas-ucl-australia-watch-153.json",
+          "jsonPointer": "/australiaOverlay/approvedDestinationUrl"
+        }
+      ],
+      "rule": "Unapproved research candidate only. No serviceEvidence or playbackEvidence asserted; resolver withholds link."
+    }
+  ],
+  "rows": [
+    {
+      "observationId": "S153-STAN-UCL",
+      "subject": {
+        "kind": "edition",
+        "researchRef": "UEFA-UCL-2026-27-104",
+        "canonicalId": null
+      },
+      "sourceType": "official_broadcaster",
+      "sourceUrl": "https://www.stan.com.au/watch/sport/football/uefa-champions-league",
+      "observedAt": "2026-12-20T12:18:59Z",
+      "announcementStatus": "official_announcement_verified",
+      "territory": {
+        "scope": "explicit_markets",
+        "includedMarkets": [
+          "AU"
+        ],
+        "subnationalRestrictions": "unknown"
+      },
+      "contentKinds": [
+        "live"
+      ],
+      "legalRightsStart": null,
+      "legalRightsEnd": null,
+      "blackoutStatus": "unknown",
+      "platforms": [
+        {
+          "name": "Stan Sport",
+          "url": "https://www.stan.com.au/watch/sport/football/uefa-champions-league"
+        }
+      ]
+    }
+  ],
+  "query": {
+    "editionRef": "UEFA-UCL-2026-27-104",
+    "market": "AU",
+    "contentKind": "live"
+  },
+  "options": {
+    "now": 1797769139000,
+    "maxObservationAgeHours": 48
+  },
+  "clock": {
+    "mode": "historical153_as_of_replay_only",
+    "nowISO": "2026-12-20T12:18:59.000Z",
+    "sourceObservedAtUnchanged": "2026-12-20T12:18:59Z",
+    "currentFreshnessEstablished": false,
+    "sourceAgeBoostHours": 0,
+    "notCurrentRecommendation": true,
+    "legalWindowClock": "unknown/null; exact edition label is not a legal UTC interval",
+    "playbackClock": null
+  },
+  "dryRun": {
+    "invoked": true,
+    "entryPoint": "resolveWatchEvidence(rows,query,options)",
+    "network": false,
+    "output": {
+      "market": "AU",
+      "contentKind": "live",
+      "state": "announcement",
+      "availabilityScope": "reviewed_offers_only",
+      "marketWideUnavailable": false,
+      "destinations": [],
+      "observations": [
+        {
+          "observationId": "S153-STAN-UCL",
+          "state": "announcement",
+          "reason": "local_restrictions_or_blackout_unverified",
+          "playbackVerified": false,
+          "productionImportEligible": false,
+          "sourceUrl": "https://www.stan.com.au/watch/sport/football/uefa-champions-league",
+          "platforms": []
+        }
+      ],
+      "productionImportEligible": false
+    }
+  },
+  "mappingGaps": [
+    {
+      "field": "platforms[].serviceEvidence",
+      "reason": "Cannot assert reviewed_available with full existing contract: serviceRef absent, packageRef null, subnationalRestrictions UNKNOWN. Country service statement is an announcement, not country entitlement or playback."
+    },
+    {
+      "field": "platforms[].playbackEvidence",
+      "reason": "No actual playback observation/time, exact destination/service/package binding, country/subnational scope, or content verification."
+    },
+    {
+      "field": "eventRef/eventId and exact match inventory",
+      "reason": "Only edition identity exists. Do not substitute the edition researchRef as eventRef or scrape programme labels into fixtures."
+    },
+    {
+      "field": "legalRightsStart/legalRightsEnd and validity/edition dates",
+      "reason": "All exact contractual and event bounds remain null; no UTC interval or local edition dates inferred from2026/27."
+    },
+    {
+      "field": "approved destination",
+      "reason": "153 approvedDestinationUrl remains null. Source observation and research candidate do not become an approved link."
+    },
+    {
+      "field": "accessCost/loginRequired",
+      "reason": "Paid base-plus-Sport/account facts remain narrow research metadata, not promoted verified output; no price or account entitlement invented."
+    }
+  ],
+  "unmappedExistingFacts": {
+    "packageName": "Stan Sport add-on plus base Stan subscription",
+    "baseRequired": true,
+    "accountRequired": true,
+    "costModel": "paid",
+    "price": null,
+    "paymentDetailsRequiredForNewAccount": {
+      "value": true,
+      "qaStatus": "producer_attributed_not_independently_reopened"
+    },
+    "serviceEvidenceRefs": [
+      "S153-STAN-SPORT",
+      "S153-STAN-UCL"
+    ],
+    "replay": "announced_every_match_on_demand; replay_collection_heading_present; individual_window_UNKNOWN",
+    "highlights": "competition_highlights_and_minis_headings_present; exact2026_27_inventory_UNKNOWN; classic_items_are_historical",
+    "audio": "UNKNOWN",
+    "inventory": "current2026_27_programme_label_and_future_match_list_observed; not_independently_reconciled_or_importable_event_inventory",
+    "rightsHorizon": "2026/27 edition only; no exact contractual date verified",
+    "evidenceRefs": [
+      "S153-STAN-SPORT",
+      "S153-STAN-PLANS",
+      "S153-STAN-ACCOUNT"
+    ],
+    "reason": "Preserved producer facts/limits only; not resolver assertion fields and not approval."
+  },
+  "remainingUnknowns": [
+    "individual match dates, starts, participants and importable inventory",
+    "exact legal start/end",
+    "replay and highlights exact2026/27 inventory and expiry",
+    "audio rights",
+    "country/subnational/overseas exclusions",
+    "blackouts",
+    "device eligibility and service product identity",
+    "actual playback and account entitlement",
+    "current source freshness",
+    "country coverage completeness"
+  ],
+  "heldInterpretation": {
+    "resolverState": "announcement",
+    "resolverReason": "local_restrictions_or_blackout_unverified",
+    "consumerAvailabilityState": "UNKNOWN",
+    "meaning": "Announcement with zero exposed platform links and zero verified destinations. Resolver does not emit held for this data; downstream consumer-rights acceptance remains HOLD. UNKNOWN is not unavailable.",
+    "firstObservedGate": "local_restrictions_or_blackout_unverified",
+    "additionalIndependentGaps": "Missing complete service evidence and playback proof remain even if restriction gate were separately resolved; no gate relaxed here."
+  },
+  "gates": {
+    "independentQaAccepted": false,
+    "rightsApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "socialActivationEligible": false,
+    "newPollingJobsApproved": false
+  },
+  "independentReviewRequired": true,
+  "independentReviewBatch": 200,
+  "accounting": {
+    "newSources": 0,
+    "newProviders": 0,
+    "newFeeds": 0,
+    "newEvents": 0,
+    "newRights": 0,
+    "newCountryConclusions": 0,
+    "canonicalImports": 0,
+    "completeCountryBaselines": 0,
+    "earnedPoints": 0,
+    "newSourceCredit": 0,
+    "newEventCredit": 0,
+    "typed42Increment": 0,
+    "typed853Increment": 0,
+    "typed848Increment": 0
+  },
+  "operations": {
+    "network": 0,
+    "sourceFetches": 0,
+    "gitMutations": 0,
+    "coreCodeChanges": 0,
+    "testChanges": 0,
+    "UIChanges": 0,
+    "databaseChanges": 0,
+    "imports": 0,
+    "deploys": 0,
+    "spend": 0,
+    "posts": 0,
+    "jobs": 0,
+    "media": 0,
+    "accounts": 0,
+    "playerTests": 0
+  },
+  "validation": {
+    "producer153HashesMatchIndependentQA": true,
+    "baseline104HashMatches153": true,
+    "providerDestinationPointersResolve": true,
+    "editionNotEvent": true,
+    "sourceTimestampUnchanged": true,
+    "allCanonicalIdsNull": true,
+    "allActivationGatesFalse": true,
+    "expectedDryRunAssertionsPassed": true,
+    "noAdditionalCaseOrResearch": true,
+    "inputHashAndByteChecksPassed": 15,
+    "lineageSourcePointersResolved": 21,
+    "exactDryRunReplayMatches": true
+  },
+  "ownedPaths": [
+    "docs/atlas-au-watch-contract-pilot-199.md",
+    "docs/atlas-au-watch-contract-pilot-199.json"
+  ]
+}

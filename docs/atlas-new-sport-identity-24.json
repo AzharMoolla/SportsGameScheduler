@@ -1,0 +1,612 @@
+{
+  "schemaVersion": 1,
+  "batch": "24a",
+  "reviewedAt": "2026-12-17T11:14:58.835Z",
+  "scope": "Thirteen label-level research decisions against717+11+17archive labels,26alias rows and current route/proposal catalogue; not new canonical counts",
+  "budget": {
+    "primaryOpens": 8,
+    "searchQueries": 3
+  },
+  "inputCounts": {
+    "master717": 717,
+    "phase2": 11,
+    "phase3": 17,
+    "aliases": 26,
+    "regionalReceiptsScanned": 39,
+    "currentRoutes": 20,
+    "moreSportsProposalLabels": 9
+  },
+  "inputHashes": [
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a"
+    },
+    {
+      "file": "docs/data/atlas-taxonomy-review.json",
+      "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b"
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35"
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc"
+    }
+  ],
+  "records": [
+    {
+      "id": "IDENTITY24-01",
+      "observedLabel": "Shax",
+      "languageAndTransliteration": "English/Somali transliteration",
+      "layer": "sport_or_ruleset_candidate",
+      "decision": "ambiguous",
+      "candidateArchiveRecords": [
+        {
+          "id": "SP-0665",
+          "label": "Mancala competitive formats",
+          "phase": 1
+        }
+      ],
+      "aliasInventoryMatches": [],
+      "currentRouteExactMatches": [],
+      "moreSportsProposalExactMatches": [],
+      "producerProvenance": {
+        "file": "docs/atlas-global-expansion-20a.json",
+        "pointer": "/leads/2",
+        "sourceUrl": "https://psu.edu.so/cultural-activities/",
+        "sourceStagingId": "atlas-url-b8ba8404e684a06a337a",
+        "producerEvidenceMode": "inspected",
+        "authority": "Puntland State University"
+      },
+      "reason": "University calls mancala; developer calls strategy/draughts. Preserve conflicting source claims; no Mancala/Morris merge without board/capture/variant rules.",
+      "canonicalSportId": null,
+      "automaticAliasMerge": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "archiveMatches": []
+    },
+    {
+      "id": "IDENTITY24-02",
+      "observedLabel": "Dôlí / Huur Awale",
+      "languageAndTransliteration": "Portuguese mirror, local-name transliteration",
+      "layer": "sport_or_ruleset_candidate",
+      "decision": "ambiguous",
+      "candidateArchiveRecords": [
+        {
+          "id": "SP-0662",
+          "label": "Oware",
+          "phase": 1
+        },
+        {
+          "id": "SP-0665",
+          "label": "Mancala competitive formats",
+          "phase": 1
+        }
+      ],
+      "aliasInventoryMatches": [],
+      "currentRouteExactMatches": [],
+      "moreSportsProposalExactMatches": [],
+      "producerProvenance": {
+        "file": "docs/atlas-global-expansion-17a.json",
+        "pointer": "/leads/19",
+        "sourceUrl": "https://www.findglocal.com/GW/Bissau/100979791248458/Minist%C3%A9rio-da-Juventude%2C-Cultura-e-Desporto",
+        "sourceStagingId": "atlas-url-6d1e7121cda80d7b6902",
+        "producerEvidenceMode": "integrity_hold",
+        "authority": "Third-party mirror of purported Guinea-Bissau ministry posts"
+      },
+      "reason": "Only mirrored ministry claim, with erroneous host geography. Name similarity to Awale/Oware insufficient; original federation and rules needed.",
+      "canonicalSportId": null,
+      "automaticAliasMerge": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "archiveMatches": []
+    },
+    {
+      "id": "IDENTITY24-03",
+      "observedLabel": "Ye Genna Chewata",
+      "languageAndTransliteration": "English transliteration of Ethiopian game",
+      "layer": "sport_or_ruleset_candidate",
+      "decision": "probable_alias",
+      "candidateArchiveRecords": [],
+      "aliasInventoryMatches": [],
+      "currentRouteExactMatches": [],
+      "moreSportsProposalExactMatches": [],
+      "producerProvenance": {
+        "file": "docs/atlas-global-expansion-07c.json",
+        "pointer": "/leads/8",
+        "sourceUrl": "https://www.ena.et/web/eng/w/en_5346",
+        "sourceStagingId": "atlas-url-d2e4fefce7cdd831fafe",
+        "producerEvidenceMode": "page_inspected",
+        "authority": "Ethiopian News Agency"
+      },
+      "reason": "Genna/Gena possible regional/orthographic relationship, not Field Hockey identity. Holiday word also names Christmas; do not convert January7into scheduled fixture.",
+      "canonicalSportId": null,
+      "automaticAliasMerge": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "archiveMatches": []
+    },
+    {
+      "id": "IDENTITY24-04",
+      "observedLabel": "Gena (Qarsa)",
+      "languageAndTransliteration": "English transliteration, Eritrean regional label",
+      "layer": "sport_or_ruleset_candidate",
+      "decision": "probable_alias",
+      "candidateArchiveRecords": [],
+      "aliasInventoryMatches": [],
+      "currentRouteExactMatches": [],
+      "moreSportsProposalExactMatches": [],
+      "producerProvenance": {
+        "file": "docs/atlas-global-expansion-19a.json",
+        "pointer": "/leads/0",
+        "sourceUrl": "https://erinoc.org/eritrean-traditional-sports/",
+        "sourceStagingId": "atlas-url-a1c4c5b35dd426dc4765",
+        "producerEvidenceMode": "inspected",
+        "authority": "Eritrea National Olympic Committee"
+      },
+      "reason": "NOC explicitly gives Gena/Qarsa spelling pair. Crossborder Genna relationship plausible but local rules unverified; noSP-0031fieldhockey merge.",
+      "canonicalSportId": null,
+      "automaticAliasMerge": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "archiveMatches": []
+    },
+    {
+      "id": "IDENTITY24-05",
+      "observedLabel": "Gebeta",
+      "languageAndTransliteration": "English transliteration",
+      "layer": "traditional_game_family_or_variant",
+      "decision": "ambiguous",
+      "candidateArchiveRecords": [
+        {
+          "id": "SP-0665",
+          "label": "Mancala competitive formats",
+          "phase": 1
+        }
+      ],
+      "aliasInventoryMatches": [],
+      "currentRouteExactMatches": [],
+      "moreSportsProposalExactMatches": [],
+      "producerProvenance": {
+        "file": "docs/atlas-global-expansion-19a.json",
+        "pointer": "/leads/0",
+        "sourceUrl": "https://erinoc.org/eritrean-traditional-sports/",
+        "sourceStagingId": "atlas-url-a1c4c5b35dd426dc4765",
+        "producerEvidenceMode": "inspected",
+        "authority": "Eritrea National Olympic Committee"
+      },
+      "reason": "NOC count-and-capture family description gives no complete competitive ruleset. Generic Mancala family candidate only, not Oware equivalence.",
+      "canonicalSportId": null,
+      "automaticAliasMerge": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "archiveMatches": []
+    },
+    {
+      "id": "IDENTITY24-06",
+      "observedLabel": "Andada",
+      "languageAndTransliteration": "English transliteration, Kunama attribution",
+      "layer": "traditional_game_family_or_variant",
+      "decision": "distinct_candidate",
+      "candidateArchiveRecords": [
+        {
+          "id": "SP-0665",
+          "label": "Mancala competitive formats",
+          "phase": 1
+        }
+      ],
+      "aliasInventoryMatches": [],
+      "currentRouteExactMatches": [],
+      "moreSportsProposalExactMatches": [],
+      "producerProvenance": {
+        "file": "docs/atlas-global-expansion-19a.json",
+        "pointer": "/leads/0",
+        "sourceUrl": "https://erinoc.org/eritrean-traditional-sports/",
+        "sourceStagingId": "atlas-url-a1c4c5b35dd426dc4765",
+        "producerEvidenceMode": "inspected",
+        "authority": "Eritrea National Olympic Committee"
+      },
+      "reason": "NOC identifies Kunama variant and special opening/endgame; retain own research capsule within mancala family, no new canonical identity yet.",
+      "canonicalSportId": null,
+      "automaticAliasMerge": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "archiveMatches": []
+    },
+    {
+      "id": "IDENTITY24-07",
+      "observedLabel": "Ringo",
+      "languageAndTransliteration": "Polish original sport name",
+      "layer": "sport_or_ruleset_candidate",
+      "decision": "distinct_candidate",
+      "candidateArchiveRecords": [],
+      "aliasInventoryMatches": [],
+      "currentRouteExactMatches": [],
+      "moreSportsProposalExactMatches": [],
+      "producerProvenance": {
+        "file": "docs/atlas-global-expansion-15b.json",
+        "pointer": "/leads/3",
+        "sourceUrl": "https://ringo.org.pl/",
+        "sourceStagingId": "atlas-url-aec43d38fab7b3da6692",
+        "producerEvidenceMode": "readable",
+        "authority": "Polskie Towarzystwo Ringo"
+      },
+      "reason": "Polish ring-sport federation has own rules. Ringtennis relation does not prove synonym; exact equipment/court/throw/catch rules comparison remains required.",
+      "canonicalSportId": null,
+      "automaticAliasMerge": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "archiveMatches": []
+    },
+    {
+      "id": "IDENTITY24-08",
+      "observedLabel": "Nohejbal",
+      "languageAndTransliteration": "Czech original name",
+      "layer": "sport_or_ruleset_candidate",
+      "decision": "already_known",
+      "candidateArchiveRecords": [
+        {
+          "id": "SP-0742",
+          "label": "Nohejbal (Czech foot tennis)",
+          "phase": 3
+        }
+      ],
+      "aliasInventoryMatches": [],
+      "currentRouteExactMatches": [],
+      "moreSportsProposalExactMatches": [],
+      "producerProvenance": {
+        "file": "docs/atlas-global-expansion-15b.json",
+        "pointer": "/leads/1",
+        "sourceUrl": "https://www.nohejbal.org/text/64-souteze-dlouhodobe",
+        "sourceStagingId": "atlas-url-7a3b79d0ef1bed0931a2",
+        "producerEvidenceMode": "readable",
+        "authority": "Český nohejbalový svaz"
+      },
+      "reason": "Phase3already contains Nohejbal(Czech foot tennis). Current federation evidence refreshes this candidate; futnet/globalformat alias unresolved, no new sport count.",
+      "canonicalSportId": null,
+      "automaticAliasMerge": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "archiveMatches": [
+        {
+          "id": "SP-0742",
+          "label": "Nohejbal (Czech foot tennis)",
+          "phase": 3,
+          "matchKind": "qualified_archive_label"
+        }
+      ]
+    },
+    {
+      "id": "IDENTITY24-09",
+      "observedLabel": "Novuss",
+      "languageAndTransliteration": "Latvian Novuss/novusa inflection",
+      "layer": "sport_or_ruleset_candidate",
+      "decision": "distinct_candidate",
+      "candidateArchiveRecords": [
+        {
+          "id": "SP-0685",
+          "label": "Carrom",
+          "phase": 1
+        }
+      ],
+      "aliasInventoryMatches": [],
+      "currentRouteExactMatches": [],
+      "moreSportsProposalExactMatches": [],
+      "producerProvenance": {
+        "file": "docs/atlas-global-expansion-17b.json",
+        "pointer": "/leads/0",
+        "sourceUrl": "https://novuss-lnf.lv/lnf-dokumenti/",
+        "sourceStagingId": "atlas-url-7086b97bc8da0379b955",
+        "producerEvidenceMode": "readable",
+        "authority": "Latvijas Novusa Federācija"
+      },
+      "reason": "LNF rulebook has its own2024effective/2025amendment provenance. Do not merge with Carrom on disc/table similarity; cue/table/equipment and scoring comparison pending.",
+      "canonicalSportId": null,
+      "automaticAliasMerge": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "archiveMatches": []
+    },
+    {
+      "id": "IDENTITY24-10",
+      "observedLabel": "Kiiking",
+      "languageAndTransliteration": "Estonian original name",
+      "layer": "sport_or_ruleset_candidate",
+      "decision": "distinct_candidate",
+      "candidateArchiveRecords": [],
+      "aliasInventoryMatches": [],
+      "currentRouteExactMatches": [],
+      "moreSportsProposalExactMatches": [],
+      "producerProvenance": {
+        "file": "docs/atlas-global-expansion-17b.json",
+        "pointer": "/leads/4",
+        "sourceUrl": "https://www.kiiking.ee/",
+        "sourceStagingId": "atlas-url-8bcb813b97bec1149bae",
+        "producerEvidenceMode": "readable",
+        "authority": "Eesti Kiikinguliit"
+      },
+      "reason": "Estonian body explicitly coordinates kiiking clubs/records; absent exact archive label. Full rules/device/record scope needed; not generic swinging merged.",
+      "canonicalSportId": null,
+      "automaticAliasMerge": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "archiveMatches": []
+    },
+    {
+      "id": "IDENTITY24-11",
+      "observedLabel": "Moringue / Moring",
+      "languageAndTransliteration": "French/Réunion creole transliteration",
+      "layer": "sport_or_ruleset_candidate",
+      "decision": "distinct_candidate",
+      "candidateArchiveRecords": [],
+      "aliasInventoryMatches": [],
+      "currentRouteExactMatches": [],
+      "moreSportsProposalExactMatches": [],
+      "producerProvenance": {
+        "file": "docs/atlas-global-expansion-20a.json",
+        "pointer": "/leads/0",
+        "sourceUrl": "https://unr.univ-reunion.fr/webtv/les-causeries-du-sport-moringue-2-culture-et-ouvrages",
+        "sourceStagingId": "atlas-url-8d317b308f19579e3e9d",
+        "producerEvidenceMode": "inspected",
+        "authority": "University of Réunion digital university"
+      },
+      "reason": "Academic/localclub pathway supports regionalcombat tradition. Similar Comorian/Malagasy terms need format/community history before alias; not generic boxing/capoeira.",
+      "canonicalSportId": null,
+      "automaticAliasMerge": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "archiveMatches": []
+    },
+    {
+      "id": "IDENTITY24-12",
+      "observedLabel": "Mraha wa tso",
+      "languageAndTransliteration": "Shimaore label in French university catalogue",
+      "layer": "traditional_game_family_or_variant",
+      "decision": "ambiguous",
+      "candidateArchiveRecords": [
+        {
+          "id": "SP-0665",
+          "label": "Mancala competitive formats",
+          "phase": 1
+        }
+      ],
+      "aliasInventoryMatches": [],
+      "currentRouteExactMatches": [],
+      "moreSportsProposalExactMatches": [],
+      "producerProvenance": {
+        "file": "docs/atlas-global-expansion-20a.json",
+        "pointer": "/leads/1",
+        "sourceUrl": "https://www.univ-mayotte.fr/fr/formation/sciences-de-l-education/oeuvres-cooperatives/patrimoine-culturel-immateriel.html",
+        "sourceStagingId": "atlas-url-b9e62c46af1641f8b370",
+        "producerEvidenceMode": "partial",
+        "authority": "Mayotte university heritage pedagogy"
+      },
+      "reason": "University pedagogical sowinggame lead; underlying booklet failed. No automaticmerge to allmancala or adjacentislandvariants.",
+      "canonicalSportId": null,
+      "automaticAliasMerge": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "archiveMatches": []
+    },
+    {
+      "id": "IDENTITY24-13",
+      "observedLabel": "Kokowa",
+      "languageAndTransliteration": "French report/localname transliteration",
+      "layer": "sport_or_ruleset_candidate",
+      "decision": "already_known",
+      "candidateArchiveRecords": [
+        {
+          "id": "SP-0209",
+          "label": "Kokowa",
+          "phase": 1
+        }
+      ],
+      "aliasInventoryMatches": [],
+      "currentRouteExactMatches": [],
+      "moreSportsProposalExactMatches": [],
+      "producerProvenance": {
+        "file": "docs/atlas-global-expansion-19a.json",
+        "pointer": "/leads/7",
+        "sourceUrl": "https://anp.ne/47eme-edition-de-kokowa-a-zinder-le-ministre-des-sports-installe-officiellement-le-comite-national-dorganisation/",
+        "sourceStagingId": "atlas-url-20a49a1d4ca18f3837bf",
+        "producerEvidenceMode": "failed",
+        "authority": "Niger Press Agency Kokowa47announcement"
+      },
+      "reason": "MasterSP-0209alreadyKokowa; Niger2026Sabrecode is competition-specific revision. No new sport; NigerianKokawa lexicalrelationship requires separate adoptedrules.",
+      "canonicalSportId": null,
+      "automaticAliasMerge": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "archiveMatches": [
+        {
+          "id": "SP-0209",
+          "label": "Kokowa",
+          "phase": 1,
+          "matchKind": "exact_normalized_label"
+        }
+      ]
+    }
+  ],
+  "primaryReview": [
+    {
+      "url": "https://ringo.org.pl/index.php/dla-zainteresowanych/przepisy-gry-w-ringo",
+      "result": "Federation rule landing readable, detailedcurrentversion not fully audited."
+    },
+    {
+      "url": "https://www.kiiking.ee/",
+      "result": "Estonian body explicitly coordinates kiiking sport clubs and records."
+    },
+    {
+      "url": "https://somalishax.com/",
+      "result": "Developer heritage game, not universal federation rules authority."
+    },
+    {
+      "url": "https://www.nohejbal.org/text/64-souteze-dlouhodobe",
+      "result": "Czech federation competition pathway, already archived Nohejbal."
+    },
+    {
+      "url": "https://novuss-lnf.lv/wp-content/uploads/2025/03/Novusa-noteikumi-papildinajums-9.03.2025.pdf",
+      "result": "15page primary rulebook: approved9March2024,effective10March2024,amended9March2025sections2.8/7.1.9. Earlier2017secondaryrulecopy not adopted as current."
+    },
+    {
+      "url": "https://erinoc.org/eritrean-traditional-sports/",
+      "result": "Explicit Gena(Qarsa),Gebeta,KunamaAndada; heritage notfullrulebooks."
+    },
+    {
+      "url": "https://www.ena.et/web/eng/w/en_5346",
+      "result": "ENA YeGennaChewata similar-tofieldhockey quote, notsameidentity."
+    },
+    {
+      "url": "https://www.univ-mayotte.fr/fr/formation/sciences-de-l-education/oeuvres-cooperatives/patrimoine-culturel-immateriel.html",
+      "result": "Openfailed; no underlyingMrahabookletacquired."
+    }
+  ],
+  "limitations": [
+    "No canonical additions or automaticalias merges approved.",
+    "Absentexactlabelisnotproofdistinctsport; semanticcandidate review remains.",
+    "Currentroutes are broadnavigation families and do notestablishfullsport support.",
+    "No photo/data reuse, marketviewingrights, productionidentity or publicguide clearance."
+  ],
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "currentRouteExtraction": {
+    "file": "src/domain/sports.ts",
+    "count": 20,
+    "routes": [
+      {
+        "routeKey": "soccer",
+        "canonicalKey": "soccer",
+        "label": "Soccer"
+      },
+      {
+        "routeKey": "basketball",
+        "canonicalKey": "basketball",
+        "label": "Basketball"
+      },
+      {
+        "routeKey": "football",
+        "canonicalKey": "american_football",
+        "label": "American Football"
+      },
+      {
+        "routeKey": "hockey",
+        "canonicalKey": "hockey",
+        "label": "Hockey"
+      },
+      {
+        "routeKey": "tennis",
+        "canonicalKey": "tennis",
+        "label": "Tennis"
+      },
+      {
+        "routeKey": "golf",
+        "canonicalKey": "golf",
+        "label": "Golf"
+      },
+      {
+        "routeKey": "motorsport",
+        "canonicalKey": "motorsport",
+        "label": "Motorsport"
+      },
+      {
+        "routeKey": "combat",
+        "canonicalKey": "combat_sports",
+        "label": "Combat Sports"
+      },
+      {
+        "routeKey": "track",
+        "canonicalKey": "athletics",
+        "label": "Track & Field"
+      },
+      {
+        "routeKey": "olympic",
+        "canonicalKey": "olympic_sports",
+        "label": "Olympic Sports"
+      },
+      {
+        "routeKey": "baseball",
+        "canonicalKey": "baseball",
+        "label": "Baseball"
+      },
+      {
+        "routeKey": "custom",
+        "canonicalKey": "custom",
+        "label": "Other Sports"
+      },
+      {
+        "routeKey": "cricket",
+        "canonicalKey": "cricket",
+        "label": "Cricket"
+      },
+      {
+        "routeKey": "rugby",
+        "canonicalKey": "rugby",
+        "label": "Rugby"
+      },
+      {
+        "routeKey": "volleyball",
+        "canonicalKey": "volleyball",
+        "label": "Volleyball"
+      },
+      {
+        "routeKey": "handball",
+        "canonicalKey": "handball",
+        "label": "Handball"
+      },
+      {
+        "routeKey": "cycling",
+        "canonicalKey": "cycling",
+        "label": "Cycling"
+      },
+      {
+        "routeKey": "snooker",
+        "canonicalKey": "snooker",
+        "label": "Snooker"
+      },
+      {
+        "routeKey": "darts",
+        "canonicalKey": "darts",
+        "label": "Darts"
+      },
+      {
+        "routeKey": "esports",
+        "canonicalKey": "esports",
+        "label": "Esports"
+      }
+    ]
+  },
+  "corrections": [
+    {
+      "correctedAt": "2026-12-17T11:23:14.791Z",
+      "finding": "Nohejbal was compared to an explicitly qualified archive label, not an exact full-string match.",
+      "change": "Replaced exactArchiveMatches with archiveMatches and explicit matchKind. Nohejbal remains already_known via SP-0742 Nohejbal(Czech foot tennis); Kokowa is exact normalized label. Identity decisions and all gates unchanged."
+    }
+  ]
+}

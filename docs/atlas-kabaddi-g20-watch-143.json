@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "batch": 143,
+  "sizeEstimate": 3,
+  "status": "held_exact_2026_edition_not_established_pending_independent_qa",
+  "checkedAt": "2026-12-20T11:54:52.566Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "scope": {
+    "sport": "kabaddi standard / mat-format research target",
+    "competition": "Pro Kabaddi League",
+    "requestedEditionYear": 2026,
+    "confirmed2026SeasonNumber": null,
+    "confirmed2026Dates": null,
+    "observedHistoricalEdition": {
+      "season": 12,
+      "year": 2025,
+      "evidenceRefs": [
+        "143-S1",
+        "143-S2"
+      ],
+      "use": "edition disambiguation only"
+    },
+    "gender": "unverified for requested 2026 edition; no men/women inheritance",
+    "circleStyleIncluded": false,
+    "beachKabaddiIncluded": false,
+    "allKabaddiIncluded": false,
+    "otherCompetitionsIncluded": false
+  },
+  "questionClosed": false,
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "newCanonicalEntities": 0,
+  "newEventCredit": 0,
+  "newSourceCredit": 0,
+  "inputs": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "file": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "a543b77d3352fe8e57f955b2ba47c5b8da94702fd5301078d1f459027f277d48"
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07"
+    },
+    {
+      "file": "docs/atlas-research-source-index.md",
+      "sha256": "e8d23d34348876ae287396edab96da493660523e32dc91528c743ce618c8d3e3"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f"
+    }
+  ],
+  "seedLineage": {
+    "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+    "locator": "L317-320",
+    "existingSeedSportId": "SP-0227",
+    "existingSeedLabel": "Kabaddi standard",
+    "seedStatus": "CANDIDATE",
+    "excludedSeedSportIds": [
+      "SP-0228",
+      "SP-0230"
+    ],
+    "decision": "Reuse existing seed and ASI-SRC-014 event-parent source pointer only; no new event identity/credit. Mat wording corroborated by 143-S4; no current technical rulebook verified."
+  },
+  "sourceIndexObservedCounts": {
+    "originalUrlGroups": 457,
+    "totalUrlGroups": 1913,
+    "newResearchUrls": 1456,
+    "referencedExistingUrls": 72
+  },
+  "sources": [
+    {
+      "receiptId": "143-S1",
+      "url": "https://www.prokabaddi.com/schedule-fixtures-results",
+      "webRef": "turn1004view0",
+      "locator": "L31-50, L70-76",
+      "sourceId": "atlas-url-500db92d89c3b141a1e3",
+      "originalSourceIds": [
+        "ASI-SRC-014"
+      ],
+      "observation": "Schedule defaults to Season 12, with August, September and October 2025 month filters; first listed date 29 August 2025. Historical schedule cannot establish a 2026 edition."
+    },
+    {
+      "receiptId": "143-S2",
+      "url": "https://www.prokabaddi.com/",
+      "webRef": "turn1004view1",
+      "locator": "L560-566",
+      "observation": "Latest champion entry is labelled Season 12 - 2025."
+    },
+    {
+      "receiptId": "143-S3",
+      "url": "https://www.prokabaddi.com/",
+      "webRef": "turn1006view0",
+      "locator": "L657-675",
+      "observation": "Broadcast and digital-streaming partner headings supply no edition-specific territorial allocation in returned text. No provider name inferred from an uninspected image."
+    },
+    {
+      "receiptId": "143-S4",
+      "url": "https://www.prokabaddi.com/about-prokabaddi",
+      "webRef": "turn1006view1",
+      "locator": "L31-43",
+      "observation": "About page names Mashal Sports as organiser, mentions mat play and historical JioStar network context. No 2026 edition-specific rights, dates or packages established."
+    },
+    {
+      "receiptId": "143-S5",
+      "url": "https://www.prokabaddi.com/news",
+      "webRef": "turn1006view2",
+      "locator": "L41-46, L85-127",
+      "observation": "Visible season filters end at Season 12. Commonwealth Kabaddi Championship 2026 entries refer to a separate competition and are excluded."
+    }
+  ],
+  "editionGate": {
+    "status": "not_established_within_bounded_official_text_pass",
+    "absenceProven": false,
+    "reason": "No official exact 2026 edition/date established in observed pages. No asserted cancellation, postponement, Season 13 number or 2027 date.",
+    "schedulePath": "https://www.prokabaddi.com/schedule-fixtures-results",
+    "officialNewsPath": "https://www.prokabaddi.com/news",
+    "consumerWatchGuide2026": null
+  },
+  "rights": {
+    "india": {
+      "allocation": "unknown for requested 2026 edition",
+      "provider": null,
+      "destination": null,
+      "historicalNetworkContextOnly": "JioStar in 143-S4; no current rights inferred"
+    },
+    "international": {
+      "allocation": "unknown",
+      "provider": null,
+      "destination": null,
+      "yuppTv": "not verified; no announcement, service-country, package or inventory claim"
+    },
+    "regionalContracts": [],
+    "explicitCoveredCountries": [],
+    "explicitExcludedCountries": [],
+    "subnationalRestrictions": null,
+    "rightsValidity": null,
+    "live": "unknown",
+    "replay": "unknown",
+    "highlights": "unknown for requested 2026 edition; generic video-hub navigation is not inventory evidence",
+    "playbackVerified": false,
+    "accountRequirement": null,
+    "packageRequirement": null,
+    "serviceAvailability": "unknown independently of rights allocation"
+  },
+  "countryMatrix": [
+    {
+      "country": "AR",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "AU",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "BR",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "CA",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "CN",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "FR",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "DE",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "IN",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "ID",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "IT",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "JP",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "MX",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "KR",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "RU",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "SA",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "ZA",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "TR",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "GB",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    },
+    {
+      "country": "US",
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "serviceAvailability": "unknown",
+      "package": null,
+      "exactMatchInventory": null,
+      "verifiedPlayback": false,
+      "basis": "Shared edition gate; membership, event/publisher location and historical network context confer no entitlement."
+    }
+  ],
+  "counters": {
+    "searchQueries": 2,
+    "officialTextOpenCalls": 5,
+    "uniqueOfficialUrlsOpened": 4,
+    "failedOpens": 0,
+    "retries": 0,
+    "searchQueryDefects": 1,
+    "secondaryResultsUsedAsEvidence": 0,
+    "current2026CountryAllocations": 0,
+    "completeConsumerCountryConclusions": 0,
+    "unknownCountryCells": 19,
+    "mediaRequests": 0,
+    "playerOpens": 0,
+    "logins": 0,
+    "contacts": 0,
+    "downloads": 0
+  },
+  "methodLimits": [
+    "First query omitted the colon in site: and returned secondary results; none opened or relied on. Second query official-site constrained. Both count against two-query limit.",
+    "Homepage opened twice for locator inspection; both count against five opens.",
+    "No private audience values, following claims or participation-to-following inference used.",
+    "No restricted corpus obtained or copied into Git. No full-page payload preserved; public output contains narrow paraphrases and URLs only.",
+    "Bounded pass does not prove no announcement exists elsewhere."
+  ],
+  "refreshTriggers": [
+    "Official organiser publishes exact next-season number/dates: establish actual edition before rights work.",
+    "Official schedule gains a dated 2026 season: re-read exact selected season and validity.",
+    "Official broadcaster/distributor announces edition-specific countries/exclusions: separate India and international allocations.",
+    "Provider publishes current country availability, account/package and exact match inventory: verify separately from announcement.",
+    "Replay/highlight retention or rights expiry changes: recheck each content mode."
+  ],
+  "nextAction": "Independent QA of conservative edition gate and source reuse. Further research requires a fresh bounded task; no polling authorised."
+}

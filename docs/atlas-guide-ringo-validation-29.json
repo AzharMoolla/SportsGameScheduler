@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "batch": "29b-independent-review",
+  "inputFile": "docs/atlas-guide-ringo-29.json",
+  "inputSha256": "6f185d70e3d0491c4fb0b2bacd9b8b01303e576182514898b221980522dd31f5",
+  "recommendation": "accept bounded research scope with retained holds and narrow clarification; no public guide approval",
+  "budget": {
+    "primaryOpens": 4,
+    "queries": 0,
+    "textFindCalls": 9,
+    "mediaFetches": 0
+  },
+  "primaryChecks": [
+    {
+      "source": "R29-S1",
+      "url": "https://ringo.org.pl/index.php/dla-zainteresowanych/przepisy-gry-w-ringo",
+      "displayedCreatedDate": "2007-09-01",
+      "effectiveDate": null,
+      "locators": [
+        "lines64–94",
+        "lines125–139",
+        "lines155–165"
+      ]
+    },
+    {
+      "source": "R29-S6",
+      "url": "https://irf.ringo.org.pl/index.php/game-rules/ringo-rules/english",
+      "displayedCreatedDate": "2012-02-10",
+      "effectiveDate": null,
+      "locators": [
+        "lines54–94",
+        "line157",
+        "lines196–202"
+      ]
+    },
+    {
+      "source": "R29-S2",
+      "url": "https://ringo.org.pl/index.php/o-ringo/historia-ringo",
+      "displayedCreatedDate": "2011-02-25",
+      "locators": [
+        "lines69–77"
+      ]
+    },
+    {
+      "source": "R29-S4",
+      "url": "https://www.ringo.org.pl/index.php/dla-zainteresowanych/kalendarz-zawodow/kalendarzmiesiaca/2027/2/62,63",
+      "displayedCreatedDate": null,
+      "locators": [
+        "lines71–145"
+      ]
+    }
+  ],
+  "factAudit": [
+    {
+      "fact": "R29-F01",
+      "status": "supported_as_hosted_text",
+      "locator": "Polish§1 paragraphs1–2"
+    },
+    {
+      "fact": "R29-F02",
+      "status": "supported_as_hosted_text",
+      "locator": "Polish§1 paragraph1"
+    },
+    {
+      "fact": "R29-F03",
+      "status": "supported_with_current_adoption_hold",
+      "locator": "Polish§3 paragraphs4–9"
+    },
+    {
+      "fact": "R29-F04",
+      "status": "supported_as_hosted_text",
+      "locator": "Polish§4 paragraphs14–18"
+    },
+    {
+      "fact": "R29-F05",
+      "status": "supported_as_hosted_text",
+      "locator": "Polish§§6–7 paragraphs25,28"
+    },
+    {
+      "fact": "R29-F06",
+      "status": "supported_working_translation",
+      "locator": "Polish§3 paragraph11 and§4 heading; language review still needed"
+    },
+    {
+      "fact": "R29-F07",
+      "status": "supported_as_hosted_text",
+      "locator": "English§4 paragraph14 and paragraph38; position choice does not prohibit captain responsibilities"
+    },
+    {
+      "fact": "R29-F08",
+      "status": "supported_in_part_narrow_wording_recommended",
+      "locator": "English categories and§4 paragraphs15–17",
+      "note": "Two-ring team play and category-specific exceptions are explicit. These cited passages do not explicitly state every doubles format always uses two rings; use 'two-ring team play' unless a named doubles regulation is added."
+    },
+    {
+      "fact": "R29-F09",
+      "status": "supported_as_hosted_text",
+      "locator": "English§17 paragraphs49–50"
+    },
+    {
+      "fact": "R29-F10",
+      "status": "supported_attributed_history",
+      "locator": "history lines69–72"
+    },
+    {
+      "fact": "R29-F11",
+      "status": "supported_attributed_history",
+      "locator": "history line77"
+    }
+  ],
+  "editionHold": {
+    "pass": true,
+    "currentEditionVerified": false,
+    "note": "Created dates are correctly separated from effective dates. Polish open categories begin20; English begin19. Further cadet dimensions/ages also differ. Do not publish eligibility tables by mixing these texts."
+  },
+  "eventAudit": {
+    "passNoInventedFixture": true,
+    "event": null,
+    "absenceClaimAllowed": false,
+    "liveObservation": "February2027 is only a month grid; no fixture observed. Upcoming widget now displays Brak wydarzeń rather than the producer's September2026 listing.",
+    "interpretation": "Mutable widget observation differs, but does not change the packet's safe conclusion: no future event verified. Do not infer no Ringo events exist."
+  },
+  "durationAudit": {
+    "pass": true,
+    "typicalMinutes": null,
+    "reason": "Point-based endings and organizer variations do not establish elapsed match duration."
+  },
+  "mediaAudit": {
+    "pass": true,
+    "reference": "docs/atlas-media-references-26.json MEDIA26-02",
+    "role": "equipment/court fallback",
+    "visuallyVerified": false,
+    "assetReady": false,
+    "note": "Existing metadata retains summary/EXIF date conflict and public-domain/fallback wording; no game-action acceptance."
+  },
+  "mechanicalChecks": {
+    "factCount": 11,
+    "allFactSourceRefsResolve": true,
+    "canonicalSportIdNull": true,
+    "allProducerGatesFalse": true
+  },
+  "researchAcceptanceOnly": true,
+  "requiredBeforePublicGuide": [
+    "Confirm current effective rules and competition adoption.",
+    "Resolve age/dimension differences with rules authority.",
+    "Narrow F08 or add explicit doubles-format authority.",
+    "Language review of Polish working translations.",
+    "Separate future event, watch-rights and action-photo research."
+  ],
+  "producerFilesEdited": false,
+  "canonicalEntityIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "publicGuideApproved": false,
+  "reviewedAt": "2026-12-17T11:32:59.706Z",
+  "reviewResolution": {
+    "reviewedAt": "2026-12-17T11:34:16.414Z",
+    "producerSha256": "b58ff7198daed0bda801ef359fadc602398ff4e996da6cc6aad0096d1bc98f96",
+    "fact": "R29-F08",
+    "result": "resolved",
+    "textChecked": "The rules distinguish singles from two-ring team play. Family and disability categories can specify one or two rings separately; ring count must be confirmed for the selected competition category.",
+    "note": "Producer narrowed to two-ring team play and category-specific ring counts. Explicit doubles assignment removed. Original audit finding retained; no new network."
+  }
+}

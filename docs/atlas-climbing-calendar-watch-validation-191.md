@@ -1,0 +1,13 @@
+# Independent offline climbing191 receipt QA
+
+**PASS for the corrected sanitized gap/stop receipt only.** Zero credit, objectives and country baselines; all product/publication/import/production/promotion/social gates remain false and canonical IDs are null. Public-Git eligibility covers only original sanitized metadata, subject to the future actual-index export guard. The [structured QA receipt](atlas-climbing-calendar-watch-validation-191.json) preserves the initial failed review and its exact input hashes.
+
+The initial revision failed two sanitization checks. The corrected Markdown now contains generic original gap metadata only. Structural comparison of the byte-preserved prior public JSON confirms changes are confined to the policy object and removal of the private calendar characteristic counter. Correction-receipt old/new pair hashes all match. Restricted values are not repeated here; the original private research payload was not parsed. The lead reports the initial findings were caught before staging/export, with no public-export regression.
+
+All eleven input hashes and ten declared literal counts still match. The retained same-buffer source-index SHA256 is ef6340d5ce073c0144551c38eb51789b64bc0d4b10b0b62c59ec47be12465a9f, with 2102 records. Its unique retained source ID resolves at /sources/1847 and preserves P2-AFR-011. Existing master candidates remain separate; no new identity, alias or rebrand ID was created or accepted. Local literal absence is no global absence claim.
+
+The original private archive remains outside Git, 3663 bytes, SHA256 5c6daf095230a42facb1963a658415108e5c9b63db6f9b2100d2f85275ba87fa. Existence and byte hash match; the payload was never parsed, printed, moved, deleted or validated. Different-root retention is valid. Only the prior public revision was parsed locally to compare structural changes, without printing restricted values.
+
+The two search entries, five official text-open attempts, final batch and zero further network after stop remain producer declarations, never replayed. The shared nineteen-country target set matches methodology167, unknown viewing defaults and zero overrides persist, and no baseline is complete. No prior-edition guide/rights inheritance, regional expansion or rebrand identity is accepted. Separate clocks and existing48-hour source/24-hour playback limits remain unchanged; blocked acquisition stays parked pending applicable review.
+
+Only this validation pair was written. No network, Git, code/UI, database, import, deployment, spending, job, post, contact, login or media action occurred. Source truth, private payload meaning, historical execution, staging/export checks and release acceptance remain outside this review.

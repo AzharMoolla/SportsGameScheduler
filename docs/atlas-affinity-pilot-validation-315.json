@@ -1,0 +1,154 @@
+{
+  "id": "atlas-affinity-pilot-validation-315",
+  "version": "315.1",
+  "observedAtUtc": "2026-12-20T22:59:27.705Z",
+  "status": "bounded_preliminary_evidence_verified_with_locator_overlay_pilot_not_accepted",
+  "earnedPoints": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "pilotAccepted": false,
+  "acceptedEdgeCount": 0,
+  "programmeMilestones": 133,
+  "programmePoints": 350,
+  "inputHashes": {
+    "atlas-baseball-cricket-traits-314.json": "e0bc6d03b7889e1813cd03239b0eda9c0ff0953366ecdf8e0e3637e39c6ff991",
+    "atlas-baseball-cricket-traits-314.md": "91c68f7823d94dfa959003b73ae382647701c231ecd54d467c1d6c3cdf5472c4",
+    "atlas-affinity-canonical-identity-313.json": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+    "atlas-affinity-canonical-identity-313.md": "3a794014e94f72bc85d6a2c6657273c357b78e8d3b3742c904214d08a6b98948"
+  },
+  "producerHistoryPreserved": true,
+  "overlayOnly": true,
+  "reviewScope": "Independent bounded reading of the same two exact Wikipedia revisions and local 313/314 contract/reference checks; no governing-rules corroboration, database requery or source-policy acceptance.",
+  "checks": {
+    "jsonParsed": true,
+    "producer314MarkdownJsonHashMatches": true,
+    "paraphraseWordCount": 63,
+    "paraphraseCounting": "Whitespace words in three definitions, three claim paraphrases and editorial rationale; counted once; producer text not duplicated here.",
+    "allSixProducerRequestDescriptorHashesMatch": true,
+    "descriptorHashQualification": "Hashes verify compact JSON request descriptors only; no response or source-body hashes.",
+    "allClaimReferencesResolve": true,
+    "allThreeClaimsHaveBothOwnSportReferences": true,
+    "identityReferencesMatch313ExistingRows": true,
+    "confidenceSeparated": true,
+    "noInferenceConfidenceAssigned": true,
+    "noWeightsOrRankScores": true,
+    "noUserBehaviorClaims": true,
+    "noInningsEquivalence": true,
+    "noFormatPaceDurationInference": true,
+    "noReverseOrTransitiveEdge": true,
+    "allActivationGatesFalse": true
+  },
+  "sources": [
+    {
+      "id": "baseball",
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Baseball&oldid=1392576564",
+      "revisionId": "1392576564",
+      "sourceEditedAt": "2026-12-20T21:57:00Z",
+      "editClockPrecision": "Minute, seconds normalized; independently visible revision header and footer.",
+      "revisionHeaderLocator": "Exact revision rendered line293",
+      "bodyLocator": "Lead paragraphs1–2, exact revision rendered lines335–336",
+      "revisionFooterLocator": "Exact revision rendered line1009",
+      "licenseLocator": "Exact revision rendered line1047",
+      "license": "CC BY-SA4.0 article text; additional terms may apply",
+      "attribution": "Wikipedia contributors, Baseball, revision1392576564",
+      "licenseDestinationVisited": false
+    },
+    {
+      "id": "cricket",
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Cricket&oldid=1390137534",
+      "revisionId": "1390137534",
+      "sourceEditedAt": "2026-12-07T19:04:00Z",
+      "editClockPrecision": "Minute, seconds normalized; independently visible revision header and footer.",
+      "revisionHeaderLocator": "Exact revision rendered line295",
+      "bodyLocator": "Lead paragraphs1–4, exact revision rendered lines321–324",
+      "revisionFooterLocator": "Exact revision rendered line929",
+      "licenseLocator": "Exact revision rendered line961",
+      "license": "CC BY-SA4.0 article text; additional terms may apply",
+      "attribution": "Wikipedia contributors, Cricket, revision1390137534",
+      "licenseDestinationVisited": false
+    }
+  ],
+  "locatorOverlay": {
+    "reason": "Producer314 read the live article URLs and attached revision pointers. Exact-revision rendering has extra revision-header lines, and rendered line numbers can vary by tool presentation. Preserve producer observations; use article lead paragraphs plus these independently observed exact-revision locators.",
+    "replacesProducer": false,
+    "claims": [
+      {
+        "claimId": "shared-bat-ball",
+        "result": "supported_at_article_description_scope",
+        "baseball": "Lead paragraph1, exact revision line335",
+        "cricket": "Lead paragraphs1–2, exact revision lines321–322"
+      },
+      {
+        "claimId": "shared-roles",
+        "result": "supported_at_article_description_scope",
+        "baseball": "Lead paragraphs1–2, exact revision lines335–336",
+        "cricket": "Lead paragraphs2–4, exact revision lines322–324"
+      },
+      {
+        "claimId": "scoring-difference",
+        "result": "supported_at_article_description_scope",
+        "baseball": "Lead paragraph1, exact revision line335",
+        "cricket": "Lead paragraphs2–3, exact revision lines322–323"
+      }
+    ]
+  },
+  "confidence": {
+    "sourceEvidence": "Secondary encyclopedia descriptions support these bounded paraphrases; this is not governing rules authority, selected-format coverage or comprehensive scoring law.",
+    "editorialAffinityInference": "Unvalidated directional editorial proposal; source-description support does not establish preference, user behavior, affinity strength or recommendation quality.",
+    "dictionaryDefinitions": "Proposed, not accepted canonical trait definitions."
+  },
+  "identity313Validation": {
+    "basis": "Local lead-authored receipt, not independently re-queried by QA315.",
+    "queryScope": "select id,key from public.sports where key ilike '%baseball%' or key ilike '%cricket%' or key ilike '%rugby%' or key ilike '%football%' or key ilike '%polo%' order by key;",
+    "returnedPublicKeys": [
+      "american_football",
+      "baseball",
+      "cricket",
+      "rugby"
+    ],
+    "publicIdCount": 4,
+    "baseballAndCricket": "Existing IDs establish only database membership; no selected ruleset or format identity.",
+    "rugby": "Generic key does not establish union/league code separation or equivalence.",
+    "polo": "No polo substring result in that bounded lookup; no absence claim about other keys, aliases or identities.",
+    "timing": "Receipt recordedAt is not a database transaction timestamp.",
+    "newCanonicalIdsCreated": 0,
+    "databaseQueriesByQA": 0
+  },
+  "dependencies": {
+    "REC310-01": "not_complete",
+    "REC310-02": "not_complete",
+    "REC310-03": "not_complete",
+    "REC310-04": "pilot_acceptance_blocked"
+  },
+  "openGates": [
+    "Selected baseball ruleset and cricket format with native identity evidence.",
+    "Authoritative corroboration and complete source-policy/provenance/dictionary contracts.",
+    "Independent directional editorial acceptance and preference benchmark before any affinity edge acceptance."
+  ],
+  "acquisition": {
+    "queries": 0,
+    "textOpens": 4,
+    "targetedFinds": 2,
+    "uniqueArticles": 2,
+    "exactRevisionOnly": true,
+    "findPurpose": "Retrieved from footer/revision/license only",
+    "newTopics": 0,
+    "bodyArchives": 0,
+    "mediaArchives": 0,
+    "linkedRulesOpens": 0,
+    "licenseDestinationOpens": 0
+  },
+  "actions": {
+    "database": false,
+    "git": false,
+    "index": false,
+    "tests": false,
+    "ui": false,
+    "spend": false,
+    "outreach": false,
+    "jobs": false,
+    "subagents": false
+  },
+  "writesFrozenOnReturn": true
+}

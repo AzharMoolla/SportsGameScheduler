@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I083",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:34:46.885Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "nps": "https://www.nps.gov/subjects/trails/designations.htm",
+    "nordic": "https://www.inwa-nordicwalking.com/competition",
+    "athletics": "https://worldathletics.org/disciplines"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-250e0d5988f92aa3",
+      "sourceLabel": "Backpacking (hiking)",
+      "sourceOccurrences": [
+        "WIKI-OCC-1881"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "nps"
+      ],
+      "note": "Trail context supplies a broad recreational activity. Separate actual dated competitions from outings.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7aabaa923884ad7b",
+      "sourceLabel": "Off-trail hiking",
+      "sourceOccurrences": [
+        "WIKI-OCC-1882"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "nps"
+      ],
+      "note": "A terrain descriptor rather than an identified event. Preserve location and competition contexts separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4bd7fa6b047216f6",
+      "sourceLabel": "Naked hiking",
+      "sourceOccurrences": [
+        "WIKI-OCC-1883"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "The recreational label needs direct source and scope evidence before admission.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e2f1939db365e4cf",
+      "sourceLabel": "Nordic walking",
+      "sourceOccurrences": [
+        "WIKI-OCC-1884"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "nordic"
+      ],
+      "note": "INWA publishes competition governance and championship information.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-24ae4c22b46e93dd",
+      "sourceLabel": "Walking",
+      "sourceOccurrences": [
+        "WIKI-OCC-1886"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "split_required",
+      "evidenceIds": [
+        "nordic",
+        "athletics"
+      ],
+      "note": "The umbrella includes recreation plus governed race walking and Nordic walking competition.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

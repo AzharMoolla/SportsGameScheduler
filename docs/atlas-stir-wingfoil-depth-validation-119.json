@@ -1,0 +1,699 @@
+{
+  "schemaVersion": 1,
+  "batch": "119",
+  "queueId": "NEXT36-19",
+  "result": "PASS_bounded_partial_reconfirmation_HOLD_rules_rights_and_activation",
+  "reviewedAt": "2026-12-20T11:01:24.487Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "independentReview": true,
+  "producerInputs": [
+    {
+      "file": "docs/atlas-stir-wingfoil-depth-119.json",
+      "sha256": "0e2c603211328d49e6d55e732e3fda5facae380744e434e51d70840b02a0c27b"
+    },
+    {
+      "file": "docs/atlas-stir-wingfoil-depth-119.md",
+      "sha256": "e64a6e20bee3e326f41c55157dafa736f6eabfc7f2c6deff57b1e733aafab878"
+    }
+  ],
+  "budget": {
+    "maxOfficialTextOpens": 3,
+    "actualOfficialTextOpens": 3,
+    "queries": 0,
+    "blockedRetries": 0,
+    "mediaFetches": 0,
+    "previews": 0,
+    "pdfOpens": 0,
+    "downloads": 0,
+    "logins": 0,
+    "contacts": 0,
+    "spend": 0,
+    "underlyingHttpRequests": null
+  },
+  "primaryChecks": [
+    {
+      "url": "https://stthomassailingcenter.com/racing/st-thomas-international-regatta",
+      "webRef": "turn928view0",
+      "locator": "lines47-62,87-98",
+      "finding": "Explicit Open Wing Foiling Friday-Sunday in2027context supports announced9-11April day window. IC24counts/course/crew-weight and rental kits establish no wingfoil rules."
+    },
+    {
+      "url": "https://stthomasinternationalregatta.com/new-2027-usvi-sailing-week-debuts/",
+      "webRef": "turn928view1",
+      "locator": "lines4-6,42,48-68",
+      "finding": "8-11April Sailing Week differs from9-11April STIR. Round the Rocks warning and IC24spectator language do not establish wingfoil starts or access."
+    },
+    {
+      "url": "https://stthomasinternationalregatta.com/",
+      "webRef": "turn928view2",
+      "locator": "lines4-7,39,55-60,74-99,105-111",
+      "finding": "2027header with explicitly2026schedule/NOR navigation. October release linked; old archive omission is not cancellation or latest-version proof."
+    }
+  ],
+  "inputHashAudits": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+      "actualSha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+      "matches": true,
+      "initialReadMatched": true
+    },
+    {
+      "file": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+      "actualSha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+      "matches": true,
+      "initialReadMatched": true
+    },
+    {
+      "file": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "216d7d079dc6a83f489a5d27a67ba8f4253ef28b2bf58c2b543d6d8057df15a5",
+      "actualSha256": "fa97102d6446b42fd7cba8fe22b6dfdc4bd3cb75b2eae9063fbbcaa5922c2406",
+      "matches": false,
+      "initialReadMatched": true
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "actualSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true,
+      "initialReadMatched": true
+    },
+    {
+      "file": "docs/atlas-viewing-contract.md",
+      "sha256": "b609a4b8dc5b28ba4d003baac849574142a1928d93f459165b4a64cb2542ab26",
+      "actualSha256": "b609a4b8dc5b28ba4d003baac849574142a1928d93f459165b4a64cb2542ab26",
+      "matches": true,
+      "initialReadMatched": true
+    },
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "actualSha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "matches": true,
+      "initialReadMatched": true
+    },
+    {
+      "file": "docs/atlas-global-expansion-20b.json",
+      "sha256": "5ec8dc2bfb2cb291c153c39cf1c7ee12748c1cf5f406f959e6ae31794174fe1a",
+      "actualSha256": "5ec8dc2bfb2cb291c153c39cf1c7ee12748c1cf5f406f959e6ae31794174fe1a",
+      "matches": true,
+      "initialReadMatched": true
+    },
+    {
+      "file": "docs/atlas-source-event-identity-22.json",
+      "sha256": "b2b292daee2e27913f4a613f1924973e18cebad11e524e68eb00e3eb07a2bf90",
+      "actualSha256": "b2b292daee2e27913f4a613f1924973e18cebad11e524e68eb00e3eb07a2bf90",
+      "matches": true,
+      "initialReadMatched": true
+    },
+    {
+      "file": "docs/atlas-stir-wingfoil-54.json",
+      "sha256": "6216b8178a99200fb98cace1a1850fca181405ec9c9dfc5ba15c5ec0924b3af4",
+      "actualSha256": "6216b8178a99200fb98cace1a1850fca181405ec9c9dfc5ba15c5ec0924b3af4",
+      "matches": true,
+      "initialReadMatched": true
+    },
+    {
+      "file": "docs/atlas-stir-wingfoil-validation-54.json",
+      "sha256": "8b0f6b97f8d278c544c24a3d80a02eb266aba71d4df0f55586d15a5501aa8282",
+      "actualSha256": "8b0f6b97f8d278c544c24a3d80a02eb266aba71d4df0f55586d15a5501aa8282",
+      "matches": true,
+      "initialReadMatched": true
+    },
+    {
+      "file": "docs/atlas-content-opportunities-81.json",
+      "sha256": "9b7e24fd5339bac0d507d743db8aa47bfa58ec8509df1710b8421406e360cbbe",
+      "actualSha256": "9b7e24fd5339bac0d507d743db8aa47bfa58ec8509df1710b8421406e360cbbe",
+      "matches": true,
+      "initialReadMatched": true
+    },
+    {
+      "file": "docs/atlas-content-opportunities-validation-81.json",
+      "sha256": "91e8328a975b36126910bd7bf96296a3f503c8fc961b0a3c409c9c71083e0c08",
+      "actualSha256": "91e8328a975b36126910bd7bf96296a3f503c8fc961b0a3c409c9c71083e0c08",
+      "matches": true,
+      "initialReadMatched": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "cd5610a63c401cfa32e7f20ea7c36cd26e26e6ca23aec44aa0f51018f2e81602",
+      "actualSha256": "17e05c1f41700308c8d1197ed44c415172a12b90e8ef18c3b9d2dd4d9dd39c6e",
+      "matches": false,
+      "initialReadMatched": true
+    }
+  ],
+  "inputHashSummary": {
+    "initialReadMatches": 13,
+    "total": 13,
+    "currentMatches": 11,
+    "driftedFiles": [
+      "docs/atlas-six-hour-run-20261220.md",
+      "docs/data/atlas-research-source-index.json"
+    ],
+    "note": "All13matched initial QA read before concurrent updates. Current hashes explicitly retained; no claim drifted bytes equal producer snapshots."
+  },
+  "urlAudits": [
+    {
+      "producerPointer": "/sources/0",
+      "url": "https://stthomasinternationalregatta.com/2027-st-thomas-international-regatta/",
+      "normalizedUrl": "https://stthomasinternationalregatta.com/2027-st-thomas-international-regatta/",
+      "stagingSourceId": "atlas-url-8f815769ce7203142822",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "priorPointer": "docs/atlas-stir-wingfoil-54.json#/sources/0",
+      "priorIdentityMatches": true,
+      "indexMatches": [
+        {
+          "pointer": "/sources/956",
+          "sourceId": "atlas-url-8f815769ce7203142822"
+        }
+      ],
+      "indexPointersMatch": false,
+      "indexIdentityMatches": true,
+      "producerIndexPointers": [
+        "/sources/946"
+      ]
+    },
+    {
+      "producerPointer": "/sources/1",
+      "url": "https://stthomasinternationalregatta.com/new-2027-usvi-sailing-week-debuts/",
+      "normalizedUrl": "https://stthomasinternationalregatta.com/new-2027-usvi-sailing-week-debuts/",
+      "stagingSourceId": "atlas-url-2a38a206044a054ca6c0",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "priorPointer": "docs/atlas-stir-wingfoil-54.json#/sources/5",
+      "priorIdentityMatches": true,
+      "indexMatches": [
+        {
+          "pointer": "/sources/958",
+          "sourceId": "atlas-url-2a38a206044a054ca6c0"
+        }
+      ],
+      "indexPointersMatch": false,
+      "indexIdentityMatches": true,
+      "producerIndexPointers": [
+        "/sources/948"
+      ]
+    },
+    {
+      "producerPointer": "/sources/2",
+      "url": "https://stthomassailingcenter.com/racing/st-thomas-international-regatta",
+      "normalizedUrl": "https://stthomassailingcenter.com/racing/st-thomas-international-regatta",
+      "stagingSourceId": "atlas-url-88652acb387c12c75ee8",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "priorPointer": "docs/atlas-stir-wingfoil-54.json#/sources/4",
+      "priorIdentityMatches": true,
+      "indexMatches": [
+        {
+          "pointer": "/sources/960",
+          "sourceId": "atlas-url-88652acb387c12c75ee8"
+        }
+      ],
+      "indexPointersMatch": false,
+      "indexIdentityMatches": true,
+      "producerIndexPointers": [
+        "/sources/950"
+      ]
+    },
+    {
+      "producerPointer": "/sources/3",
+      "url": "https://stthomasinternationalregatta.com/",
+      "normalizedUrl": "https://stthomasinternationalregatta.com/",
+      "stagingSourceId": "atlas-url-f430e337bec361718e61",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "priorPointer": "docs/atlas-stir-wingfoil-54.json#/sources/3",
+      "priorIdentityMatches": true,
+      "indexMatches": [
+        {
+          "pointer": "/sources/955",
+          "sourceId": "atlas-url-f430e337bec361718e61"
+        }
+      ],
+      "indexPointersMatch": false,
+      "indexIdentityMatches": true,
+      "producerIndexPointers": [
+        "/sources/945"
+      ]
+    },
+    {
+      "producerPointer": "/sources/4",
+      "url": "https://stthomasinternationalregatta.com/category/media/press-releases/",
+      "normalizedUrl": "https://stthomasinternationalregatta.com/category/media/press-releases/",
+      "stagingSourceId": "atlas-url-5e9d1ccfb04b5860c219",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "priorPointer": "docs/atlas-stir-wingfoil-54.json#/sources/2",
+      "priorIdentityMatches": true,
+      "indexMatches": [
+        {
+          "pointer": "/sources/957",
+          "sourceId": "atlas-url-5e9d1ccfb04b5860c219"
+        }
+      ],
+      "indexPointersMatch": false,
+      "indexIdentityMatches": true,
+      "producerIndexPointers": [
+        "/sources/947"
+      ]
+    }
+  ],
+  "indexScope": {
+    "currentUrlGroups": 1912,
+    "matchingExistingUrlGroups": 5,
+    "newUrlIdentities": 0,
+    "indexModified": false,
+    "countsAreNotProvidersOrEvents": true,
+    "pointerDriftNote": "Concurrent source-index rebuild changed array positions after initial13/13hash-match read. All five exact normalized URLs and sourceIds still match one existing group each; producer index pointers retained alongside current exact pointers. No semantic identity drift or mutation by QA."
+  },
+  "lineageAudits": [
+    {
+      "key": "queue",
+      "pointer": "docs/atlas-next-research-batches-36.json#/definitions/18",
+      "resolves": true
+    },
+    {
+      "key": "originalLead",
+      "pointer": "docs/atlas-global-expansion-20b.json#/leads/0",
+      "resolves": true
+    },
+    {
+      "key": "fixedRelationship",
+      "pointer": "docs/atlas-source-event-identity-22.json#/cases/0",
+      "resolves": true
+    },
+    {
+      "key": "priorProducer",
+      "pointer": "docs/atlas-stir-wingfoil-54.json#/classRecord",
+      "resolves": true
+    },
+    {
+      "key": "priorQA",
+      "pointer": "docs/atlas-stir-wingfoil-validation-54.json#/primaryChecks",
+      "resolves": true
+    },
+    {
+      "key": "heldContentBrief",
+      "pointer": "docs/atlas-content-opportunities-81.json#/briefs/2",
+      "resolves": true
+    }
+  ],
+  "lineage": {
+    "queue": "docs/atlas-next-research-batches-36.json#/definitions/18",
+    "originalLead": "docs/atlas-global-expansion-20b.json#/leads/0",
+    "fixedRelationship": "docs/atlas-source-event-identity-22.json#/cases/0",
+    "priorProducer": "docs/atlas-stir-wingfoil-54.json#/classRecord",
+    "priorQA": "docs/atlas-stir-wingfoil-validation-54.json#/primaryChecks",
+    "heldContentBrief": "docs/atlas-content-opportunities-81.json#/briefs/2",
+    "relationship": "Three Sheets component_of STIR remains fixed research input; no canonical split/merge.",
+    "changeSince54": "Fresh official-text currentness check only; class rules remain unresolved."
+  },
+  "weekdayDates": [
+    {
+      "date": "2027-04-09",
+      "weekday": "Friday"
+    },
+    {
+      "date": "2027-04-10",
+      "weekday": "Saturday"
+    },
+    {
+      "date": "2027-04-11",
+      "weekday": "Sunday"
+    }
+  ],
+  "dateScopeCheck": {
+    "programmeWindow": {
+      "start": "2027-04-08",
+      "end": "2027-04-11",
+      "source": "S119-2",
+      "scope": "USVI Sailing Week umbrella"
+    },
+    "stirRacingWindow": {
+      "start": "2027-04-09",
+      "end": "2027-04-11",
+      "source": "S119-2"
+    },
+    "wingFoilingWindow": {
+      "start": "2027-04-09",
+      "end": "2027-04-11",
+      "precision": "day",
+      "source": "S119-3",
+      "status": "announced_not_NOR_confirmed",
+      "derivation": "Explicit Friday–Sunday inApril2027context; independent calendar mapping below"
+    },
+    "announcedDayWindowOnly": true,
+    "notWholeSailingWeek": true,
+    "individualStartsEmpty": true
+  },
+  "unresolvedRuleChecks": [
+    {
+      "field": "timezone",
+      "isNull": true
+    },
+    {
+      "field": "raceCount",
+      "isNull": true
+    },
+    {
+      "field": "entryEligibility",
+      "isNull": true
+    },
+    {
+      "field": "ageGenderConditions",
+      "isNull": true
+    },
+    {
+      "field": "equipmentRequirements",
+      "isNull": true
+    },
+    {
+      "field": "course",
+      "isNull": true
+    },
+    {
+      "field": "scoring",
+      "isNull": true
+    },
+    {
+      "field": "rulesAuthority",
+      "isNull": true
+    },
+    {
+      "field": "noticeOfRaceUrl",
+      "isNull": true
+    },
+    {
+      "field": "noticeOfRaceVersion",
+      "isNull": true
+    },
+    {
+      "field": "effectiveDate",
+      "isNull": true
+    },
+    {
+      "field": "amendments",
+      "isNull": true
+    }
+  ],
+  "guideCheck": {
+    "objectiveNull": true,
+    "basicRulesNull": true,
+    "publicGuideCleared": false,
+    "noGenericRuleSubstitution": true
+  },
+  "watchCheck": {
+    "countryMarketBase": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "exact19UniquePolicyTargets": true,
+    "countryChecks": [
+      {
+        "country": "AR",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "AU",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "BR",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "CA",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "CN",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "FR",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "DE",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "IN",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "ID",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "IT",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "JP",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "MX",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "KR",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "RU",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "SA",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "ZA",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "TR",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "GB",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      },
+      {
+        "country": "US",
+        "allEightStatusFieldsUnknown": true,
+        "validityNull": true,
+        "specificBroadcastProofNull": true
+      }
+    ],
+    "unknownStatusCells": 152,
+    "completedConsumerRightsConclusions": 0,
+    "consumerDestinationNull": true,
+    "accountRequirement": "unknown",
+    "packageRequirement": "unknown",
+    "unknownDoesNotMeanUnavailable": true,
+    "eventLocationAndSocialAccountsNotEntitlement": true,
+    "noRightsConclusions": true
+  },
+  "photoCheck": {
+    "metadataOnly": true,
+    "currentWingfoilCandidateAccepted": false,
+    "licenseNull": true,
+    "reuseCleared": false,
+    "mediaInspected": false,
+    "priorPhotoApprovalInherited": false
+  },
+  "canonicalChecks": [
+    {
+      "pointer": "/sources/0/canonicalIds",
+      "isNull": true
+    },
+    {
+      "pointer": "/sources/1/canonicalIds",
+      "isNull": true
+    },
+    {
+      "pointer": "/sources/2/canonicalIds",
+      "isNull": true
+    },
+    {
+      "pointer": "/sources/3/canonicalIds",
+      "isNull": true
+    },
+    {
+      "pointer": "/sources/4/canonicalIds",
+      "isNull": true
+    },
+    {
+      "pointer": "/watchPassport/canonicalEventId",
+      "isNull": true
+    },
+    {
+      "pointer": "/canonicalIds",
+      "isNull": true
+    },
+    {
+      "pointer": "/canonicalProviderId",
+      "isNull": true
+    },
+    {
+      "pointer": "/canonicalCompetitionId",
+      "isNull": true
+    },
+    {
+      "pointer": "/canonicalEventId",
+      "isNull": true
+    },
+    {
+      "pointer": "/canonicalSportId",
+      "isNull": true
+    },
+    {
+      "pointer": "/canonicalRulesetId",
+      "isNull": true
+    }
+  ],
+  "gateChecks": [
+    {
+      "pointer": "/sources/0/publicationEligible",
+      "isFalse": true
+    },
+    {
+      "pointer": "/sources/1/publicationEligible",
+      "isFalse": true
+    },
+    {
+      "pointer": "/sources/2/publicationEligible",
+      "isFalse": true
+    },
+    {
+      "pointer": "/sources/3/publicationEligible",
+      "isFalse": true
+    },
+    {
+      "pointer": "/sources/4/publicationEligible",
+      "isFalse": true
+    },
+    {
+      "pointer": "/productionEligible",
+      "isFalse": true
+    },
+    {
+      "pointer": "/importEligible",
+      "isFalse": true
+    },
+    {
+      "pointer": "/publicationEligible",
+      "isFalse": true
+    },
+    {
+      "pointer": "/socialActivationEligible",
+      "isFalse": true
+    },
+    {
+      "pointer": "/promotionEligible",
+      "isFalse": true
+    },
+    {
+      "pointer": "/mediaReuseEligible",
+      "isFalse": true
+    },
+    {
+      "pointer": "/activationEligible",
+      "isFalse": true
+    }
+  ],
+  "limitations": [
+    "Only3of5source bodies independently reopened. July and first press archive remain producer observations; all5URL/hash identities audited.",
+    "Current2027NOR/version/amendments not acquired. Non-discovery is not proof of nonpublication; archive omission is not cancellation.",
+    "Day window is not clocks, race count, course, eligibility, equipment, live status or spectator/consumer access.",
+    "Local input byte hashes differ from web text locators; no source-body byte hashes claimed.",
+    "Unavailable local Python read and later prewrite concurrent-hash assertion made no changes. Successful Node review records current drift. No blocked-source retry."
+  ],
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "activationEligible": false,
+  "mediaReuseEligible": false,
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newParentCredit": 0,
+  "newEventCredit": 0,
+  "completedObjectivesAdded": 0,
+  "wholeQueueQuestionClosed": false,
+  "sideEffects": {
+    "producer": false,
+    "index": false,
+    "code": false,
+    "git": false,
+    "ui": false,
+    "database": false,
+    "jobs": false,
+    "spend": false,
+    "contact": false
+  },
+  "onlyWrittenFiles": [
+    "docs/atlas-stir-wingfoil-depth-validation-119.md",
+    "docs/atlas-stir-wingfoil-depth-validation-119.json"
+  ]
+}

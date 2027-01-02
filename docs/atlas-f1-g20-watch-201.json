@@ -1,0 +1,623 @@
+{
+  "schemaVersion": 1,
+  "batch": 201,
+  "title": "Formula 1 G20 official-compilation pilot",
+  "status": "producer_complete_independent_QA_required",
+  "asOfUtc": "2026-12-20T14:19:15Z",
+  "asOfMeaning": "Receipt assembly clock; not publication, source revision, legal validity or playback time.",
+  "researchOnly": true,
+  "inputs": [
+    {
+      "file": "docs/atlas-watch-rollout-methodology-167.json",
+      "sha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76"
+    },
+    {
+      "file": "docs/atlas-watch-refresh-plan-120.json",
+      "sha256": "79bef5b6ddfcf54ce51c697d7cbacb6852ff54ad99950c49ddfdeb31202d1920"
+    },
+    {
+      "file": "docs/atlas-acquisition-holds-177.json",
+      "sha256": "550ce9529ea422126cc4fd825ca3c71d571fed1238cb07ea50024ff7b44f4155"
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "file": "docs/data/atlas-source-policy-overrides.json",
+      "sha256": "baaa634cced701c57911b97f04c88d43d1c4b96ed57d61876b5bdbe216c93b8a"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "a02289c16869adb0a45d7e92184fe866fe91588a87bb79604dfcbb6bb8c0c927"
+    },
+    {
+      "file": "docs/data/atlas-market-inventory.json",
+      "sha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a"
+    },
+    {
+      "file": "docs/atlas-audience-identity-join.json",
+      "sha256": "00ecb2606ea129d7f63db69e5af5c00dabc92eaf6b5618ceb82a67d04b6ab9ac"
+    },
+    {
+      "file": "docs/data/atlas-taxonomy-review.json",
+      "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b"
+    }
+  ],
+  "preflight": {
+    "sourceIndexCount": 2119,
+    "sourceIndexPin": {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "a02289c16869adb0a45d7e92184fe866fe91588a87bb79604dfcbb6bb8c0c927",
+      "pointer": "/sources/292"
+    },
+    "existingSourceId": "atlas-url-5d0f3a41d3210c44f312",
+    "existingSourceRole": "2025 audience season-review lead only; not watch proof, not reopened",
+    "existingIdentityPin": {
+      "file": "docs/atlas-audience-identity-join.json",
+      "sha256": "00ecb2606ea129d7f63db69e5af5c00dabc92eaf6b5618ceb82a67d04b6ab9ac",
+      "pointer": "/entities/1"
+    },
+    "existingResearchId": "formula-1",
+    "existingCatalogCandidates": [
+      {
+        "catalogUuid": "a6d061b4-4500-4040-8988-97d883a7426e",
+        "providerKey": "thesportsdb",
+        "providerLeagueId": "4370",
+        "name": "Formula 1",
+        "country": "Worldwide"
+      },
+      {
+        "catalogUuid": "73ad74c7-a473-4d0b-921d-7e8771130b63",
+        "providerKey": "apisports_formula1",
+        "providerLeagueId": "f1",
+        "name": "Formula 1",
+        "country": null
+      }
+    ],
+    "existingDirectoryPin": {
+      "file": "docs/data/atlas-market-inventory.json",
+      "sha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a",
+      "pointer": "/providers/62"
+    },
+    "existingRulePin": {
+      "file": "docs/data/atlas-market-inventory.json",
+      "sha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a",
+      "pointer": "/rules/139"
+    },
+    "directoryLimits": "F1 TV provider markets and catalog rule are discovery only, not country access/rights or event playback.",
+    "taxonomyPin": {
+      "file": "docs/data/atlas-taxonomy-review.json",
+      "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+      "pointer": "/routes"
+    },
+    "taxonomyLimit": "Reuse motorsport/Formula 1 identity; Formula E and other series excluded; no sport or canonical merge.",
+    "novelty": "No existing watch compilation found in compact preflight; sole indexed formula1.com source is audience evidence. New URLs remain proof locators only; no source-index rows or IDs created.",
+    "knownPolicyOverrides": "Existing override/177 controls reviewed; no F1-specific override observed. No private archive dereferenced."
+  },
+  "countryTargetSetRef": {
+    "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+    "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+    "pointer": "/countryMarketBase"
+  },
+  "countryTargetsCopied": false,
+  "sources": [
+    {
+      "localRef": "guide",
+      "url": "https://www.formula1.com/en/information/f1-broadcast-information.45y3LNsT1D6VoK0ZmX8ciJ",
+      "title": "F1 Broadcast Information",
+      "authority": "official rights-holder directory",
+      "sourceObservation": "readable official text",
+      "successfulObservationWindowUtc": {
+        "from": "2026-12-20T14:18:23Z",
+        "through": "2026-12-20T14:19:15Z"
+      },
+      "exactSuccessfulObservationTimestampUtc": null,
+      "clockPrecision": "bounded window; individual HTTP completion clock not instrumented",
+      "sourcePublishedAt": null,
+      "sourceRevisionAt": null,
+      "edition": "not stated in directory body",
+      "legalStart": null,
+      "legalEnd": null,
+      "applicability": "Current generic directory observation only; no whole-guide 2026 season acceptance or 2027 rollforward.",
+      "locators": [
+        "heading/body lines6-11",
+        "country rows lines16-79",
+        "F1TV caveat line81"
+      ],
+      "reuseStatus": "unknown; no source body/table stored or licensed",
+      "representationStored": false
+    },
+    {
+      "localRef": "us-award",
+      "url": "https://www.formula1.com/en/latest/article/apple-becomes-broadcast-partner-for-formula-1-in-the-united-states.gtHt80hxS64ZMYxi36wAB.gtHt80hxS64ZMYxi36wAB",
+      "title": "Apple becomes broadcast partner for Formula 1 in the United States",
+      "authority": "official rights-holder announcement",
+      "sourceObservation": "readable official text",
+      "successfulObservationWindowUtc": {
+        "from": "2026-12-20T14:18:23Z",
+        "through": "2026-12-20T14:19:15Z"
+      },
+      "exactSuccessfulObservationTimestampUtc": null,
+      "publishedAtUtc": "2025-10-17T13:00:00Z",
+      "sourceRevisionAt": null,
+      "locators": [
+        "publication line12",
+        "award scope line16",
+        "session inventory and free subset line28",
+        "F1TVPremium subscription relation line29"
+      ],
+      "legalIntervalAsPublished": "Five-year US partnership beginning2026; exact start/end timestamps not stated.",
+      "rightsScopeAcceptedOnlyAsAnnouncement": true,
+      "exactEventInventoryAccepted": false,
+      "reuseStatus": "unknown; no source body stored",
+      "representationStored": false
+    }
+  ],
+  "countryObservations": [
+    {
+      "country": "AU",
+      "providers": [
+        "Fox Sports",
+        "Foxtel",
+        "Kayo"
+      ],
+      "proof": {
+        "source": "guide",
+        "locator": "territory row line16"
+      },
+      "assertionLevel": "directory lists named broadcaster(s), not full service/rights baseline",
+      "seasonValidity": "unknown from directory",
+      "countryServiceAvailability": "unknown",
+      "accountRequirement": "unknown",
+      "packageRequirement": "unknown",
+      "blackouts": "unknown",
+      "exactEventInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "playback": "not observed"
+    },
+    {
+      "country": "BR",
+      "providers": [
+        "TV Globo",
+        "sportv"
+      ],
+      "proof": {
+        "source": "guide",
+        "locator": "territory row line21"
+      },
+      "assertionLevel": "directory lists named broadcaster(s), not full service/rights baseline",
+      "seasonValidity": "unknown from directory",
+      "countryServiceAvailability": "unknown",
+      "accountRequirement": "unknown",
+      "packageRequirement": "unknown",
+      "blackouts": "unknown",
+      "exactEventInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "playback": "not observed"
+    },
+    {
+      "country": "CA",
+      "providers": [
+        "RDS",
+        "RDS 2",
+        "TSN",
+        "Noovo"
+      ],
+      "proof": {
+        "source": "guide",
+        "locator": "territory row line24"
+      },
+      "assertionLevel": "directory lists named broadcaster(s), not full service/rights baseline",
+      "seasonValidity": "unknown from directory",
+      "countryServiceAvailability": "unknown",
+      "accountRequirement": "unknown",
+      "packageRequirement": "unknown",
+      "blackouts": "unknown",
+      "exactEventInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "playback": "not observed"
+    },
+    {
+      "country": "CN",
+      "providers": [
+        "Shanghai TV",
+        "Guandong Television Channel",
+        "Tencent"
+      ],
+      "proof": {
+        "source": "guide",
+        "locator": "territory row line26"
+      },
+      "assertionLevel": "directory lists named broadcaster(s), not full service/rights baseline",
+      "seasonValidity": "unknown from directory",
+      "countryServiceAvailability": "unknown",
+      "accountRequirement": "unknown",
+      "packageRequirement": "unknown",
+      "blackouts": "unknown",
+      "exactEventInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "playback": "not observed"
+    },
+    {
+      "country": "FR",
+      "providers": [
+        "Canal+"
+      ],
+      "proof": {
+        "source": "guide",
+        "locator": "territory row line35"
+      },
+      "assertionLevel": "directory lists named broadcaster(s), not full service/rights baseline",
+      "seasonValidity": "unknown from directory",
+      "countryServiceAvailability": "unknown",
+      "accountRequirement": "unknown",
+      "packageRequirement": "unknown",
+      "blackouts": "unknown",
+      "exactEventInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "playback": "not observed"
+    },
+    {
+      "country": "DE",
+      "providers": [
+        "Sky Deutschland",
+        "RTL"
+      ],
+      "proof": {
+        "source": "guide",
+        "locator": "territory row line36"
+      },
+      "assertionLevel": "directory lists named broadcaster(s), not full service/rights baseline",
+      "seasonValidity": "unknown from directory",
+      "countryServiceAvailability": "unknown",
+      "accountRequirement": "unknown",
+      "packageRequirement": "unknown",
+      "blackouts": "unknown",
+      "exactEventInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "playback": "not observed"
+    },
+    {
+      "country": "IN",
+      "providers": [
+        "FanCode",
+        "TATA Play FanCode Sports"
+      ],
+      "proof": {
+        "source": "guide",
+        "locator": "territory row line41"
+      },
+      "assertionLevel": "directory lists named broadcaster(s), not full service/rights baseline",
+      "seasonValidity": "unknown from directory",
+      "countryServiceAvailability": "unknown",
+      "accountRequirement": "unknown",
+      "packageRequirement": "unknown",
+      "blackouts": "unknown",
+      "exactEventInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "playback": "not observed"
+    },
+    {
+      "country": "ID",
+      "providers": [
+        "beIN SPORTS"
+      ],
+      "proof": {
+        "source": "guide",
+        "locator": "territory row line42"
+      },
+      "assertionLevel": "directory lists named broadcaster(s), not full service/rights baseline",
+      "seasonValidity": "unknown from directory",
+      "countryServiceAvailability": "unknown",
+      "accountRequirement": "unknown",
+      "packageRequirement": "unknown",
+      "blackouts": "unknown",
+      "exactEventInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "playback": "not observed"
+    },
+    {
+      "country": "IT",
+      "providers": [
+        "Sky Italia"
+      ],
+      "proof": {
+        "source": "guide",
+        "locator": "territory row line45"
+      },
+      "assertionLevel": "directory lists named broadcaster(s), not full service/rights baseline",
+      "seasonValidity": "unknown from directory",
+      "countryServiceAvailability": "unknown",
+      "accountRequirement": "unknown",
+      "packageRequirement": "unknown",
+      "blackouts": "unknown",
+      "exactEventInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "playback": "not observed"
+    },
+    {
+      "country": "JP",
+      "providers": [
+        "Fuji TV"
+      ],
+      "proof": {
+        "source": "guide",
+        "locator": "territory row line46"
+      },
+      "assertionLevel": "directory lists named broadcaster(s), not full service/rights baseline",
+      "seasonValidity": "unknown from directory",
+      "countryServiceAvailability": "unknown",
+      "accountRequirement": "unknown",
+      "packageRequirement": "unknown",
+      "blackouts": "unknown",
+      "exactEventInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "playback": "not observed"
+    },
+    {
+      "country": "MX",
+      "providers": [
+        "TUDN",
+        "Sky Sports",
+        "Izzi"
+      ],
+      "proof": {
+        "source": "guide",
+        "locator": "territory row line57"
+      },
+      "assertionLevel": "directory lists named broadcaster(s), not full service/rights baseline",
+      "seasonValidity": "unknown from directory",
+      "countryServiceAvailability": "unknown",
+      "accountRequirement": "unknown",
+      "packageRequirement": "unknown",
+      "blackouts": "unknown",
+      "exactEventInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "playback": "not observed"
+    },
+    {
+      "country": "KR",
+      "providers": [
+        "Coupang Play"
+      ],
+      "proof": {
+        "source": "guide",
+        "locator": "territory row line71"
+      },
+      "assertionLevel": "directory lists named broadcaster(s), not full service/rights baseline",
+      "seasonValidity": "unknown from directory",
+      "countryServiceAvailability": "unknown",
+      "accountRequirement": "unknown",
+      "packageRequirement": "unknown",
+      "blackouts": "unknown",
+      "exactEventInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "playback": "not observed"
+    },
+    {
+      "country": "TR",
+      "providers": [
+        "beIN SPORTS"
+      ],
+      "proof": {
+        "source": "guide",
+        "locator": "territory row line76"
+      },
+      "assertionLevel": "directory lists named broadcaster(s), not full service/rights baseline",
+      "seasonValidity": "unknown from directory",
+      "countryServiceAvailability": "unknown",
+      "accountRequirement": "unknown",
+      "packageRequirement": "unknown",
+      "blackouts": "unknown",
+      "exactEventInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "playback": "not observed"
+    },
+    {
+      "country": "GB",
+      "providers": [
+        "Sky Sports",
+        "Channel 4"
+      ],
+      "proof": {
+        "source": "guide",
+        "locator": "territory row line78"
+      },
+      "assertionLevel": "directory lists named broadcaster(s), not full service/rights baseline",
+      "seasonValidity": "unknown from directory",
+      "countryServiceAvailability": "unknown",
+      "accountRequirement": "unknown",
+      "packageRequirement": "unknown",
+      "blackouts": "unknown",
+      "exactEventInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "playback": "not observed"
+    },
+    {
+      "country": "US",
+      "providers": [
+        "Apple TV"
+      ],
+      "proof": {
+        "source": "guide",
+        "locator": "territory row line79"
+      },
+      "assertionLevel": "directory lists named broadcaster(s), not full service/rights baseline",
+      "seasonValidity": "unknown from directory",
+      "countryServiceAvailability": "unknown",
+      "accountRequirement": "unknown",
+      "packageRequirement": "unknown",
+      "blackouts": "unknown",
+      "exactEventInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "playback": "not observed"
+    }
+  ],
+  "unresolvedCountryCases": [
+    {
+      "country": "AR",
+      "reason": "Directory has Latin America row line49, without source-defined included-country list. No AR mapping accepted."
+    },
+    {
+      "country": "ZA",
+      "reason": "Africa row line13 does not enumerate countries or exceptions. No ZA mapping accepted."
+    },
+    {
+      "country": "SA",
+      "reason": "MENA row line56 does not enumerate countries or exceptions. No SA mapping accepted."
+    },
+    {
+      "country": "RU",
+      "reason": "No Russia row; Eurasia row line33 lacks included-country list. Unknown; no sanctions or unavailability inference."
+    }
+  ],
+  "usCycleException": {
+    "source": "us-award",
+    "territory": "US only",
+    "award": "Apple exclusive broadcast partner from2026 for five years as announced",
+    "sessionScope": "Free Practice, Qualifying, Sprint and Grands Prix as award-level inventory; no exact race/session checked.",
+    "freeSubset": "Announcement offers all Free Practice and selected races free; exact selections and current account/package conditions unverified.",
+    "f1tvPremium": "Announcement says available in US only via Apple TV subscription, included for subscribers; no current implementation/account acceptance.",
+    "espn": "Current US directory lists Apple TV; no ESPN-epoch source read or old entitlement rolled forward.",
+    "futureScopeLimit": "This announced multiyear award may be an input to2027 research; it does not make the generic guide2027-specific or verify a2027 event/package.",
+    "replay": "unknown",
+    "highlights": "unknown",
+    "audio": "unknown",
+    "exactEventInventory": "unknown",
+    "playback": "not observed"
+  },
+  "sourcePolicy": {
+    "classification": "readable public source; reuse unknown; minimal factual notes only",
+    "termsAttempt": {
+      "attempt": 3,
+      "entry": "guide footer Terms of Use link88",
+      "resolvedUrl": "https://account.formula1.com/",
+      "result": "account shell; no readable terms or restriction text observed",
+      "locator": "account shell lines0-53",
+      "successfulPolicyObservationAt": null
+    },
+    "stopReason": "Policy text representation barrier; stopped all acquisition, no retry/alternate endpoint/search/mirror.",
+    "newRestrictedObservation": false,
+    "privatePayloadCreated": false,
+    "publicSourceBodyStored": false,
+    "permissionsCleared": false
+  },
+  "researchAccounting": {
+    "maxSearchEntries": 2,
+    "searchEntriesUsed": 1,
+    "maxOfficialTextOpenAttempts": 5,
+    "officialTextOpenAttemptsUsed": 3,
+    "failedOrShellAttempts": 1,
+    "officialReadableTexts": 2,
+    "countryCycleExceptionsRead": 1,
+    "sourceBodiesStored": 0,
+    "mediaRetrieved": 0,
+    "compilationEfficiency": "One guide representation supplied named-country leads for15 targets and explicit unresolved cases for4. This is a reuse declaration, not measured cost/speed or country completion.",
+    "countryNamedDirectoryLeads": 15,
+    "countryUnknown": 4,
+    "completeCountryBaselines": 0,
+    "verifiedConsumerLinks": 0,
+    "earnedPoints": 0,
+    "objectivesCompleted": 0,
+    "eventCredit": 0,
+    "sourceCredit": 0
+  },
+  "acceptance": {
+    "source": "Official guide and announcement readable; policy/reuse unknown and QA pending.",
+    "rights": "Only US award-level statement scoped to published interval. Directory names do not establish complete country rights.",
+    "service": "Current product, country package, account and restrictions need separate proof.",
+    "inventory": "No exact event/session queried.",
+    "playback": "None observed; no freshness or playback approval.",
+    "freshness": "Existing48h source/24h playback gates unchanged. Receipt clock cannot refresh proof; exact successful per-request timestamp uninstrumented.",
+    "refreshTrigger": "Readable applicable policy/permission clarification plus meaningful guide revision, explicit country-list regional award, service/package change or exact-edition inventory. No polling scheduled."
+  },
+  "validation": {
+    "authorChecks": [
+      "19 target set reused by exact policy pointer",
+      "15 distinct country leads +4 distinct unresolved cases equal19; no institutional regions added",
+      "same retained bytes supply all input hashes and JSON pins",
+      "existing identity/provider/source reused; no canonical IDs created",
+      "JSON parse and pointer/hash validation performed locally"
+    ],
+    "independentQA": "required",
+    "negativeCases": [
+      "Africa/MENA/LatinAmerica/Eurasia membership not inferred",
+      "Russia absence not treated as unavailable",
+      "F1TV and broadcasters not assumed equivalent",
+      "Directory not exact-event/live/replay/highlights proof",
+      "No generic guide2027 rollforward",
+      "US award not global service permission",
+      "No failed policy fetch freshness boost"
+    ]
+  },
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "operations": {
+    "code": false,
+    "UI": false,
+    "git": false,
+    "database": false,
+    "import": false,
+    "deploy": false,
+    "jobs": false,
+    "posts": false,
+    "contact": false,
+    "login": false,
+    "spending": 0,
+    "media": false,
+    "player": false,
+    "download": false,
+    "spoofing": false
+  }
+}

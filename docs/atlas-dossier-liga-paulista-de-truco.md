@@ -1,0 +1,29 @@
+# Liga Paulista de Truco research dossier
+
+Reviewed 28 December 2026. Frozen label Truco, candidate `WIKI-5750fb2d24a2ccbe`, occurrence WIKI-OCC-2028. First review [WIKI-I089](data/atlas-wiki-i089-first-review.json), pack `WIKI-D375`.
+
+Sample — sixth Campeonato Estadual de Truco, opening doubles stage at Quatá. Completed.
+
+| Facet | Evidence and coverage |
+| --- | --- |
+| Identity and scope | The organized Paulista doubles code under Liga Paulista de Truco. Regional card rules and other uses of Truco remain independently scoped. [Quatá host report](https://www.quata.sp.gov.br/noticias/esporte-e-lazer/2026/02/09/quata-sedia-primeira-etapa-do-6o-campeonato-estadual-de-truco/3877) [Second municipal rules witness](https://www.rancharia.sp.gov.br/portal/noticias/0/3/15696/segundo-torneio-municipal-de-truco-reune-recorde-de-inscricoes-em-rancharia/) |
+| Spectator primer | Two players make up a pair and the stage advances teams towards a final. The winning pair recorded in a stage must follow the official post-review result. [Host event recap](https://www.quata.sp.gov.br/noticias/esporte-e-lazer/2026/02/09/quata-sedia-primeira-etapa-do-6o-campeonato-estadual-de-truco/3877) |
+| History | Quatá lists its 2026 competition as the sixth state championship, stage one. LPT’s channel separately archives earlier championship editions. [2026 host result](https://www.quata.sp.gov.br/noticias/esporte-e-lazer/2026/02/09/quata-sedia-primeira-etapa-do-6o-campeonato-estadual-de-truco/3877) [Earlier circuit media index](https://www.youtube.com/@Ligapaulistadetruco) |
+| Rules, terminology and roles | The host identifies a post-play ruling under LPT rules. Rancharia confirms a doubles elimination event under the same organizer rules. Preserve local rules versions and appeal status as event data. [Host ruling](https://www.quata.sp.gov.br/noticias/esporte-e-lazer/2026/02/09/quata-sedia-primeira-etapa-do-6o-campeonato-estadual-de-truco/3877) [Municipal governing format](https://www.rancharia.sp.gov.br/portal/noticias/0/3/15696/segundo-torneio-municipal-de-truco-reune-recorde-de-inscricoes-em-rancharia/) |
+| Governance and sources | Liga Paulista de Truco organized the state stage and the Municipality of Quatá hosted through its sport and leisure operation. [Municipality event report](https://www.quata.sp.gov.br/noticias/esporte-e-lazer/2026/02/09/quata-sedia-primeira-etapa-do-6o-campeonato-estadual-de-truco/3877) |
+| Competitions and leagues | The 2026 Quatá stage is part of a named state championship. A separately organized municipal event can use LPT rules and should retain a separate competition identity. [Quatá state stage](https://www.quata.sp.gov.br/noticias/esporte-e-lazer/2026/02/09/quata-sedia-primeira-etapa-do-6o-campeonato-estadual-de-truco/3877) [Separate Rancharia event](https://www.rancharia.sp.gov.br/portal/noticias/0/3/15696/segundo-torneio-municipal-de-truco-reune-recorde-de-inscricoes-em-rancharia/) |
+| Selected event and result | 7–8 February 2026. Opening scheduled 15:00 BRT on 7 February. Edmilson and Serjão of Tico Truco won after the referee review altered the provisional result for 4 Naipes. Exact final start, score and revised full classification remain open. [Local scheduled opening](https://ancora1.com/noticias/quat-recebe-primeira-etapa-do-campeonato-estadual-de-truco-no-sbado) [Host’s adjudicated result](https://www.quata.sp.gov.br/noticias/esporte-e-lazer/2026/02/09/quata-sedia-primeira-etapa-do-6o-campeonato-estadual-de-truco/3877) |
+| Venue and geography | Ginásio de Esportes Guido Pecchio, Quatá, São Paulo, Brazil. [Municipal venue record](https://www.quata.sp.gov.br/noticias/esporte-e-lazer/2026/02/09/quata-sedia-primeira-etapa-do-6o-campeonato-estadual-de-truco/3877) |
+| Athletes and awards | Tico Truco players Edmilson and Serjão are the published champions in the stage. Their names are displayed in that form in the municipal record. [Official host result](https://www.quata.sp.gov.br/noticias/esporte-e-lazer/2026/02/09/quata-sedia-primeira-etapa-do-6o-campeonato-estadual-de-truco/3877) |
+| Audience and popularity | Host reports 174 pairs, with 29 registered in Quatá. These are participation counts. Gate and viewer metrics remain open. [Host registered field count](https://www.quata.sp.gov.br/noticias/esporte-e-lazer/2026/02/09/quata-sedia-primeira-etapa-do-6o-campeonato-estadual-de-truco/3877) |
+| Viewing evidence | Quatá describes review of the ongoing live recording. LPT’s official channel offers past edition videos, with exact 2026 Quatá asset, rights and playback still open. [Live recording evidence](https://www.quata.sp.gov.br/noticias/esporte-e-lazer/2026/02/09/quata-sedia-primeira-etapa-do-6o-campeonato-estadual-de-truco/3877) [Organizer channel](https://www.youtube.com/@Ligapaulistadetruco) |
+| Photo and rights | The municipal event article contains photo leads under Assessoria de Imprensa. Exact action frame photographer and reuse conditions remain open. A pre-event report labels its separate publicity image Divulgação. [Host image lead](https://www.quata.sp.gov.br/noticias/esporte-e-lazer/2026/02/09/quata-sedia-primeira-etapa-do-6o-campeonato-estadual-de-truco/3877) [Publicity image attribution](https://ancora1.com/noticias/quat-recebe-primeira-etapa-do-campeonato-estadual-de-truco-no-sbado) |
+
+## Viewing coverage
+
+| Markets | Edition evidence | Current playback |
+| --- | --- | --- |
+| BR | Quatá confirms a recording reviewed live. Official LPT channel verified. Exact Quatá programme and entitlement remain open. | Open |
+| AE, AR, AT, AU, BE, CA, CH, CN, DE, DK, EG, ES, FI, FR, GB, GH, ID, IE, IN, IT, JP, KE, KR, LU, MA, MX, NG, NL, NO, NZ, PL, PT, QA, RU, SA, SE, TR, US, ZA | No country-specific route or playback verified for the Quatá stage. | Open |
+
+Refresh at each official stage result and if the league publishes the exact stage stream, bracket and applicable rules.

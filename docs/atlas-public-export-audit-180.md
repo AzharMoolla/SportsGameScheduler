@@ -1,0 +1,11 @@
+# Public export audit180: bounded114 correction
+
+All four original114 files are preserved outside Git and match manifest byte counts and SHA-256 hashes. Only immutable hashes and archive pointers appear here. Original QA marked research private, producer prose claimed private retention, and public paths carried held observation and method evidence. This establishes a project export-boundary contradiction. Held observations alone do not automatically constitute a private corpus. Dataset redistribution permission remains unresolved; no legal infringement determination is made.
+
+The corrected current114 quartet passes metadata-only checks: empty observations, no held observation/method fields, null canonical IDs, zero earned credit and closed production/import/publication gates. Both Markdown replacements omit source URLs and evidence. Current hashes are recorded in JSON; these working files have not been pushed by this audit.
+
+Eight known byte archives were examined: docs/data/atlas-byte-* plus atlas-public-export-124-revision1-bytes.json. Across 35 decoded entries in both base64 encodings, no exact original114 hash matched. The178/133/120 producer and QA quartets plus source index were compared against nine substantive original observation/method strings; no exact copies were found. The178 references are historical path/hash receipts; the source-index references are URL/hash metadata and file/pointer/role locators. The178 original input hash now resolves to the private archive: this as-of change does not validate the new stub content.
+
+At initial inspection, guard124 neither rejected root privateResearchOnly:true nor pinned114. Recommend rejecting that root marker, pinning both sanitized114 pairs and adding all four original hashes to archive detection. Guard181 and its independent QA are separate work. Preserve original private provenance when updating dependent public hashes.
+
+This bounded scan does not exclude short, transformed or paraphrased copies and is not all-repository DLP. Earlier public commits remain reachable. No Git operation, history/visibility change, network request, deployment, import, spend or job change occurred. Zero credit and all activation remain held.

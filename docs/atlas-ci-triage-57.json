@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "batch": "57",
+  "scope": "Read-only CI global-schedule-search timing triage; no implementation or workflow changes",
+  "startedAt": "2026-12-17T21:05:53Z",
+  "endedAt": "2026-12-17T21:07:26.383Z",
+  "revision": "1e530dd2753ccfab665a4718ec17db29de75e4be",
+  "ci": {
+    "runId": "50059810863",
+    "attempt": 2,
+    "url": "https://github.com/AzharMoolla/SportsGameScheduler/actions/runs/50059810863/attempts/2",
+    "headMatchesLocal": true,
+    "conclusion": "failure",
+    "independentlyReadFailedLog": true,
+    "result": {
+      "passed": 122,
+      "skipped": 1,
+      "failed": 1
+    },
+    "failure": "tests/e2e/global-search.spec.ts:4; navigation assertion line32 after Enter line31; expected event route, received root URL through7500ms timeout.",
+    "workers": 3,
+    "duration": "3.4m"
+  },
+  "commands": [
+    {
+      "command": "npx playwright test tests/e2e/global-search.spec.ts --project=desktop-chromium --workers=1 --repeat-each=3 --reporter=line --output=C:/Users/azhar/AppData/Local/Temp/silbo-atlas-ci57-playwright",
+      "exitCode": 0,
+      "result": "9passed (26.1s); all three tests repeated three times serially; failing keyboard scenario passed3/3"
+    },
+    {
+      "command": "gh run view 50059810863 --attempt 2 --log-failed 2>&1 | Select-String -Pattern 'global-search.spec|Expected pattern|Received string|toHaveURL|passed|skipped|failed' -Context 1,2",
+      "exitCode": 0,
+      "result": "Confirmed sole failing keyboard navigation case and122pass/1skip summary"
+    },
+    {
+      "command": "gh run view 50059810863 --attempt 2 --json headSha,url,conclusion",
+      "exitCode": 0,
+      "result": "Failure on same local HEAD"
+    },
+    {
+      "command": "git status --short -- qa tests src",
+      "exitCode": 0,
+      "result": "No output; no tracked QA/test/source changes observed"
+    }
+  ],
+  "inputs": [
+    {
+      "file": "tests/e2e/global-search.spec.ts",
+      "sha256": "35b29614d89472e8eb41a0bca178a337cfdda06ce9dc1b38437d82a58af9d2c0"
+    },
+    {
+      "file": "src/components/GlobalScheduleSearch.tsx",
+      "sha256": "3efb600e8ea9dbd0dd3ee915d1736ed3b32209a1f31a39ca5573d3091bbb49a2"
+    },
+    {
+      "file": "src/components/GlobalSearch.tsx",
+      "sha256": "1cb47ae7ecdc001e39efb3113b001b63db3abc294788b126c5a34d57c1ea35d6"
+    },
+    {
+      "file": "playwright.config.ts",
+      "sha256": "a2dfabab015f0efa95aa5f1bb9ae82d68d3a4565cb603811302d6490f73cb6f6"
+    }
+  ],
+  "proven": [
+    {
+      "pointer": "tests/e2e/global-search.spec.ts:27–32",
+      "observation": "Test closes and immediately reopens same query, asserts result visible, then presses Enter without waiting for a fresh reopened request."
+    },
+    {
+      "pointer": "src/components/GlobalScheduleSearch.tsx:24–25",
+      "observation": "Closing and visit change open state but do not clear query or result rows."
+    },
+    {
+      "pointer": "src/components/GlobalScheduleSearch.tsx:39–52",
+      "observation": "Reopening with retained query starts250msdebounced request; timer clears rows before awaiting client/RPC, then successful response restores rows."
+    },
+    {
+      "pointer": "src/components/GlobalScheduleSearch.tsx:73–76",
+      "observation": "Enter navigates only if selected row exists at keydown."
+    },
+    {
+      "pointer": "src/components/GlobalScheduleSearch.tsx:27–35",
+      "observation": "Focus is scheduled with requestAnimationFrame; dialog exit/entry is animated. Timing around rapid close/reopen deserves inspection if refetch-window hypothesis does not explain trace."
+    },
+    {
+      "pointer": "src/components/GlobalSearch.tsx",
+      "observation": "Legacy cross-sport dropdown is not the component selected by this modal test; target for Design is GlobalScheduleSearch.tsx."
+    }
+  ],
+  "hypothesis": {
+    "status": "code_supported_not_runtime_reproduced",
+    "candidate": "Reopen visibility assertion can observe retained rows before250mstimer clears them. If Enter lands during asynchronous refresh gap, guard sees no row and silently does nothing. Slower/parallel CI may enlarge the gap.",
+    "testVersusProduct": "Test can synchronize more precisely, but transient row removal on reopening is real component behavior, so a possible user-visible keyboard no-op must not be dismissed as test-only flakiness.",
+    "notProven": [
+      "No failing local trace captured; no observed row-state timestamp at CI Enter.",
+      "CI parallelism is a contextual difference, not proven cause.",
+      "No confirmed accessibility/focus defect or selected-index error from this evidence."
+    ]
+  },
+  "nextHandoff": {
+    "owner": "Silbo Design",
+    "proposedReview": "Inspect CI failure trace or reproduce reopen under controlled RPC latency; decide desired retained-results/refetch behavior and matching test synchronization. Keep Enter acceptance meaningful; do not replace with click solely to hide failure.",
+    "implementationApplied": false
+  },
+  "limits": {
+    "focusedFileRepeats": 3,
+    "maximumRepeats": 3,
+    "additionalBrowserRuns": 0,
+    "htmlRegeneration": 0,
+    "qaRestorationNeeded": false,
+    "productEdits": 0,
+    "testEdits": 0,
+    "workflowEdits": 0,
+    "databaseWrites": 0,
+    "apiWrites": 0,
+    "deployment": 0,
+    "jobs": 0,
+    "spend": 0,
+    "mediaOperations": 0,
+    "outreach": 0
+  },
+  "disposition": "unreproduced_local_CI_failure_with_specific_timing_candidate_for_Design",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false
+}

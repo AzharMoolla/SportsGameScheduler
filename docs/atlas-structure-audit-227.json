@@ -1,0 +1,27 @@
+{
+  "schemaVersion":1,
+  "batch":227,
+  "status":"bounded_structure_decision_log_root_review_required",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "scope":"Atlas research index/intake/pinning tooling and direct callers only",
+  "optionalCommentsAndTests":"Owner selected both during audit; no code or tests edited",
+  "inputs":[
+    {"path":"scripts/atlas/build-research-index.mjs","sha256":"52dd19d4b78c2fd18dae0e1105f7badc006dd01a00ef6891b1f6412872d6118c"},
+    {"path":"scripts/atlas/research-index.node-test.mjs","sha256":"ed788a4ba16abe72ef2550f69ad674a13e5b8db497a52b7b8cfaf06ee8dc9874"},
+    {"path":"scripts/atlas/research-intake.mjs","sha256":"84f9e1c7d9a28294ae9a669c88670d7199c8c7fb2c59ba4a1139083ff2a097b2"},
+    {"path":"scripts/atlas/build-research-intake.mjs","sha256":"ee4080d0eec06ac7c90357c8730e045aac03bf3898ab570af2c0d16a7ce8e98c"},
+    {"path":"scripts/atlas/pin-source-references.mjs","sha256":"36c23ec700cc686cc5e12f170e3f4ec724ef863dbfbb9460813c2d90dd1ee35e"}
+  ],
+  "recommendedChange":{"size":2,"priority":"small_next_tooling_batch","fix":"Move only explicit URL-index paths to adjacent JSON manifest; keep pure algorithm independent; require each selected file before output write","affected":["scripts/atlas/build-research-index.mjs","new adjacent explicit JSON manifest","scripts/atlas/research-index.node-test.mjs"],"preserve":"No globs, automatic source admission, whitelist unification, pointer/hash weakening or private-export changes"},
+  "problems":[
+    {"type":"needless_link","path":"scripts/atlas/build-research-index.mjs","lines":"27–456","evidence":"428 path entries in462-line module; lastfivechanges+7,+4,+25,+22,+18lines; latest850ae80 registry-only","proposedScope":"Separate volatile selection data from stable pure indexing code"},
+    {"type":"hidden_link_special_case","path":"scripts/atlas/build-research-index.mjs","line":457,"evidence":"existsSync filtering silently omits selected missing paths","currentObservedMissingPaths":0,"proposedScope":"Direct read all explicit selected paths; stop before writing if missing"},
+    {"type":"weak_behavioral_test","path":"scripts/atlas/research-index.node-test.mjs","lines":"17–20","evidence":"Identical-call equality does not demonstrate duplicate-source suppression","proposedScope":"Replace with duplicate input and explicit source/reference count assertions"}
+  ],
+  "selectionInventory":{"paths":428,"uniquePaths":428,"missingPaths":0,"moduleLines":462,"registrySharePercent":92.6,"meaning":"Source layout only, not billed tokens or efficiency"},
+  "preservedBoundaries":["Intake42snapshot whitelist differs intentionally from URL dependency registry","Pinning uses one bounded immutable byte snapshot","Source policy and public export remain separate gates","No useful comment removal identified in selected modules"],
+  "checks":{"focusedTestsPassed":3,"codeChanges":0,"databaseCalls":0,"commits":0},
+  "limits":["No whole-repository clean bill","No deployed behavior or new failure-injection test","Root must decide whether all explicit selected paths are required before adopting fail-closed read","No measured token cost savings"],
+  "productionEligible":false
+}

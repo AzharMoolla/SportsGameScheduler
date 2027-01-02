@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "atlas-dec28-watch-za-womens-pro50-jan2027",
+  "edition": "Hollywoodbets Pro50 2026/27",
+  "nativeCompetitionId": 582,
+  "country": "ZA",
+  "organizer": "Cricket South Africa",
+  "sport": "cricket",
+  "gender": "women",
+  "format": "one-day",
+  "scheduleSlice": [
+    "2027-01-01",
+    "2027-01-31"
+  ],
+  "fixtures": [
+    {
+      "nativeCompetitionId": 582,
+      "nativeFixtureId": 12415,
+      "date": "2027-01-09",
+      "home": "Warriors Women",
+      "away": "YesPlay Cobras Women",
+      "venue": "St George's Park Cricket Ground",
+      "city": "Gqeberha",
+      "nativeVenueId": "49647",
+      "nativeHomeTeamId": "48266",
+      "nativeAwayTeamId": "46644",
+      "local": "2027-01-09T10:00:00+02:00",
+      "utc": "2027-01-09T08:00:00Z",
+      "timeZone": "Africa/Johannesburg",
+      "clockRole": "scheduled match start",
+      "source": "https://api-tms.cricketpvcms.co.za/api/v1/competitions/582/schedule?group_by=date&include_summary=false"
+    },
+    {
+      "nativeCompetitionId": 582,
+      "nativeFixtureId": 12416,
+      "date": "2027-01-09",
+      "home": "Fidelity Titans Ladies",
+      "away": "Garden Route Badgers Women",
+      "venue": "SuperSport Park",
+      "city": "Centurion",
+      "nativeVenueId": "41616",
+      "nativeHomeTeamId": "46668",
+      "nativeAwayTeamId": "46213",
+      "local": "2027-01-09T10:00:00+02:00",
+      "utc": "2027-01-09T08:00:00Z",
+      "timeZone": "Africa/Johannesburg",
+      "clockRole": "scheduled match start",
+      "source": "https://api-tms.cricketpvcms.co.za/api/v1/competitions/582/schedule?group_by=date&include_summary=false"
+    },
+    {
+      "nativeCompetitionId": 582,
+      "nativeFixtureId": 12417,
+      "date": "2027-01-30",
+      "home": "Garden Route Badgers Women",
+      "away": "Hollywoodbets Dolphins Ladies",
+      "venue": "Recreation Ground, Oudtshoorn",
+      "city": "Oudtshoorn",
+      "nativeVenueId": "42828",
+      "nativeHomeTeamId": "46213",
+      "nativeAwayTeamId": "44351",
+      "local": "2027-01-30T10:00:00+02:00",
+      "utc": "2027-01-30T08:00:00Z",
+      "timeZone": "Africa/Johannesburg",
+      "clockRole": "scheduled match start",
+      "source": "https://api-tms.cricketpvcms.co.za/api/v1/competitions/582/schedule?group_by=date&include_summary=false"
+    }
+  ],
+  "watch": [
+    {
+      "market": "ZA",
+      "provider": "Cricket South Africa on YouTube",
+      "type": "live stream",
+      "scope": "Organizer-authorized competition coverage. CSA expressly states that its YouTube channel streams the current women’s Pro50 and Pro20.",
+      "source": "https://cricket.co.za/toyanas-titans-eye-continued-perfect-run-as-badgers-return-to-hollywoodbets-pro-series-action/",
+      "corroboration": "https://www.cricket.co.za/dercksen-goodall-inspire-badgers-and-cobras-to-hollywoodbets-pro50-triumphs/",
+      "locator": "https://www.youtube.com/channel/UCzevPCfP7MtRqOB0ZkU5cwg",
+      "programmeId": null,
+      "programmeStart": null,
+      "broadcastAssignmentApi": "https://api-tms.cricketpvcms.co.za/api/v1/matches/broadcasts?ids=12415%2C12416%2C12417%2C12445%2C12446%2C12447",
+      "assignmentRowCount": 0
+    }
+  ],
+  "conflicts": [
+    {
+      "scope": "January 31 Badgers vs Dolphins",
+      "summary": "The CSA general fixtures hub gives Pro50. The CSA scoring provider gives native ID 12447, explicitly in Pro20 competition 583. January 30 fixture 12417 is the Pro50 match.",
+      "generalSource": "https://cricket.co.za/up-next/",
+      "specificSource": "https://api-tms.cricketpvcms.co.za/api/v1/competitions/583/schedule?group_by=date&include_summary=false"
+    },
+    {
+      "scope": "Competition match format",
+      "summary": "The public Pro50 scoring page displays Overs: 20 for One Day cards. The published competition title, native competition ID and native match_format indicate Pro50 for 582. Store the match classification without copying the anomalous overs field.",
+      "source": "https://cricketpvcms.co.za/tournaments/future/582"
+    }
+  ],
+  "holds": [
+    "Match-specific January broadcast streams, programme clocks and replay. Public native broadcast assignment endpoint returns zero rows for all six fixture IDs.",
+    "SuperSport or alternative linear TV for these matches. SuperSport Park is a venue.",
+    "International rights and playback."
+  ],
+  "alternatePublisherFixtureSource": "https://womenscricket.co.za/womens-domestic-2026-27-fixtures/",
+  "publicTournamentPage": "https://cricketpvcms.co.za/tournaments/future/582",
+  "researchOnly": true,
+  "authenticatedSurfaceUsed": false,
+  "mediaRetrieved": false,
+  "playbackVerified": false,
+  "effort": {
+    "wallSeconds": 371,
+    "searchPhrases": 39
+  },
+  "editionId": "csa:competition:582",
+  "relatedEdition": {
+    "key": "csa:competition:583",
+    "receipt": "atlas-csa-womens-pro20-jan2027-bundle.json"
+  },
+  "publicationEligible": false
+}

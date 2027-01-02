@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "batch": 155,
+  "asOf": "2026-12-20T12:31:44.835Z",
+  "status": "PASS_bounded_offline_receipt_integrity_ONLY; source_truth_consumer_rights_HOLD",
+  "reviewMode": "Offline; historical HTTP not replayed",
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "completedObjectivesAdded": 0,
+  "completedCountryBaselines": 0,
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "playbackEligible": false,
+  "publicGitPublicationEligible": true,
+  "gates": {
+    "consumerApproval": false,
+    "production": false,
+    "import": false,
+    "publication": false,
+    "promotion": false,
+    "socialActivation": false,
+    "canonicalIdentityCreation": false
+  },
+  "inputs": [
+    {
+      "path": "docs/atlas-ucl-china-watch-155.json",
+      "sha256": "5b49d0d20d695a013047bcb88ea676f09753e6cde081290b91e150a047b783f1"
+    },
+    {
+      "path": "docs/atlas-ucl-china-watch-155.md",
+      "sha256": "3922535decba919f60fa1c56d783154168db2d1fdd556aa2b81416ab9ba6d7d7"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "b2c43e525c5e3d21e8147b1a47dcb271803968520bbe23a6c92ed673c48aedca"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "path": "docs/data/atlas-ucl-g20-deepening-plan-20261220.json",
+      "sha256": "0e6317948f89861fdba8f68bff0a8d60d620920330b38341ca289c73849812f3"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "sha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8"
+    }
+  ],
+  "producerInputComparisons": [
+    {
+      "path": "AGENTS.md",
+      "declaredSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "actualSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "matches": true,
+      "interpretation": "current bytes match"
+    },
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "declaredSha256": "a8523eaf93e6b3aebc74f1adf02fb04822f601e9572a05a2576f0729d3f5a566",
+      "actualSha256": "b2c43e525c5e3d21e8147b1a47dcb271803968520bbe23a6c92ed673c48aedca",
+      "matches": false,
+      "interpretation": "Mutable input changed during concurrent work; as-of drift, not proof of false producer source claims"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "declaredSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "actualSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true,
+      "interpretation": "current bytes match"
+    },
+    {
+      "path": "docs/data/atlas-ucl-g20-deepening-plan-20261220.json",
+      "declaredSha256": "0e6317948f89861fdba8f68bff0a8d60d620920330b38341ca289c73849812f3",
+      "actualSha256": "0e6317948f89861fdba8f68bff0a8d60d620920330b38341ca289c73849812f3",
+      "matches": true,
+      "interpretation": "current bytes match"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "declaredSha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "actualSha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "matches": true,
+      "interpretation": "current bytes match"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "declaredSha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "actualSha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "matches": true,
+      "interpretation": "current bytes match"
+    }
+  ],
+  "baseline": {
+    "file": "docs/atlas-uefa-g20-watch-104.json",
+    "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+    "targetPointer": "/markets/4",
+    "country": "CN",
+    "providerRef": "P104-CN-1",
+    "providerLabel": "iQIYI",
+    "destinationRef": "D104-CN-1",
+    "sourceRef": "S104-GUIDE",
+    "guideLocator": "line91; guideLinkNumber77",
+    "qa104Locator": "turn869view0 line91",
+    "countryCodes": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "marketCount": 19
+  },
+  "sourceReconciliation": [
+    {
+      "producerPointer": "/sources/0",
+      "id": "S155-IQIYI-RESOURCES",
+      "url": "https://pages.iqiyi.com/m/zbs/iqiyiijoyyldcyty2026.html?qyc-pr=1",
+      "normalizedUrl": "https://pages.iqiyi.com/m/zbs/iqiyiijoyyldcyty2026.html?qyc-pr=1",
+      "normalization": "Exact URL including query retained; no network canonicalization",
+      "normalizedUrlSha256": "45de8529a260f6837673fdc4511b2c4522fba1808fa180808eabb85f89c9a324",
+      "sourceId": "atlas-url-45de8529a260f683767",
+      "searchReceipt": "turn1054search0",
+      "openReceipt": "turn1055view0",
+      "declaredReadableLines": 0,
+      "declaredLocator": "opened representation: Total lines0",
+      "rawPageSha256": null,
+      "independentlyHttpReplayed": false
+    },
+    {
+      "producerPointer": "/sources/1",
+      "id": "S155-IQIYI-SPORTS",
+      "url": "https://sports.iqiyi.com/",
+      "normalizedUrl": "https://sports.iqiyi.com/",
+      "normalization": "Exact URL including query retained; no network canonicalization",
+      "normalizedUrlSha256": "77d9b5ac92c9c148eb8c52ad1fe1ecb992f62475294b44e2c11ae952c2c07c65",
+      "sourceId": "atlas-url-77d9b5ac92c9c148eb8",
+      "searchReceipt": "turn1054search4",
+      "openReceipt": "turn1055view1",
+      "declaredReadableLines": 0,
+      "declaredLocator": "opened representation: Total lines0",
+      "rawPageSha256": null,
+      "independentlyHttpReplayed": false
+    }
+  ],
+  "network": {
+    "qaQueries": 0,
+    "qaOpens": 0,
+    "qaRetries": 0,
+    "producerDeclaredQueries": 2,
+    "producerDeclaredOfficialTextOpens": 2,
+    "producerDeclaredUnreadableOpens": 2,
+    "producerDeclaredRetries": 0,
+    "historicalRequestReplay": false
+  },
+  "checks": [
+    {
+      "name": "Exact baseline hash",
+      "result": "PASS"
+    },
+    {
+      "name": "19 country codes and order",
+      "result": "PASS"
+    },
+    {
+      "name": "One CN iQIYI assertion at markets/4",
+      "result": "PASS"
+    },
+    {
+      "name": "Guide hostname unresolved",
+      "result": "PASS"
+    },
+    {
+      "name": "Other18 unresearched unpatched no provider copies",
+      "result": "PASS"
+    },
+    {
+      "name": "Two zero-readable source receipts",
+      "result": "PASS"
+    },
+    {
+      "name": "Two queries two opens no retries declared",
+      "result": "PASS"
+    },
+    {
+      "name": "Unknown rights service inventory and null windows",
+      "result": "PASS"
+    },
+    {
+      "name": "Territorial guards",
+      "result": "PASS"
+    },
+    {
+      "name": "Canonical null activation false zero earned",
+      "result": "PASS"
+    },
+    {
+      "name": "No private corpus or full bodies",
+      "result": "PASS"
+    },
+    {
+      "name": "Accepted QA104 CN mapping",
+      "result": "PASS"
+    },
+    {
+      "name": "Stable evidence inputs match",
+      "result": "PASS"
+    }
+  ],
+  "interpretation": {
+    "rights": "104 supports exact2026/27 CN iQIYI partner naming only;155 adds no allocation, package, service-country or inventory proof.",
+    "destination": "iqiyisports.com guide hostname remains unresolved; sports.iqiyi.com is a separate lead, not a verified replacement.",
+    "access": "Zero readable lines are a tool representation observation. Private access/browser failure is not proof of unavailability, cancellation or territorial exclusion.",
+    "territories": "No CCTV addition, Greater China/HK/Macao/Taiwan expansion, assumed YouTube block or beIN Asia expansion.",
+    "otherMarkets": "Other18 remain unresearched and unpatched in155; no completeness claim.",
+    "language": "Conservative Chinese brief attributes104 naming and unreadable access. Competent independent Chinese contract/package review remains UNKNOWN_pending; this QA does not certify it.",
+    "publicExport": "Only narrow factual summaries, URLs and receipt metadata observed; no private corpus or full bodies copied."
+  },
+  "limitations": [
+    "Zero network; two producer queries and opens are declared receipts, not full HTTP replay.",
+    "No publisher-body hashes; source truth and reuse permission not upgraded.",
+    "Country plan CN planned_not_dispatched is mutable queue-state lag, not a source contradiction. Input comparisons preserve concurrent drift explicitly.",
+    "Canonical IDs null, all activation false, zero earned credit and complete baselines."
+  ],
+  "operations": {
+    "onlyWrittenPaths": [
+      "docs/atlas-ucl-china-watch-validation-155.md",
+      "docs/atlas-ucl-china-watch-validation-155.json"
+    ],
+    "producerEdits": false,
+    "indexWrites": false,
+    "codeEdits": false,
+    "git": false,
+    "ui": false,
+    "database": false,
+    "jobs": false,
+    "accounts": false,
+    "media": false,
+    "downloads": false,
+    "spend": 0
+  }
+}

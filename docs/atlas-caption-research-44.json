@@ -1,0 +1,1603 @@
+{
+  "schemaVersion": 1,
+  "batch": "atlas-caption-research-44",
+  "startedAtUtc": "2026-12-17T12:12:50Z",
+  "completedAtUtc": "2026-12-17T12:15:33.773Z",
+  "scope": "Offline caption/marker transport stress; actual research labels separated from wholly synthetic event payloads",
+  "networkOperations": 0,
+  "mediaOperations": 0,
+  "sourceLabels": [
+    {
+      "label": "Novuss",
+      "file": "docs/atlas-guide-novuss-29.json",
+      "pointer": "/identity/label",
+      "sourceValue": "Novuss",
+      "sourceScope": "Existing research label/context; not a canonical mapping"
+    },
+    {
+      "label": "Ringo",
+      "file": "docs/atlas-guide-ringo-29.json",
+      "pointer": "/sportLabel",
+      "sourceValue": "Ringo",
+      "sourceScope": "Existing research label/context; not a canonical mapping"
+    },
+    {
+      "label": "Khuru",
+      "file": "docs/atlas-khuru-research-41.json",
+      "pointer": "/identity/label",
+      "sourceValue": "Khuru",
+      "sourceScope": "Existing research label/context; not a canonical mapping"
+    },
+    {
+      "label": "Shax",
+      "file": "docs/atlas-shax-identity-31.json",
+      "pointer": "/scope",
+      "sourceValue": "Source-context resolution ofShaxidentityhold20a/24,notallsomaliwordusagesorregionalrules",
+      "sourceScope": "Existing research label/context; not a canonical mapping"
+    },
+    {
+      "label": "Abula",
+      "file": "docs/atlas-abula-research-40.json",
+      "pointer": "/identity/label",
+      "sourceValue": "Abula (net-and-bat ball game)",
+      "sourceScope": "Existing research label/context; not a canonical mapping"
+    },
+    {
+      "label": "Moringue",
+      "file": "docs/atlas-moringue-research-42.json",
+      "pointer": "/identity/sourceScopedNames/0/labels/1",
+      "sourceValue": "Moringue",
+      "sourceScope": "Existing research label/context; not a canonical mapping"
+    },
+    {
+      "label": "kiiking",
+      "file": "docs/atlas-global-expansion-17b.json",
+      "pointer": "/queries/0",
+      "sourceValue": "Eesti kiiking 2027 võistluskalender",
+      "sourceScope": "Existing research label/context; not a canonical mapping"
+    },
+    {
+      "label": "Andada",
+      "file": "docs/atlas-global-expansion-19a.json",
+      "pointer": "/leads/0/evidence",
+      "sourceValue": "Heritage page describes Gebeta, Kunama Andada, Testa/Riesy, Gena/Qarsa and Afar Rad’oyta; separates board games and physical sport.",
+      "sourceScope": "Existing research label/context; not a canonical mapping"
+    },
+    {
+      "label": "Ye Genna Chewata",
+      "file": "docs/atlas-global-expansion-07c.json",
+      "pointer": "/leads/8/sportFamilyEvidence",
+      "sourceValue": "Ye Genna Chewata",
+      "sourceScope": "Existing research label/context; not a canonical mapping"
+    },
+    {
+      "label": "nohejbal",
+      "file": "docs/atlas-global-expansion-15b.json",
+      "pointer": "/queries/1",
+      "sourceValue": "Český nohejbal svaz 2027 kalendář",
+      "sourceScope": "Existing research label/context; not a canonical mapping"
+    },
+    {
+      "label": "ཁུ་རུ་",
+      "file": "docs/atlas-khuru-research-41.json",
+      "pointer": "/identity/nativeNameCandidate",
+      "sourceValue": "ཁུ་རུ་",
+      "sourceScope": "search-discovered native-name candidate; linguistic/alias review pending"
+    }
+  ],
+  "inputHashes": [
+    {
+      "file": "scripts/media-bot/sport-markers.mjs",
+      "sha256": "44d64c1a63176fb4090004106c0a28a779e01b1f265a298b991cc778f06f9b94"
+    },
+    {
+      "file": "scripts/media-bot/captions.mjs",
+      "sha256": "ed53f867e4a657d464fead2bcf08f73e0dd7584b35ae17e53444306378c193f9"
+    },
+    {
+      "file": "design/social-templates/labels.mjs",
+      "sha256": "c8ced48f3fda49e4ef203e97e1bda773fc1f484c851b7d1f5a00871785104ff0"
+    },
+    {
+      "file": "tests/unit/captionSportMarkers.test.ts",
+      "sha256": "15feea50fd1f52e17558ac310c480f4091e168ee52e0201fb42520a098d2a842"
+    },
+    {
+      "file": "docs/atlas-guide-novuss-29.json",
+      "sha256": "87d8135d798c616a69db88cbdaf277ed67856415b3de87083a41094f1dc41170"
+    },
+    {
+      "file": "docs/atlas-guide-ringo-29.json",
+      "sha256": "b58ff7198daed0bda801ef359fadc602398ff4e996da6cc6aad0096d1bc98f96"
+    },
+    {
+      "file": "docs/atlas-khuru-research-41.json",
+      "sha256": "6d53a1520b44c3ccfa6370eef7f5724ce0a1a5e688c314452c68f71b30130183"
+    },
+    {
+      "file": "docs/atlas-shax-identity-31.json",
+      "sha256": "81e5c7d63a5f80f7fb08862b654280f7d58691b0c8caa3f25bae76a830b40bdd"
+    },
+    {
+      "file": "docs/atlas-abula-research-40.json",
+      "sha256": "70aa995e1b31b81c638db5c74b5082e1ec51271a4686a282fd69e88e75b4f8b5"
+    },
+    {
+      "file": "docs/atlas-moringue-research-42.json",
+      "sha256": "735d527c5f32a5cd9d333ab1a14675349767645615c537128f9f449c787b921b"
+    },
+    {
+      "file": "docs/atlas-global-expansion-17b.json",
+      "sha256": "7f8b439d9c02fe022b6cd10ea99d6592259e884df80bb9b4f659d7b630f352b6"
+    },
+    {
+      "file": "docs/atlas-global-expansion-19a.json",
+      "sha256": "dc95a3671454789c1e8baa331079a7c765902aecf9132103357f09fdc41a155e"
+    },
+    {
+      "file": "docs/atlas-global-expansion-07c.json",
+      "sha256": "9e8b34082446268ba669b6ae3db62fa96df296982a5377fa67737ecadd29943a"
+    },
+    {
+      "file": "docs/atlas-global-expansion-15b.json",
+      "sha256": "95e9f782dd13541b328af5af011549d659b98a5b88fa9c3397c1c8d9ea81baaa"
+    }
+  ],
+  "transportFixtures": {
+    "explicitlySynthetic": true,
+    "base": {
+      "id": "SYNTHETIC-transport-only",
+      "sportKey": "other",
+      "leagueName": "SYNTHETIC series",
+      "title": "SYNTHETIC programme",
+      "status": "scheduled"
+    },
+    "dates": "2030-02-03 is an arbitrary synthetic date-only transport token, not a researched sporting event date. No real UTC timestamp or participants supplied.",
+    "modes": [
+      {
+        "name": "datePrecision",
+        "startsAt": "2030-02-03",
+        "startsAtPrecision": "date"
+      },
+      {
+        "name": "timeTbd",
+        "startsAt": "2030-02-03",
+        "timeTbd": true
+      },
+      {
+        "name": "startsAtTbd",
+        "startsAt": "2030-02-03",
+        "startsAtTbd": true
+      },
+      {
+        "name": "missingDate",
+        "startsAt": null
+      }
+    ],
+    "nonLatinStress": "Repeated木 and combining/joiner strings below are synthetic Unicode transport fixtures, not invented sport labels."
+  },
+  "checks": {
+    "focusedUnitCommand": "node node_modules/vitest/vitest.mjs run tests/unit/captionSportMarkers.test.ts -t \"known concise|broad or narrower|labels cannot|roundups use|all uncertainty|non-Latin|sport markers retain\"",
+    "focusedPassed": 7,
+    "focusedSkipped": 1,
+    "skipReason": "Actual graphics rendering test omitted to avoid media generation; this packet tests pure functions only.",
+    "sourceLabelCount": 11,
+    "markerCases": 33,
+    "markerPasses": 33,
+    "labelControlCases": 12,
+    "labelControlPasses": 12,
+    "captionEventCases": 44,
+    "captionFunctionCalls": 88,
+    "allExplicitUncertaintyModesAvoidConfirmedClocks": true,
+    "allShortPlatformBudgetsPass": true,
+    "roundupLabelRetentionCases": 44,
+    "announcementAltLabelRetentionCases": 44,
+    "announcementBodyLabelOmissions": 44
+  },
+  "markerResults": [
+    {
+      "label": "Novuss",
+      "sportKey": "other",
+      "emoji": "",
+      "text": "Novuss",
+      "pass": true
+    },
+    {
+      "label": "Novuss",
+      "sportKey": "hockey",
+      "emoji": "",
+      "text": "Novuss",
+      "pass": true
+    },
+    {
+      "label": "Novuss",
+      "sportKey": "combat_sports",
+      "emoji": "",
+      "text": "Novuss",
+      "pass": true
+    },
+    {
+      "label": "Ringo",
+      "sportKey": "other",
+      "emoji": "",
+      "text": "Ringo",
+      "pass": true
+    },
+    {
+      "label": "Ringo",
+      "sportKey": "hockey",
+      "emoji": "",
+      "text": "Ringo",
+      "pass": true
+    },
+    {
+      "label": "Ringo",
+      "sportKey": "combat_sports",
+      "emoji": "",
+      "text": "Ringo",
+      "pass": true
+    },
+    {
+      "label": "Khuru",
+      "sportKey": "other",
+      "emoji": "",
+      "text": "Khuru",
+      "pass": true
+    },
+    {
+      "label": "Khuru",
+      "sportKey": "hockey",
+      "emoji": "",
+      "text": "Khuru",
+      "pass": true
+    },
+    {
+      "label": "Khuru",
+      "sportKey": "combat_sports",
+      "emoji": "",
+      "text": "Khuru",
+      "pass": true
+    },
+    {
+      "label": "Shax",
+      "sportKey": "other",
+      "emoji": "",
+      "text": "Shax",
+      "pass": true
+    },
+    {
+      "label": "Shax",
+      "sportKey": "hockey",
+      "emoji": "",
+      "text": "Shax",
+      "pass": true
+    },
+    {
+      "label": "Shax",
+      "sportKey": "combat_sports",
+      "emoji": "",
+      "text": "Shax",
+      "pass": true
+    },
+    {
+      "label": "Abula",
+      "sportKey": "other",
+      "emoji": "",
+      "text": "Abula",
+      "pass": true
+    },
+    {
+      "label": "Abula",
+      "sportKey": "hockey",
+      "emoji": "",
+      "text": "Abula",
+      "pass": true
+    },
+    {
+      "label": "Abula",
+      "sportKey": "combat_sports",
+      "emoji": "",
+      "text": "Abula",
+      "pass": true
+    },
+    {
+      "label": "Moringue",
+      "sportKey": "other",
+      "emoji": "",
+      "text": "Moringue",
+      "pass": true
+    },
+    {
+      "label": "Moringue",
+      "sportKey": "hockey",
+      "emoji": "",
+      "text": "Moringue",
+      "pass": true
+    },
+    {
+      "label": "Moringue",
+      "sportKey": "combat_sports",
+      "emoji": "",
+      "text": "Moringue",
+      "pass": true
+    },
+    {
+      "label": "kiiking",
+      "sportKey": "other",
+      "emoji": "",
+      "text": "kiiking",
+      "pass": true
+    },
+    {
+      "label": "kiiking",
+      "sportKey": "hockey",
+      "emoji": "",
+      "text": "kiiking",
+      "pass": true
+    },
+    {
+      "label": "kiiking",
+      "sportKey": "combat_sports",
+      "emoji": "",
+      "text": "kiiking",
+      "pass": true
+    },
+    {
+      "label": "Andada",
+      "sportKey": "other",
+      "emoji": "",
+      "text": "Andada",
+      "pass": true
+    },
+    {
+      "label": "Andada",
+      "sportKey": "hockey",
+      "emoji": "",
+      "text": "Andada",
+      "pass": true
+    },
+    {
+      "label": "Andada",
+      "sportKey": "combat_sports",
+      "emoji": "",
+      "text": "Andada",
+      "pass": true
+    },
+    {
+      "label": "Ye Genna Chewata",
+      "sportKey": "other",
+      "emoji": "",
+      "text": "Ye Genna Chewata",
+      "pass": true
+    },
+    {
+      "label": "Ye Genna Chewata",
+      "sportKey": "hockey",
+      "emoji": "",
+      "text": "Ye Genna Chewata",
+      "pass": true
+    },
+    {
+      "label": "Ye Genna Chewata",
+      "sportKey": "combat_sports",
+      "emoji": "",
+      "text": "Ye Genna Chewata",
+      "pass": true
+    },
+    {
+      "label": "nohejbal",
+      "sportKey": "other",
+      "emoji": "",
+      "text": "nohejbal",
+      "pass": true
+    },
+    {
+      "label": "nohejbal",
+      "sportKey": "hockey",
+      "emoji": "",
+      "text": "nohejbal",
+      "pass": true
+    },
+    {
+      "label": "nohejbal",
+      "sportKey": "combat_sports",
+      "emoji": "",
+      "text": "nohejbal",
+      "pass": true
+    },
+    {
+      "label": "ཁུ་རུ་",
+      "sportKey": "other",
+      "emoji": "",
+      "text": "ཁུ་རུ་",
+      "pass": true
+    },
+    {
+      "label": "ཁུ་རུ་",
+      "sportKey": "hockey",
+      "emoji": "",
+      "text": "ཁུ་རུ་",
+      "pass": true
+    },
+    {
+      "label": "ཁུ་རུ་",
+      "sportKey": "combat_sports",
+      "emoji": "",
+      "text": "ཁུ་རུ་",
+      "pass": true
+    }
+  ],
+  "controlResults": [
+    {
+      "codePoint": "U+000A",
+      "output": "Shax Abula",
+      "pass": true
+    },
+    {
+      "codePoint": "U+000D",
+      "output": "Shax Abula",
+      "pass": true
+    },
+    {
+      "codePoint": "U+0009",
+      "output": "Shax Abula",
+      "pass": true
+    },
+    {
+      "codePoint": "U+0085",
+      "output": "Shax Abula",
+      "pass": true
+    },
+    {
+      "codePoint": "U+2028",
+      "output": "Shax Abula",
+      "pass": true
+    },
+    {
+      "codePoint": "U+2029",
+      "output": "Shax Abula",
+      "pass": true
+    },
+    {
+      "codePoint": "U+061C",
+      "output": "Shax Abula",
+      "pass": true
+    },
+    {
+      "codePoint": "U+200E",
+      "output": "Shax Abula",
+      "pass": true
+    },
+    {
+      "codePoint": "U+200F",
+      "output": "Shax Abula",
+      "pass": true
+    },
+    {
+      "codePoint": "U+202E",
+      "output": "Shax Abula",
+      "pass": true
+    },
+    {
+      "codePoint": "U+2066",
+      "output": "Shax Abula",
+      "pass": true
+    },
+    {
+      "codePoint": "U+2069",
+      "output": "Shax Abula",
+      "pass": true
+    }
+  ],
+  "captionResults": [
+    {
+      "label": "Novuss",
+      "mode": "datePrecision",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 155,
+          "bluesky": 231,
+          "threads": 256,
+          "mastodon": 256
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Novuss",
+      "mode": "timeTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 155,
+          "bluesky": 231,
+          "threads": 256,
+          "mastodon": 256
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Novuss",
+      "mode": "startsAtTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 155,
+          "bluesky": 231,
+          "threads": 256,
+          "mastodon": 256
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Novuss",
+      "mode": "missingDate",
+      "lengths": {
+        "announcement": {
+          "x": 167,
+          "bluesky": 283,
+          "threads": 301,
+          "mastodon": 302
+        },
+        "roundup": {
+          "x": 151,
+          "bluesky": 227,
+          "threads": 243,
+          "mastodon": 243
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Ringo",
+      "mode": "datePrecision",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 154,
+          "bluesky": 230,
+          "threads": 255,
+          "mastodon": 255
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Ringo",
+      "mode": "timeTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 154,
+          "bluesky": 230,
+          "threads": 255,
+          "mastodon": 255
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Ringo",
+      "mode": "startsAtTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 154,
+          "bluesky": 230,
+          "threads": 255,
+          "mastodon": 255
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Ringo",
+      "mode": "missingDate",
+      "lengths": {
+        "announcement": {
+          "x": 167,
+          "bluesky": 283,
+          "threads": 301,
+          "mastodon": 302
+        },
+        "roundup": {
+          "x": 150,
+          "bluesky": 226,
+          "threads": 242,
+          "mastodon": 242
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Khuru",
+      "mode": "datePrecision",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 154,
+          "bluesky": 230,
+          "threads": 255,
+          "mastodon": 255
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Khuru",
+      "mode": "timeTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 154,
+          "bluesky": 230,
+          "threads": 255,
+          "mastodon": 255
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Khuru",
+      "mode": "startsAtTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 154,
+          "bluesky": 230,
+          "threads": 255,
+          "mastodon": 255
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Khuru",
+      "mode": "missingDate",
+      "lengths": {
+        "announcement": {
+          "x": 167,
+          "bluesky": 283,
+          "threads": 301,
+          "mastodon": 302
+        },
+        "roundup": {
+          "x": 150,
+          "bluesky": 226,
+          "threads": 242,
+          "mastodon": 242
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Shax",
+      "mode": "datePrecision",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 153,
+          "bluesky": 229,
+          "threads": 254,
+          "mastodon": 254
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Shax",
+      "mode": "timeTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 153,
+          "bluesky": 229,
+          "threads": 254,
+          "mastodon": 254
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Shax",
+      "mode": "startsAtTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 153,
+          "bluesky": 229,
+          "threads": 254,
+          "mastodon": 254
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Shax",
+      "mode": "missingDate",
+      "lengths": {
+        "announcement": {
+          "x": 167,
+          "bluesky": 283,
+          "threads": 301,
+          "mastodon": 302
+        },
+        "roundup": {
+          "x": 149,
+          "bluesky": 225,
+          "threads": 241,
+          "mastodon": 241
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Abula",
+      "mode": "datePrecision",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 154,
+          "bluesky": 230,
+          "threads": 255,
+          "mastodon": 255
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Abula",
+      "mode": "timeTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 154,
+          "bluesky": 230,
+          "threads": 255,
+          "mastodon": 255
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Abula",
+      "mode": "startsAtTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 154,
+          "bluesky": 230,
+          "threads": 255,
+          "mastodon": 255
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Abula",
+      "mode": "missingDate",
+      "lengths": {
+        "announcement": {
+          "x": 167,
+          "bluesky": 283,
+          "threads": 301,
+          "mastodon": 302
+        },
+        "roundup": {
+          "x": 150,
+          "bluesky": 226,
+          "threads": 242,
+          "mastodon": 242
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Moringue",
+      "mode": "datePrecision",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 157,
+          "bluesky": 233,
+          "threads": 258,
+          "mastodon": 258
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Moringue",
+      "mode": "timeTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 157,
+          "bluesky": 233,
+          "threads": 258,
+          "mastodon": 258
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Moringue",
+      "mode": "startsAtTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 157,
+          "bluesky": 233,
+          "threads": 258,
+          "mastodon": 258
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Moringue",
+      "mode": "missingDate",
+      "lengths": {
+        "announcement": {
+          "x": 167,
+          "bluesky": 283,
+          "threads": 301,
+          "mastodon": 302
+        },
+        "roundup": {
+          "x": 153,
+          "bluesky": 229,
+          "threads": 245,
+          "mastodon": 245
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "kiiking",
+      "mode": "datePrecision",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 156,
+          "bluesky": 232,
+          "threads": 257,
+          "mastodon": 257
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "kiiking",
+      "mode": "timeTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 156,
+          "bluesky": 232,
+          "threads": 257,
+          "mastodon": 257
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "kiiking",
+      "mode": "startsAtTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 156,
+          "bluesky": 232,
+          "threads": 257,
+          "mastodon": 257
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "kiiking",
+      "mode": "missingDate",
+      "lengths": {
+        "announcement": {
+          "x": 167,
+          "bluesky": 283,
+          "threads": 301,
+          "mastodon": 302
+        },
+        "roundup": {
+          "x": 152,
+          "bluesky": 228,
+          "threads": 244,
+          "mastodon": 244
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Andada",
+      "mode": "datePrecision",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 155,
+          "bluesky": 231,
+          "threads": 256,
+          "mastodon": 256
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Andada",
+      "mode": "timeTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 155,
+          "bluesky": 231,
+          "threads": 256,
+          "mastodon": 256
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Andada",
+      "mode": "startsAtTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 155,
+          "bluesky": 231,
+          "threads": 256,
+          "mastodon": 256
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Andada",
+      "mode": "missingDate",
+      "lengths": {
+        "announcement": {
+          "x": 167,
+          "bluesky": 283,
+          "threads": 301,
+          "mastodon": 302
+        },
+        "roundup": {
+          "x": 151,
+          "bluesky": 227,
+          "threads": 243,
+          "mastodon": 243
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Ye Genna Chewata",
+      "mode": "datePrecision",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 165,
+          "bluesky": 241,
+          "threads": 266,
+          "mastodon": 266
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Ye Genna Chewata",
+      "mode": "timeTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 165,
+          "bluesky": 241,
+          "threads": 266,
+          "mastodon": 266
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Ye Genna Chewata",
+      "mode": "startsAtTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 165,
+          "bluesky": 241,
+          "threads": 266,
+          "mastodon": 266
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "Ye Genna Chewata",
+      "mode": "missingDate",
+      "lengths": {
+        "announcement": {
+          "x": 167,
+          "bluesky": 283,
+          "threads": 301,
+          "mastodon": 302
+        },
+        "roundup": {
+          "x": 161,
+          "bluesky": 237,
+          "threads": 253,
+          "mastodon": 253
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "nohejbal",
+      "mode": "datePrecision",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 157,
+          "bluesky": 233,
+          "threads": 258,
+          "mastodon": 258
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "nohejbal",
+      "mode": "timeTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 157,
+          "bluesky": 233,
+          "threads": 258,
+          "mastodon": 258
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "nohejbal",
+      "mode": "startsAtTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 157,
+          "bluesky": 233,
+          "threads": 258,
+          "mastodon": 258
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "nohejbal",
+      "mode": "missingDate",
+      "lengths": {
+        "announcement": {
+          "x": 167,
+          "bluesky": 283,
+          "threads": 301,
+          "mastodon": 302
+        },
+        "roundup": {
+          "x": 153,
+          "bluesky": 229,
+          "threads": 245,
+          "mastodon": 245
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "ཁུ་རུ་",
+      "mode": "datePrecision",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 155,
+          "bluesky": 231,
+          "threads": 256,
+          "mastodon": 256
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "ཁུ་རུ་",
+      "mode": "timeTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 155,
+          "bluesky": 231,
+          "threads": 256,
+          "mastodon": 256
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "ཁུ་རུ་",
+      "mode": "startsAtTbd",
+      "lengths": {
+        "announcement": {
+          "x": 173,
+          "bluesky": 289,
+          "threads": 307,
+          "mastodon": 308
+        },
+        "roundup": {
+          "x": 155,
+          "bluesky": 231,
+          "threads": 256,
+          "mastodon": 256
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    },
+    {
+      "label": "ཁུ་རུ་",
+      "mode": "missingDate",
+      "lengths": {
+        "announcement": {
+          "x": 167,
+          "bluesky": 283,
+          "threads": 301,
+          "mastodon": 302
+        },
+        "roundup": {
+          "x": 151,
+          "bluesky": 227,
+          "threads": 243,
+          "mastodon": 243
+        }
+      },
+      "roundupLabelsRetained": true,
+      "announcementAltLabelRetained": true,
+      "announcementXLabelRetained": false,
+      "announcementBlueskyLabelRetained": false,
+      "noConfirmedClockInvented": true
+    }
+  ],
+  "defects": [
+    {
+      "id": "CAP44-01",
+      "status": "reproduced",
+      "scope": "Announcement text surfaces",
+      "problem": "Supplied sportName is omitted from announcement body when league context exists; unfamiliar sport appears only in altText.",
+      "minimalInput": {
+        "kind": "schedule_drop",
+        "event": {
+          "id": "SYNTHETIC-transport-only",
+          "sportKey": "other",
+          "leagueName": "SYNTHETIC series",
+          "title": "SYNTHETIC programme",
+          "status": "scheduled",
+          "sportName": "Novuss",
+          "startsAt": "2030-02-03",
+          "startsAtPrecision": "date"
+        }
+      },
+      "observed": {
+        "x": "SCHEDULE DROP — SYNTHETIC series\nSYNTHETIC programme\nSun, Feb 3 · Start time TBD\nLocal time + calendar sync:\nBuild your schedule. Fan adds reminders.\nhttps://silbosports.com/events/SYNTHETIC-transport-only?utm_source=x&utm_medium=social_bot&utm_campaign=schedule_drop",
+        "bluesky": "SCHEDULE DROP — SYNTHETIC series\nSYNTHETIC programme\nSun, Feb 3 · Start time TBD\nConvert to your timezone & add to calendar:\nBuild your schedule. Fan adds reminders.\nhttps://silbosports.com/events/SYNTHETIC-transport-only?utm_source=bluesky&utm_medium=social_bot&utm_campaign=schedule_drop",
+        "altText": "Novuss. SCHEDULE DROP — SYNTHETIC series: SYNTHETIC programme. Sun, Feb 3 · Start time TBD. Schedule card from Silbo Sports."
+      },
+      "expected": "Faithful unfamiliar sport name in caption body as required by P09; retain league context without inventing icon."
+    },
+    {
+      "id": "CAP44-02",
+      "status": "reproduced_unsanitized_non_sport_fields",
+      "scope": "Caption composer fields outside cleanSportLabel",
+      "problem": "League directional override and title newline survive into announcement body; cleanSportLabel only sanitizes the sport field.",
+      "minimalInput": {
+        "kind": "schedule_drop",
+        "event": {
+          "id": "SYNTHETIC-transport-only",
+          "sportKey": "other",
+          "leagueName": "SYNTHETIC‮SERIES",
+          "title": "SYNTHETIC\nINSERTED LINE",
+          "status": "scheduled",
+          "sportName": "Novuss",
+          "startsAt": "2030-02-03",
+          "startsAtPrecision": "date"
+        }
+      },
+      "observedX": "SCHEDULE DROP — SYNTHETIC‮SERIES\nSYNTHETIC\nINSERTED LINE\nSun, Feb 3 · Start time TBD\nLocal time + calendar sync:\nBuild your schedule. Fan adds reminders.\nhttps://silbosports.com/events/SYNTHETIC-transport-only?utm_source=x&utm_medium=social_bot&utm_campaign=schedule_drop",
+      "expected": "Define and enforce plain-text field normalization at trusted boundary; do not claim all caption inputs are control-safe from sport-marker tests."
+    }
+  ],
+  "contractRisks": [
+    {
+      "id": "CAP44-R1",
+      "problem": "Bare date-only string without uncertainty flag is parsed as a timestamp and rendered as confirmed zone clocks, including previous-day date.",
+      "input": {
+        "startsAt": "2030-02-03",
+        "uncertaintyFlags": "omitted"
+      },
+      "observed": "Sat, Feb 2 · 7:00 PM ET · 4:00 PM PT · Sun 12:00 AM UK · Sun 1:00 AM CET",
+      "flaggedObserved": "Sun, Feb 3 · Start time TBD",
+      "classification": "Caller-contract hazard; all three existing explicit flags passed. No claim an actual production record lacks flags."
+    },
+    {
+      "id": "CAP44-R2",
+      "problem": "Instagram and altText do not have output clamps in this module.",
+      "syntheticTitleCodePoints": 7000,
+      "observedCodePoints": {
+        "instagram": 7290,
+        "altText": 7105
+      },
+      "boundedOutputs": {
+        "xWeighted": 278,
+        "bluesky": 297,
+        "threads": 497,
+        "mastodon": 497
+      },
+      "classification": "Observed uncapped-output risk; live platform-specific alt/Instagram constraints not researched in this offline pass."
+    }
+  ],
+  "additionalUnicodeChecks": {
+    "labelCap80CodePoints": true,
+    "accentsPreserved": true,
+    "ordinaryJoinerPreserved": true,
+    "knownSoccerDecorationRetained": true
+  },
+  "limits": [
+    "No code changes or new permanent tests; transient probes only",
+    "No graphics rendered, image generated, network/API called or social post scheduled/sent",
+    "Transport fixtures have no sports, event, participant or date authority beyond label provenance",
+    "Khuru native-name candidate is exercised for faithful transport only, not linguistically approved",
+    "P09 live/platform acceptance remains in progress; passing pure tests does not close it",
+    "Caption bug repros are not production incident claims or permission to activate staged research"
+  ],
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "canonicalSportId": null,
+  "canonicalEventId": null
+}

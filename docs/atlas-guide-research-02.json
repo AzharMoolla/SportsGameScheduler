@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-17",
+  "scope": "Three factual research capsules; no publication, database or schedule ingestion",
+  "entries": [
+    {
+      "id": "GUIDE-02-01",
+      "sport": "Fistball",
+      "atlas_candidate_id": "SP-0099",
+      "ruleset_identity": "Adult outdoor five-a-side; indoor, youth and 2x2 need separate parameters",
+      "existing_source_links": [{"id":"atlas-url-4084c9a72428f633c4fa","original_id":"EUR-SRC-017","url":"https://ifa.fistball.sport/events/","role":"Federation-family pointer, not a newly inspected schedule"}],
+      "rule_version": {
+        "status": "partially_verified",
+        "official_index": "https://ifa.fistball.sport/downloads/",
+        "official_target": "https://ifafistball.sharepoint.com/%3Af%3A/s/public/EnnK9Vx8xutKjmClEkHnZ1sBO6i4kBWdP7xYLbvbaMxAmw?e=0hszbn",
+        "target_result": "inaccessible via web tool",
+        "candidate_edition": "German IFA rules effective 2025-04-01 found in Swiss federation search result; latest English edition not verified",
+        "candidate_pointer": "https://www.swissfaustball.ch/service/downloads/spielbetrieb.html?cid=6852&file=files%2Fcontent%2FDokumente%2FSpielbetrieb%2FDownloads%2FSpielregeln%2FIFA-Spielregeln-2025.pdf",
+        "rights_note": "Search-visible publisher notice requires permission for copies including excerpts. No rulebook passages, diagrams or translations copied; facts below use a separate public overview."
+      },
+      "facts": [{
+        "source": "https://www.theworldgames.org/sports/Fistball-15",
+        "source_role": "Official World Games outdoor overview, not exhaustive current match law",
+        "claims": [
+          "Five players per side use a 50 by 20 metre grass court.",
+          "Adult divider heights are 2 metres for men and 1.90 metres for women.",
+          "A side may use three contacts, with one bounce before each; a second bounce loses the rally.",
+          "Opponent errors score points. Verify competition regulations before fixing the number of sets required."
+        ]
+      }],
+      "roles_and_terms": {
+        "source": "https://ifa.fistball.sport/education/",
+        "terms": [
+          {"term":"set","meaning":"Upward preparation contact taught in IFA technique lessons; distinguish from a scoring set."},
+          {"term":"defence","meaning":"Receiving and ground-defence skills."},
+          {"term":"attack / serve","meaning":"Attacking contacts, standing service and jump service."}
+        ],
+        "position_limit": "Technique labels supported; no mandatory positional lineup inferred."
+      },
+      "history": [
+        {"date":"1960-01-30","claim":"International federation founded in Frankfurt am Main.","source":"https://ifa.fistball.sport/history/"},
+        {"date":"1968","claim":"First men's world championship held in Austria.","source":"https://ifa.fistball.sport/history/"},
+        {"date":"1994","claim":"First women's world championship held in Buenos Aires.","source":"https://ifa.fistball.sport/history/"}
+      ],
+      "history_limit": "Federation retrospective, not contemporaneous founding records; no ancient-origin claim retained.",
+      "learning_leads": [{"url":"https://ifa.fistball.sport/education/","type":"Official technique/rules-video index"}],
+      "current_watch_provider": null,
+      "broadcast_rights_verified": false,
+      "photo_reference": {"ledger":"docs/atlas-image-research-01.json","id":"IMG-004"},
+      "language_limit": "English overview/history inspected. German mirror edition discovered only; current English book and technical translation remain unresolved.",
+      "open_questions": ["Verify latest English rulebook without copying restricted excerpts.","Review scoring targets, substitutions and category exceptions before detailed publication.","Live coverage and territories unknown."],
+      "refresh": {"rules":"Season start and IFA change notice; inspect linked edition, not crawl date","history":"Annual or correction","watch":"Per event and territory"},
+      "status": "research_capsule_rulebook_gap",
+      "publication_eligible": false
+    },
+    {
+      "id": "GUIDE-02-02",
+      "sport": "Boccia",
+      "atlas_candidate_id": "SP-0274",
+      "ruleset_identity": "World Boccia sanctioned sport with BC1–BC4 classification; distinct from bocce and pétanque",
+      "existing_source_links": [{"id":"atlas-url-352dacbf1f0a6bec7738","original_id":"P3-SRC-0185","url":"https://www.worldboccia.com/events/list/?tribe-bar-date=2026-06-01","role":"Existing federation-family source only; inherited query not used for current fixtures"}],
+      "rule_version": {
+        "status":"verified_official_current_index",
+        "official_index":"https://www.worldboccia.com/about-boccia/rules/",
+        "url":"https://www.worldboccia.com/wp-content/uploads/2026/04/World-Boccia-Rules-2025-2028-v1.2.1.pdf",
+        "edition":"2025–2028 v1.2.1",
+        "index_updated":"2026-04-23",
+        "language":"English",
+        "authority":"English controls disputes; translated downloads shown as older v1.1"
+      },
+      "facts": [
+        {
+          "source":"https://www.worldboccia.com/wp-content/uploads/2026/04/World-Boccia-Rules-2025-2028-v1.2.1.pdf",
+          "sections":"1 definitions; 2.1–2.3 event types",
+          "claims":[
+            "Individuals compete in separate male and female events in BC1, BC2, BC3 and BC4.",
+            "Individual matches have four ends and six coloured balls per athlete; BC3/BC4 pairs include one male and one female athlete.",
+            "A side is an individual, pair or three-athlete team. The Jack is the white target.",
+            "Sport Assistants support BC1 athletes or BC4 foot players; Ramp Operators assist BC3 athletes under distinct restrictions."
+          ]
+        },
+        {
+          "source":"https://www.worldboccia.com/about-boccia/the-sport/",
+          "source_role":"Basic scoring only; gender statement superseded by current rules",
+          "claims":["Coloured balls are placed near the Jack; each nearer than the opponent's closest ball scores a point.","The side farther from the target generally plays next; blocking and proximity are useful viewing cues."]
+        }
+      ],
+      "roles_and_terms": {
+        "source":"https://www.worldboccia.com/wp-content/uploads/2026/04/World-Boccia-Rules-2025-2028-v1.2.1.pdf",
+        "terms":[{"term":"End","meaning":"Round of play."},{"term":"SA / RO","meaning":"Sport Assistant / Ramp Operator; separate from coach."}],
+        "position_limit":"Classification and assistance roles, not field positions; never infer classification from a photograph."
+      },
+      "history":[{"date":"1984","claim":"Paralympic debut at New York and Stoke Mandeville Games.","source":"https://www.paralympic.org/paris-2024/feature/paris-2024-introduction-boccia"}],
+      "history_limit":"IPC retrospective supports modern milestone; no continuous ancient lineage claimed.",
+      "learning_leads":[{"url":"https://www.worldboccia.com/about-boccia/the-sport/","type":"Beginner page with current-rule caveat"}],
+      "current_watch_provider":null,
+      "broadcast_rights_verified":false,
+      "photo_reference":{"ledger":"docs/atlas-image-research-01.json","id":"IMG-005"},
+      "language_limit":"Use English v1.2.1; older translated v1.1 is not equivalent to the reviewed edition.",
+      "open_questions":["Beginner page says all events mixed gender, conflicting with current rules; rulebook takes precedence.","Detailed eligibility needs current classification rules and specialist review.","No territory-specific live provider verified."],
+      "refresh":{"rules":"Quarterly and before major sanctioned-event guide; inspect Q&A/version notices","classification":"Current edition before eligibility explanations","watch":"Per event and territory"},
+      "status":"factual_research_capsule_editorial_review_pending",
+      "publication_eligible":false
+    },
+    {
+      "id":"GUIDE-02-03",
+      "sport":"Cestoball",
+      "atlas_candidate_id":"SP-0718",
+      "ruleset_identity":"Argentine confederation standard six-a-side; beach, 3v3 and adapted variants require separate rules",
+      "existing_source_links":[{"id":"atlas-url-42aa48f4310161f3b800","original_id":"P3-SRC-0225","url":"https://cestoball.ar/wp-content/uploads/2026/11/Reglamento-Oficial-de-Cestoball-Julio-2026.pdf#page=2","role":"Existing rulebook family; page fragment does not create a new source"}],
+      "rule_version": {
+        "status":"verified_official_index_target",
+        "official_index":"https://cestoball.ar/descargas/",
+        "url":"https://cestoball.ar/wp-content/uploads/2026/11/Reglamento-Oficial-de-Cestoball-Julio-2026.pdf",
+        "edition":"July 2026 changes; November-hosted PDF currently linked by official index",
+        "language":"Spanish",
+        "authority":"Spanish inspected; English and Portuguese editions not compared"
+      },
+      "facts":[{
+        "source":"https://cestoball.ar/wp-content/uploads/2026/11/Reglamento-Oficial-de-Cestoball-Julio-2026.pdf",
+        "sections":"Introduction pp4–5; 1.2 baskets; 7.2 handling",
+        "claims":[
+          "Six players per side advance by passing towards a freestanding opposing basket.",
+          "Standard play has two 20-minute periods. Teammate passes require at least two metres.",
+          "Hands, wrists or forearms handle the ball, subject to a three-second possession restriction.",
+          "Baskets are 3.30 metres high for Primera, Sub17, Sub14 and Sub12; do not generalize to every age group.",
+          "Federation attributes Pelota al Cesto to Enrique Romero Brest in 1897, with school-program incorporation in 1903."
+        ]
+      }],
+      "roles_and_terms": {
+        "source":"https://cestoball.ar/wp-content/uploads/2026/11/Reglamento-Oficial-de-Cestoball-Julio-2026.pdf",
+        "terms":[{"term":"cesto","meaning":"Basket; no basketball backboard implied."},{"term":"pase","meaning":"Pass."},{"term":"marcación","meaning":"Marking."},{"term":"tiro libre","meaning":"Free throw; execution/value depend on infringement."}],
+        "position_limit":"No imported basketball/korfball positional scheme; tactical roles unverified."
+      },
+      "history":[{"date":"1986-01-01","claim":"Federation says name/rule changes agreed in 1985 became effective on this date.","source":"https://cestoball.ar/el-cestoball/"}],
+      "history_limit":"Institutional retrospective, not contemporaneous origin records. Conflicting June/July founding-day mastheads observed; exact confederation founding date not accepted.",
+      "learning_leads":[{"url":"https://cestoball.ar/descargas/","type":"Official rules/learning and variant index"}],
+      "current_watch_provider":null,
+      "broadcast_rights_verified":false,
+      "photo_reference":{"ledger":"docs/atlas-image-research-02.json","id":"IMG-009"},
+      "language_limit":"Spanish inspected; factual English paraphrases need fluent domain review, not an authorized translation. Other language downloads unverified.",
+      "open_questions":["Scoring exceptions, substitutions and walking law need section-level review.","National rules are not automatically every international organizer's rules.","Unrelated external footer link not followed or treated as authority.","No current market-specific live provider verified."],
+      "refresh":{"rules":"Season start and assembly/rules-change notices; compare linked version","history":"Annual or conflicting institutional claim","watch":"Per event and territory"},
+      "status":"factual_research_capsule_language_review_pending",
+      "publication_eligible":false
+    }
+  ]
+}

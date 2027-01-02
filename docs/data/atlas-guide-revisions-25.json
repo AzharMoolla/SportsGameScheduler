@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "scope": "Offline H08 worked editorial revision registry; no publication workflow enabled",
+  "guideId": "atlas-guide-korfball-standard",
+  "canonicalSportId": null,
+  "archiveSportRef": "SP-0054",
+  "revisions": [
+    {
+      "revisionId": "atlas-guide-korfball-standard-research-20261217-r1",
+      "status": "research_draft",
+      "supersedesRevisionId": null,
+      "ruleset": "standard senior mixed indoor",
+      "jurisdiction": "IKF standard reference; actual competition adoption unverified",
+      "sourceLanguage": "English",
+      "translationStatus": "no translated edition approved",
+      "ruleVersion": "2026",
+      "ruleEffectiveDate": "2026-09-01",
+      "source": "https://korfball.sport/rules",
+      "sourcePointer": "introduction; sections1.2,4.10,5.1,5.2,5.5",
+      "researchSnapshot": "docs/atlas-korfball-variants-23.json",
+      "researchPointer": "/sources/0",
+      "factCheckScope": "Accepted earlier standard primer, dated notables and selected2026variant comparison with two publisher-text holds; no public approval",
+      "acceptedResearchEvidence": [
+        "docs/atlas-korfball-research-validation-11.json",
+        "docs/atlas-korfball-notables-validation-22.json",
+        "docs/atlas-korfball-variants-validation-23.json"
+      ],
+      "annualSourceReviewDue": "2027-12-17",
+      "eventAdoptedRuleset": null,
+      "editorialApproved": false,
+      "imageRightsApproved": false,
+      "viewingMarketsApproved": false,
+      "publicationEligible": false,
+      "researchSnapshotSha256": "99780eaf433aa583d7a60d2665a61a959e1248ab57cfbda707d73138ed9c66e9"
+    }
+  ],
+  "comparisonContexts": [
+    {
+      "ruleset": "beach",
+      "ruleVersion": "2026",
+      "effectiveDate": "2026-07-01",
+      "researchSnapshot": "docs/atlas-korfball-variants-23.json",
+      "researchPointer": "/sources/1",
+      "currentWinnerExplanationApproved": false,
+      "researchSnapshotSha256": "99780eaf433aa583d7a60d2665a61a959e1248ab57cfbda707d73138ed9c66e9"
+    },
+    {
+      "ruleset": "urban",
+      "ruleVersion": "2026",
+      "effectiveDate": "2026-11-01",
+      "researchSnapshot": "docs/atlas-korfball-variants-23.json",
+      "researchPointer": "/sources/2",
+      "publicPrimerApproved": false,
+      "researchSnapshotSha256": "99780eaf433aa583d7a60d2665a61a959e1248ab57cfbda707d73138ed9c66e9"
+    }
+  ],
+  "correctionQueue": [
+    {
+      "id": "GUIDE-CORR-25-01",
+      "affectedRevisionId": "atlas-guide-korfball-standard-research-20261217-r1",
+      "affectedFact": "beach winning condition comparison",
+      "priority": "before_any_affected_editorial_approval",
+      "status": "held_publisher_document_conflict",
+      "evidence": "docs/atlas-korfball-variants-23.json",
+      "reason": "Set-based winner and most-goals wording conflict; no precedence inferred",
+      "ownerRole": "rules researcher",
+      "replacementRevisionId": null,
+      "affectedFactId": "KORF-FACT-BEACH-WINNER-2026",
+      "factRefPointer": "/factRefs/0"
+    },
+    {
+      "id": "GUIDE-CORR-25-02",
+      "affectedRevisionId": "atlas-guide-korfball-standard-research-20261217-r1",
+      "affectedFact": "competition exception permission and adopted edition",
+      "priority": "before_event_specific_advice",
+      "status": "held_adoption_and_precedence_unknown",
+      "evidence": "docs/atlas-korfball-variants-23.json",
+      "reason": "Main introduction and exceptions document differ in scope wording; event adoption not established",
+      "ownerRole": "competition rules researcher",
+      "replacementRevisionId": null,
+      "affectedFactId": "KORF-FACT-EXCEPTIONS-2026",
+      "factRefPointer": "/factRefs/1"
+    },
+    {
+      "id": "GUIDE-CORR-25-03",
+      "affectedRevisionId": "atlas-guide-korfball-standard-research-20261217-r1",
+      "affectedFact": "historical2025WorldGames four10minute periods",
+      "priority": "preserve_historical_context",
+      "status": "retired_from_current_rule_inference_only",
+      "evidence": "docs/atlas-korfball-notables-22.json",
+      "reason": "Historical edition fact remains valid; cannot replace2026standard timing",
+      "ownerRole": "guide editor",
+      "replacementRevisionId": null,
+      "affectedFactId": "KORF-FACT-WG-TIMING-2025",
+      "factRefPointer": "/factRefs/2"
+    }
+  ],
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "factRefs": [
+    {
+      "factId": "KORF-FACT-BEACH-WINNER-2026",
+      "ruleset": "beach",
+      "status": "conflicted",
+      "researchSnapshot": {
+        "file": "docs/atlas-korfball-variants-23.json",
+        "sha256": "99780eaf433aa583d7a60d2665a61a959e1248ab57cfbda707d73138ed9c66e9"
+      },
+      "researchPointer": "/holds/0",
+      "primarySources": [
+        {
+          "url": "https://korfball.sport/wp-content/uploads/2026/07/The-Rules-of-Beach-Korfball-2026.pdf",
+          "locator": [
+            "§5.2 printed10",
+            "§5.4 printed11",
+            "§5.6 printed12"
+          ]
+        }
+      ],
+      "permittedEditorialUse": "Explain unresolved source conflict in research only; no definitive winner rule"
+    },
+    {
+      "factId": "KORF-FACT-EXCEPTIONS-2026",
+      "ruleset": "standard",
+      "status": "adoption_and_precedence_unknown",
+      "researchSnapshot": {
+        "file": "docs/atlas-korfball-variants-23.json",
+        "sha256": "99780eaf433aa583d7a60d2665a61a959e1248ab57cfbda707d73138ed9c66e9"
+      },
+      "researchPointer": "/holds/1",
+      "primarySources": [
+        {
+          "url": "https://korfball.sport/rules",
+          "locator": "STDintroductionlines44-48"
+        },
+        {
+          "url": "https://korfball.sport/wp-content/uploads/2026/07/The-Rules-of-Korfball-2026-Exceptions-and-Recommendations-CR.pdf",
+          "locator": "STD-CRintroprinted1"
+        }
+      ],
+      "permittedEditorialUse": "Describe unresolved scope only; no claim a competition has adopted an exception"
+    },
+    {
+      "factId": "KORF-FACT-WG-TIMING-2025",
+      "ruleset": "historical2025WorldGames",
+      "status": "historical_context_only",
+      "researchSnapshot": {
+        "file": "docs/atlas-korfball-notables-22.json",
+        "sha256": "f92368bfe284b8c84fa70bdb3dcc2c9bb71ba6bac7a7edd4257df6e50d2793a4"
+      },
+      "researchPointer": "/limitations/3",
+      "primarySources": [
+        {
+          "url": "https://korfball.sport/news/netherlands-crowned-korfball-champions-at-the-world-games",
+          "locator": "Final match report: four10minute periods; source research record /sources/0"
+        }
+      ],
+      "permittedEditorialUse": "Dated historical context only; retired from current2026rule inference"
+    }
+  ]
+}

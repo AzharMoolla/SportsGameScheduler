@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I093",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:39:34.680Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "fide": "https://www.fide.com/history-of-chess960/",
+    "rapid": "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/",
+    "anti": "https://lichess.org/variant/antichess",
+    "multi": "https://support.chess.com/en/articles/8583983-how-do-i-play-chess-variants",
+    "shogi": "https://isf.shogi.or.jp/en/",
+    "chu": "https://lishogi.org/forum/team-chu-shogi-club/chu-shogi-league-first-season",
+    "xiang": "https://www.wxf-xiangqi.org/index.php?Itemid=275&id=1564&lang=en&option=com_content&view=article"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-7024a67d86080031",
+      "sourceLabel": "Chess960",
+      "sourceOccurrences": [
+        "WIKI-OCC-2117"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0669"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fide"
+      ],
+      "note": "FIDE gives an independently documented Chess960 format and history.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-eb6638355409b40d",
+      "sourceLabel": "Fast chess",
+      "sourceOccurrences": [
+        "WIKI-OCC-2118"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "rapid"
+      ],
+      "note": "FIDE competition context distinguishes rapid and blitz. The generic heading covers multiple time controls.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-da4c63763b433e61",
+      "sourceLabel": "Losing chess",
+      "sourceOccurrences": [
+        "WIKI-OCC-2119"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "anti"
+      ],
+      "note": "Platform documents a related antichess form. Exact names and rulesets need comparison before aliasing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-95dec41f1b013f98",
+      "sourceLabel": "More than two players",
+      "sourceOccurrences": [
+        "WIKI-OCC-2120"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "multi"
+      ],
+      "note": "Player-count descriptor. Preserve each named variant and organizer individually.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-df6b60cfc9afc129",
+      "sourceLabel": "Four-player chess",
+      "sourceOccurrences": [
+        "WIKI-OCC-2121"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "multi"
+      ],
+      "note": "Organizer platform documents variants, including team and multiplayer contexts. Confirm exact edition format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2ecb1b53056f4ade",
+      "sourceLabel": "Three-player chess",
+      "sourceOccurrences": [
+        "WIKI-OCC-2122"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Require exact board rules and a dated organized competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b0eb90bc61d77335",
+      "sourceLabel": "Non square board",
+      "sourceOccurrences": [
+        "WIKI-OCC-2123"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "multi"
+      ],
+      "note": "This is a classification by board geometry. Named variants require separate evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bbd70c7a9f62fd94",
+      "sourceLabel": "Circular chess",
+      "sourceOccurrences": [
+        "WIKI-OCC-2124"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Standalone primary source and competitive calendar remain open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-46f84f51ad09feb9",
+      "sourceLabel": "Cylinder chess",
+      "sourceOccurrences": [
+        "WIKI-OCC-2125"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Standalone primary source and competitive calendar remain open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-81fb7f98ae97c3df",
+      "sourceLabel": "Hexagonal chess",
+      "sourceOccurrences": [
+        "WIKI-OCC-2126"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Identify which hexagonal ruleset the label represents and the event organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c6355425f8dbe656",
+      "sourceLabel": "Spherical chess",
+      "sourceOccurrences": [
+        "WIKI-OCC-2127"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Preserve the variant label pending primary evidence of defined play or an organized event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d96cf159955b2de7",
+      "sourceLabel": "Three-dimensional chess",
+      "sourceOccurrences": [
+        "WIKI-OCC-2128"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Several distinct game designs may use the term. Exact edition and competition evidence remain open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8037d3ca8652a3ef",
+      "sourceLabel": "Cheskers",
+      "sourceOccurrences": [
+        "WIKI-OCC-2129"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Distinct board-game variant needs exact historic source and modern event evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-64098bc606515c41",
+      "sourceLabel": "Courier chess",
+      "sourceOccurrences": [
+        "WIKI-OCC-2130"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Historical documentation and organized contemporary competition require independent checks.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d9ea4d8b245ab0ed",
+      "sourceLabel": "Grant Acedrex",
+      "sourceOccurrences": [
+        "WIKI-OCC-2131"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Verify historical naming and edition context before assigning a sport or variant identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0f0bb945d07bed02",
+      "sourceLabel": "Indian chess",
+      "sourceOccurrences": [
+        "WIKI-OCC-2132"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Could describe multiple historical and regional variants or mainstream chess in India. Identify exact scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a0b13e279174925d",
+      "sourceLabel": "Senterej",
+      "sourceOccurrences": [
+        "WIKI-OCC-2133"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Verify historical and regional evidence and current organized competition independently.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-94a57c09465a5583",
+      "sourceLabel": "Short assize",
+      "sourceOccurrences": [
+        "WIKI-OCC-2134"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Historical ruleset scope and source require confirmation.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cc998fc43b60376c",
+      "sourceLabel": "Tamerlane chess",
+      "sourceOccurrences": [
+        "WIKI-OCC-2135"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Historical game needs reliable evidence and separate organized edition research.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f64fa1776a29c138",
+      "sourceLabel": "Shōgi",
+      "sourceOccurrences": [
+        "WIKI-OCC-2136"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0672"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "shogi"
+      ],
+      "note": "Japan Shogi Association documents a named international competition and forum.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-98256848b8f34035",
+      "sourceLabel": "Chu shogi",
+      "sourceOccurrences": [
+        "WIKI-OCC-2137"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "chu"
+      ],
+      "note": "A specialist league organizer lists a competitive season. Preserve separation from mainstream Shogi.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-076f61a2eb836bbc",
+      "sourceLabel": "Philosophy shogi checkers",
+      "sourceOccurrences": [
+        "WIKI-OCC-2138"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Exact named variant and organizer remain open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0a8924b5ddf86f96",
+      "sourceLabel": "Wa shogi",
+      "sourceOccurrences": [
+        "WIKI-OCC-2139"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Historical rule source and dated competitive scope remain open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6c3e16ab6308f5f6",
+      "sourceLabel": "Sittuyin",
+      "sourceOccurrences": [
+        "WIKI-OCC-2140"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Check original-language game identity and organized schedules before admission.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-387a64c45a984c87",
+      "sourceLabel": "Xiangqi",
+      "sourceOccurrences": [
+        "WIKI-OCC-2141"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0671"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "xiang"
+      ],
+      "note": "World Xiangqi Federation publishes governing championship records.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

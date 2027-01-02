@@ -1,0 +1,97 @@
+{
+  "schema": "atlas-research-receipt-v1",
+  "asOf": "2026-12-29",
+  "atlasSubject": {
+    "name": "Turbo Tennis",
+    "candidateId": "WIKI-cf2a29a3577ec775",
+    "occurrenceId": "WIKI-OCC-0959",
+    "parentSport": "Tennis",
+    "scope": "Historical Betfair Turbo Tennis exhibition format with a 30-minute match cap."
+  },
+  "dedupe": "Two local edition IDs under one format. City and local event date distinguish the editions. Native event IDs are unverified.",
+  "editions": [
+    {
+      "id": "betfair-turbo-tennis-london-2007-09-15",
+      "name": "Betfair Turbo Tennis — London",
+      "status": "completed",
+      "dateLocal": "2007-09-15",
+      "datePrecision": "day",
+      "venue": "The O2 Arena",
+      "city": "London",
+      "country": "GB",
+      "timeZone": "Europe/London",
+      "final": {
+        "winner": "Andy Murray",
+        "runnerUp": "Goran Ivanišević",
+        "winnerGames": 7,
+        "runnerUpGames": 4,
+        "startLocal": null,
+        "startUtc": null,
+        "resultSource": "https://www.independent.co.uk/sport/tennis/henman-has-a-shot-at-grand-finale-with-croatians-in-chaos-402508.html"
+      },
+      "editionEvidence": [
+        {
+          "kind": "promotion with the event sponsor",
+          "url": "https://www.standard.co.uk/hp/front/betfair-turbo-tennis-competition-6610579.html",
+          "scope": "Venue and day of month. The page displays a later publication date."
+        },
+        {
+          "kind": "contemporary day-of reporting",
+          "url": "https://www.independent.co.uk/sport/tennis/ivanisevic-turns-down-comeback-request-from-depleted-croatians-402407.html",
+          "scope": "2007 edition, venue and local event date."
+        }
+      ],
+      "viewing": {
+        "country": "GB",
+        "broadcaster": "Channel 4",
+        "status": "historical_live_carriage_announced",
+        "programmeDateLocal": "2007-09-15",
+        "programmeStartLocal": null,
+        "programmeStartUtc": null,
+        "coveredRounds": ["semifinals", "final"],
+        "sources": [
+          "https://www.theguardian.com/media/2007/jul/10/broadcasting.tennis",
+          "https://www.c21media.net/news/img-serves-c4-new-speed-tennis-event"
+        ],
+        "hold": "Recorded transmission, exact programme time, archive playback and other territories are unverified."
+      }
+    },
+    {
+      "id": "betfair-turbo-tennis-zaragoza-2007-10-27",
+      "name": "Betfair Turbo Tennis — Zaragoza",
+      "status": "completed",
+      "dateLocal": "2007-10-27",
+      "datePrecision": "day",
+      "venue": "Pabellón Príncipe Felipe",
+      "city": "Zaragoza",
+      "country": "ES",
+      "timeZone": "Europe/Madrid",
+      "final": {
+        "winner": "David Ferrer",
+        "runnerUp": "Rafael Nadal",
+        "winnerGames": 7,
+        "runnerUpGames": 5,
+        "startLocal": null,
+        "startUtc": null,
+        "resultSource": "https://betting.betfair.com/tennis/event-preview/betfair-turbo-tennis-spanish-s-271007.html"
+      },
+      "editionEvidence": [
+        {
+          "kind": "contemporary local event report",
+          "url": "https://www.aragondigital.es/articulo/deportes/david-ferrer-gana-betfair-turbo-tennis-zaragoza/20071027225600609975.html",
+          "scope": "Local event date, venue and final score."
+        },
+        {
+          "kind": "contemporary wire result",
+          "url": "https://www.europapress.es/deportes/tenis-00166/noticia-david-ferrer-impone-rafa-nadal-primera-edicion-betfair-turbo-tennis-20071028000108.html",
+          "scope": "Venue and final score. The wire report is dated October 28."
+        }
+      ],
+      "viewing": {
+        "country": "ES",
+        "status": "unverified",
+        "hold": "The sponsor recap references semifinal footage. A Spain broadcast, live programme and available playback are unverified."
+      }
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "batch": "125-independent-review",
+  "startedAtUtc": "2026-12-20T11:15:51Z",
+  "endedAtUtc": "2026-12-20T11:16:44.342Z",
+  "result": "pass_as_partial_held_research_with_independent_access_failures",
+  "objectiveFullyResolved": false,
+  "reviewedProducerFiles": [
+    {
+      "file": "docs/atlas-yoles-depth-125.md",
+      "sha256": "11b3d1ace40424869d59c7408f2f5b5dcdaa0376e28e331f3b2779c8b7f91157"
+    },
+    {
+      "file": "docs/atlas-yoles-depth-125.json",
+      "sha256": "097e8f9113b1df7da1147ca6f4c43d8c5274e5360d13bbb96494edf5b821f024"
+    }
+  ],
+  "budget": {
+    "maximumPrimaryTextOpens": 2,
+    "actualPrimaryTextOpenAttempts": 2,
+    "readableResponses": 0,
+    "failedResponses": 2,
+    "queries": 0,
+    "retries": 0,
+    "underlyingHttpRequests": null,
+    "mediaFetches": 0,
+    "downloads": 0,
+    "outreach": 0,
+    "spend": 0
+  },
+  "webChecks": [
+    {
+      "url": "https://www.federationdesyolesrondes.org/documents/",
+      "evidenceRef": "turn946view0",
+      "status": "failed_internal_error",
+      "assessment": "Independent failure; producer readable index observation remains attributed. No rules bodies reopened."
+    },
+    {
+      "url": "https://www.federationdesyolesrondes.org/grandes-yoles/",
+      "evidenceRef": "turn946view1",
+      "status": "failed_internal_error",
+      "assessment": "Independent failure; producer readable category observation remains attributed, without current adoption upgrade."
+    }
+  ],
+  "producerCounterChecks": {
+    "declaredOpenAttempts": 5,
+    "sourceRows": 5,
+    "declaredReadable": 2,
+    "readableRows": 2,
+    "declaredFailed": 3,
+    "failedRows": 3,
+    "queryReceipts": 1,
+    "declaredQueries": 1,
+    "consistent": true,
+    "note": "Internal receipt consistency only; historical transport counts not reconstructed."
+  },
+  "inputHashChecks": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "actualSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "matches": true,
+      "mutableCapture": false
+    },
+    {
+      "file": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "61ecbc486928487f4c8a30848d4fed6a6761a2e695c765c83c9fab974e0833b7",
+      "actualSha256": "61ecbc486928487f4c8a30848d4fed6a6761a2e695c765c83c9fab974e0833b7",
+      "matches": true,
+      "mutableCapture": true
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "actualSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true,
+      "mutableCapture": false
+    },
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "actualSha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "matches": true,
+      "mutableCapture": false
+    },
+    {
+      "file": "docs/atlas-global-expansion-14b.json",
+      "sha256": "a3bb81a3868609ff953b9a09322db6d593ea01c6f88f8c9e92df5919c91ba187",
+      "actualSha256": "a3bb81a3868609ff953b9a09322db6d593ea01c6f88f8c9e92df5919c91ba187",
+      "matches": true,
+      "mutableCapture": false
+    },
+    {
+      "file": "docs/atlas-global-validation-14.json",
+      "sha256": "f28e1dc4083cb29d4ad1cb54d5be02a70ad190f121dda38d838ea804c18f51a7",
+      "actualSha256": "f28e1dc4083cb29d4ad1cb54d5be02a70ad190f121dda38d838ea804c18f51a7",
+      "matches": true,
+      "mutableCapture": false
+    },
+    {
+      "file": "docs/atlas-yoles-research-53.json",
+      "sha256": "f9d85c5c64d734dea643b275121c99618f49bd157e39ce75b5275c538947ce23",
+      "actualSha256": "f9d85c5c64d734dea643b275121c99618f49bd157e39ce75b5275c538947ce23",
+      "matches": true,
+      "mutableCapture": false
+    },
+    {
+      "file": "docs/atlas-yoles-validation-53.json",
+      "sha256": "c76ea8aa0518e35da3931df9dca439ecca91640114b06e6455168f6a575f8c69",
+      "actualSha256": "c76ea8aa0518e35da3931df9dca439ecca91640114b06e6455168f6a575f8c69",
+      "matches": true,
+      "mutableCapture": false
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07",
+      "actualSha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07",
+      "matches": true,
+      "mutableCapture": true
+    }
+  ],
+  "sourceChecks": [
+    {
+      "id": "YO125-S1",
+      "url": "https://www.federationdesyolesrondes.org/",
+      "hashIdMatches": true,
+      "priorPointer": "docs/atlas-yoles-research-53.json#/sources/9",
+      "priorResolves": true,
+      "priorUrlMatches": true,
+      "indexPointers": [
+        {
+          "pointer": "/sources/1272",
+          "urlMatches": true,
+          "idMatches": true
+        }
+      ],
+      "canonicalIdsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "YO125-S2",
+      "url": "https://www.federationdesyolesrondes.org/calendrier/",
+      "hashIdMatches": true,
+      "priorPointer": "docs/atlas-yoles-research-53.json#/sources/0",
+      "priorResolves": true,
+      "priorUrlMatches": true,
+      "indexPointers": [
+        {
+          "pointer": "/sources/1274",
+          "urlMatches": true,
+          "idMatches": true
+        }
+      ],
+      "canonicalIdsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "YO125-S3",
+      "url": "https://www.federationdesyolesrondes.org/documents/",
+      "hashIdMatches": true,
+      "priorPointer": "docs/atlas-yoles-research-53.json#/sources/1",
+      "priorResolves": true,
+      "priorUrlMatches": true,
+      "indexPointers": [
+        {
+          "pointer": "/sources/1276",
+          "urlMatches": true,
+          "idMatches": true
+        }
+      ],
+      "canonicalIdsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "YO125-S4",
+      "url": "https://www.federationdesyolesrondes.org/grandes-yoles/",
+      "hashIdMatches": true,
+      "priorPointer": "docs/atlas-yoles-research-53.json#/sources/2",
+      "priorResolves": true,
+      "priorUrlMatches": true,
+      "indexPointers": [
+        {
+          "pointer": "/sources/1277",
+          "urlMatches": true,
+          "idMatches": true
+        }
+      ],
+      "canonicalIdsNull": true,
+      "gatesFalse": true
+    },
+    {
+      "id": "YO125-S5",
+      "url": "https://www.federationdesyolesrondes.org/bebe-yoles/",
+      "hashIdMatches": true,
+      "priorPointer": "docs/atlas-yoles-research-53.json#/sources/3",
+      "priorResolves": true,
+      "priorUrlMatches": true,
+      "indexPointers": [
+        {
+          "pointer": "/sources/1273",
+          "urlMatches": true,
+          "idMatches": true
+        }
+      ],
+      "canonicalIdsNull": true,
+      "gatesFalse": true
+    }
+  ],
+  "lineageChecks": [
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "pointer": "/definitions/17",
+      "resolves": true,
+      "idMatches": true
+    },
+    {
+      "file": "docs/atlas-global-expansion-14b.json",
+      "pointer": "/leads/3",
+      "resolves": true,
+      "idMatches": true
+    },
+    {
+      "file": "docs/atlas-yoles-research-53.json",
+      "pointer": "/",
+      "resolves": true,
+      "idMatches": true
+    },
+    {
+      "file": "docs/atlas-yoles-validation-53.json",
+      "pointer": "/",
+      "resolves": true,
+      "idMatches": true
+    }
+  ],
+  "pointerChecks": [
+    {
+      "location": "/classEditionMapping/0/sourcePointers",
+      "target": "/sources/2",
+      "resolves": true
+    },
+    {
+      "location": "/classEditionMapping/0/sourcePointers",
+      "target": "/sources/3",
+      "resolves": true
+    },
+    {
+      "location": "/classEditionMapping/1/sourcePointers",
+      "target": "/sources/2",
+      "resolves": true
+    },
+    {
+      "location": "/classEditionMapping/1/sourcePointers",
+      "target": "/sources/4",
+      "resolves": true
+    },
+    {
+      "location": "/guideCapsule/0/sourcePointers",
+      "target": "/sources/3",
+      "resolves": true
+    },
+    {
+      "location": "/guideCapsule/0/sourcePointers",
+      "target": "/sources/4",
+      "resolves": true
+    },
+    {
+      "location": "/guideCapsule/1/sourcePointer",
+      "target": "docs/atlas-yoles-research-53.json#/beginnerFacts/0",
+      "resolves": true
+    },
+    {
+      "location": "/guideCapsule/2/sourcePointer",
+      "target": "docs/atlas-yoles-research-53.json#/beginnerFacts/1",
+      "resolves": true
+    },
+    {
+      "location": "/watchPassport/parentPointer",
+      "target": "/parentObservation",
+      "resolves": true
+    }
+  ],
+  "canonicalChecks": [
+    {
+      "pointer": "/sources/0/canonicalEntityIds",
+      "null": true
+    },
+    {
+      "pointer": "/sources/1/canonicalEntityIds",
+      "null": true
+    },
+    {
+      "pointer": "/sources/2/canonicalEntityIds",
+      "null": true
+    },
+    {
+      "pointer": "/sources/3/canonicalEntityIds",
+      "null": true
+    },
+    {
+      "pointer": "/sources/4/canonicalEntityIds",
+      "null": true
+    },
+    {
+      "pointer": "/classEditionMapping/0/canonicalEntityIds",
+      "null": true
+    },
+    {
+      "pointer": "/classEditionMapping/1/canonicalEntityIds",
+      "null": true
+    },
+    {
+      "pointer": "/parentObservation/canonicalEntityIds",
+      "null": true
+    },
+    {
+      "pointer": "/canonicalEntityIds",
+      "null": true
+    }
+  ],
+  "semanticChecks": {
+    "historical2025_26ContextNotCurrentAdoption": true,
+    "grandEtBebeSeparateCategoriesNotNewSports": true,
+    "noAgeEligibilityInferred": true,
+    "rules2013AndAmendment2014InheritedNotReopened": true,
+    "parentFieldsMatch53": true,
+    "parentAnnouncementRetainedNotRaceProgramme": true,
+    "newSearchNotFreshPrimaryParentConfirmation": true,
+    "all19ExpectedMarketsPresent": true,
+    "all19ConsumerRightsUnknown": true,
+    "frMartiniqueEntitlementUnknown": true,
+    "territoryGuardExplicit": true,
+    "unknownNotUnavailable": true,
+    "noNewParent": true
+  },
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "promotionEligible": false,
+  "canonicalEntityIds": null,
+  "completed": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "newCanonicalSports": 0,
+  "newCanonicalEvents": 0,
+  "imports": 0,
+  "limits": [
+    "Both permitted independent text opens failed; no retry and no direct contradiction inferred.",
+    "No PDF rules, Bébé page, homepage, calendar or media reopened. Three producer-failed URLs not retried.",
+    "2027 parent dates inherited from53 and QA53, not independently reconfirmed by125 or this QA. No class/programme/clocks/location added.",
+    "Public narrow fact summaries and URLs only; no source bodies, protected tables or research datasets reproduced.",
+    "Hash differences on mutable capture inputs describe as-of drift; immutable differences require review."
+  ],
+  "sideEffects": {
+    "producerEdits": 0,
+    "indexEdits": 0,
+    "code": 0,
+    "git": 0,
+    "ui": 0,
+    "database": 0,
+    "jobs": 0,
+    "spend": 0,
+    "outreach": 0
+  },
+  "summary": {
+    "allSourceChecksPass": true,
+    "allLineageChecksPass": true,
+    "allPointersResolve": true,
+    "immutableHashesMatch": true,
+    "allCanonicalIdsNull": true,
+    "topLevelGatesFalse": true,
+    "zeroEarnedAndImports": true
+  },
+  "timestampNote": "First instrumented QA clock; intake and two text-open attempts preceded this timestamp. No elapsed-effort claim."
+}

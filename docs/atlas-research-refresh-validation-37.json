@@ -1,0 +1,588 @@
+{
+  "schemaVersion": 1,
+  "batch": "37-independent-offline-review",
+  "reviewedAt": "2026-12-17T11:57:58.157Z",
+  "producerFile": "docs/atlas-research-refresh-37.json",
+  "producerSha256": "1b888223de3837e066b35598814857bfcb59d1fbee2cff94ac98b00f679c7360",
+  "scope": "Independent offline validation of15manual research policies, not permission approval or deployment",
+  "recommendation": "accept bounded manual-policy research with snapshot-drift note; no automation or production approval",
+  "networkRequests": 0,
+  "mediaRequests": 0,
+  "producerFilesEdited": false,
+  "inputSnapshotAudit": [
+    {
+      "file": "docs/atlas-audience-research-28.json",
+      "recordedSha256": "8033b40e26a96c179feda66f310f5fcec7485f95d50f2bde25e7885b8e9ed198",
+      "currentSha256": "8033b40e26a96c179feda66f310f5fcec7485f95d50f2bde25e7885b8e9ed198",
+      "match": true
+    },
+    {
+      "file": "docs/atlas-country-fiji-33.json",
+      "recordedSha256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2",
+      "currentSha256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2",
+      "match": true
+    },
+    {
+      "file": "docs/atlas-country-guernsey-33.json",
+      "recordedSha256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f",
+      "currentSha256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f",
+      "match": true
+    },
+    {
+      "file": "docs/atlas-event-research-34.json",
+      "recordedSha256": "3ce4b7eb9733ded8d3cda2d7e1973781207defd73e0f7b67cd05fa9443623cbb",
+      "currentSha256": "3ce4b7eb9733ded8d3cda2d7e1973781207defd73e0f7b67cd05fa9443623cbb",
+      "match": true
+    },
+    {
+      "file": "docs/atlas-guide-novuss-29.json",
+      "recordedSha256": "87d8135d798c616a69db88cbdaf277ed67856415b3de87083a41094f1dc41170",
+      "currentSha256": "87d8135d798c616a69db88cbdaf277ed67856415b3de87083a41094f1dc41170",
+      "match": true
+    },
+    {
+      "file": "docs/atlas-guide-ringo-29.json",
+      "recordedSha256": "b58ff7198daed0bda801ef359fadc602398ff4e996da6cc6aad0096d1bc98f96",
+      "currentSha256": "b58ff7198daed0bda801ef359fadc602398ff4e996da6cc6aad0096d1bc98f96",
+      "match": true
+    },
+    {
+      "file": "docs/atlas-korfball-variants-23.json",
+      "recordedSha256": "99780eaf433aa583d7a60d2665a61a959e1248ab57cfbda707d73138ed9c66e9",
+      "currentSha256": "99780eaf433aa583d7a60d2665a61a959e1248ab57cfbda707d73138ed9c66e9",
+      "match": true
+    },
+    {
+      "file": "docs/atlas-media-references-26.json",
+      "recordedSha256": "091997dc56a8f969bbbfb04bcb1ee523832dbcbc7703cae76f283c4a04ee1583",
+      "currentSha256": "091997dc56a8f969bbbfb04bcb1ee523832dbcbc7703cae76f283c4a04ee1583",
+      "match": true
+    },
+    {
+      "file": "docs/atlas-refresh-policy.md",
+      "recordedSha256": "be30563c442b6113493384cc8ee3ba3ba8ed32d9e626cd325eade3d82b50130f",
+      "currentSha256": "be30563c442b6113493384cc8ee3ba3ba8ed32d9e626cd325eade3d82b50130f",
+      "match": true
+    },
+    {
+      "file": "docs/atlas-shax-identity-31.json",
+      "recordedSha256": "81e5c7d63a5f80f7fb08862b654280f7d58691b0c8caa3f25bae76a830b40bdd",
+      "currentSha256": "81e5c7d63a5f80f7fb08862b654280f7d58691b0c8caa3f25bae76a830b40bdd",
+      "match": true
+    },
+    {
+      "file": "docs/atlas-viewing-research-27.json",
+      "recordedSha256": "45af7f7ac4461e974fbb5d7fe25a0137ee39e6a75a5b37d4cf61a4d2fd082772",
+      "currentSha256": "45af7f7ac4461e974fbb5d7fe25a0137ee39e6a75a5b37d4cf61a4d2fd082772",
+      "match": true
+    },
+    {
+      "file": "docs/atlas-watch-evidence.md",
+      "recordedSha256": "013bb330ac6c5890033dde868e2b762b46384878a55fa108069cc8a3a4d4b919",
+      "currentSha256": "013bb330ac6c5890033dde868e2b762b46384878a55fa108069cc8a3a4d4b919",
+      "match": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "recordedSha256": "ad3495cb641cad71fdeb4ff3c3c772f97eeb34e632aca54d4ded1bbfc044a37e",
+      "currentSha256": "ab7f3f16b5ca71255f86940348d5d368344b02b5299d27edf99c584cd4789e96",
+      "match": false
+    },
+    {
+      "file": "scripts/atlas/refresh-plan.mjs",
+      "recordedSha256": "127c8427a0640374d8f0e166bd2439e07509b7e10526099162d340aaf93017ca",
+      "currentSha256": "127c8427a0640374d8f0e166bd2439e07509b7e10526099162d340aaf93017ca",
+      "match": true
+    },
+    {
+      "file": "scripts/atlas/watch-evidence.mjs",
+      "recordedSha256": "65bce401d7488f556fd70eee69b68238d11a7efdad290c466b4eaea9e66479d1",
+      "currentSha256": "65bce401d7488f556fd70eee69b68238d11a7efdad290c466b4eaea9e66479d1",
+      "match": true
+    },
+    {
+      "file": "docs/atlas-korfball-notables-22.json",
+      "recordedSha256": "f92368bfe284b8c84fa70bdb3dcc2c9bb71ba6bac7a7edd4257df6e50d2793a4",
+      "currentSha256": "f92368bfe284b8c84fa70bdb3dcc2c9bb71ba6bac7a7edd4257df6e50d2793a4",
+      "match": true
+    }
+  ],
+  "policyAudit": [
+    {
+      "id": "R37-01",
+      "kind": "before_event_confirmation",
+      "producerFile": "docs/atlas-guide-novuss-29.json",
+      "entityPointer": "/eventObservation",
+      "sourcePointer": "/sources/1",
+      "sourceUrl": "https://novuss-lnf.lv/wp-content/uploads/2026/11/2026_Latvijas_individuala_kausa_nolikums.pdf",
+      "stagingSourceId": "atlas-url-3fbd0a1fe1bdbedfac4e",
+      "producerHashMatches": true,
+      "entityPointerResolves": true,
+      "sourcePointerResolves": true,
+      "sourceUrlMatches": true,
+      "sourceIdMatches": true,
+      "sourceIdBasis": "producer_direct",
+      "producerIdMissingHonestlyRetained": null,
+      "currentIndexMatches": [
+        "atlas-url-3fbd0a1fe1bdbedfac4e"
+      ],
+      "canonicalEntityNull": true,
+      "sourceMinimumIntervalUnknown": true,
+      "approvedBudgetUnknown": true,
+      "changeFrequencyUnknown": true,
+      "allGatesFalse": true,
+      "dueDate": "2026-12-18",
+      "dueDateIsPlanningOnly": true,
+      "utcDueNull": true
+    },
+    {
+      "id": "R37-02",
+      "kind": "post_event_result_archive",
+      "producerFile": "docs/atlas-event-research-34.json",
+      "entityPointer": "/observations/2",
+      "sourcePointer": "/sources/2",
+      "sourceUrl": "https://novuss-lnf.lv/wp-content/uploads/2026/11/2026_Latvijas_individuala_kausa_nolikums.pdf",
+      "stagingSourceId": "atlas-url-3fbd0a1fe1bdbedfac4e",
+      "producerHashMatches": true,
+      "entityPointerResolves": true,
+      "sourcePointerResolves": true,
+      "sourceUrlMatches": true,
+      "sourceIdMatches": true,
+      "sourceIdBasis": "producer_direct",
+      "producerIdMissingHonestlyRetained": null,
+      "currentIndexMatches": [
+        "atlas-url-3fbd0a1fe1bdbedfac4e"
+      ],
+      "canonicalEntityNull": true,
+      "sourceMinimumIntervalUnknown": true,
+      "approvedBudgetUnknown": true,
+      "changeFrequencyUnknown": true,
+      "allGatesFalse": true,
+      "dueDate": "2026-12-20",
+      "dueDateIsPlanningOnly": true,
+      "utcDueNull": true
+    },
+    {
+      "id": "R37-03",
+      "kind": "session_programme_revision",
+      "producerFile": "docs/atlas-event-research-34.json",
+      "entityPointer": "/observations/0",
+      "sourcePointer": "/sources/1",
+      "sourceUrl": "https://www.tgf.tr/public/storage/activity-attachments/01M9DE231JRST5N3G783H99YC3.pdf",
+      "stagingSourceId": "atlas-url-b67fece1fc10b2641582",
+      "producerHashMatches": true,
+      "entityPointerResolves": true,
+      "sourcePointerResolves": true,
+      "sourceUrlMatches": true,
+      "sourceIdMatches": true,
+      "sourceIdBasis": "producer_direct",
+      "producerIdMissingHonestlyRetained": null,
+      "currentIndexMatches": [
+        "atlas-url-b67fece1fc10b2641582"
+      ],
+      "canonicalEntityNull": true,
+      "sourceMinimumIntervalUnknown": true,
+      "approvedBudgetUnknown": true,
+      "changeFrequencyUnknown": true,
+      "allGatesFalse": true,
+      "dueDate": "2026-12-21",
+      "dueDateIsPlanningOnly": true,
+      "utcDueNull": true
+    },
+    {
+      "id": "R37-04",
+      "kind": "fixture_change",
+      "producerFile": "docs/atlas-country-fiji-33.json",
+      "entityPointer": "/eventObservations/0",
+      "sourcePointer": "/sources/6",
+      "sourceUrl": "https://www.fijifootball.com.fj/competition-list/extra-senior-league-2027-vanua-levu-zone-2732577109/",
+      "stagingSourceId": "atlas-url-cf4509b8aa708a9a5a94",
+      "producerHashMatches": true,
+      "entityPointerResolves": true,
+      "sourcePointerResolves": true,
+      "sourceUrlMatches": true,
+      "sourceIdMatches": true,
+      "sourceIdBasis": "producer_direct",
+      "producerIdMissingHonestlyRetained": null,
+      "currentIndexMatches": [
+        "atlas-url-cf4509b8aa708a9a5a94"
+      ],
+      "canonicalEntityNull": true,
+      "sourceMinimumIntervalUnknown": true,
+      "approvedBudgetUnknown": true,
+      "changeFrequencyUnknown": true,
+      "allGatesFalse": true,
+      "dueDate": "2027-02-12",
+      "dueDateIsPlanningOnly": true,
+      "utcDueNull": true
+    },
+    {
+      "id": "R37-05",
+      "kind": "date_only_meeting_confirmation",
+      "producerFile": "docs/atlas-event-research-34.json",
+      "entityPointer": "/observations/3",
+      "sourcePointer": "/sources/3",
+      "sourceUrl": "https://athleticsfiji.com/competition-calendar/",
+      "stagingSourceId": "atlas-url-65a4bcf0bd12e03d8930",
+      "producerHashMatches": true,
+      "entityPointerResolves": true,
+      "sourcePointerResolves": true,
+      "sourceUrlMatches": true,
+      "sourceIdMatches": true,
+      "sourceIdBasis": "producer_direct",
+      "producerIdMissingHonestlyRetained": null,
+      "currentIndexMatches": [
+        "atlas-url-65a4bcf0bd12e03d8930"
+      ],
+      "canonicalEntityNull": true,
+      "sourceMinimumIntervalUnknown": true,
+      "approvedBudgetUnknown": true,
+      "changeFrequencyUnknown": true,
+      "allGatesFalse": true,
+      "dueDate": "2027-01-08",
+      "dueDateIsPlanningOnly": true,
+      "utcDueNull": true
+    },
+    {
+      "id": "R37-06",
+      "kind": "tentative_programme_component",
+      "producerFile": "docs/atlas-country-fiji-33.json",
+      "entityPointer": "/eventObservations/5",
+      "sourcePointer": "/sources/5",
+      "sourceUrl": "https://fijiancup.com/va-a/faqs/",
+      "stagingSourceId": "atlas-url-15b8367f4dc4cc68197d",
+      "producerHashMatches": true,
+      "entityPointerResolves": true,
+      "sourcePointerResolves": true,
+      "sourceUrlMatches": true,
+      "sourceIdMatches": true,
+      "sourceIdBasis": "producer_direct",
+      "producerIdMissingHonestlyRetained": null,
+      "currentIndexMatches": [
+        "atlas-url-15b8367f4dc4cc68197d"
+      ],
+      "canonicalEntityNull": true,
+      "sourceMinimumIntervalUnknown": true,
+      "approvedBudgetUnknown": true,
+      "changeFrequencyUnknown": true,
+      "allGatesFalse": true,
+      "dueDate": null,
+      "dueDateIsPlanningOnly": true,
+      "utcDueNull": true
+    },
+    {
+      "id": "R37-07",
+      "kind": "rules_current_edition",
+      "producerFile": "docs/atlas-guide-ringo-29.json",
+      "entityPointer": "/ruleAdoption",
+      "sourcePointer": "/sources/0",
+      "sourceUrl": "https://ringo.org.pl/index.php/dla-zainteresowanych/przepisy-gry-w-ringo",
+      "stagingSourceId": "atlas-url-ce92019b0f02e17bc50b",
+      "producerHashMatches": true,
+      "entityPointerResolves": true,
+      "sourcePointerResolves": true,
+      "sourceUrlMatches": true,
+      "sourceIdMatches": true,
+      "sourceIdBasis": "producer_direct",
+      "producerIdMissingHonestlyRetained": null,
+      "currentIndexMatches": [
+        "atlas-url-ce92019b0f02e17bc50b"
+      ],
+      "canonicalEntityNull": true,
+      "sourceMinimumIntervalUnknown": true,
+      "approvedBudgetUnknown": true,
+      "changeFrequencyUnknown": true,
+      "allGatesFalse": true,
+      "dueDate": null,
+      "dueDateIsPlanningOnly": true,
+      "utcDueNull": true
+    },
+    {
+      "id": "R37-08",
+      "kind": "rules_version_and_historical_retirement",
+      "producerFile": "docs/atlas-korfball-variants-23.json",
+      "entityPointer": "/historicalException",
+      "sourcePointer": "/sources/0",
+      "sourceUrl": "https://korfball.sport/rules",
+      "stagingSourceId": "atlas-url-196232403f1ea71bc8c3",
+      "producerHashMatches": true,
+      "entityPointerResolves": true,
+      "sourcePointerResolves": true,
+      "sourceUrlMatches": true,
+      "sourceIdMatches": true,
+      "sourceIdBasis": "producer_direct",
+      "producerIdMissingHonestlyRetained": null,
+      "currentIndexMatches": [
+        "atlas-url-196232403f1ea71bc8c3"
+      ],
+      "canonicalEntityNull": true,
+      "sourceMinimumIntervalUnknown": true,
+      "approvedBudgetUnknown": true,
+      "changeFrequencyUnknown": true,
+      "allGatesFalse": true,
+      "dueDate": "2027-12-17",
+      "dueDateIsPlanningOnly": true,
+      "utcDueNull": true
+    },
+    {
+      "id": "R37-09",
+      "kind": "stable_historical_identity",
+      "producerFile": "docs/atlas-shax-identity-31.json",
+      "entityPointer": "/findings/0",
+      "sourcePointer": "/sources/5",
+      "sourceUrl": "https://mogadishuimages.wordpress.com/wp-content/uploads/2016/05/an-introduction-to-shax-a-somali-game2.pdf",
+      "stagingSourceId": "atlas-url-5b1f86043f7a904e4d81",
+      "producerHashMatches": true,
+      "entityPointerResolves": true,
+      "sourcePointerResolves": true,
+      "sourceUrlMatches": true,
+      "sourceIdMatches": true,
+      "sourceIdBasis": "current_index_exact_normalized_url",
+      "producerIdMissingHonestlyRetained": true,
+      "currentIndexMatches": [
+        "atlas-url-5b1f86043f7a904e4d81"
+      ],
+      "canonicalEntityNull": true,
+      "sourceMinimumIntervalUnknown": true,
+      "approvedBudgetUnknown": true,
+      "changeFrequencyUnknown": true,
+      "allGatesFalse": true,
+      "dueDate": "2027-12-17",
+      "dueDateIsPlanningOnly": true,
+      "utcDueNull": true
+    },
+    {
+      "id": "R37-10",
+      "kind": "photo_permission_before_use",
+      "producerFile": "docs/atlas-media-references-26.json",
+      "entityPointer": "/references/3",
+      "sourcePointer": "/references/3",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiiking_08.JPG",
+      "stagingSourceId": "atlas-url-8d62b714da177493afae",
+      "producerHashMatches": true,
+      "entityPointerResolves": true,
+      "sourcePointerResolves": true,
+      "sourceUrlMatches": true,
+      "sourceIdMatches": true,
+      "sourceIdBasis": "producer_direct",
+      "producerIdMissingHonestlyRetained": null,
+      "currentIndexMatches": [
+        "atlas-url-8d62b714da177493afae"
+      ],
+      "canonicalEntityNull": true,
+      "sourceMinimumIntervalUnknown": true,
+      "approvedBudgetUnknown": true,
+      "changeFrequencyUnknown": true,
+      "allGatesFalse": true,
+      "dueDate": null,
+      "dueDateIsPlanningOnly": true,
+      "utcDueNull": true
+    },
+    {
+      "id": "R37-11",
+      "kind": "photo_license_provenance",
+      "producerFile": "docs/atlas-media-references-26.json",
+      "entityPointer": "/references/4",
+      "sourcePointer": "/references/4",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moringue_in_R%C3%A9union.jpg",
+      "stagingSourceId": "atlas-url-c6e04d6989ef4e392b17",
+      "producerHashMatches": true,
+      "entityPointerResolves": true,
+      "sourcePointerResolves": true,
+      "sourceUrlMatches": true,
+      "sourceIdMatches": true,
+      "sourceIdBasis": "producer_direct",
+      "producerIdMissingHonestlyRetained": null,
+      "currentIndexMatches": [
+        "atlas-url-c6e04d6989ef4e392b17"
+      ],
+      "canonicalEntityNull": true,
+      "sourceMinimumIntervalUnknown": true,
+      "approvedBudgetUnknown": true,
+      "changeFrequencyUnknown": true,
+      "allGatesFalse": true,
+      "dueDate": null,
+      "dueDateIsPlanningOnly": true,
+      "utcDueNull": true
+    },
+    {
+      "id": "R37-12",
+      "kind": "event_market_watch_review",
+      "producerFile": "docs/atlas-viewing-research-27.json",
+      "entityPointer": "/observations/2",
+      "sourcePointer": "/sources/5",
+      "sourceUrl": "https://fim-moto.tv/x_trial",
+      "stagingSourceId": "atlas-url-ad5140c3d87a37ad3df6",
+      "producerHashMatches": true,
+      "entityPointerResolves": true,
+      "sourcePointerResolves": true,
+      "sourceUrlMatches": true,
+      "sourceIdMatches": true,
+      "sourceIdBasis": "producer_direct",
+      "producerIdMissingHonestlyRetained": null,
+      "currentIndexMatches": [
+        "atlas-url-ad5140c3d87a37ad3df6"
+      ],
+      "canonicalEntityNull": true,
+      "sourceMinimumIntervalUnknown": true,
+      "approvedBudgetUnknown": true,
+      "changeFrequencyUnknown": true,
+      "allGatesFalse": true,
+      "dueDate": "2026-12-25",
+      "dueDateIsPlanningOnly": true,
+      "utcDueNull": true
+    },
+    {
+      "id": "R37-13",
+      "kind": "near_event_unknown_watch",
+      "producerFile": "docs/atlas-viewing-research-27.json",
+      "entityPointer": "/observations/3",
+      "sourcePointer": "/sources/3",
+      "sourceUrl": "https://www.tgf.tr/public/index.php/faaliyet-programi/275",
+      "stagingSourceId": "atlas-url-16653f754d00285e2e49",
+      "producerHashMatches": true,
+      "entityPointerResolves": true,
+      "sourcePointerResolves": true,
+      "sourceUrlMatches": true,
+      "sourceIdMatches": true,
+      "sourceIdBasis": "producer_direct",
+      "producerIdMissingHonestlyRetained": null,
+      "currentIndexMatches": [
+        "atlas-url-16653f754d00285e2e49"
+      ],
+      "canonicalEntityNull": true,
+      "sourceMinimumIntervalUnknown": true,
+      "approvedBudgetUnknown": true,
+      "changeFrequencyUnknown": true,
+      "allGatesFalse": true,
+      "dueDate": "2026-12-17",
+      "dueDateIsPlanningOnly": true,
+      "utcDueNull": true
+    },
+    {
+      "id": "R37-14",
+      "kind": "audience_new_wave",
+      "producerFile": "docs/atlas-audience-research-28.json",
+      "entityPointer": "/method",
+      "sourcePointer": "/source",
+      "sourceUrl": "https://newsroom.ibm.com/image/IBM_Sport_Survey_Report_2025.pdf",
+      "stagingSourceId": "atlas-url-852494fa0838410fecf6",
+      "producerHashMatches": true,
+      "entityPointerResolves": true,
+      "sourcePointerResolves": true,
+      "sourceUrlMatches": true,
+      "sourceIdMatches": true,
+      "sourceIdBasis": "producer_direct",
+      "producerIdMissingHonestlyRetained": null,
+      "currentIndexMatches": [
+        "atlas-url-852494fa0838410fecf6"
+      ],
+      "canonicalEntityNull": true,
+      "sourceMinimumIntervalUnknown": true,
+      "approvedBudgetUnknown": true,
+      "changeFrequencyUnknown": true,
+      "allGatesFalse": true,
+      "dueDate": "2027-03-17",
+      "dueDateIsPlanningOnly": true,
+      "utcDueNull": true
+    },
+    {
+      "id": "R37-15",
+      "kind": "failed_archival_page",
+      "producerFile": "docs/atlas-country-guernsey-33.json",
+      "entityPointer": "/leads/22",
+      "sourcePointer": "/leads/22",
+      "sourceUrl": "https://guernseysports.com/media/2603/gsc-annual-review-2024-final.pdf",
+      "stagingSourceId": "atlas-url-6c21371553785c46bdb7",
+      "producerHashMatches": true,
+      "entityPointerResolves": true,
+      "sourcePointerResolves": true,
+      "sourceUrlMatches": true,
+      "sourceIdMatches": true,
+      "sourceIdBasis": "producer_direct",
+      "producerIdMissingHonestlyRetained": null,
+      "currentIndexMatches": [
+        "atlas-url-6c21371553785c46bdb7"
+      ],
+      "canonicalEntityNull": true,
+      "sourceMinimumIntervalUnknown": true,
+      "approvedBudgetUnknown": true,
+      "changeFrequencyUnknown": true,
+      "allGatesFalse": true,
+      "dueDate": null,
+      "dueDateIsPlanningOnly": true,
+      "utcDueNull": true
+    }
+  ],
+  "findings": [
+    {
+      "id": "REFRESH37-QA01",
+      "status": "pass",
+      "topic": "entity/date precision",
+      "finding": "Event date windows, local clocks, registration deadlines, tentative programme dates and play/result status remain distinct. Due dates are explicitly calendar planning proposals with UTCnull."
+    },
+    {
+      "id": "REFRESH37-QA02",
+      "status": "pass",
+      "topic": "permission and rates",
+      "finding": "All15source minimum intervals, approved request budgets and observed change frequencies remain unknown. Human5–20minute estimates do not become measured volatility, provider allowances or automated permission."
+    },
+    {
+      "id": "REFRESH37-QA03",
+      "status": "pass",
+      "topic": "nonredundancy",
+      "finding": "Pre-event confirmation and post-event archive retain different evidence states even at the same URL. Current-rule adoption, stable historical context, visual-license chains, event-market rights and failed archives have separate triggers; shared requests only coalesce when jointly due."
+    },
+    {
+      "id": "REFRESH37-QA04",
+      "status": "pass",
+      "topic": "TGF attribution",
+      "evidence": "docs/atlas-event-validation-34.json /freshChecks/0",
+      "finding": "R37-03correctly retains collector-attributed finals-session evidence after failed independent PDF replay. No new independent session confirmation inferred."
+    },
+    {
+      "id": "REFRESH37-QA05",
+      "status": "pass",
+      "topic": "audience historical wave",
+      "evidence": "docs/atlas-audience-research-28.json /method and /rights",
+      "finding": "R37-14retains2025UKscreened-fan2046cohort, comparability requirement and commercial reuse hold. No2026values, trend or general-population rank inferred."
+    },
+    {
+      "id": "REFRESH37-QA06",
+      "status": "pass",
+      "topic": "media holds",
+      "evidence": "docs/atlas-media-references-26.json /references/3 and /references/4",
+      "finding": "R37-10/11retain Kiiking VRT/CCBYSA versus Moringue CC0/Flickr provenance as distinct checks. Visual identity, attribution/adaptation and asset readiness remain held; private correspondence not accessed."
+    },
+    {
+      "id": "REFRESH37-QA07",
+      "status": "documented_concurrent_snapshot_drift",
+      "topic": "source index hash",
+      "finding": "15of16input snapshot hashes still match. Current source-index bytes changed since37snapshot; every policy URL/ID was independently reconciled against the current index or direct producer. Original recorded hash preserved, not rewritten."
+    },
+    {
+      "id": "REFRESH37-QA08",
+      "status": "pass",
+      "topic": "Shax source ID fallback",
+      "finding": "R37-09producer has no staging ID; producerStagingSourceIdnull honestly remains. Policy ID matches current index by exact normalized URL, not a newly created canonical source."
+    }
+  ],
+  "summary": {
+    "policies": 15,
+    "allProducerHashesMatch": true,
+    "allPointersResolve": true,
+    "allUrlIdsMatch": true,
+    "allPermissionFloorsUnknown": true,
+    "allPolicyGatesFalse": true,
+    "allUtcDueNull": true,
+    "matchingInputSnapshots": 15,
+    "totalInputSnapshots": 16,
+    "uniquePolicyKinds": 15
+  },
+  "canonicalEntityIds": null,
+  "automatedFetchingApproved": false,
+  "timerInstallationApproved": false,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false
+}

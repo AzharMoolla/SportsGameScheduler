@@ -38,9 +38,7 @@ export function formatRoundupWindowLabel(period, now = new Date()) {
   return `${fmt.format(now)} - ${fmt.format(end)}, ${year}`
 }
 
-export function selectRoundupEvents(rawEvents, period = 'weekly') {
-  const cfg = PERIOD_CONFIG[period] ?? PERIOD_CONFIG.weekly
-
+export function rankRoundupCandidates(rawEvents, period = 'weekly') {
   const midnightCounts = new Map()
   for (const ev of rawEvents) {
     if (!ev.startsAtTbd && isUtcMidnightIso(ev.startsAt)) {
@@ -85,10 +83,14 @@ export function selectRoundupEvents(rawEvents, period = 'weekly') {
   }
 
   scored.sort((a, b) => b.score - a.score || new Date(a.startsAt ?? 0).getTime() - new Date(b.startsAt ?? 0).getTime())
+  return scored
+}
 
+export function selectRoundupEvents(rawEvents, period = 'weekly') {
+  const cfg = PERIOD_CONFIG[period] ?? PERIOD_CONFIG.weekly
   const bySportCount = new Map()
   const picked = []
-  for (const item of scored) {
+  for (const item of rankRoundupCandidates(rawEvents, period)) {
     if (picked.length >= cfg.maxItems) break
     const sport = item.sportKey ?? 'other'
     const currentCount = bySportCount.get(sport) ?? 0

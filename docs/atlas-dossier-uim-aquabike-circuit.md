@@ -1,0 +1,32 @@
+# UIM-ABP Aquabike closed-course racing research dossier
+
+Reviewed 28 December 2026. Frozen label Personal watercraft, candidate `WIKI-c9507f45c78f14c7`, occurrence WIKI-OCC-1519. First review [WIKI-I064](data/atlas-wiki-i064-first-review.json), pack `WIKI-D288`.
+
+Sample — Regione Sardegna Grand Prix of Italy 2026, Runabout GP1. Completed.
+
+| Facet | Evidence and coverage |
+| --- | --- |
+| Identity and scope | UIM-ABP Aquabike World Championship circuit racing. The sampled Runabout GP1 class has an independent classification. Keep offshore, freestyle and recreational watercraft scopes separate. [UIM Aquabike rulebook](https://www.uim.sport/Documents/RuleBookRelease/RuleBookRelease120/2026%20UIM%20Aquabike%20Rulebook%20-%20published%20on%2022.12.25.pdf#page=24) [Aquabike organizer class guide](https://aquabike.net/championship) |
+| Spectator primer | A GP1 weekend combines multiple motos. The organizer publishes each moto score and the overall event total. [Runabout GP1 overall results](https://www.aquabike.net/results/2026/world-championship-circuit/regione-sardegna-grand-prix-of-italy/overall) |
+| History | The series organizer reports Olbia has hosted Aquabike since 2018. The venue staged the final 2026 round. [Aquabike pre-race report](https://www.aquabike.net/news/2026/160-registered-riders-prepare-for-this-weekend-s-grand-prix-in-olbia) |
+| Rules, terminology and roles | Runabout GP1 and Ski GP1 are distinct circuit classes. A moto is one race in the points classification. A season title is separate from a Grand Prix classification. [UIM Aquabike rulebook](https://www.uim.sport/Documents/RuleBookRelease/RuleBookRelease120/2026%20UIM%20Aquabike%20Rulebook%20-%20published%20on%2022.12.25.pdf#page=24) [Aquabike organizer class guide](https://aquabike.net/championship) [Runabout GP1 overall results](https://www.aquabike.net/results/2026/world-championship-circuit/regione-sardegna-grand-prix-of-italy/overall) |
+| Governance and sources | UIM publishes the rules and Aquabike Promoter publishes the event and results under the UIM-ABP World Championship. [UIM Aquabike rulebook](https://www.uim.sport/Documents/RuleBookRelease/RuleBookRelease120/2026%20UIM%20Aquabike%20Rulebook%20-%20published%20on%2022.12.25.pdf#page=24) [Aquabike venue and timetable](https://www.aquabike.net/events/2026/world-championship-circuit/regione-sardegna-grand-prix-of-italy) [Runabout GP1 overall results](https://www.aquabike.net/results/2026/world-championship-circuit/regione-sardegna-grand-prix-of-italy/overall) |
+| Competitions and leagues | Sardegna was the final 2026 circuit round. The same meeting included separate categories and title scopes. [Aquabike venue and timetable](https://www.aquabike.net/events/2026/world-championship-circuit/regione-sardegna-grand-prix-of-italy) [Aquabike final report](https://aquabike.net/news/2026/stunning-world-champion-win-for-johansson-with-bossche-chavanne-and-al-mulla-also-claiming-2026-titles-in-olbia) |
+| Event and status | The Runabout GP1 classification closed 18 October 2026. Sunday Moto 2 was scheduled 10:15–10:45 and GP1 Moto 3 was within a shared 14:30–16:00 block, local CEST. The exact Moto 3 start remains open. [Aquabike venue and timetable](https://www.aquabike.net/events/2026/world-championship-circuit/regione-sardegna-grand-prix-of-italy) [Runabout GP1 overall results](https://www.aquabike.net/results/2026/world-championship-circuit/regione-sardegna-grand-prix-of-italy/overall) |
+| Venue and geography | Olbia’s waterfront, Sardinia, Italy. Preserve the route and spectator boundary as separate venue fields if an exact map is acquired. [Aquabike venue and timetable](https://www.aquabike.net/events/2026/world-championship-circuit/regione-sardegna-grand-prix-of-italy) [Aquabike pre-race report](https://www.aquabike.net/news/2026/160-registered-riders-prepare-for-this-weekend-s-grand-prix-in-olbia) |
+| Awards and result | Samuel Johansson won the Runabout GP1 round with 67 points ahead of François Medori on 57 and Mattias Siimann on 54. The organizer separately reports Johansson’s season title. [Runabout GP1 overall results](https://www.aquabike.net/results/2026/world-championship-circuit/regione-sardegna-grand-prix-of-italy/overall) [Aquabike final report](https://aquabike.net/news/2026/stunning-world-champion-win-for-johansson-with-bossche-chavanne-and-al-mulla-also-claiming-2026-titles-in-olbia) |
+| Athletes and audience | The organizer reports 160 registered riders across categories and 27 represented nations. Attendance and viewing figures for Runabout GP1 remain open. [Aquabike pre-race report](https://www.aquabike.net/news/2026/160-registered-riders-prepare-for-this-weekend-s-grand-prix-in-olbia) |
+| Viewing | TrillerTV lists an H2O Racing Day 3 Moto 3 subscription replay. Published platform listing, access and country-by-country rights are distinct. Exact playback remains open. [TrillerTV Moto 3 replay listing](https://www.trillertv.com/watch/aquabike-gp-2026-sardegna-it-d3-m3/2pkmz/) |
+| Photo | 1957birth photographed the 3 July 2021 UIM-ABP Aquabike European Championship in Ełk, Poland. The sport-level action image is CC BY-SA 4.0. Apply credit, license, change notice and applicable ShareAlike. Olbia edition image reuse remains open. [1957birth action photo, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:E%C5%82k_aquabike_03.07.2021_34.jpg) |
+
+## Viewing coverage
+
+The [initial 40-market panel](data/atlas-wiki-research-plan.json) tracks provider listings, territorial rights and playback separately.
+
+| Markets | Scoped evidence and destination |
+| --- | --- |
+| AE, AR, AT, AU, BE, BR, CA, CH, CN, DE, DK, EG, ES, FI, FR, GB, GH, ID, IE, IN, IT, JP, KE, KR, LU, MA, MX, NG, NL, NO, NZ, PL, PT, QA, RU, SA, SE, TR, US, ZA | The TrillerTV+ H2O Racing Day 3 item is listed. Scope and subscription status are recorded at listing level. Country rights and authenticated playback remain open. [TrillerTV Moto 3 replay listing](https://www.trillertv.com/watch/aquabike-gp-2026-sardegna-it-d3-m3/2pkmz/) |
+
+### Source review, January 2, 2027
+
+[UIM Moto 3](https://www.aquabike.net/results/2026/world-championship-circuit/regione-sardegna-grand-prix-of-italy/moto-3) confirms result and gaps. The [Triller 2:00:28 listing](https://www.trillertv.com/watch/aquabike-gp-2026-sardegna-it-d3-m3/2pkmz/) includes Runabout GP1 among several classes. Different overall points and championship title stay separate. Exact replay cue and local player access remain pending.

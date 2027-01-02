@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I079",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:33:34.122Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "ismf": "https://ismf-ski.com/events-results/calendar/",
+    "grass": "https://www.fis-ski.com/DB/grass-skiing/calendar-results.html",
+    "alpine": "https://www.worldskate.org/inline-slalom/about/regulations.html",
+    "ibsf": "https://www.ibsf.org/",
+    "jack": "https://vermontbiz.com/news/2012/march/05/mount-snow-hosts-2012-jack-jump-world-championships",
+    "fil": "https://www.fil-luge.org/en/race-schedule-as-pdf",
+    "shovel": "https://www.angelfireresort.com/event/shovel-races-2/",
+    "bob": "https://www.skibob.org/rennkalender/",
+    "wok": "https://www.joyn.de/bts/serien/tv-total/news/tv-total-wok-wm2023-heute-auf-prosieben-und-joyn-5875"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-3fbf09315ab24be3",
+      "sourceLabel": "Ski touring",
+      "sourceOccurrences": [
+        "WIKI-OCC-1832"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "ismf"
+      ],
+      "note": "Touring encompasses recreation and organized ski mountaineering. Require a competition-specific source for dated records.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-331ba13d869c8190",
+      "sourceLabel": "Teleboard",
+      "sourceOccurrences": [
+        "WIKI-OCC-1834"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Evidence of a recurring competition and organizer remains open for this equipment-related label.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2bf166ec9d1fb12f",
+      "sourceLabel": "Off-season variants",
+      "sourceOccurrences": [
+        "WIKI-OCC-1836"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "grass",
+        "alpine"
+      ],
+      "note": "This organizational heading groups heterogeneous seasonal adaptations.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6651ed4663696ea7",
+      "sourceLabel": "Grass skiing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1837"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "grass"
+      ],
+      "note": "FIS maintains a distinct grass skiing calendar.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d4cb335ebdd70d54",
+      "sourceLabel": "Inline slalom/Alpine skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1839"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "alpine"
+      ],
+      "note": "Same World Skate discipline as the skating heading. Preserve both frozen occurrences without creating a second identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f145f2970ec265e2",
+      "sourceLabel": "Bobsleigh",
+      "sourceOccurrences": [
+        "WIKI-OCC-1840",
+        "WIKI-OCC-2258"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0500"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ibsf"
+      ],
+      "note": "The IBSF recognizes bobsleigh as a separate sliding sport.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-eb6d6b10ba1619d1",
+      "sourceLabel": "Jack jumping",
+      "sourceOccurrences": [
+        "WIKI-OCC-1841"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "jack"
+      ],
+      "note": "Dated reporting documents the Mount Snow 2012 field. Seek a current organizer source for repeat dates.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4f316e332d1d50de",
+      "sourceLabel": "Luge",
+      "sourceOccurrences": [
+        "WIKI-OCC-1842",
+        "WIKI-OCC-2259"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0502"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "fil"
+      ],
+      "note": "FIL provides races and calendar coverage for luge. Preserve track discipline where stated.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-611987028c97ba50",
+      "sourceLabel": "Shovel racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1843"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "shovel"
+      ],
+      "note": "The resort organizer supplies a dedicated competition listing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2f9e2d37ff9c31ce",
+      "sourceLabel": "Skibobbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1844"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "bob"
+      ],
+      "note": "FISB publishes World Cup and championship calendar data.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ca17ab663016819f",
+      "sourceLabel": "Skeleton",
+      "sourceOccurrences": [
+        "WIKI-OCC-1845",
+        "WIKI-OCC-2260"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0501"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ibsf"
+      ],
+      "note": "The IBSF recognizes skeleton separately from bobsleigh.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d2832a0002304072",
+      "sourceLabel": "Snow tubing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1846"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "General recreational label. Research a dated competitive fixture before setting scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-aee6a76a4f305ba6",
+      "sourceLabel": "Toboggan",
+      "sourceOccurrences": [
+        "WIKI-OCC-1847"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "fil"
+      ],
+      "note": "This broad equipment label could refer to luge, other sled sports or recreational events. Exact context requires review.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d31c0b1cd16fc341",
+      "sourceLabel": "Wok racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1848"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "wok"
+      ],
+      "note": "The broadcaster provides historical evidence for its named televised event. Retain entertainment competition context and confirm future editions separately.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

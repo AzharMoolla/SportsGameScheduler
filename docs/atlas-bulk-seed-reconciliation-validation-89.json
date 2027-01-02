@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 1,
+  "batch": "89-QA",
+  "reviewer": "independent_bulk89qa20",
+  "reviewedAt": "2026-12-20T09:15:59.031Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "scope": "Independent offline label reconciliation audit; no remote revalidation",
+  "recommendation": "accept_nonmutating_label_overlay_with_one_nonblocking_count_correction",
+  "wholeQuestionResolved": false,
+  "reviewedFile": "docs/atlas-bulk-seed-reconciliation-89.json",
+  "reviewedSha256": "faa01af0f81a89119758de318452d9bd6c6e98ced01927bba57dad307e4b849c",
+  "reviewedMarkdownSha256": "b449293170541eec1095f21c14a5b22e11e7977fda90f14ae89c0fa347532eeb",
+  "producer": {
+    "file": "docs/atlas-wikidata-seed-pilot-88.json",
+    "sha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e",
+    "startedAt": "2026-12-17T22:36:12.468Z",
+    "finishedAt": "2026-12-17T22:36:22.802Z",
+    "responseSha256Reported": "701a70e5f67c40106a5accd9424040205af412890a95b177ded1e028dbd8f479",
+    "rawResponseRetained": false,
+    "responseHashIndependentlyRecomputed": false,
+    "immutableVerified": true
+  },
+  "priorQa": {
+    "file": "docs/atlas-wikidata-seed-validation-88.json",
+    "sha256": "09898cce3bdf2bba6769f27162ceaa663f17453aa6adbcb09c6d571a68d113e6",
+    "labelCaveatCarriedForward": true
+  },
+  "inputHashChecks": [
+    {
+      "file": "docs/atlas-wikidata-seed-pilot-88.json",
+      "sha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e",
+      "recordedSha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-wikidata-seed-pilot-85.json",
+      "sha256": "cfd1524109d25be7903f6623a8dcb4d8083479b594c042f4453a578326d52247",
+      "recordedSha256": "cfd1524109d25be7903f6623a8dcb4d8083479b594c042f4453a578326d52247",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "recordedSha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "recordedSha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "recordedSha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "recordedSha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "matches": true
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "recordedSha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "matches": true
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "recordedSha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "7f800dc49891fa3aff41a84929003b7fb437996e4265155be9c43495297afdbe",
+      "recordedSha256": "7f800dc49891fa3aff41a84929003b7fb437996e4265155be9c43495297afdbe",
+      "matches": true
+    },
+    {
+      "file": "scripts/atlas/taxonomy-review.mjs",
+      "sha256": "12c0f7a126273860bd9042344897663264639fedc137b4d97ae817f5a3ecc65a",
+      "recordedSha256": "12c0f7a126273860bd9042344897663264639fedc137b4d97ae817f5a3ecc65a",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-program.md",
+      "sha256": "2394ead34ab452460e4bdd6f9fc30af610a73444ed2a82bf67ef3eacce9c8157",
+      "recordedSha256": "2394ead34ab452460e4bdd6f9fc30af610a73444ed2a82bf67ef3eacce9c8157",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-fistball-78.json",
+      "sha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+      "recordedSha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-parent-identity-review-87.json",
+      "sha256": "fccdf8388617b56a92dd340ef904f440e1de40919e7e62b4eb2e644684a7ab06",
+      "recordedSha256": "fccdf8388617b56a92dd340ef904f440e1de40919e7e62b4eb2e644684a7ab06",
+      "matches": true
+    }
+  ],
+  "prior85Comparison": [
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "priorSha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "currentSha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "priorSha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "currentSha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "priorSha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "currentSha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "priorSha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "currentSha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "matches": true
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "priorSha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "currentSha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "matches": true
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "priorSha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "currentSha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "priorSha256": "085593918963bf55ec38478559b3fdfdc74be82af644b451795a42476a50526d",
+      "currentSha256": "7f800dc49891fa3aff41a84929003b7fb437996e4265155be9c43495297afdbe",
+      "matches": false
+    }
+  ],
+  "counts": {
+    "phase1Rows": 717,
+    "phase2Rows": 11,
+    "phase3Rows": 17,
+    "masterRows": 745,
+    "aliasRows": 26,
+    "currentRouteLabels": 20,
+    "currentCommunityLabels": 9,
+    "candidates": 25,
+    "producerReportedEnglishLabels": 22,
+    "nullEnglishFallbacks": 3,
+    "exactMasterMatchedCandidates": 5,
+    "exactAliasMatchedCandidates": 0,
+    "exactRouteMatchedCandidates": 0,
+    "exactCommunityMatchedCandidates": 0,
+    "unmatchedEnglishLabels": 17,
+    "producerPointers": 25,
+    "masterLinePointers": 5,
+    "indexedSourceReferences": 5,
+    "uniqueIndexedSourceReferences": 5,
+    "proposalReferences": 4,
+    "reuseReferences": 1,
+    "nextValidationProposals": 4
+  },
+  "rowChecks": [
+    {
+      "knowledgeId": "Q1002529",
+      "producerPointer": "/rows/0",
+      "englishLabel": "Kite buggy",
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q100348482",
+      "producerPointer": "/rows/1",
+      "englishLabel": "marathon running",
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q100552708",
+      "producerPointer": "/rows/2",
+      "englishLabel": "amateur boxing",
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q1007807",
+      "producerPointer": "/rows/3",
+      "englishLabel": "canter and gallop",
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q1017290",
+      "producerPointer": "/rows/4",
+      "englishLabel": "Buschball",
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q102109349",
+      "producerPointer": "/rows/5",
+      "englishLabel": "aquatic hiking",
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q10235779",
+      "producerPointer": "/rows/6",
+      "englishLabel": "indoor athletics",
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q10259864",
+      "producerPointer": "/rows/7",
+      "englishLabel": "Para archery",
+      "exactMasterIds": [
+        "SP-0698"
+      ],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q102843",
+      "producerPointer": "/rows/8",
+      "englishLabel": "tug of war",
+      "exactMasterIds": [
+        "SP-0239"
+      ],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q10286812",
+      "producerPointer": "/rows/9",
+      "englishLabel": null,
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q10290448",
+      "producerPointer": "/rows/10",
+      "englishLabel": null,
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q10293684",
+      "producerPointer": "/rows/11",
+      "englishLabel": "wheelchair handball",
+      "exactMasterIds": [
+        "SP-0058"
+      ],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q1030283",
+      "producerPointer": "/rows/12",
+      "englishLabel": "Ludo",
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q10366239",
+      "producerPointer": "/rows/13",
+      "englishLabel": "Rédeas",
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q10379715",
+      "producerPointer": "/rows/14",
+      "englishLabel": "Gulesh",
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q10389571",
+      "producerPointer": "/rows/15",
+      "englishLabel": "para sailing",
+      "exactMasterIds": [
+        "SP-0712"
+      ],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q1040498",
+      "producerPointer": "/rows/16",
+      "englishLabel": "Chinese yo-yo",
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q10431397",
+      "producerPointer": "/rows/17",
+      "englishLabel": "salamapallo",
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q104846130",
+      "producerPointer": "/rows/18",
+      "englishLabel": "pistol duelling",
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q10494941",
+      "producerPointer": "/rows/19",
+      "englishLabel": "Fiddy",
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q10498242",
+      "producerPointer": "/rows/20",
+      "englishLabel": "Forza",
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q1050041",
+      "producerPointer": "/rows/21",
+      "englishLabel": "cat agility",
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q1050588",
+      "producerPointer": "/rows/22",
+      "englishLabel": "fistball",
+      "exactMasterIds": [
+        "SP-0099"
+      ],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q10511221",
+      "producerPointer": "/rows/23",
+      "englishLabel": null,
+      "exactMasterIds": [],
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q1052229",
+      "producerPointer": "/rows/24",
+      "englishLabel": "robot combat",
+      "exactMasterIds": [],
+      "passed": true
+    }
+  ],
+  "masterLineChecks": [
+    {
+      "knowledgeId": "Q10259864",
+      "archiveId": "SP-0698",
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "line": 838,
+      "lineText": "| SP-0698 | Para archery | CANDIDATE |",
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q102843",
+      "archiveId": "SP-0239",
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "line": 329,
+      "lineText": "| SP-0239 | Tug of war | CANDIDATE |",
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q10293684",
+      "archiveId": "SP-0058",
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "line": 128,
+      "lineText": "| SP-0058 | Wheelchair handball | CANDIDATE |",
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q10389571",
+      "archiveId": "SP-0712",
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "line": 852,
+      "lineText": "| SP-0712 | Para sailing | CANDIDATE |",
+      "passed": true
+    },
+    {
+      "knowledgeId": "Q1050588",
+      "archiveId": "SP-0099",
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "line": 174,
+      "lineText": "| SP-0099 | Fistball | CANDIDATE |",
+      "passed": true
+    }
+  ],
+  "indexedSourcePointerChecks": [
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "pointer": "/sources/962",
+      "sourceId": "atlas-url-396ea5912523ff7ac618",
+      "url": "https://worldathletics.org/competition/calendar-results",
+      "originalSourceIds": [],
+      "passed": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "pointer": "/sources/963",
+      "sourceId": "atlas-url-a4e570d79280218bbe2d",
+      "url": "https://worldathletics.org/competitions/world-athletics-indoor-tour",
+      "originalSourceIds": [],
+      "passed": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "pointer": "/sources/1727",
+      "sourceId": "atlas-url-c997c7ed5d79a40ac5c2",
+      "url": "https://www.worldarchery.sport/",
+      "originalSourceIds": [
+        "AFR-SRC-008"
+      ],
+      "passed": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "pointer": "/sources/966",
+      "sourceId": "atlas-url-dc6903350daae2079c9d",
+      "url": "https://worldboxing.org/calendar/category/world-boxing-competition-calendar/2026-12/",
+      "originalSourceIds": [
+        "ASI-SRC-016"
+      ],
+      "passed": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "pointer": "/sources/487",
+      "sourceId": "atlas-url-4084c9a72428f633c4fa",
+      "url": "https://ifa.fistball.sport/events/",
+      "originalSourceIds": [
+        "EUR-SRC-017"
+      ],
+      "passed": true
+    }
+  ],
+  "corrections": [
+    {
+      "severity": "nonblocking_reporting_only",
+      "locations": [
+        "docs/atlas-bulk-seed-reconciliation-89.md: final self-check paragraph",
+        "/selfCheck/indexedSourcePointersChecked"
+      ],
+      "reported": 6,
+      "verified": 5,
+      "detail": "N01 has 2 indexed references; N02 1; N03 1; N04 0; fistball reuse 1. pointerChecks.existingIndexedSourceReferences=5 is correct. No sixth pointer is present; do not fabricate one.",
+      "producerMutated": false
+    }
+  ],
+  "overlayAcceptance": {
+    "joinKey": "knowledgeId",
+    "sourcePreconditionSha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e",
+    "englishLabelRule": "source.labelLanguage === 'en' && source.englishLabel !== source.knowledgeId ? source.englishLabel : null",
+    "returnedLabelPreserved": true,
+    "fallbackKnowledgeIds": [
+      "Q10286812",
+      "Q10290448",
+      "Q10511221"
+    ],
+    "acceptance": "89 preserves 88 returned strings in producerReturnedLabel and sets all three identifier fallbacks to null English labels. The 22 en labels remain producer-reported, not independently language-verified.",
+    "canonicalOrEligibilityEffect": "none"
+  },
+  "queryInterpretation": {
+    "lexicographicEntityUrlOrderVerified": true,
+    "numericQidRank": false,
+    "randomOrRepresentativeSample": false,
+    "popularityOrCoverageEvidence": false,
+    "classification": "Direct truthy P31 membership in Q31629 as recorded; no P279 transitive inference. Community classification is neither governing authority nor proof of real-world sport.",
+    "queryReexecuted": false,
+    "remoteRowMembershipIndependentlyReproduced": false
+  },
+  "proposalReview": [
+    {
+      "id": "B89-N01",
+      "objectives": [
+        "T03",
+        "S02",
+        "E04"
+      ],
+      "planningPointsEstimate": 2,
+      "nonredundantWithinThisBatch": true,
+      "objectiveIdsVerified": true,
+      "distinctQuestion": "athletics discipline versus meeting/container precision",
+      "primaryEvidenceRightsAndCurrentnessRequired": true,
+      "fetchApproved": false,
+      "earnedPoints": 0
+    },
+    {
+      "id": "B89-N02",
+      "objectives": [
+        "A04",
+        "T03",
+        "S02",
+        "S03"
+      ],
+      "planningPointsEstimate": 3,
+      "nonredundantWithinThisBatch": true,
+      "objectiveIdsVerified": true,
+      "distinctQuestion": "adaptive discipline classification, organizer and publisher-specific rights",
+      "primaryEvidenceRightsAndCurrentnessRequired": true,
+      "fetchApproved": false,
+      "earnedPoints": 0
+    },
+    {
+      "id": "B89-N03",
+      "objectives": [
+        "T03",
+        "A05",
+        "S02",
+        "S03"
+      ],
+      "planningPointsEstimate": 2,
+      "nonredundantWithinThisBatch": true,
+      "objectiveIdsVerified": true,
+      "distinctQuestion": "amateur boxing rules, sanctioning and card/bout scope",
+      "primaryEvidenceRightsAndCurrentnessRequired": true,
+      "fetchApproved": false,
+      "earnedPoints": 0
+    },
+    {
+      "id": "B89-N04",
+      "objectives": [
+        "T02",
+        "T04",
+        "S02"
+      ],
+      "planningPointsEstimate": 2,
+      "nonredundantWithinThisBatch": true,
+      "objectiveIdsVerified": true,
+      "distinctQuestion": "missing-label and original-language/ruleset remediation",
+      "primaryEvidenceRightsAndCurrentnessRequired": true,
+      "fetchApproved": false,
+      "earnedPoints": 0
+    }
+  ],
+  "existingWorkReuse": {
+    "knowledgeId": "Q1050588",
+    "archiveId": "SP-0099",
+    "batch78IdentityVerified": true,
+    "batch87HeldRows": 4,
+    "allHeldNoMerge": true,
+    "noDuplicateProposalOrCredit": true
+  },
+  "limitations": [
+    "Exact normalized label equality establishes correspondence only, not ruleset identity or authority. Seventeen unmatched English labels are not seventeen novel sports.",
+    "No fixture, popularity, completeness, jurisdiction, governance or real-world sporting-status conclusions.",
+    "SP IDs are archive research references; QIDs are external knowledge references. Both remain distinct from canonical database identifiers.",
+    "CC0 structured label metadata transfers no primary text, media or federation schedule rights. Indexed URLs are provenance references, not permission or approved fetch targets.",
+    "Source observation remains 2026-12-17T22:36:22.802Z; 89 reconciliation asOf 2026-12-20T09:12:38.071Z and this QA time do not refresh remote evidence. Raw response absence prevents independent response-byte validation.",
+    "Source-index hash drift versus 85 is explicitly recorded. Current snapshot used only to resolve existing source identity references; six other comparison receipts match.",
+    "Four proposals are bounded distinct next-validation questions mapped to existing objectives, not new objective completions or authority approvals."
+  ],
+  "canonicalSportId": null,
+  "canonicalEventId": null,
+  "canonicalCompetitionId": null,
+  "gates": {
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "canonicalPromotionEligible": false,
+    "sportValidated": false,
+    "authorityValidated": false,
+    "fixtureValidated": false,
+    "popularityValidated": false,
+    "rightsTransferEligible": false,
+    "automaticMergeApproved": false
+  },
+  "earnedPoints": 0,
+  "newSportsCredited": 0,
+  "budget": {
+    "networkRequests": 0,
+    "sourceFetches": 0,
+    "searchQueries": 0,
+    "retries": 0,
+    "newPurchases": 0,
+    "actualTokenUsage": null,
+    "actualCost": null,
+    "costInterpretation": "Actual usage and monetary cost unavailable; no zero-total-cost or efficiency claim."
+  },
+  "mutations": "Only docs/atlas-bulk-seed-reconciliation-validation-89.md/json. Producer88/89 and QA88, archives, routes, proposals, index and status unchanged. No git, UI, DB, deployment, media, account, outreach or spending operations."
+}

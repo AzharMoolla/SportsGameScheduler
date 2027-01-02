@@ -1,3 +1,4 @@
+import { WatchTerritoryPicker } from './WatchTerritoryPicker'
 import { Tv } from 'lucide-react'
 import type { SportInfo } from '../domain/sports'
 import { WatchOptionsPanel } from './WatchOptionsPanel'
@@ -22,6 +23,7 @@ export function SportWatchPanel({ sport, regionCode, broadcastRegionCode, classN
         <Tv size={17} className="text-primary" />
       </PanelHeading>
       <p className="mb-3 text-sm text-muted">{watchTitle}</p>
+      <WatchTerritoryPicker defaultRegion={broadcastRegionCode ?? regionCode} />
       <WatchOptionsPanel leagueName={leagueName} sportKey={sportKey ?? sport.key} regionCode={broadcastRegionCode ?? regionCode} locale={locale} limit={3} compact />
     </Panel>
   )

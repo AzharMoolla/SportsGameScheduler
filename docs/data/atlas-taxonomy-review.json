@@ -1,0 +1,1326 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-17T07:10:04.774Z",
+  "scope": "Local archive and current route catalogue reconciliation; no production mutations or fresh federation rules verification",
+  "inputCounts": {
+    "phase1": 717,
+    "phase2": 11,
+    "phase3": 17,
+    "aliasRows": 26
+  },
+  "routes": [
+    {
+      "routeKey": "soccer",
+      "canonicalKey": "soccer",
+      "label": "Soccer",
+      "layer": "sport_or_discipline",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [
+        {
+          "id": "SP-0001",
+          "label": "Association football",
+          "pass": 1
+        }
+      ],
+      "mappingStatus": "candidate_ids_retained_no_canonical_merge"
+    },
+    {
+      "routeKey": "basketball",
+      "canonicalKey": "basketball",
+      "label": "Basketball",
+      "layer": "sport_or_discipline",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [
+        {
+          "id": "SP-0059",
+          "label": "Basketball",
+          "pass": 1
+        }
+      ],
+      "mappingStatus": "candidate_ids_retained_no_canonical_merge"
+    },
+    {
+      "routeKey": "football",
+      "canonicalKey": "american_football",
+      "label": "American Football",
+      "layer": "sport_or_discipline",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [
+        {
+          "id": "SP-0026",
+          "label": "American football",
+          "pass": 1
+        }
+      ],
+      "mappingStatus": "candidate_ids_retained_no_canonical_merge"
+    },
+    {
+      "routeKey": "hockey",
+      "canonicalKey": "hockey",
+      "label": "Hockey",
+      "layer": "sport_or_discipline",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [
+        {
+          "id": "SP-0040",
+          "label": "Ice hockey",
+          "pass": 1
+        }
+      ],
+      "mappingStatus": "candidate_ids_retained_no_canonical_merge"
+    },
+    {
+      "routeKey": "tennis",
+      "canonicalKey": "tennis",
+      "label": "Tennis",
+      "layer": "sport_or_discipline",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [
+        {
+          "id": "SP-0064",
+          "label": "Tennis",
+          "pass": 1
+        }
+      ],
+      "mappingStatus": "candidate_ids_retained_no_canonical_merge"
+    },
+    {
+      "routeKey": "golf",
+      "canonicalKey": "golf",
+      "label": "Golf",
+      "layer": "sport_or_discipline",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [],
+      "mappingStatus": "family_or_label_match_unresolved"
+    },
+    {
+      "routeKey": "motorsport",
+      "canonicalKey": "motorsport",
+      "label": "Motorsport",
+      "layer": "sport_family",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [
+        {
+          "id": "SP-0540",
+          "label": "Formula car racing",
+          "pass": 1
+        }
+      ],
+      "mappingStatus": "family_has_multiple_formats_or_disciplines_no_single_join"
+    },
+    {
+      "routeKey": "combat",
+      "canonicalKey": "combat_sports",
+      "label": "Combat Sports",
+      "layer": "sport_family",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [
+        {
+          "id": "SP-0145",
+          "label": "Boxing professional",
+          "pass": 1
+        },
+        {
+          "id": "SP-0177",
+          "label": "Mixed martial arts",
+          "pass": 1
+        }
+      ],
+      "mappingStatus": "candidate_ids_retained_no_canonical_merge"
+    },
+    {
+      "routeKey": "track",
+      "canonicalKey": "athletics",
+      "label": "Track & Field",
+      "layer": "sport_or_discipline",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [
+        {
+          "id": "SP-0314",
+          "label": "Track and field athletics",
+          "pass": 1
+        }
+      ],
+      "mappingStatus": "candidate_ids_retained_no_canonical_merge"
+    },
+    {
+      "routeKey": "olympic",
+      "canonicalKey": "olympic_sports",
+      "label": "Olympic Sports",
+      "layer": "multi_sport_container",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [],
+      "mappingStatus": "container_no_single_sport_id"
+    },
+    {
+      "routeKey": "baseball",
+      "canonicalKey": "baseball",
+      "label": "Baseball",
+      "layer": "sport_or_discipline",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [
+        {
+          "id": "SP-0120",
+          "label": "Baseball",
+          "pass": 1
+        }
+      ],
+      "mappingStatus": "candidate_ids_retained_no_canonical_merge"
+    },
+    {
+      "routeKey": "custom",
+      "canonicalKey": "custom",
+      "label": "Other Sports",
+      "layer": "directory_container",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [],
+      "mappingStatus": "container_no_single_sport_id"
+    },
+    {
+      "routeKey": "cricket",
+      "canonicalKey": "cricket",
+      "label": "Cricket",
+      "layer": "sport_or_discipline",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [
+        {
+          "id": "SP-0124",
+          "label": "Cricket (test)",
+          "pass": 1
+        },
+        {
+          "id": "SP-0125",
+          "label": "Cricket (ODI)",
+          "pass": 1
+        },
+        {
+          "id": "SP-0126",
+          "label": "Cricket (T20)",
+          "pass": 1
+        },
+        {
+          "id": "SP-0128",
+          "label": "Indoor cricket",
+          "pass": 1
+        },
+        {
+          "id": "SP-0129",
+          "label": "Tape-ball cricket",
+          "pass": 1
+        },
+        {
+          "id": "SP-0130",
+          "label": "Blind cricket",
+          "pass": 1
+        },
+        {
+          "id": "SP-0131",
+          "label": "Street cricket",
+          "pass": 1
+        }
+      ],
+      "mappingStatus": "family_has_multiple_formats_or_disciplines_no_single_join"
+    },
+    {
+      "routeKey": "rugby",
+      "canonicalKey": "rugby",
+      "label": "Rugby",
+      "layer": "sport_family",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [
+        {
+          "id": "SP-0017",
+          "label": "Rugby union",
+          "pass": 1
+        },
+        {
+          "id": "SP-0018",
+          "label": "Rugby sevens",
+          "pass": 1
+        },
+        {
+          "id": "SP-0020",
+          "label": "Rugby league",
+          "pass": 1
+        },
+        {
+          "id": "SP-0021",
+          "label": "Rugby league nines",
+          "pass": 1
+        }
+      ],
+      "mappingStatus": "candidate_ids_retained_no_canonical_merge"
+    },
+    {
+      "routeKey": "volleyball",
+      "canonicalKey": "volleyball",
+      "label": "Volleyball",
+      "layer": "sport_or_discipline",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [
+        {
+          "id": "SP-0095",
+          "label": "Volleyball",
+          "pass": 1
+        }
+      ],
+      "mappingStatus": "candidate_ids_retained_no_canonical_merge"
+    },
+    {
+      "routeKey": "handball",
+      "canonicalKey": "handball",
+      "label": "Handball",
+      "layer": "sport_or_discipline",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [
+        {
+          "id": "SP-0056",
+          "label": "Handball",
+          "pass": 1
+        }
+      ],
+      "mappingStatus": "candidate_ids_retained_no_canonical_merge"
+    },
+    {
+      "routeKey": "cycling",
+      "canonicalKey": "cycling",
+      "label": "Cycling",
+      "layer": "sport_or_discipline",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [
+        {
+          "id": "SP-0420",
+          "label": "Road cycling",
+          "pass": 1
+        },
+        {
+          "id": "SP-0421",
+          "label": "Track cycling",
+          "pass": 1
+        },
+        {
+          "id": "SP-0423",
+          "label": "Gravel cycling",
+          "pass": 1
+        },
+        {
+          "id": "SP-0431",
+          "label": "Artistic cycling",
+          "pass": 1
+        },
+        {
+          "id": "SP-0436",
+          "label": "Para cycling",
+          "pass": 1
+        }
+      ],
+      "mappingStatus": "family_has_multiple_formats_or_disciplines_no_single_join"
+    },
+    {
+      "routeKey": "snooker",
+      "canonicalKey": "snooker",
+      "label": "Snooker",
+      "layer": "sport_or_discipline",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [
+        {
+          "id": "SP-0297",
+          "label": "Snooker",
+          "pass": 1
+        }
+      ],
+      "mappingStatus": "candidate_ids_retained_no_canonical_merge"
+    },
+    {
+      "routeKey": "darts",
+      "canonicalKey": "darts",
+      "label": "Darts",
+      "layer": "sport_or_discipline",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [
+        {
+          "id": "SP-0262",
+          "label": "Darts steel tip",
+          "pass": 1
+        },
+        {
+          "id": "SP-0263",
+          "label": "Darts soft tip",
+          "pass": 1
+        }
+      ],
+      "mappingStatus": "candidate_ids_retained_no_canonical_merge"
+    },
+    {
+      "routeKey": "esports",
+      "canonicalKey": "esports",
+      "label": "Esports",
+      "layer": "sport_family",
+      "taxonomyJoin": "family-level only; competition ruleset requires separate evidence",
+      "archiveCandidates": [
+        {
+          "id": "SP-0690",
+          "label": "Esports team games",
+          "pass": 1
+        },
+        {
+          "id": "SP-0691",
+          "label": "Esports fighting games",
+          "pass": 1
+        },
+        {
+          "id": "SP-0692",
+          "label": "Esports racing",
+          "pass": 1
+        },
+        {
+          "id": "SP-0693",
+          "label": "Esports strategy",
+          "pass": 1
+        },
+        {
+          "id": "SP-0694",
+          "label": "Esports sports simulation",
+          "pass": 1
+        }
+      ],
+      "mappingStatus": "candidate_ids_retained_no_canonical_merge"
+    }
+  ],
+  "communityLabels": [
+    {
+      "label": "Badminton",
+      "context": "BWF calendars and federation feeds",
+      "lane": "provider-review",
+      "proposedKey": "badminton",
+      "canonicalStatus": "not_in_current_route_catalog",
+      "productionMeaning": "research/import proposal, not live fixture coverage",
+      "archiveCandidates": [
+        {
+          "id": "SP-0069",
+          "label": "Badminton",
+          "pass": 1
+        }
+      ]
+    },
+    {
+      "label": "Table Tennis",
+      "context": "ITTF tour, national leagues, and Olympics",
+      "lane": "provider-review",
+      "proposedKey": "table_tennis",
+      "canonicalStatus": "not_in_current_route_catalog",
+      "productionMeaning": "research/import proposal, not live fixture coverage",
+      "archiveCandidates": [
+        {
+          "id": "SP-0067",
+          "label": "Table tennis",
+          "pass": 1
+        }
+      ]
+    },
+    {
+      "label": "Squash",
+      "context": "PSA World Tour and club calendars",
+      "lane": "provider-review",
+      "proposedKey": "squash",
+      "canonicalStatus": "not_in_current_route_catalog",
+      "productionMeaning": "research/import proposal, not live fixture coverage",
+      "archiveCandidates": [
+        {
+          "id": "SP-0071",
+          "label": "Squash",
+          "pass": 1
+        }
+      ]
+    },
+    {
+      "label": "Lacrosse",
+      "context": "PLL, World Lacrosse, school and club seasons",
+      "lane": "community",
+      "proposedKey": "lacrosse",
+      "canonicalStatus": "not_in_current_route_catalog",
+      "productionMeaning": "research/import proposal, not live fixture coverage",
+      "archiveCandidates": [
+        {
+          "id": "SP-0034",
+          "label": "Lacrosse field",
+          "pass": 1
+        },
+        {
+          "id": "SP-0036",
+          "label": "Lacrosse sixes",
+          "pass": 1
+        }
+      ]
+    },
+    {
+      "label": "Pickleball",
+      "context": "PPA Tour, MLP, and local ladders",
+      "lane": "provider-review",
+      "proposedKey": "pickleball",
+      "canonicalStatus": "not_in_current_route_catalog",
+      "productionMeaning": "research/import proposal, not live fixture coverage",
+      "archiveCandidates": [
+        {
+          "id": "SP-0075",
+          "label": "Pickleball",
+          "pass": 1
+        }
+      ]
+    },
+    {
+      "label": "Netball",
+      "context": "Domestic leagues and Commonwealth windows",
+      "lane": "provider-review",
+      "proposedKey": "netball",
+      "canonicalStatus": "not_in_current_route_catalog",
+      "productionMeaning": "research/import proposal, not live fixture coverage",
+      "archiveCandidates": [
+        {
+          "id": "SP-0052",
+          "label": "Netball",
+          "pass": 1
+        }
+      ]
+    },
+    {
+      "label": "Field Hockey",
+      "context": "FIH, NCAA, club, and school fixtures",
+      "lane": "provider-review",
+      "proposedKey": "field_hockey",
+      "canonicalStatus": "not_in_current_route_catalog",
+      "productionMeaning": "research/import proposal, not live fixture coverage",
+      "archiveCandidates": [
+        {
+          "id": "SP-0031",
+          "label": "Field hockey",
+          "pass": 1
+        }
+      ]
+    },
+    {
+      "label": "Water Polo",
+      "context": "World Aquatics and college seasons",
+      "lane": "provider-review",
+      "proposedKey": "water_polo",
+      "canonicalStatus": "not_in_current_route_catalog",
+      "productionMeaning": "research/import proposal, not live fixture coverage",
+      "archiveCandidates": [
+        {
+          "id": "SP-0048",
+          "label": "Water polo",
+          "pass": 1
+        }
+      ]
+    },
+    {
+      "label": "Softball",
+      "context": "College, pro, and tournament imports",
+      "lane": "import",
+      "proposedKey": "softball",
+      "canonicalStatus": "not_in_current_route_catalog",
+      "productionMeaning": "research/import proposal, not live fixture coverage",
+      "archiveCandidates": [
+        {
+          "id": "SP-0121",
+          "label": "Softball fastpitch",
+          "pass": 1
+        },
+        {
+          "id": "SP-0122",
+          "label": "Softball slowpitch",
+          "pass": 1
+        }
+      ]
+    }
+  ],
+  "additions": [
+    {
+      "id": "SP-0729",
+      "label": "Woodball",
+      "type": "Sport",
+      "source": "https://ugandawoodball.org/events/",
+      "evidence": "Uganda calendar; distinguish beach woodball variant and golf-like games",
+      "status": "PROVISIONAL_RECONCILE",
+      "exactEarlierMatches": [],
+      "reviewDecision": "retain_provisional_no_database_insert",
+      "typeReview": "Separate sport candidate; beach variant unresolved; do not map to golf.",
+      "currentBackendParentCandidate": null,
+      "backendParentIsNotCanonicalIdentity": true
+    },
+    {
+      "id": "SP-0730",
+      "label": "Ringball",
+      "type": "Sport",
+      "source": "https://ringballsa.com/meester-toernooi-2026/",
+      "evidence": "South African organizer; distinguish korfball, cestoball and other basket sports",
+      "status": "PROVISIONAL_RECONCILE",
+      "exactEarlierMatches": [],
+      "reviewDecision": "retain_provisional_no_database_insert",
+      "typeReview": "Separate candidate; do not merge with netball, korfball or cestoball.",
+      "currentBackendParentCandidate": null,
+      "backendParentIsNotCanonicalIdentity": true
+    },
+    {
+      "id": "SP-0731",
+      "label": "Jukskei",
+      "type": "Sport",
+      "source": "https://jukskei-international.co.za/events.html",
+      "evidence": "International event source; distinguish Action variant",
+      "status": "PROVISIONAL_RECONCILE",
+      "exactEarlierMatches": [],
+      "reviewDecision": "retain_provisional_no_database_insert",
+      "typeReview": "Separate candidate; Action Jukskei remains variant review.",
+      "currentBackendParentCandidate": null,
+      "backendParentIsNotCanonicalIdentity": true
+    },
+    {
+      "id": "SP-0732",
+      "label": "Jukendo",
+      "type": "Discipline",
+      "source": "https://jukendo.info/2026-2027/",
+      "evidence": "Japan annual schedule; distinguish kendo and related martial disciplines",
+      "status": "PROVISIONAL_RECONCILE",
+      "exactEarlierMatches": [],
+      "reviewDecision": "retain_provisional_no_database_insert",
+      "typeReview": "Martial discipline candidate; do not merge with kendo.",
+      "currentBackendParentCandidate": "combat_sports",
+      "backendParentIsNotCanonicalIdentity": true
+    },
+    {
+      "id": "SP-0733",
+      "label": "Ground golf",
+      "type": "Sport",
+      "source": "https://www.groundgolf.or.jp/tournaments/thisyear-tournaments/",
+      "evidence": "Japanese association; distinguish park golf",
+      "status": "PROVISIONAL_RECONCILE",
+      "exactEarlierMatches": [],
+      "reviewDecision": "retain_provisional_no_database_insert",
+      "typeReview": "Separate candidate from park golf SP-0724 and conventional golf.",
+      "currentBackendParentCandidate": null,
+      "backendParentIsNotCanonicalIdentity": true
+    },
+    {
+      "id": "SP-0734",
+      "label": "Taekkyeon",
+      "type": "Discipline",
+      "source": "https://koreataekkyon.com/schedule.html",
+      "evidence": "South Korean federation schedule; not taekwondo",
+      "status": "PROVISIONAL_RECONCILE",
+      "exactEarlierMatches": [],
+      "reviewDecision": "retain_provisional_no_database_insert",
+      "typeReview": "Martial discipline candidate; do not merge with taekwondo.",
+      "currentBackendParentCandidate": "combat_sports",
+      "backendParentIsNotCanonicalIdentity": true
+    },
+    {
+      "id": "SP-0735",
+      "label": "Hornussen",
+      "type": "Sport",
+      "source": "https://ehv.ch/spielplaner/",
+      "evidence": "Swiss federation match planner",
+      "status": "PROVISIONAL_RECONCILE",
+      "exactEarlierMatches": [],
+      "reviewDecision": "retain_provisional_no_database_insert",
+      "typeReview": "Separate traditional sport candidate.",
+      "currentBackendParentCandidate": null,
+      "backendParentIsNotCanonicalIdentity": true
+    },
+    {
+      "id": "SP-0736",
+      "label": "Fierljeppen",
+      "type": "Sport",
+      "source": "https://nederlandsefierljepbond.nl/index.php/kalender/",
+      "evidence": "Dutch federation calendar; distinguish athletic pole vault",
+      "status": "PROVISIONAL_RECONCILE",
+      "exactEarlierMatches": [],
+      "reviewDecision": "retain_provisional_no_database_insert",
+      "typeReview": "Separate traditional sport candidate; do not merge with athletics pole vault.",
+      "currentBackendParentCandidate": null,
+      "backendParentIsNotCanonicalIdentity": true
+    },
+    {
+      "id": "SP-0737",
+      "label": "Kaatsen (Frisian handball)",
+      "type": "Sport or ruleset",
+      "source": "https://www.knkb.nl/",
+      "evidence": "Dutch federation hub; calendar pending",
+      "status": "PROVISIONAL_RECONCILE",
+      "exactEarlierMatches": [],
+      "reviewDecision": "retain_provisional_no_database_insert",
+      "typeReview": "Retain ruleset candidate; not indoor team handball.",
+      "currentBackendParentCandidate": null,
+      "backendParentIsNotCanonicalIdentity": true
+    },
+    {
+      "id": "SP-0738",
+      "label": "Balle pelote",
+      "type": "Sport or ruleset",
+      "source": "https://www.frbp.be/les-calendriers/",
+      "evidence": "Belgian federation calendar; do not merge with Frisian kaatsen without rules comparison",
+      "status": "PROVISIONAL_RECONCILE",
+      "exactEarlierMatches": [],
+      "reviewDecision": "retain_provisional_no_database_insert",
+      "typeReview": "Retain separate candidate from kaatsen pending rule comparison.",
+      "currentBackendParentCandidate": null,
+      "backendParentIsNotCanonicalIdentity": true
+    },
+    {
+      "id": "SP-0739",
+      "label": "Longue paume",
+      "type": "Sport or ruleset",
+      "source": "https://www.federation-longue-paume.fr/page/grands-evenements",
+      "evidence": "Federation major events; distinguish jeu de paume",
+      "status": "PROVISIONAL_RECONCILE",
+      "exactEarlierMatches": [],
+      "reviewDecision": "retain_provisional_no_database_insert",
+      "typeReview": "Retain separate candidate from jeu de paume.",
+      "currentBackendParentCandidate": null,
+      "backendParentIsNotCanonicalIdentity": true
+    },
+    {
+      "id": "SP-0740",
+      "label": "Pallapugno",
+      "type": "Sport",
+      "source": "https://www.lavocedialba.it/fileadmin/archivio/targatocn/2026/03/Pallapugno_SERIE_A_-_Calendario_ufficiale_a.s._2026.pdf#page=1",
+      "evidence": "Serie A mirror; official federation confirmation needed",
+      "status": "PROVISIONAL_RECONCILE",
+      "exactEarlierMatches": [],
+      "reviewDecision": "retain_provisional_no_database_insert",
+      "typeReview": "Separate candidate; cited calendar mirror still needs governing-body corroboration.",
+      "currentBackendParentCandidate": null,
+      "backendParentIsNotCanonicalIdentity": true
+    },
+    {
+      "id": "SP-0741",
+      "label": "Tamburello",
+      "type": "Sport",
+      "source": "https://www.tamburellotrentino.it/",
+      "evidence": "Regional organization; exact variant and rules pending",
+      "status": "PROVISIONAL_RECONCILE",
+      "exactEarlierMatches": [],
+      "reviewDecision": "retain_provisional_no_database_insert",
+      "typeReview": "Regional variant unspecified; do not promote exact ruleset.",
+      "currentBackendParentCandidate": null,
+      "backendParentIsNotCanonicalIdentity": true
+    },
+    {
+      "id": "SP-0742",
+      "label": "Nohejbal (Czech foot tennis)",
+      "type": "Sport or ruleset",
+      "source": "https://www.nohejbal.org/souteze/1-dlouhodobe-souteze?season=2026",
+      "evidence": "Czech federation fixture source; distinguish futnet umbrella",
+      "status": "PROVISIONAL_RECONCILE",
+      "exactEarlierMatches": [],
+      "reviewDecision": "retain_provisional_no_database_insert",
+      "typeReview": "Potential futnet relationship; verify organizer rules before alias join.",
+      "currentBackendParentCandidate": null,
+      "backendParentIsNotCanonicalIdentity": true
+    },
+    {
+      "id": "SP-0743",
+      "label": "Ice canoe racing (canot à glace)",
+      "type": "Discipline",
+      "source": "https://canotaglace.com/le-circuit/",
+      "evidence": "Quebec race circuit; distinguish generic canoe racing",
+      "status": "PROVISIONAL_RECONCILE",
+      "exactEarlierMatches": [],
+      "reviewDecision": "retain_provisional_no_database_insert",
+      "typeReview": "Canoe-family discipline candidate with ice-specific format; not generic canoe racing.",
+      "currentBackendParentCandidate": null,
+      "backendParentIsNotCanonicalIdentity": true
+    },
+    {
+      "id": "SP-0744",
+      "label": "Road tennis (Barbados)",
+      "type": "Sport",
+      "source": "https://barbadostoday.bb/2026/10/02/road-tennis-serves-up-high-quality-president/amp/",
+      "evidence": "Local media tournament coverage, primary federation schedule pending",
+      "status": "PROVISIONAL_RECONCILE",
+      "exactEarlierMatches": [],
+      "reviewDecision": "retain_provisional_no_database_insert",
+      "typeReview": "Separate candidate; primary calendar/rules evidence required.",
+      "currentBackendParentCandidate": null,
+      "backendParentIsNotCanonicalIdentity": true
+    },
+    {
+      "id": "SP-0745",
+      "label": "Oztag",
+      "type": "Ruleset candidate",
+      "source": "https://api.oztag.com.au/wp-content/uploads/2025/06/Pools-Snrs.pdf#page=5",
+      "evidence": "Historic tournament pool document; relate to tag rugby, separate codes",
+      "status": "PROVISIONAL_RECONCILE",
+      "exactEarlierMatches": [],
+      "reviewDecision": "retain_provisional_no_database_insert",
+      "typeReview": "Tag-rugby code/ruleset candidate; not generic rugby or all touch football.",
+      "currentBackendParentCandidate": "rugby",
+      "backendParentIsNotCanonicalIdentity": true
+    }
+  ],
+  "aliasReviews": [
+    {
+      "source_label": "MMA",
+      "candidate_existing_id": "SP-0177",
+      "existing_label": "Mixed martial arts",
+      "decision_required": "Exact common acronym",
+      "targets": [
+        {
+          "id": "SP-0177",
+          "record": {
+            "id": "SP-0177",
+            "label": "Mixed martial arts",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "lexical_alias_candidate_identity_reviewed_no_rules_inferred",
+      "automaticDatabaseJoin": false,
+      "reason": "Existing target label supports spelling/acronym relation only; does not imply event scope or rules."
+    },
+    {
+      "source_label": "Lacrosse box",
+      "candidate_existing_id": "SP-0035",
+      "existing_label": "Box lacrosse",
+      "decision_required": "Word order",
+      "targets": [
+        {
+          "id": "SP-0035",
+          "record": {
+            "id": "SP-0035",
+            "label": "Box lacrosse",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "lexical_alias_candidate_identity_reviewed_no_rules_inferred",
+      "automaticDatabaseJoin": false,
+      "reason": "Existing target label supports spelling/acronym relation only; does not imply event scope or rules."
+    },
+    {
+      "source_label": "Rink hockey",
+      "candidate_existing_id": "SP-0045",
+      "existing_label": "Rink hockey (quad)",
+      "decision_required": "Check source not inline hockey",
+      "targets": [
+        {
+          "id": "SP-0045",
+          "record": {
+            "id": "SP-0045",
+            "label": "Rink hockey (quad)",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Check source not inline hockey"
+    },
+    {
+      "source_label": "Rhönrad gymnastics",
+      "candidate_existing_id": "SP-0472",
+      "existing_label": "Wheel gymnastics",
+      "decision_required": "German wheel discipline, check exact apparatus",
+      "targets": [
+        {
+          "id": "SP-0472",
+          "record": {
+            "id": "SP-0472",
+            "label": "Wheel gymnastics",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "German wheel discipline, check exact apparatus"
+    },
+    {
+      "source_label": "Scrabble",
+      "candidate_existing_id": "SP-0679",
+      "existing_label": "Scrabble competition",
+      "decision_required": "Only organized competitions",
+      "targets": [
+        {
+          "id": "SP-0679",
+          "record": {
+            "id": "SP-0679",
+            "label": "Scrabble competition",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Only organized competitions"
+    },
+    {
+      "source_label": "Mongolian wrestling",
+      "candidate_existing_id": "SP-0202",
+      "existing_label": "Mongolian wrestling (bokh)",
+      "decision_required": "Check specific style",
+      "targets": [
+        {
+          "id": "SP-0202",
+          "record": {
+            "id": "SP-0202",
+            "label": "Mongolian wrestling (bokh)",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Check specific style"
+    },
+    {
+      "source_label": "Laamb",
+      "candidate_existing_id": "SP-0207",
+      "existing_label": "Laamb (Senegalese wrestling)",
+      "decision_required": "Local label",
+      "targets": [
+        {
+          "id": "SP-0207",
+          "record": {
+            "id": "SP-0207",
+            "label": "Laamb (Senegalese wrestling)",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "lexical_alias_candidate_identity_reviewed_no_rules_inferred",
+      "automaticDatabaseJoin": false,
+      "reason": "Existing target label supports spelling/acronym relation only; does not imply event scope or rules."
+    },
+    {
+      "source_label": "Kok-boru",
+      "candidate_existing_id": "SP-0635",
+      "existing_label": "Kok boru",
+      "decision_required": "Alias",
+      "targets": [
+        {
+          "id": "SP-0635",
+          "record": {
+            "id": "SP-0635",
+            "label": "Kok boru",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "lexical_alias_candidate_identity_reviewed_no_rules_inferred",
+      "automaticDatabaseJoin": false,
+      "reason": "Existing target label supports spelling/acronym relation only; does not imply event scope or rules."
+    },
+    {
+      "source_label": "Woodchopping",
+      "candidate_existing_id": "SP-0536",
+      "existing_label": "Wood chopping",
+      "decision_required": "Spacing",
+      "targets": [
+        {
+          "id": "SP-0536",
+          "record": {
+            "id": "SP-0536",
+            "label": "Wood chopping",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "lexical_alias_candidate_identity_reviewed_no_rules_inferred",
+      "automaticDatabaseJoin": false,
+      "reason": "Existing target label supports spelling/acronym relation only; does not imply event scope or rules."
+    },
+    {
+      "source_label": "Sport boules",
+      "candidate_existing_id": "SP-0270",
+      "existing_label": "Boules lyonnaises (sport boules)",
+      "decision_required": "Verify discipline, not generic bowls",
+      "targets": [
+        {
+          "id": "SP-0270",
+          "record": {
+            "id": "SP-0270",
+            "label": "Boules lyonnaises (sport boules)",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Verify discipline, not generic bowls"
+    },
+    {
+      "source_label": "Gaelic handball",
+      "candidate_existing_id": "SP-0090",
+      "existing_label": "Irish handball",
+      "decision_required": "Check court/ball format",
+      "targets": [
+        {
+          "id": "SP-0090",
+          "record": {
+            "id": "SP-0090",
+            "label": "Irish handball",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Check court/ball format"
+    },
+    {
+      "source_label": "Touch football",
+      "candidate_existing_id": "SP-0022",
+      "existing_label": "Touch rugby",
+      "decision_required": "Compare actual rules body; not American touch football",
+      "targets": [
+        {
+          "id": "SP-0022",
+          "record": {
+            "id": "SP-0022",
+            "label": "Touch rugby",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Compare actual rules body; not American touch football"
+    },
+    {
+      "source_label": "Silat",
+      "candidate_existing_id": "SP-0192",
+      "existing_label": "Pencak silat",
+      "decision_required": "Umbrella; check actual rules before join",
+      "targets": [
+        {
+          "id": "SP-0192",
+          "record": {
+            "id": "SP-0192",
+            "label": "Pencak silat",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Umbrella; check actual rules before join"
+    },
+    {
+      "source_label": "Roller speed skating",
+      "candidate_existing_id": "SP-0442",
+      "existing_label": "Inline speed skating",
+      "decision_required": "Check quad vs inline",
+      "targets": [
+        {
+          "id": "SP-0442",
+          "record": {
+            "id": "SP-0442",
+            "label": "Inline speed skating",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Check quad vs inline"
+    },
+    {
+      "source_label": "Va’a",
+      "candidate_existing_id": "SP-0362",
+      "existing_label": "Outrigger canoe (va’a/waka ama)",
+      "decision_required": "Jurisdiction names",
+      "targets": [
+        {
+          "id": "SP-0362",
+          "record": {
+            "id": "SP-0362",
+            "label": "Outrigger canoe (va’a/waka ama)",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Jurisdiction names"
+    },
+    {
+      "source_label": "Bolão",
+      "candidate_existing_id": "SP-0721",
+      "existing_label": "Bolão 16",
+      "decision_required": "Could be another pin count; do not default",
+      "targets": [
+        {
+          "id": "SP-0721",
+          "record": {
+            "id": "SP-0721",
+            "label": "Bolão 16",
+            "pass": 2
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Could be another pin count; do not default"
+    },
+    {
+      "source_label": "Bochas",
+      "candidate_existing_id": "SP-0722",
+      "existing_label": "Bocha (local rules unresolved)",
+      "decision_required": "Avoid automatic raffa/volo mapping",
+      "targets": [
+        {
+          "id": "SP-0722",
+          "record": {
+            "id": "SP-0722",
+            "label": "Bocha (local rules unresolved)",
+            "pass": 2
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Avoid automatic raffa/volo mapping"
+    },
+    {
+      "source_label": "Fútbol de salón",
+      "candidate_existing_id": "SP-0726",
+      "existing_label": "Fútbol de salón (AMF rules candidate)",
+      "decision_required": "Check AMF rules; not FIFA futsal automatically",
+      "targets": [
+        {
+          "id": "SP-0726",
+          "record": {
+            "id": "SP-0726",
+            "label": "Fútbol de salón (AMF rules candidate)",
+            "pass": 2
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Check AMF rules; not FIFA futsal automatically"
+    },
+    {
+      "source_label": "Capoeira",
+      "candidate_existing_id": "SP-0211",
+      "existing_label": "Capoeira competition",
+      "decision_required": "Only competition, not all cultural activity",
+      "targets": [
+        {
+          "id": "SP-0211",
+          "record": {
+            "id": "SP-0211",
+            "label": "Capoeira competition",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Only competition, not all cultural activity"
+    },
+    {
+      "source_label": "Bocce",
+      "candidate_existing_id": "SP-0271 / SP-0272",
+      "existing_label": "Raffa / Volo bocce",
+      "decision_required": "Discipline unresolved",
+      "targets": [
+        {
+          "id": "SP-0271",
+          "record": {
+            "id": "SP-0271",
+            "label": "Raffa bocce",
+            "pass": 1
+          }
+        },
+        {
+          "id": "SP-0272",
+          "record": {
+            "id": "SP-0272",
+            "label": "Volo bocce",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Discipline unresolved"
+    },
+    {
+      "source_label": "Kabaddi (style unspecified)",
+      "candidate_existing_id": "SP-0227 / SP-0228 / SP-0230",
+      "existing_label": "Standard / circle / beach",
+      "decision_required": "Do not assign without actual rules",
+      "targets": [
+        {
+          "id": "SP-0227",
+          "record": {
+            "id": "SP-0227",
+            "label": "Kabaddi standard",
+            "pass": 1
+          }
+        },
+        {
+          "id": "SP-0228",
+          "record": {
+            "id": "SP-0228",
+            "label": "Kabaddi circle style",
+            "pass": 1
+          }
+        },
+        {
+          "id": "SP-0230",
+          "record": {
+            "id": "SP-0230",
+            "label": "Beach kabaddi",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Do not assign without actual rules"
+    },
+    {
+      "source_label": "Brazilian jiu-jitsu",
+      "candidate_existing_id": "SP-0167 / SP-0168",
+      "existing_label": "BJJ gi / no-gi",
+      "decision_required": "Determine per competition",
+      "targets": [
+        {
+          "id": "SP-0167",
+          "record": {
+            "id": "SP-0167",
+            "label": "Brazilian jiu-jitsu gi",
+            "pass": 1
+          }
+        },
+        {
+          "id": "SP-0168",
+          "record": {
+            "id": "SP-0168",
+            "label": "Brazilian jiu-jitsu no-gi",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Determine per competition"
+    },
+    {
+      "source_label": "Kickboxing",
+      "candidate_existing_id": "SP-0148 / SP-0149 / SP-0150 / SP-0151",
+      "existing_label": "Multiple kickboxing rulesets",
+      "decision_required": "Assign per card or bout",
+      "targets": [
+        {
+          "id": "SP-0148",
+          "record": {
+            "id": "SP-0148",
+            "label": "Kickboxing K-1 rules",
+            "pass": 1
+          }
+        },
+        {
+          "id": "SP-0149",
+          "record": {
+            "id": "SP-0149",
+            "label": "Kickboxing full contact",
+            "pass": 1
+          }
+        },
+        {
+          "id": "SP-0150",
+          "record": {
+            "id": "SP-0150",
+            "label": "Kickboxing low kick",
+            "pass": 1
+          }
+        },
+        {
+          "id": "SP-0151",
+          "record": {
+            "id": "SP-0151",
+            "label": "Kickboxing point fighting",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Assign per card or bout"
+    },
+    {
+      "source_label": "Cricket",
+      "candidate_existing_id": "SP-0124 / SP-0125 / SP-0126",
+      "existing_label": "Test / ODI / T20; other formats exist",
+      "decision_required": "Local league overs may not match international classification",
+      "targets": [
+        {
+          "id": "SP-0124",
+          "record": {
+            "id": "SP-0124",
+            "label": "Cricket (test)",
+            "pass": 1
+          }
+        },
+        {
+          "id": "SP-0125",
+          "record": {
+            "id": "SP-0125",
+            "label": "Cricket (ODI)",
+            "pass": 1
+          }
+        },
+        {
+          "id": "SP-0126",
+          "record": {
+            "id": "SP-0126",
+            "label": "Cricket (T20)",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Local league overs may not match international classification"
+    },
+    {
+      "source_label": "Wushu",
+      "candidate_existing_id": "SP-0159 and other rulesets",
+      "existing_label": "Taolu vs combat formats",
+      "decision_required": "Do not assume from federation alone",
+      "targets": [
+        {
+          "id": "SP-0159",
+          "record": {
+            "id": "SP-0159",
+            "label": "Wushu taolu",
+            "pass": 1
+          }
+        }
+      ],
+      "reviewDecision": "ruleset_or_scope_evidence_required",
+      "automaticDatabaseJoin": false,
+      "reason": "Do not assume from federation alone"
+    },
+    {
+      "source_label": "Multisport",
+      "candidate_existing_id": "NONE",
+      "existing_label": "Multi-sport event parent",
+      "decision_required": "Not sport taxonomy member",
+      "targets": [],
+      "reviewDecision": "event_container_not_taxonomy_member",
+      "automaticDatabaseJoin": false,
+      "reason": "Not sport taxonomy member"
+    }
+  ],
+  "counts": {
+    "routes": 20,
+    "communityLabels": 9,
+    "exactEarlierAdditionMatches": 0,
+    "lexicalAliasCandidates": 5,
+    "unresolvedAliasRules": 20
+  }
+}

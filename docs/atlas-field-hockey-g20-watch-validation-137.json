@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "batch": 137,
+  "checkedAt": "2026-12-20T11:45:36.975Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "verdict": "PASS_bounded_receipt_HOLD_consumer_rights_and_activation",
+  "questionClosed": false,
+  "producerInputs": [
+    {
+      "file": "docs/atlas-field-hockey-g20-watch-137.md",
+      "sha256": "496515af69b8d0a89ac39ae3def22f459d9c55f5cfd32f1e50f9ff9bc0823a06"
+    },
+    {
+      "file": "docs/atlas-field-hockey-g20-watch-137.json",
+      "sha256": "7c06b98cd47ca8affbf1f541652d086abf5e08311b96bf3c74aa2cab5bb84453"
+    }
+  ],
+  "checks": [
+    {
+      "check": "All seven producer input hashes match current local bytes",
+      "result": "PASS"
+    },
+    {
+      "check": "Five source IDs equal atlas-url- plus first 20 SHA256 URL hex characters; null index pointers correctly identify unregistered candidates",
+      "result": "PASS"
+    },
+    {
+      "check": "Five exact source URLs absent from current index; existing schedule seed ID and URL both present in seed file",
+      "result": "PASS"
+    },
+    {
+      "check": "Observed index counts 457 original / 1913 total / 1456 later / 72 referenced agree",
+      "result": "PASS"
+    },
+    {
+      "check": "19 distinct prescribed countries, 38 separately unknown gender-country cells; all live/replay/highlights unknown, null accepted providers/destinations",
+      "result": "PASS"
+    },
+    {
+      "check": "Three guide leads remain provisional national-team scope; no gender/season inheritance, regional provider inference or 72-per-gender assumption",
+      "result": "PASS"
+    },
+    {
+      "check": "Canonical IDs null; all product/import/publication/social/polling activation flags false; zero earned credit and accepted match inventory",
+      "result": "PASS"
+    },
+    {
+      "check": "Private receipt SHA256 matches opaque producer linkage; checked bytes for digest only, no content read or copied into output",
+      "result": "PASS"
+    },
+    {
+      "check": "Public sanitized metadata flag separate from false product publication/activation flags",
+      "result": "PASS"
+    }
+  ],
+  "officialReopens": [
+    {
+      "url": "https://www.fih.hockey/events/fih-pro-league/news/one-month-to-go-the-fih-hockey-pro-league-returns-for-another-thrilling-season",
+      "evidenceRef": "turn991view0",
+      "locator": "lines 89-97,112-123",
+      "finding": "Dated exact-season announcement confirms 2026-27, aggregate 144 matches, separate men/women references, and live/on-demand offer conditional on local broadcast agreements. No country service or gender allocation established."
+    },
+    {
+      "url": "https://www.fih.hockey/events/fih-pro-league/where-to-watch",
+      "evidenceRef": "turn991view1",
+      "locator": "lines 85-130",
+      "finding": "Guide names AU 7plus, CN Shanghai TV, DE MagentaSport for national-team matches. Returned guide has no explicit season/gender allocation; other territory provider cells absent. Missing cells do not establish unavailability."
+    }
+  ],
+  "budget": {
+    "producerReportedQueries": 2,
+    "producerReportedOfficialTextOpens": 5,
+    "producerCounters": "Internally reconciled to five source receipts and two logged queries; historical executions not independently replayed.",
+    "qaQueries": 0,
+    "qaOfficialTextOpens": 2,
+    "qaFailedOpens": 0,
+    "qaRetries": 0,
+    "platformRequests": 0,
+    "termsReopens": 0,
+    "mediaDownloads": 0,
+    "login": 0,
+    "contacts": 0,
+    "spend": 0
+  },
+  "privateArchiveVerification": {
+    "sha256": "77452153dbbc81195896f4842d8565637b710905244956fc26c9e172257783dc",
+    "hashMatch": true,
+    "contentInspected": false,
+    "publicPayload": "Opaque hash linkage only; no restricted interpretation or source corpus."
+  },
+  "summaryCounts": {
+    "countries": 19,
+    "genderCountryCells": 38,
+    "acceptedRightsAllocations": 0,
+    "completeConsumerConclusions": 0,
+    "provisionalCountryProviderLeads": 3,
+    "verifiedMatchInventoryRows": 0
+  },
+  "held": [
+    "Country service availability, account/package terms, blackouts, retention and exact match inventory remain unknown.",
+    "Season 8 / nine teams per gender and schedule-filter details retain producer receipt attribution; independent reopen limited to announcement and guide.",
+    "No consumer entitlement or product publication approval; no universal claim that all facts are protected or all facts cleared."
+  ],
+  "canonicalIds": null,
+  "canonicalEntityIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "newCanonicalEntities": 0,
+  "newEventCredit": 0,
+  "newSourceCredit": 0,
+  "publicGitPublicationEligible": true,
+  "publicGitScope": "Sanitized independent QA receipt, narrow official competition/guide facts, opaque hash metadata only.",
+  "mutations": "Only this validation MD/JSON pair; no producer/index/code/git/UI/DB/jobs changes."
+}

@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "batch": "atlas-fistball-78",
+  "asOfDate": "2026-12-17",
+  "status": "bounded_partial_research_pending_independent_QA",
+  "completed": false,
+  "independentQaStatus": "required_pending",
+  "earnedPoints": 0,
+  "newDiscoveryCredit": 0,
+  "budget": {
+    "primaryTextOpenAttempts": 6,
+    "readablePrimaryTextOpens": 4,
+    "inaccessibleTargets": 2,
+    "searchQueries": 2,
+    "stop": "Hard budget reached; broad calendar answer obtained"
+  },
+  "identity": {
+    "researchCandidate": "SP-0099",
+    "label": "Fistball",
+    "canonicalSportId": null,
+    "limit": "Existing family, not volleyball synonym. No new canonical identity or row-class inheritance."
+  },
+  "inputSnapshots": [
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "55d8023507d180171b6db5b29e19b754ff801899a4300ff54cb1bcc3e35c9a74"
+    },
+    {
+      "path": "docs/data/atlas-sources-reconciled.json",
+      "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a"
+    },
+    {
+      "path": "docs/atlas-guide-research-02.json",
+      "sha256": "e7736a3ad503d7a16187a7e4324203bf92066e3719798966a397e23cd84a4dd2"
+    },
+    {
+      "path": "docs/atlas-research-validation.md",
+      "sha256": "12846e8bc9cf460c495bcd59854704b13d0761c42488ccd3abe21a927a68dc73"
+    },
+    {
+      "path": "docs/atlas-global-expansion-12b.json",
+      "sha256": "cf47cc4e09d2bc22569c11821cd5a18624eeaa3b556a07ef8a03ef31e6cc14f8"
+    },
+    {
+      "path": "docs/atlas-global-validation-12.json",
+      "sha256": "6af94aaea422dfa9f35700e493311dfb0bc41dbf285a3230079f12c873f72504"
+    },
+    {
+      "path": "docs/atlas-viewing-research-01.json",
+      "sha256": "c83cdb338f969b9a16b9b65c3b6e10c0c9aec02e19422103a8e6595ba6c99cc2"
+    },
+    {
+      "path": "docs/atlas-image-research-01.json",
+      "sha256": "b28d903f270412c48e08fbe4fa25fb48116af58282f907bd0064681099ead300"
+    },
+    {
+      "path": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_SOURCE_REGISTRY.csv",
+      "sha256": "b8e68cafc2446af0aeea4b57a5edd399a3c0c8e8b95bef492cc203d9a5709e5b"
+    },
+    {
+      "path": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_SOURCE_REGISTRY.csv",
+      "sha256": "cb28a6691673c1e7a858cb59775085b5b931190ab97e3bee7ffad2e651f33f23"
+    },
+    {
+      "path": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv",
+      "sha256": "22c0000e1753fe046bbcc173b276f01dca077d82d9826d7d095cc8a733c7252e"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://ifa.fistball.sport/downloads/",
+      "normalizedUrl": "https://ifa.fistball.sport/downloads/",
+      "stagingSourceId": "atlas-url-17d42ea7b0c7ed785aaf",
+      "originalSourceIds": [],
+      "indexPresence": "present",
+      "indexReferences": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/0/rule_version/official_index",
+          "role": "research_reference"
+        }
+      ],
+      "canonicalProviderId": null,
+      "access": "readable_primary_text",
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "url": "https://ifafistball.sharepoint.com/%3Af%3A/s/public/EnnK9Vx8xutKjmClEkHnZ1sBO6i4kBWdP7xYLbvbaMxAmw?e=0hszbn",
+      "normalizedUrl": "https://ifafistball.sharepoint.com/%3Af%3A/s/public/EnnK9Vx8xutKjmClEkHnZ1sBO6i4kBWdP7xYLbvbaMxAmw?e=0hszbn",
+      "stagingSourceId": "atlas-url-2145a65cb601757455ab",
+      "originalSourceIds": [],
+      "indexPresence": "present",
+      "indexReferences": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/0/rule_version/official_target",
+          "role": "research_reference"
+        }
+      ],
+      "canonicalProviderId": null,
+      "access": "inaccessible",
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "url": "https://ifa.fistball.sport/events/",
+      "normalizedUrl": "https://ifa.fistball.sport/events/",
+      "stagingSourceId": "atlas-url-4084c9a72428f633c4fa",
+      "originalSourceIds": [
+        "EUR-SRC-017"
+      ],
+      "indexPresence": "present",
+      "indexReferences": [
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "pointer": "/entries/0/existing_source_links/0/url",
+          "role": "research_reference"
+        }
+      ],
+      "canonicalProviderId": null,
+      "access": "readable_primary_text",
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "url": "https://ifafistball.sharepoint.com/%3Af%3A/s/public/EjimG5JeTr9AuT4pdusB5tABcjkO7yGXxRGXf8vHZ_A1Cg?e=UWC0ac",
+      "normalizedUrl": "https://ifafistball.sharepoint.com/%3Af%3A/s/public/EjimG5JeTr9AuT4pdusB5tABcjkO7yGXxRGXf8vHZ_A1Cg?e=UWC0ac",
+      "stagingSourceId": "atlas-url-944d486fb5a2d9e7a42a",
+      "originalSourceIds": [],
+      "indexPresence": "absent_at_pinned_snapshot_not_novelty",
+      "indexReferences": [],
+      "canonicalProviderId": null,
+      "access": "inaccessible",
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "url": "https://ifa.fistball.sport/",
+      "normalizedUrl": "https://ifa.fistball.sport/",
+      "stagingSourceId": "atlas-url-ba8be87c431a52a94486",
+      "originalSourceIds": [],
+      "indexPresence": "absent_at_pinned_snapshot_not_novelty",
+      "indexReferences": [],
+      "canonicalProviderId": null,
+      "access": "readable_primary_text",
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "url": "https://ifa.fistball.sport/end-of-world-tour/",
+      "normalizedUrl": "https://ifa.fistball.sport/end-of-world-tour/",
+      "stagingSourceId": "atlas-url-2671ee12743ce4234cf2",
+      "originalSourceIds": [],
+      "indexPresence": "absent_at_pinned_snapshot_not_novelty",
+      "indexReferences": [],
+      "canonicalProviderId": null,
+      "access": "readable_primary_text",
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "url": "https://www.shtv.de/wp-content/uploads/2025/09/03d_IFA-Spielregeln-2025.pdf#page=11",
+      "normalizedUrl": "https://www.shtv.de/wp-content/uploads/2025/09/03d_IFA-Spielregeln-2025.pdf#page=11",
+      "stagingSourceId": "atlas-url-fb991603df1b03da58bf",
+      "originalSourceIds": [],
+      "indexPresence": "absent_at_pinned_snapshot_not_novelty",
+      "indexReferences": [],
+      "canonicalProviderId": null,
+      "access": "search_metadata_only",
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    }
+  ],
+  "rules": {
+    "status": "partial_metadata_only_current_English_unresolved",
+    "officialIndex": "https://ifa.fistball.sport/downloads/",
+    "officialTarget": "https://ifafistball.sharepoint.com/%3Af%3A/s/public/EnnK9Vx8xutKjmClEkHnZ1sBO6i4kBWdP7xYLbvbaMxAmw?e=0hszbn",
+    "targetResult": "Inaccessible via web tool; no edition text read",
+    "candidateEdition": "German IFA rules effective 2025-04-01",
+    "candidateAdoptedDate": "2024-12-14",
+    "candidateEvidence": "Search metadata for German federation-hosted IFA PDF https://www.shtv.de/wp-content/uploads/2025/09/03d_IFA-Spielregeln-2025.pdf#page=11 identifies IFA publisher and adoption by IFA presidency; not opened in this batch.",
+    "latestEnglishEditionVerified": false,
+    "competitionSpecificAdoptionVerified": false,
+    "basicSummary": {
+      "status": "prior_producer_reobservation_not_fresh_rulebook_validation",
+      "pointer": "docs/atlas-guide-research-02.json#/entries/0/facts/0",
+      "claims": [
+        "Adult outdoor teams have five players on a 50 by 20 metre grass court.",
+        "Three contacts and at most one ground bounce before each contact; competition exceptions need verification.",
+        "Adult divider heights previously summarized as 2 metres for men and 1.90 metres for women."
+      ],
+      "limit": "Prior official World Games overview supports introduction only; scoring targets, substitutions, indoor, youth and 2x2 remain unresolved."
+    },
+    "rightsHold": "Prior publisher restriction on copies/excerpts remains. No rulebook passages, diagrams or translations copied. Metadata inspection grants no reuse or schedule-extraction permission.",
+    "languageHold": "English directories and decision read; German edition metadata only; no accepted technical translation. Retrieval date is not rule effective date or competition adoption."
+  },
+  "calendar": {
+    "publicPath": "IFA Events -> Download International Schedule; Downloads -> Association/Schedule. Linked SharePoint schedule folder is inaccessible via web tool.",
+    "scheduleTarget": "https://ifafistball.sharepoint.com/%3Af%3A/s/public/EjimG5JeTr9AuT4pdusB5tABcjkO7yGXxRGXf8vHZ_A1Cg?e=UWC0ac",
+    "sourceUrl": "https://ifa.fistball.sport/events/",
+    "rows": [
+      {
+        "observationId": "FISTBALL78-01",
+        "title": "EFA Men’s & Women’s Champions Cup indoor",
+        "startDate": "2027-03-05",
+        "endDate": "2027-03-06",
+        "locality": "Oberentfelden",
+        "country": "Switzerland",
+        "publishedClass": "MEN & WOMEN",
+        "variant": "indoor explicit in title",
+        "sourceLocator": "Events lines54–64",
+        "sourceId": "atlas-url-4084c9a72428f633c4fa",
+        "precision": "date_only_parent_edition",
+        "startAtUtc": null,
+        "endAtUtc": null,
+        "timezone": null,
+        "participants": null,
+        "canonicalEventId": null,
+        "canonicalSportId": null,
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false,
+        "editorialApproved": false,
+        "rightsApproved": false,
+        "mediaApproved": false,
+        "viewingApproved": false,
+        "canonicalApproved": false
+      },
+      {
+        "observationId": "FISTBALL78-02",
+        "title": "IFA World Tour Finals 2027",
+        "startDate": "2027-07-22",
+        "endDate": "2027-07-25",
+        "locality": "Vöcklabruck",
+        "country": "Austria",
+        "publishedClass": "Men & WOMEN",
+        "variant": null,
+        "sourceLocator": "Events lines66–74, year explicit in title; 11 December decision line61 preserves 2027 Finals",
+        "sourceId": "atlas-url-4084c9a72428f633c4fa",
+        "precision": "date_only_parent_edition",
+        "startAtUtc": null,
+        "endAtUtc": null,
+        "timezone": null,
+        "participants": null,
+        "canonicalEventId": null,
+        "canonicalSportId": null,
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false,
+        "editorialApproved": false,
+        "rightsApproved": false,
+        "mediaApproved": false,
+        "viewingApproved": false,
+        "canonicalApproved": false
+      },
+      {
+        "observationId": "FISTBALL78-03",
+        "title": "IFA 2027 Men’s World Championship",
+        "startDate": "2027-10-12",
+        "endDate": "2027-10-17",
+        "locality": "Novo Hamburgo",
+        "country": "Brazil",
+        "publishedClass": "MEN",
+        "variant": null,
+        "sourceLocator": "Events lines134–144; homepage lines126–136",
+        "sourceId": "atlas-url-4084c9a72428f633c4fa",
+        "precision": "date_only_parent_edition",
+        "startAtUtc": null,
+        "endAtUtc": null,
+        "timezone": null,
+        "participants": null,
+        "canonicalEventId": null,
+        "canonicalSportId": null,
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false,
+        "editorialApproved": false,
+        "rightsApproved": false,
+        "mediaApproved": false,
+        "viewingApproved": false,
+        "canonicalApproved": false
+      },
+      {
+        "observationId": "FISTBALL78-04",
+        "title": "IFA Masters World Cup 2027",
+        "startDate": "2027-10-21",
+        "endDate": "2027-10-24",
+        "locality": "Novo Hamburgo",
+        "country": "Brazil",
+        "publishedClass": "MEN & WOMEN",
+        "variant": null,
+        "sourceLocator": "Events lines145–155; Masters age thresholds unspecified",
+        "sourceId": "atlas-url-4084c9a72428f633c4fa",
+        "precision": "date_only_parent_edition",
+        "startAtUtc": null,
+        "endAtUtc": null,
+        "timezone": null,
+        "participants": null,
+        "canonicalEventId": null,
+        "canonicalSportId": null,
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false,
+        "editorialApproved": false,
+        "rightsApproved": false,
+        "mediaApproved": false,
+        "viewingApproved": false,
+        "canonicalApproved": false
+      }
+    ],
+    "limits": [
+      "Four selected date-only parent editions, not a complete calendar or paired games.",
+      "Current IFA page names Brazil for 2027 men’s Worlds. Historical German-host withdrawal does not mean championship cancellation.",
+      "11 December 2026 decision ends World Tour after 2026 but explicitly preserves 2027 Finals. Independent Club World Cup concept from 2028 is a proposal, no event inferred.",
+      "Homepage retains a 2026 women’s event card while Events lists 2027; no women’s championship row admitted here.",
+      "No discovery credit: existing institution/calendar reobservations and full canonical reconciliation pending."
+    ]
+  },
+  "decision": {
+    "url": "https://ifa.fistball.sport/end-of-world-tour/",
+    "publishedDate": "2026-12-11",
+    "locator": "lines48–61",
+    "summary": "World Tour series ends after 2026; 2027 Vöcklabruck Finals expressly continue; a proposed independent Club World Cup from 2028 awaits concept development and 2027 Board proposal."
+  },
+  "mediaAndWatch": {
+    "newMediaEvidence": false,
+    "localPhotoReference": "docs/atlas-image-research-01.json#/entries/3 (IMG-004)",
+    "localWatchReference": "docs/atlas-viewing-research-01.json#/rows/1",
+    "encounteredCalendarReferences": [
+      "The World Games 2022 YouTube link: historical only",
+      "Fistball TV link: directory only"
+    ],
+    "currentEventMarketDestinationVerified": false,
+    "hold": "Existing photo personality/license and platform-transition holds unchanged. No linked media opened, downloaded, previewed or published; page image references confer no license."
+  },
+  "holds": [
+    "Independent producer QA required; zero earned points and no acceptance claimed.",
+    "Check immutable original event ledger and canonical records before assigning novelty; index or label absence is not novelty.",
+    "Recheck latest edition and competition adoption before editorial use; calendar at season start and before event use.",
+    "Public access is not permission to extract or republish. No accounts, outreach, spend, UI, DB, imports or jobs."
+  ],
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "editorialApproved": false,
+  "rightsApproved": false,
+  "mediaApproved": false,
+  "viewingApproved": false,
+  "canonicalApproved": false,
+  "asOfUtc": "2026-12-17T21:53:10.631Z",
+  "indexCountsAtRead": {
+    "originalUrlGroups": 457,
+    "totalUrlGroups": 1741,
+    "newResearchUrls": 1284,
+    "referencedExistingUrls": 58
+  }
+}

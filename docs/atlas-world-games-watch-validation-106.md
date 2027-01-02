@@ -1,0 +1,11 @@
+# Independent World Games watch QA106
+
+**PASS for the bounded historical receipt only; current rights and activation HOLD. Zero credit, all gates false.** The [machine review](atlas-world-games-watch-validation-106.json) records exact input hashes, normalized source IDs, independent locators and all19market checks.
+
+Read [terms/privacy](https://www.theworldgames.org/contents/The-IWGA-15/Terms_of_Service_and_Privacy_Policy-1055) first. No public-text acquisition prohibition was observed; this does not establish reuse or automation permission. Its account discussion is not streaming entitlement or login proof. The policy visibly reports10January2025as its update date.
+
+The independently readable [July notice](https://www.theworldgames.org/news/The-World-Games-Live-to-take-The-World-Games-2025-to-the-next-level-2670) and [April notice](https://www.theworldgames.org/news/100-Days-to-Go-IWGA-announces-broadcast-deals-for-The-World-Games-2025-in-Chengdu-2646) confirm7–17August2025and the historical platform announcement. Six named G20 partner groupings match. The34sport streaming/ceremonies, subsequentVoD and dailyhighlights statements are announced coverage, not executed session inventory or current replay evidence. Mainland China/HKSAR/MSAR remain distinct; Latin America is not expanded into countries. Embedding language does not grant general footage reuse.
+
+All19unique G20 rows preserve unknown current live/replay/highlights/audio, country service, account/package and subnational restrictions, with null destinations. Three of four input hashes match; the mutable run ledger changed after the producer observation, recorded separately as as-of drift. All five URL hashes, summary hashes and index-match lists recompute. Hashes prove retained strings, not publisher-body integrity. Source locators resolve in the readable notices. No2029, entire-sport or federation-competition inheritance is accepted.
+
+Used3official text opens, terms first; zero queries or retries. The failed PDF and JavaScript shell were not reopened. Report snippets, regional lists and discipline-specific leads remain held; changing names require reconciliation rather than alias inference. Only this validation pair was written; no producer/code/index/Git/DB/UI/jobs/media/accounts/playback/spending changes.

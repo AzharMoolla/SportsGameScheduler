@@ -1,0 +1,124 @@
+{
+  "competition": "Liga Guerreras Iberdrola",
+  "edition": "2026/27",
+  "sport": "handball",
+  "gender": "women",
+  "country": "ES",
+  "phase": "regular season",
+  "coverageWindow": {
+    "start": "2027-01-07",
+    "end": "2027-01-19"
+  },
+  "nativeCompetition": {
+    "seasonId": "1038107",
+    "id": "211439",
+    "sampleOfficialRoundUrl": "https://resultadosbalonmano.isquad.es/competicion.php?id=1038107&id_ambito=1&id_categoria=3018&id_competicion=211439&id_superficie=1&id_territorial=9999&iframe=0&jornada=26&seleccion=0"
+  },
+  "fixtures": [
+    {
+      "round": 13,
+      "home": "Grafometal Sporting La Rioja",
+      "away": "Conservas Orbe Zendal BM Porriño",
+      "venue": "Palacio de los Deportes de La Rioja",
+      "city": "Logroño",
+      "date": "2027-01-10",
+      "precision": "minute",
+      "local": "2027-01-10T11:15:00+01:00",
+      "utc": "2027-01-10T10:15:00Z",
+      "timeZone": "Europe/Madrid",
+      "nativeMatchId": null,
+      "sources": [
+        "https://www.rfebm.com/definidos-los-proximos-partidos-televisados-de-la-liga-guerreras-iberdrola/",
+        "https://viuucal.com/es/c/viuu/mostra-federacio-catalana-d-handbol",
+        "https://resultadosbalonmano.isquad.es/resultados_completos.php?id=0&seleccion=0"
+      ],
+      "sourceConflict": "The RFEBM bulk results table recorded 9 January 00:00 as a placeholder, with the same venue. The targeted RFEBM revision, regional calendar and RTVE all support Sunday 10 January. External ID 12050 belongs only to a third-party record with the stale date."
+    },
+    {
+      "round": 14,
+      "home": "Zonzamas Plus Car Lanzarote",
+      "away": "Elda Prestigio",
+      "venue": "Pabellón Municipal de San Bartolomé",
+      "city": "San Bartolomé, Lanzarote",
+      "date": "2027-01-17",
+      "precision": "date_only_pending_clock_confirmation",
+      "nativeMatchId": null,
+      "local": null,
+      "utc": null,
+      "timeZone": "Atlantic/Canary",
+      "sources": [
+        "https://www.rfebm.com/definidos-los-proximos-partidos-televisados-de-la-liga-guerreras-iberdrola/",
+        "https://resultadosbalonmano.isquad.es/equipo.php?id=1038107&id_equipo=222117&seleccion=0",
+        "https://viuucal.com/es/c/viuu/mostra-federacio-catalana-d-handbol"
+      ],
+      "clockEvidence": {
+        "rfebmRaw": "12:00",
+        "rfebmTimeZone": "Unspecified",
+        "possibleVenueLocal": "2027-01-17T11:00:00+00:00",
+        "possibleUtc": "2027-01-17T11:00:00Z",
+        "regionalCalendarExportUtc": "2027-01-17T10:00:00Z",
+        "otherClockEvidence": "LVScore explicitly shows 11:00 Europe/London, corroborating 11:00 UTC and likely RFEBM mainland convention.",
+        "otherClockSource": "https://www.lvscore.com/handball/match/lanzarote-zonzamas-bm-elda-prestigio-2mdzqhcz/",
+        "holdReason": "The regional calendar export emits 10:00 UTC. Hold the 11:00 UTC lead until a club or programme resolves the offset."
+      }
+    }
+  ],
+  "watch": [
+    {
+      "round": 13,
+      "country": "ES",
+      "provider": "RTVE",
+      "services": [
+        "Teledeporte linear",
+        "RTVE Play"
+      ],
+      "type": "live",
+      "evidenceTier": "published_dated_programme_and_federation_linear_confirmation",
+      "programmeClockRole": "RTVE Play coverage start",
+      "programmeLocal": "2027-01-10T11:10:00+01:00",
+      "programmeUtc": "2027-01-10T10:10:00Z",
+      "programmeTimeZone": "Europe/Madrid",
+      "programmeSlug": "balonmano-la-rioja-porrino-liga-guerreras-iberdrola",
+      "programmeId": null,
+      "sources": [
+        "https://www.rtve.es/play/videos/directo/canales-lineales/balonmano-la-rioja-porrino-liga-guerreras-iberdrola/",
+        "https://www.rfebm.com/definidos-los-proximos-partidos-televisados-de-la-liga-guerreras-iberdrola/"
+      ]
+    },
+    {
+      "round": 14,
+      "country": "ES",
+      "provider": "RTVE",
+      "services": [
+        "Teledeporte linear"
+      ],
+      "type": "live",
+      "evidenceTier": "federation_dated_selection",
+      "programmeLocal": null,
+      "programmeUtc": null,
+      "programmeId": null,
+      "sources": [
+        "https://www.rfebm.com/definidos-los-proximos-partidos-televisados-de-la-liga-guerreras-iberdrola/"
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "scope": "AR, GB, US, CA, PT and other markets",
+      "reason": "No match-specific local rights citation surfaced. RTVE warns of programme-level territorial restrictions and its generic international offer cannot substantiate this match.",
+      "source": "https://www.rtve.es/rtve/20260209/preguntas-frecuentes-sobre-rtve-play/16930366.shtml"
+    },
+    {
+      "scope": "replay availability, January 17 RTVE exact programme start and individual federation match IDs",
+      "reason": "No supported first-party metadata was published or retrievable."
+    }
+  ],
+  "effort": {
+    "batchElapsedSeconds": 270,
+    "wallClockWindow": "Shared discovery and concurrent competition research",
+    "sharedDiscoverySearchPhrases": 10,
+    "competitionSearchPhrases": 17
+  },
+  "researchOnly": true,
+  "publicationEligible": false
+}

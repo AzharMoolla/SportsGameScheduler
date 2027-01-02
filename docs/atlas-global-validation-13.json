@@ -1,0 +1,616 @@
+{
+  "schemaVersion": 1,
+  "completedAt": "2026-12-17T10:12:36.300Z",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "countryCoverageComplete": false,
+  "comparison": {
+    "indexGroups": 1118,
+    "rows": 44,
+    "distinctUrls": 44,
+    "idMismatches": 0,
+    "normalizationMismatches": 0,
+    "existingRows": 4,
+    "newUrls": 40,
+    "producerNoveltyDifferences": [],
+    "nonFalseFlags": [],
+    "parts": {
+      "13a": {
+        "rows": 20,
+        "sha256": "7528a018b2daafda52d268f6376761143a1d27ae961b56e9f4d110bcae14a969",
+        "existingRows": 2
+      },
+      "13b": {
+        "rows": 24,
+        "sha256": "7a9caa801b04732ae438eb08afa09e933390cc869a9b3ea52d65dbedceb51734",
+        "existingRows": 2
+      }
+    }
+  },
+  "geography": [
+    {
+      "part": "13a",
+      "isoAlpha3": "NAM",
+      "m49": "516",
+      "matches": true
+    },
+    {
+      "part": "13a",
+      "isoAlpha3": "BWA",
+      "m49": "072",
+      "matches": true
+    },
+    {
+      "part": "13a",
+      "isoAlpha3": "LSO",
+      "m49": "426",
+      "matches": true
+    },
+    {
+      "part": "13a",
+      "isoAlpha3": "SWZ",
+      "m49": "748",
+      "matches": true
+    },
+    {
+      "part": "13a",
+      "isoAlpha3": "MWI",
+      "m49": "454",
+      "matches": true
+    },
+    {
+      "part": "13a",
+      "isoAlpha3": "MOZ",
+      "m49": "508",
+      "matches": true
+    },
+    {
+      "part": "13a",
+      "isoAlpha3": "ZMB",
+      "m49": "894",
+      "matches": true
+    },
+    {
+      "part": "13b",
+      "isoAlpha3": "IRL",
+      "m49": "372",
+      "matches": true
+    },
+    {
+      "part": "13b",
+      "isoAlpha3": "NLD",
+      "m49": "528",
+      "matches": true
+    },
+    {
+      "part": "13b",
+      "isoAlpha3": "ITA",
+      "m49": "380",
+      "matches": true
+    },
+    {
+      "part": "13b",
+      "isoAlpha3": "PRT",
+      "m49": "620",
+      "matches": true
+    },
+    {
+      "part": "13b",
+      "isoAlpha3": "ESP",
+      "m49": "724",
+      "matches": true
+    },
+    {
+      "part": "13b",
+      "isoAlpha3": "BEL",
+      "m49": "056",
+      "matches": true
+    },
+    {
+      "part": "13b",
+      "isoAlpha3": "DNK",
+      "m49": "208",
+      "matches": true
+    }
+  ],
+  "budget": {
+    "primaryOpens": 8,
+    "queries": 0
+  },
+  "newFinding": {
+    "source": "EXP13B-011",
+    "url": "https://calendario.adesp.es/federacion/pelota/",
+    "ref": "turn412view2",
+    "line": 143,
+    "status": "bulk_acquisition_reuse_permission_hold",
+    "evidence": "Publisher explicitly reserves database rights and prohibits mass extraction/reuse without authorization. No bulk acquisition allowed on readability alone. Selected provisional dates need organizer corroboration."
+  },
+  "sampleChecks": [
+    {
+      "ref": "turn412view1",
+      "result": "Four Bizkaia dates and local clock strings supported; no timezone or participantfixture inferred; taekwondo competition classification still requires programme check."
+    },
+    {
+      "refs": [
+        "turn412view3",
+        "turn420view3"
+      ],
+      "result": "GAA2027booklet and21Nov2026approval supported; About page32counties and international branches independently justify jurisdiction separate from M49Ireland; no audience metrics adopted."
+    },
+    {
+      "refs": [
+        "turn412view0",
+        "turn420view0"
+      ],
+      "result": "Both Namibia concept-note accesses failed; collector36games/7regions remain proposedtargets, not independently verifiedoutputs."
+    },
+    {
+      "ref": "turn420view1",
+      "result": "Mozambique law PDF38pages but0readablelines; no effective law conclusions."
+    },
+    {
+      "ref": "turn420view2",
+      "result": "Mozambique ministrynews failed; original search-only observation retained."
+    },
+    {
+      "ref": "turn412view2",
+      "result": "ADESPFeb4-7 andFeb19-21 youthdates supported; venuesunassigned and changeswarning explicit;26count not accepted as verifiednew events."
+    }
+  ],
+  "limitations": [
+    "Malawi31affiliation/category claim not independently reopened within budget; retain producer attribution",
+    "No source-wide rights, countries surveyed, canonical novelty or production approval",
+    "No local-time UTC conversion or feed/calendar harvesting"
+  ],
+  "rowReconciliation": [
+    {
+      "part": "13a",
+      "id": "EXP13A-001",
+      "url": "https://www.bnsc.co.bw/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "inspected"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-002",
+      "url": "https://www.bnsc.co.bw/national-sport-associations",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [
+        null
+      ],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-003",
+      "url": "https://sportscouncil.org.sz/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-004",
+      "url": "https://eocga.org.sz/associations/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "inspected"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-005",
+      "url": "https://www.namsportsportal.com/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-006",
+      "url": "https://www.namsportsportal.com/federations",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-007",
+      "url": "https://www.namsportsportal.com/calendar",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-008",
+      "url": "https://www.mec.gov.mz/noticias/?p=505",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-009",
+      "url": "https://lsrcnb.blogspot.com/p/about.html",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-010",
+      "url": "https://www.mysa.gov.zm/wp-content/uploads/2024/09/COMMUNICATION-STRATEGY.pdf",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-011",
+      "url": "https://malawisport.mw/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-012",
+      "url": "https://www.moc.org.mw/associations/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [
+        null
+      ],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "inspected"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-013",
+      "url": "https://moysc.gov.mw/publicnews/01kv8b2e584b77m6pfkhy6c1jt",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "inspected"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-014",
+      "url": "https://www.moe.gov.na/index.php/dep/department-youth-sports/directorate-of-sports",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-015",
+      "url": "https://msyns.gov.na/documents/370787/911766/Indigenous%2BGames%2BUpdated%2BConcept%2BNote%2B%28002%29.pdf/cea28645-e25c-7a7c-096e-e7f2c04666d1?download=true&t=1656495439178&version=1.0",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "inspected"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-016",
+      "url": "https://www.mysa.gov.zm/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-017",
+      "url": "https://www.unicef.org/lesotho/media/1566/file/UNICEF-Lesotho-Life-Skills-Training-Manual-2026.pdf",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "inspected"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-018",
+      "url": "https://www.parlamento.mz/wp-content/uploads/2022/02/Lei-de-Desporto.pdf",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-019",
+      "url": "https://nbcnews.na/index.php/node/116884",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "inspected"
+    },
+    {
+      "part": "13a",
+      "id": "EXP13A-020",
+      "url": "https://nbcnews.na/node/119586",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "inspected"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-001",
+      "url": "https://camogie.ie/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "readable"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-002",
+      "url": "https://www.knkb.nl/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [
+        null
+      ],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "readable"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-003",
+      "url": "https://www.federbocce.it/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "readable"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-004",
+      "url": "https://fpjt.pt/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-005",
+      "url": "https://fepelota.com/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "readable"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-006",
+      "url": "https://www.petanque.be/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-007",
+      "url": "https://www.dsu.dk/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-008",
+      "url": "https://www.knkb.nl/kaatsen-op-school",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-009",
+      "url": "https://www.gaa.ie/api/images/image/upload/fl_attachment/prd/umdqsbqqaz0qjnnh48yo.pdf",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-010",
+      "url": "https://www.bizkaiafrontoia.eus/es/pelota/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "readable"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-011",
+      "url": "https://calendario.adesp.es/federacion/pelota/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "readable"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-012",
+      "url": "https://www.fisbb.app/calendario-federale/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-013",
+      "url": "https://www.petanque13.be/fr",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-014",
+      "url": "https://squaredancedanmark.dk/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "readable"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-015",
+      "url": "https://www.federbocce.it/raffa/calendari/pdf/2027-9/6782-serie-a2-girone-2-centro-sud/file.html",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-016",
+      "url": "https://camogie.ie/fixtures-results/very-ireland-camogie-leagues/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-017",
+      "url": "https://ipdj.gov.pt/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "readable"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-018",
+      "url": "https://www.liguehandisport.be/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-019",
+      "url": "https://skak.dk/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-020",
+      "url": "https://www.fepelota.com/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-021",
+      "url": "https://camogie.ie/fixtures-results/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [
+        null
+      ],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "readable"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-022",
+      "url": "https://camogie.ie/news/camogie-master-fixtures-plan-2027/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-023",
+      "url": "https://squaredancedanmark.dk/da-dk/historik/convention.aspx",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "13b",
+      "id": "EXP13B-024",
+      "url": "https://www.knkb.nl/wedstrijden",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-17",
+  "productionActivation": false,
+  "globalRankingReady": false,
+  "nextReviewAt": "2027-03-17",
+  "observationKey": ["source", "wave", "question", "denominator", "market", "entity", "metric"],
+  "cohorts": [
+    {
+      "id": "ipsos-us-2025-fandom-adults",
+      "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2025-03/Sports%20Poll%20Topline%203.10.2025.pdf",
+      "wave": "2025-02-14/2025-02-16",
+      "question": "Q3 fandom",
+      "denominator": "US adults age 18+",
+      "sample": 1026,
+      "method": "probability-based KnowledgePanel",
+      "reportedMarginOfError": 3.2,
+      "market": "US",
+      "metric": "self_reported_fandom_percent",
+      "page": 8,
+      "entityValues": [
+        {"entity":"NFL","parentSport":"american_football","value":45},
+        {"entity":"MLB","parentSport":"baseball","value":34},
+        {"entity":"NCAA football","parentSport":"american_football","value":32},
+        {"entity":"NBA and NCAA men's basketball combined","parentSport":"basketball","value":29},
+        {"entity":"Hockey","parentSport":"hockey","value":19},
+        {"entity":"Women's basketball combined","parentSport":"basketball","value":15},
+        {"entity":"Motor racing","parentSport":"motorsport","value":15},
+        {"entity":"Boxing","parentSport":"combat_sports","discipline":"boxing","value":14},
+        {"entity":"Golf tours combined","parentSport":"golf","value":14},
+        {"entity":"Tennis","parentSport":"tennis","value":13}
+      ],
+      "usage":"dated_cohort_research_only"
+    },
+    {
+      "id":"ipsos-us-2026-full-game-recall-adults",
+      "source":"https://www.ipsos.com/en-us/americans-show-increased-concerns-about-sports-betting",
+      "wave":"2026-03-20/2026-03-22",
+      "question":"entire game watched in preceding year",
+      "denominator":"US adults age 18+",
+      "sample":1020,
+      "method":"probability-based KnowledgePanel",
+      "reportedMarginOfError":3.2,
+      "market":"US",
+      "metric":"self_reported_full_game_viewing_percent",
+      "entityValues":[
+        {"entity":"NFL","parentSport":"american_football","value":55},
+        {"entity":"NCAA football","parentSport":"american_football","value":37},
+        {"entity":"MLB","parentSport":"baseball","value":36},
+        {"entity":"NBA","parentSport":"basketball","value":29},
+        {"entity":"NCAA men's basketball","parentSport":"basketball","value":28}
+      ],
+      "usage":"dated_cohort_research_only"
+    },
+    {
+      "id":"researchco-ca-2024-league-fandom-adults",
+      "source":"https://researchco.ca/wp-content/uploads/2024/11/Release_ProFootball_CAN_13Nov2024.pdf",
+      "wave":"2024-11-01/2024-11-03",
+      "question":"considers self a fan of named league",
+      "denominator":"Canadian adults",
+      "sample":1000,
+      "method":"online survey weighted by age, gender and region",
+      "reportedMarginOfError":3.1,
+      "marginInterpretation":"source-reported nominal figure; probability-sample confidence interval not established",
+      "market":"CA",
+      "metric":"self_reported_league_fandom_percent",
+      "page":1,
+      "entityValues":[
+        {"entity":"NHL","parentSport":"hockey","value":60},
+        {"entity":"NFL","parentSport":"american_football","value":39},
+        {"entity":"NBA","parentSport":"basketball","value":38},
+        {"entity":"CFL","parentSport":"american_football","value":33},
+        {"entity":"MLB","parentSport":"baseball","value":33},
+        {"entity":"MLS","parentSport":"soccer","value":26}
+      ],
+      "usage":"historical_benchmark_find_newer_wave"
+    }
+  ],
+  "identityReview":{
+    "boxing":{"canonicalParent":"combat_sports","independentCanonicalKey":null},
+    "mma":{"canonicalParent":"combat_sports","independentCanonicalKey":null},
+    "swimming":{"canonicalParent":null,"independentCanonicalKey":null},
+    "gymnastics":{"canonicalParent":null,"independentCanonicalKey":null},
+    "badminton":{"canonicalParent":null,"independentCanonicalKey":null},
+    "table_tennis":{"canonicalParent":null,"independentCanonicalKey":null},
+    "competitionUuidJoinsVerified":false
+  },
+  "seedReview":{
+    "gwi2025":"public summary switches denominators; exact fieldwork/question harmonization unknown; hold automatic cross-sport scoring",
+    "f12025":"827m confirmed as rights-holder estimated fanbase; no independent cross-league cohort",
+    "nba2025":"combined national-network audience is not global fanbase",
+    "nfl2025":"US telecast window measure differs from individual game audiences",
+    "icc2023":"viewer-minutes cannot be sorted with people",
+    "pl2025":"estimated following must not be mixed with cumulative live-TV audience"
+  },
+  "rights":{"reportTextCopied":false,"graphicsCopied":false,"automaticBulkReuseApproved":false,"sourceTermsReviewRequiredBeforeProduction":true},
+  "openWork":["newer Canadian matched wave","global methodology-backed cohort","canonical competition UUID matching","regional expansion beyond CA and US","same-study sport coverage for unmeasured sports","review production reuse terms"]
+}

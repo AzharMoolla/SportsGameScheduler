@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "batch": "286",
+  "asOf": "2026-12-20T22:08:25.1806815Z",
+  "status": "offline_overlap_no_delta_policy_hold",
+  "earnedPoints": 0,
+  "newSources": 0,
+  "newParentObservations": 0,
+  "completedObjectivesAdded": 0,
+  "overlap": {
+    "sourceUrl": "https://www.cmas.org/underwater-hockey-events/2027-cmas-world-championships-underwater-hockey-elite.html",
+    "indexPointer": "/sources/1362",
+    "holdRef": "docs/atlas-acquisition-holds-177.json#/entries/0",
+    "existing": true,
+    "watchSubjectRef": "docs/atlas-underwater-hockey-watch-169.json#/subject",
+    "holdId": "H177-CMAS-UWH",
+    "sourceId": "atlas-url-0017c049a90cef2f802d",
+    "parentRef": "docs/data/atlas-reviewed-event-capsules-84.json#/observations/4",
+    "decision": "Already captured exact edition and parked policy_stop; no rediscovery or alternate acquisition.",
+    "observationIdentity": "research82-cmas-elite-2027"
+  },
+  "inputs": [
+    {
+      "path": "docs/atlas-acquisition-holds-177.json",
+      "sha256": "550ce9529ea422126cc4fd825ca3c71d571fed1238cb07ea50024ff7b44f4155"
+    },
+    {
+      "path": "docs/atlas-underwater-hockey-82.json",
+      "sha256": "37a5fcd08b0317a08a8733a8ccaf942b06eb135e17a0aa24bac749eb5157a026"
+    },
+    {
+      "path": "docs/atlas-underwater-hockey-watch-169.json",
+      "sha256": "d58a4c2993f65ee864168658912b5ea8d83bb3a999d25204dfff26f6cb46f249"
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "87cd26bcafe9ce0fb641a2d37bde98fb0a7c9bd5c55709479b521f1c03eff5a0"
+    }
+  ],
+  "requestLedger": {
+    "networkRequests": 0,
+    "reason": "Local hold and source-index exact overlap resolved task.",
+    "searchQueries": 0,
+    "textOpens": 0,
+    "downloads": 0
+  },
+  "observations": [],
+  "policy": {
+    "resume": "Applicable permission or qualified source-policy review AND meaningful exact-edition guide/inventory or country service-policy change; separately accepted legal-window, inventory and authorized playback checks.",
+    "status": "existing_policy_stop_preserved",
+    "permissionEstablished": false,
+    "sourceBodiesStored": false
+  },
+  "viewing": {
+    "completeCountryBaselines": 0,
+    "sovereignG20Markets": 19,
+    "playbackObserved": false,
+    "status": "unknown"
+  },
+  "gates": {
+    "consumer": false,
+    "newPollingJobs": false,
+    "promotion": false,
+    "social": false,
+    "rights": false,
+    "media": false,
+    "production": false,
+    "import": false,
+    "playback": false,
+    "publication": false,
+    "viewing": false
+  },
+  "inference": "Retained URL/status only. No date, place, age, sex, division, time, timezone or live status inferred or recopied.",
+  "verification": {
+    "testsRun": false,
+    "independentQaPerformed": false,
+    "gitOperationsPerformed": false,
+    "localPointersResolved": true,
+    "inputHashesComputed": true,
+    "indexChanged": false,
+    "databaseChanged": false,
+    "spend": 0
+  }
+}

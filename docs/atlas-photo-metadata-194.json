@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "batch": 194,
+  "observedAt": "2026-12-20T13:55:57.258Z",
+  "status": "held_metadata_only_pending_independent_qa",
+  "scope": "At most one Boccia and one Ultimate photo candidate; public file-page text metadata only",
+  "publicOriginalMetadataGitEligible": true,
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "objectivesCompleted": 0,
+  "countryBaselinesCompleted": 0,
+  "newSportsCredited": 0,
+  "newEventsCredited": 0,
+  "newProvidersCredited": 0,
+  "canonicalIds": null,
+  "inputSnapshots": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "file": "AGENT_PROJECT_PLAYBOOK.md",
+      "sha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae"
+    },
+    {
+      "file": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4"
+    },
+    {
+      "file": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "213eb93b52144893adb3fcc3516e52f112bef1bfeef5427d1f4dc319b8ce39af"
+    },
+    {
+      "file": "docs/atlas-media-references-26.json",
+      "sha256": "091997dc56a8f969bbbfb04bcb1ee523832dbcbc7703cae76f283c4a04ee1583"
+    },
+    {
+      "file": "docs/atlas-photo-reference-76.json",
+      "sha256": "82b099e3706327f528fb568c08237bdf4c8110759d0116b9c7826f7f2417a6a4"
+    },
+    {
+      "file": "docs/atlas-photo-reference-validation-76.json",
+      "sha256": "13f069f7d15d4e6fdaacfe6da44f8a31365a740d041cdfd07ee6cd6c2475a407"
+    },
+    {
+      "file": "docs/atlas-photo-metadata-115.json",
+      "sha256": "c4e64a704627bbe676b9d0411083b4491a59ecb0400ca7bc66d192ac3b635afd"
+    },
+    {
+      "file": "docs/atlas-photo-metadata-validation-115.json",
+      "sha256": "78066409ddc514af3af795aa8a0b31a00c9046525b5d732947ee12e4b89e9b37"
+    },
+    {
+      "file": "docs/atlas-boccia-calendar-watch-179.json",
+      "sha256": "f7509d8f95ac87db137b2cd6be1931e2b14476b7ed59d1696cc0ce18e1056c0b"
+    },
+    {
+      "file": "docs/atlas-boccia-calendar-watch-validation-179.json",
+      "sha256": "b2b7ab184a4bee17e2a3e57627a2c0d14a8972a6097663c28d4d565cb5e2d863"
+    },
+    {
+      "file": "docs/atlas-ultimate-calendar-watch-190.json",
+      "sha256": "41045cfec7b7a6e671c2ee516f99de38d3f2d1a87abcddf704e0dc8f4942afe1"
+    },
+    {
+      "file": "docs/atlas-ultimate-calendar-watch-validation-190.json",
+      "sha256": "8bb618ad14e02b9894f4354f53a947a107b401b3434bab117032116d7dde12e0"
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e"
+    }
+  ],
+  "sourceIndexSnapshot": {
+    "file": "docs/data/atlas-research-source-index.json",
+    "sha256": "ef6340d5ce073c0144551c38eb51789b64bc0d4b10b0b62c59ec47be12465a9f",
+    "sourceCount": 2102,
+    "method": "One immutable byte buffer for hash, parsed pointers and URL comparison; no index write"
+  },
+  "priorReconciliation": {
+    "duplicateChecks": [
+      {
+        "candidateId": "PHOTO194-01",
+        "needles": [
+          "Paralympics Beijing 2008 506.JPG",
+          "Paralympics_Beijing_2008_506.JPG",
+          "PHOTO194-01"
+        ],
+        "topLevelDocsJsonMatches": [],
+        "indexMatches": []
+      },
+      {
+        "candidateId": "PHOTO194-02",
+        "needles": [
+          "Frisbee catch.jpg",
+          "Frisbee_catch.jpg",
+          "PHOTO194-02"
+        ],
+        "topLevelDocsJsonMatches": [],
+        "indexMatches": []
+      }
+    ],
+    "prior76And115Unchanged": true,
+    "noveltyClaim": false,
+    "sourceIdPolicy": "Shared normalizeUrl plus SHA256 first20 hex with atlas-url- prefix. Exact URL/source IDs are staging identifiers only; not image/entity identity."
+  },
+  "candidates": [
+    {
+      "id": "PHOTO194-01",
+      "sportLabel": "Boccia",
+      "retainedIdentity": {
+        "sportCandidate": "SP-0274",
+        "guideId": "GUIDE-02-02",
+        "federationSource": "P3-SRC-0185",
+        "contextFile": "docs/atlas-boccia-calendar-watch-179.json"
+      },
+      "filePageUrl": "https://commons.wikimedia.org/wiki/File:Paralympics_Beijing_2008_506.JPG",
+      "title": "Paralympics Beijing 2008 506.JPG",
+      "pageId": null,
+      "returnedRevisionId": "1194707491",
+      "depictionClaimParaphrase": "Description identifies a Beijing 2008 Boccia contest between Roger Aandalen and Takayuki Hirose.",
+      "authorDeclared": "Stig Morten Skjæran",
+      "sourceDeclared": "Own work",
+      "dateDeclared": "08.09.2008",
+      "metadataConflict": "Summary date and EXIF generation date (10 September 2008) differ; capture date unresolved.",
+      "declaredLicense": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alternativeLicense": "GFDL 1.2 or later; page allows license choice; alternative not evaluated for reuse.",
+      "licensePageOpened": false,
+      "vrtPermissionNotice": null,
+      "attributionDraft": "Paralympics Beijing 2008 506.JPG — Stig Morten Skjæran, via Wikimedia Commons; CC BY-SA 3.0. Link file and license; identify changes.",
+      "changesMade": "None; metadata research only",
+      "shareAlike": true,
+      "declaredConditions": [
+        "Attribution and license link",
+        "Disclose changes",
+        "No implied endorsement",
+        "Same or compatible license for adaptations"
+      ],
+      "knownLimitations": [
+        "Historical Boccia context only, distinct from bocce/pétanque; no BC class or disability eligibility inferred.",
+        "Authorship and permission declarations not independently verified; date conflict held."
+      ],
+      "evidence": {
+        "ref": "turn1148view0",
+        "locators": [
+          "121–124 description/date/source/author",
+          "131–147 licenses/choice",
+          "223 EXIF date",
+          "324 revision"
+        ],
+        "cacheLabel": "2 months ago"
+      },
+      "sceneVerified": false,
+      "rightsVerified": false,
+      "designApproved": false,
+      "publicationEligible": false,
+      "canonicalSportId": null,
+      "status": "held_metadata_candidate"
+    },
+    {
+      "id": "PHOTO194-02",
+      "sportLabel": "Ultimate",
+      "retainedIdentity": {
+        "contextFile": "docs/atlas-ultimate-calendar-watch-190.json",
+        "canonicalSportId": null,
+        "note": "190 did not establish a matching local sport/guide identity; no new identity created."
+      },
+      "filePageUrl": "https://commons.wikimedia.org/wiki/File:Frisbee_catch.jpg",
+      "title": "Frisbee catch.jpg",
+      "pageId": null,
+      "returnedRevisionId": "1261915080",
+      "depictionClaimParaphrase": "Description labels an Ultimate player receiving a disc.",
+      "authorDeclared": "BecAM12",
+      "sourceDeclared": "Own work",
+      "dateDeclared": "2023-10-29",
+      "exifCopyrightHolderDeclared": "Chiron Kiltau",
+      "metadataConflict": "Author/uploader differs from EXIF copyright-holder name; relationship and authority unverified. Do not resolve them as the same person.",
+      "declaredLicense": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licensePageOpened": false,
+      "vrtPermissionNotice": null,
+      "attributionDraft": "Frisbee catch.jpg — BecAM12 as declared on Commons; CC BY-SA 4.0. Link file and license; identify changes. HOLD pending copyright-holder reconciliation.",
+      "changesMade": "None; metadata research only",
+      "shareAlike": true,
+      "declaredConditions": [
+        "Attribution and license link",
+        "Disclose changes",
+        "No implied endorsement",
+        "Same or compatible license for adaptations"
+      ],
+      "knownLimitations": [
+        "Authorship ambiguity blocks any rights conclusion.",
+        "No independently established event, country, division, indoor/beach/grass format or applicable rules edition. Ultimate remains distinct from disc golf/freestyle/overall flying-disc."
+      ],
+      "evidence": {
+        "ref": "turn1148view1",
+        "locators": [
+          "121–124 description/date/source/author",
+          "129–142 license",
+          "172–173 copyright-holder metadata",
+          "285 revision"
+        ],
+        "cacheLabel": "4 days ago"
+      },
+      "sceneVerified": false,
+      "rightsVerified": false,
+      "designApproved": false,
+      "publicationEligible": false,
+      "canonicalSportId": null,
+      "status": "held_metadata_candidate_authorship_ambiguity"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Paralympics_Beijing_2008_506.JPG",
+      "normalizedUrl": "https://commons.wikimedia.org/wiki/File:Paralympics_Beijing_2008_506.JPG",
+      "sourceId": "atlas-url-9e6fdc22288c74d1562a",
+      "role": "file-description text",
+      "evidenceRef": "turn1148view0",
+      "inspected": true,
+      "existingIndexMatches": [],
+      "canonicalSourceId": null,
+      "productionEligible": false
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Frisbee_catch.jpg",
+      "normalizedUrl": "https://commons.wikimedia.org/wiki/File:Frisbee_catch.jpg",
+      "sourceId": "atlas-url-210d3d6b2ff43a35f51d",
+      "role": "file-description text",
+      "evidenceRef": "turn1148view1",
+      "inspected": true,
+      "existingIndexMatches": [],
+      "canonicalSourceId": null,
+      "productionEligible": false
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "normalizedUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceId": "atlas-url-43fcbf9f56f57d3a485d",
+      "role": "file-linked license; not opened",
+      "evidenceRef": null,
+      "inspected": false,
+      "existingIndexMatches": [],
+      "canonicalSourceId": null,
+      "productionEligible": false
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "normalizedUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceId": "atlas-url-4dde8ca5fbad97a231ac",
+      "role": "file-linked license; not opened",
+      "evidenceRef": null,
+      "inspected": false,
+      "existingIndexMatches": [],
+      "canonicalSourceId": null,
+      "productionEligible": false
+    }
+  ],
+  "holds": [
+    "Exact scene, action, athlete identity and sport/rules fit are caption claims only, with no independent visual confirmation.",
+    "Quality, crop, composition and intended use remain HELD for Silbo Design.",
+    "Athlete/personality/privacy rights, releases and venue/event permissions remain unverified.",
+    "No crest/logo/brand reuse permission or media inheritance follows; federation authority, country rights and rule-work licensing do not license this photograph.",
+    "No image or original asset URL opened; no preview, pixels, binary download or generation.",
+    "No current-event, current-participation or country-completeness claim."
+  ],
+  "gates": {
+    "productionEligible": false,
+    "publicationEligible": false,
+    "productEligible": false,
+    "importEligible": false,
+    "canonicalPromotionEligible": false,
+    "rightsVerified": false,
+    "photoReady": false,
+    "sceneVerified": false,
+    "visualQualityVerified": false,
+    "intendedUseApproved": false,
+    "designApproved": false,
+    "mergeEligible": false,
+    "pollingEligible": false,
+    "automatedFetchingApproved": false
+  },
+  "networkReceipt": {
+    "searchEntryCap": 2,
+    "searchEntries": 2,
+    "queries": [
+      "site:commons.wikimedia.org/wiki/File: Boccia \"own work\" \"Creative Commons\"",
+      "site:commons.wikimedia.org/wiki/File: Ultimate frisbee \"own work\" \"Creative Commons\""
+    ],
+    "textFilePageOpenCap": 5,
+    "textFilePageOpenAttempts": 2,
+    "readablePages": 2,
+    "failedOpens": 0,
+    "attempts": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Paralympics_Beijing_2008_506.JPG",
+        "ref": "turn1148view0",
+        "status": "readable text"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Frisbee_catch.jpg",
+        "ref": "turn1148view1",
+        "status": "readable text"
+      }
+    ],
+    "searchOnlyResultsNotAccepted": true,
+    "retries": 0,
+    "imageQueries": 0,
+    "mediaRequests": 0,
+    "pixelInspections": 0,
+    "previews": 0,
+    "binaryDownloads": 0,
+    "generatedImages": 0,
+    "imagesSent": 0,
+    "rawResponseBodiesSaved": false,
+    "originBodySha256": null,
+    "originHttpStatus": null,
+    "attemptTimestamps": null,
+    "currentnessLimitation": "Web parsed cached representations; observedAt is receipt assembly time. Revisions/cache labels do not establish live origin state.",
+    "spend": 0
+  },
+  "publicExport": {
+    "scope": "Minimal factual metadata and original gap analysis only, no copied bodies/caption corpus.",
+    "restrictedSourceEncountered": false,
+    "privateArchiveRequired": false,
+    "stagedGuardRequiredBeforePush": true
+  },
+  "independentQARequired": true,
+  "independentQAPassed": false,
+  "ownedFiles": [
+    "docs/atlas-photo-metadata-194.md",
+    "docs/atlas-photo-metadata-194.json"
+  ],
+  "localChecks": {
+    "candidateCount": 2,
+    "atMostOnePerSport": true,
+    "allActivationGatesFalse": true,
+    "canonicalIdsNull": true,
+    "documentationOnly": true
+  }
+}

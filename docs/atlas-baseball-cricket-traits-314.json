@@ -1,0 +1,219 @@
+{
+  "id": "atlas-baseball-cricket-traits-314",
+  "version": "314.1",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "status": "bounded_preliminary_evidence_only",
+  "earnedPoints": 0,
+  "pilotAccepted": false,
+  "acceptedEdgeCount": 0,
+  "programmeMilestones": 133,
+  "programmePoints": 350,
+  "taskSizeEstimate": 2,
+  "supportsPlannedTask": "REC310-04",
+  "dependencies": {
+    "REC310-01": "not_complete",
+    "REC310-02": "not_complete",
+    "REC310-03": "not_complete"
+  },
+  "identityReferences": {
+    "baseball": "cfc8be56-7b93-4be2-bdf2-4fa27b090467",
+    "cricket": "f3653874-2796-4d7d-b01b-6624c3179a86"
+  },
+  "identityProvenance": "Lead supplied public sports-key lookup; namescope only, no format/rule proof. No DB request by this task.",
+  "localOverlap": {
+    "read": [
+      "AGENTS.md",
+      "docs/BENCHMARKS.md",
+      "docs/atlas-sport-affinity-plan-310.md",
+      "docs/atlas-sport-affinity-validation-311.md",
+      "src/content/sportGuides.ts baseball block"
+    ],
+    "method": "Targeted rg across atlas documents and guide paths before external reads; initial wildcard path failed and corrected directory search completed.",
+    "result": "Guide/audience/identity material supplies container context, not accepted trait evidence; no exact reusable trait capsule established. No cricket guide key found.",
+    "exhaustive": false
+  },
+  "sources": [
+    {
+      "id": "baseball",
+      "url": "https://en.wikipedia.org/wiki/Baseball",
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Baseball&oldid=1392576564",
+      "revisionId": "1392576564",
+      "sourceEditedAt": "2026-12-20T21:57:00Z",
+      "editClockPrecision": "minute; seconds normalized to 00",
+      "nativeLocator": "Lead paragraphs 1–2; rendered lines 332–333",
+      "revisionLicenseLocator": "Rendered lines 1006, 1042–1044",
+      "license": "CC BY-SA 4.0 article text; additional terms may apply",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "Article footer explicitly names licence; destination unvisited",
+      "attribution": "Wikipedia contributors, Baseball, revision 1392576564; original local paraphrases; no media reused",
+      "observedAt": "2026-12-20T22:57:22.9082708Z"
+    },
+    {
+      "id": "cricket",
+      "url": "https://en.wikipedia.org/wiki/Cricket",
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Cricket&oldid=1390137534",
+      "revisionId": "1390137534",
+      "sourceEditedAt": "2026-12-07T19:04:00Z",
+      "editClockPrecision": "minute; seconds normalized to 00",
+      "nativeLocator": "Lead paragraphs 1–4; rendered lines 318–321",
+      "revisionLicenseLocator": "Rendered lines 926, 956–958",
+      "license": "CC BY-SA 4.0 article text; additional terms may apply",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "Article footer explicitly names licence; destination unvisited",
+      "attribution": "Wikipedia contributors, Cricket, revision 1390137534; original local paraphrases; no media reused",
+      "observedAt": "2026-12-20T22:57:22.9082708Z"
+    }
+  ],
+  "claimProvenanceContract": "Every evidence source reference resolves to its own URL/revision/licence/edit clock/observedAt in sources; claim locators refine that record. Secondary encyclopedia evidence, not governing rules authority.",
+  "claims": [
+    {
+      "id": "shared-bat-ball",
+      "kind": "shared_trait_candidate",
+      "dictionaryDefinitionProposed": "Bat striking a delivered ball.",
+      "paraphrase": "Both articles describe striking a delivered ball with a bat.",
+      "evidence": [
+        {
+          "source": "baseball",
+          "nativeLocator": "Lead paragraph 1; rendered line 332"
+        },
+        {
+          "source": "cricket",
+          "nativeLocator": "Lead paragraphs 1–2; rendered lines 318–319"
+        }
+      ]
+    },
+    {
+      "id": "shared-roles",
+      "kind": "shared_trait_candidate",
+      "dictionaryDefinitionProposed": "Opposed batting and fielding roles.",
+      "paraphrase": "Both describe opposing batting and fielding roles.",
+      "evidence": [
+        {
+          "source": "baseball",
+          "nativeLocator": "Lead paragraphs 1–2; rendered lines 332–333"
+        },
+        {
+          "source": "cricket",
+          "nativeLocator": "Lead paragraphs 2–4; rendered lines 319–321"
+        }
+      ]
+    },
+    {
+      "id": "scoring-difference",
+      "kind": "material_difference_candidate",
+      "dictionaryDefinitionProposed": "How runs accrue.",
+      "paraphrase": "Baseball describes advancing around four bases; cricket describes batters swapping ends, with additional boundary and illegal-delivery runs.",
+      "evidence": [
+        {
+          "source": "baseball",
+          "nativeLocator": "Lead paragraph 1; rendered line 332"
+        },
+        {
+          "source": "cricket",
+          "nativeLocator": "Lead paragraphs 2–3; rendered lines 319–320"
+        }
+      ]
+    }
+  ],
+  "claimDefaults": {
+    "version": "314.1",
+    "reviewStatus": "preliminary_unreviewed",
+    "rulesetScope": null,
+    "scopeGap": "No baseball ruleset or cricket format selected.",
+    "evidenceConfidence": {
+      "label": "supported_at_article_description_scope",
+      "rationale": "Both own-sport pointers support the bounded description; no ruleset corroboration or independent factual review."
+    },
+    "affinityInference": null
+  },
+  "editorialCandidate": {
+    "direction": "baseball_to_cricket",
+    "status": "proposed_review_only",
+    "relationKindProposed": "shared_traits_discovery",
+    "rationale": "Propose reviewing baseball-to-cricket discovery for bat-and-ball interest; scoring differs. This is editorial speculation, not predicted preference.",
+    "sharedClaimIds": [
+      "shared-bat-ball",
+      "shared-roles"
+    ],
+    "materialDifferenceClaimIds": [
+      "scoring-difference"
+    ],
+    "inferenceConfidence": null,
+    "inferenceConfidenceReason": "No supplied preferences, benchmark, selected rulesets or independent directional review.",
+    "accepted": false,
+    "reverseCandidateCreated": false,
+    "transitiveInferenceAllowed": false,
+    "weight": null,
+    "rankScore": null
+  },
+  "gaps": [
+    "REC310-01–03 incomplete; REC310-04 acceptance blocked.",
+    "Need selected baseball ruleset and cricket format, authoritative corroboration, complete source-policy review and independent manual review.",
+    "No innings equivalence, duration, pace, code/format equivalence, global recommendation, fixture or viewing-rights assertion."
+  ],
+  "acquisition": {
+    "queries": 0,
+    "textOpens": 4,
+    "targetedFinds": 2,
+    "capReached": true,
+    "bodyArchives": 0,
+    "linkedRulesOpens": 0,
+    "mediaRequests": 0,
+    "requests": [
+      {
+        "type": "open",
+        "url": "https://en.wikipedia.org/wiki/Baseball",
+        "descriptorSha256": "a5eb68741fb93ad6ebb4d2ab653ec0335ddf316924546b7ec34314766cbaa1e7"
+      },
+      {
+        "type": "open",
+        "url": "https://en.wikipedia.org/wiki/Cricket",
+        "descriptorSha256": "582668694880709ea23b25076c24d63cda05665b42e47a791e0783884b10d839"
+      },
+      {
+        "type": "open",
+        "url": "https://en.wikipedia.org/wiki/Baseball",
+        "lineno": 290,
+        "descriptorSha256": "57d399dcd5de91e6d263327223dfa9258db09f0f1ea6ef8384c40a9279a37dfe"
+      },
+      {
+        "type": "open",
+        "url": "https://en.wikipedia.org/wiki/Cricket",
+        "lineno": 290,
+        "descriptorSha256": "3e1da946fee1ccc5008b9edc2629290fc2881314bee12d83ee6a37504c9d3373"
+      },
+      {
+        "type": "find",
+        "url": "https://en.wikipedia.org/wiki/Baseball",
+        "pattern": "Retrieved from",
+        "purpose": "revision/licence only",
+        "descriptorSha256": "8f887008305d0fc6a8cb43c99748ece1f074e7d53208daa0c5cd3b6375ae4915"
+      },
+      {
+        "type": "find",
+        "url": "https://en.wikipedia.org/wiki/Cricket",
+        "pattern": "Retrieved from",
+        "purpose": "revision/licence only",
+        "descriptorSha256": "dd8bb4b9890815b5a399f85aea6efab0968d1100abcde1964c5c501bc292915e"
+      }
+    ],
+    "requestOrderNote": "Final two opens and two finds batched in one tool call; returned presentation order differs.",
+    "hashScope": "Request descriptor SHA-256 only, compact JSON UTF-8 in field order; no response/body hash or source archive."
+  },
+  "paraphraseCounting": "Whitespace words in three claim paraphrases, three definitions and editorial rationale, counted once; no verbatim article excerpt.",
+  "actions": {
+    "database": false,
+    "git": false,
+    "index": false,
+    "tests": false,
+    "ui": false,
+    "spend": false,
+    "outreach": false,
+    "jobs": false
+  },
+  "refresh": "Manual review upon dependency completion, source revision/licence change or contradiction; no job created.",
+  "observedAt": "2026-12-20T22:57:22.9082708Z",
+  "paraphraseWordCount": 63
+}

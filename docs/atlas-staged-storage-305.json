@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "batch": 305,
+  "status": "verified_three_document_archive_expansion_with_envelope_hold_distinction",
+  "observedAtUtc": "2026-12-20T22:35:37.205Z",
+  "earnedPoints": 0,
+  "manifest": "docs/atlas-staged-storage-manifest-305.json",
+  "insertedDocuments": 3,
+  "insertedContentBytes": 19223,
+  "exactReplayInsertedRows": 0,
+  "totalDocuments": 32,
+  "totalContentBytes": 199599,
+  "distinctPaths": 32,
+  "allContentHashesMatch": true,
+  "allStorageRowsHeld": true,
+  "sourceRootProductionFlags": {
+    "false": 28,
+    "true": 0,
+    "missing": 4,
+    "missingPaths": [
+      "docs/atlas-calendar-compilation-delta-266.json",
+      "docs/atlas-ultimate-guide-facts-193.json",
+      "docs/atlas-ultimate-history-terms-203.json",
+      "docs/atlas-ultimate-photo-alternative-197.json"
+    ],
+    "interpretation": "Heterogeneous research documents are held by enforced storage envelope and pinned QA; missing root flag is not production eligibility. Earlier composite bool_and ignored null source flags, so it must not be read as proving all32have explicit root false."
+  },
+  "syntheticRows": 0,
+  "schemaChanges": 0,
+  "canonicalImports": 0,
+  "verifiedConsumerWatchLinks": 0,
+  "productionEligible": false,
+  "qualifications": [
+    "299one-key root contract correction304/303;301historical hashes preserved with exact reconstruction",
+    "300file-specific CC0 declaration not scene or ownership approval",
+    "302municipality representative point only, no event/venue/map eligibility;Caorle unresolved"
+  ],
+  "backupRestoreCoverage": "Scheduled backup after correction/restore still pending"
+}

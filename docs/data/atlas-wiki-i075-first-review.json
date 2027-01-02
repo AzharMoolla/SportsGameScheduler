@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I075",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:32:55.508Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "ibu": "https://www.biathlonworld.com/news/national-summer-events-calendar-2026-2027-highlights-growing-biathlon-opportunities/2dug2V2b8idOwFY7AYqTdc",
+    "issf": "https://www.issf-sports.org/news/5058",
+    "uipm": "https://www.uipmworld.org/news/uipm-2026-biathle-triathle-laser-run-world-championships-all-you-need-know",
+    "cmas": "https://www.cmas.org/target-shooting-events/2026-cmas-international-open-of-target-shooting%2C-annecy.html",
+    "wa": "https://www.worldarchery.sport/sport/disciplines"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-d3feffee35b854af",
+      "sourceLabel": "Orienteering shooting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1742"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find an official competitive term and dated organizer before connecting this to orienteering or biathlon.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-121a64644c61f326",
+      "sourceLabel": "Pistol skiing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1743"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "The ambiguous label needs documented sporting context and scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-01aa339644b2691a",
+      "sourceLabel": "Ski field shooting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1744"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Establish the original-language sporting label and federation before associating this with other skiing events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-41bf853b2ff48fe1",
+      "sourceLabel": "Summer biathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1745"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0348"
+      ],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "ibu"
+      ],
+      "note": "IBU publishes summer competition calendars. Keep summer editions explicit and preserve the parent sporting scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-488c46caa38177bb",
+      "sourceLabel": "Target sprint",
+      "sourceOccurrences": [
+        "WIKI-OCC-1746"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "issf"
+      ],
+      "note": "ISSF provides dated World Tour competition evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c4fe503a136a26a2",
+      "sourceLabel": "Triathle",
+      "sourceOccurrences": [
+        "WIKI-OCC-1747",
+        "WIKI-OCC-1999"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0345"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "uipm"
+      ],
+      "note": "UIPM identifies Triathle separately within the joint 2026 world championships.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a41ef71e4bbd78b4",
+      "sourceLabel": "Underwater target shooting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1748",
+        "WIKI-OCC-1927"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0384"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "cmas"
+      ],
+      "note": "CMAS publishes an official 2026 International Open in Annecy. Keep the aquatic competition identity separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-67dbf36c084c48f0",
+      "sourceLabel": "Run archery",
+      "sourceOccurrences": [
+        "WIKI-OCC-1749",
+        "WIKI-OCC-1977"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wa"
+      ],
+      "note": "World Archery lists run archery among its competition disciplines.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-787e3c3d9e35af3a",
+      "sourceLabel": "Water baseball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1750"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "The baseline label needs an exact organizer and competitive context.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

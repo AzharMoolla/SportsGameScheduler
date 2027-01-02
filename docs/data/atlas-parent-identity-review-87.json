@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "batch": 87,
+  "asOf": "2026-12-17T22:34:00.994Z",
+  "scope": "Offline identity-review candidates for five held parent observations versus20 original event rows and853 held source observations; not canonical database reconciliation",
+  "inputSnapshots": [
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_EVENT_OBSERVATIONS.csv",
+      "sha256": "561a3dc4d0b214d90e51e54914938494442b0b639585b0f4d2d8b9571ef54464"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv",
+      "sha256": "22c0000e1753fe046bbcc173b276f01dca077d82d9826d7d095cc8a733c7252e"
+    },
+    {
+      "file": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "sha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c"
+    },
+    {
+      "file": "docs/data/atlas-research-leads-v2.json",
+      "sha256": "18e646ed0133e06b6be108d02e97ffcbe4db9ece121be5ab817240340bb6fef5"
+    },
+    {
+      "file": "docs/data/atlas-sources-reconciled.json",
+      "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a"
+    }
+  ],
+  "counts": {
+    "heldParents": 5,
+    "originalEventRows": 20,
+    "relatedLegacyRows": 3,
+    "pairComparisons": 6,
+    "exactDatedMatches": 0,
+    "typedSourceObservations": 853,
+    "parentsReusingOriginalSource": 4,
+    "typedSameSourceHits": 0
+  },
+  "rows": [
+    {
+      "observationKey": "FISTBALL78-01",
+      "parentSnapshotPointer": "/observations/0",
+      "researchCandidate": "SP-0099",
+      "startDate": "2027-03-05",
+      "endDate": "2027-03-06",
+      "legacyFamilyCandidates": [
+        {
+          "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv",
+          "dataRowIndex": 3,
+          "row": {
+            "sport": "Fistball",
+            "jurisdiction": "Brazil",
+            "event": "Campeonato Brasileiro Adulto de Punhobol",
+            "local_start_date": "2026-09-26",
+            "local_end_date": "2026-09-27",
+            "local_start_time": "",
+            "timezone": "",
+            "date_status": "PUBLISHED_DATE_OBSERVATION_NOT_PRODUCTION",
+            "source_url": "https://clubeduquedecaxias.com.br/evento/campeonato-brasileiro-adulto-de-punhobol-trofeu-fernando-tedesco/",
+            "validation_note": "Historical adult championship; organiser notice"
+          },
+          "dateWindowExactlyEqual": false,
+          "assessment": "Unverified original seed row; family/date comparison only, no canonical merge"
+        }
+      ],
+      "coreSourceReuse": [
+        {
+          "sourceId": "atlas-url-4084c9a72428f633c4fa",
+          "url": "https://ifa.fistball.sport/events/",
+          "originalSourceIds": [
+            "EUR-SRC-017"
+          ]
+        }
+      ],
+      "typedSameSourceReferences": [],
+      "disposition": "held_identity_unresolved",
+      "canonicalEventId": null,
+      "automaticMergeApproved": false,
+      "newEventApproved": false
+    },
+    {
+      "observationKey": "FISTBALL78-02",
+      "parentSnapshotPointer": "/observations/1",
+      "researchCandidate": "SP-0099",
+      "startDate": "2027-07-22",
+      "endDate": "2027-07-25",
+      "legacyFamilyCandidates": [
+        {
+          "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv",
+          "dataRowIndex": 3,
+          "row": {
+            "sport": "Fistball",
+            "jurisdiction": "Brazil",
+            "event": "Campeonato Brasileiro Adulto de Punhobol",
+            "local_start_date": "2026-09-26",
+            "local_end_date": "2026-09-27",
+            "local_start_time": "",
+            "timezone": "",
+            "date_status": "PUBLISHED_DATE_OBSERVATION_NOT_PRODUCTION",
+            "source_url": "https://clubeduquedecaxias.com.br/evento/campeonato-brasileiro-adulto-de-punhobol-trofeu-fernando-tedesco/",
+            "validation_note": "Historical adult championship; organiser notice"
+          },
+          "dateWindowExactlyEqual": false,
+          "assessment": "Unverified original seed row; family/date comparison only, no canonical merge"
+        }
+      ],
+      "coreSourceReuse": [
+        {
+          "sourceId": "atlas-url-4084c9a72428f633c4fa",
+          "url": "https://ifa.fistball.sport/events/",
+          "originalSourceIds": [
+            "EUR-SRC-017"
+          ]
+        }
+      ],
+      "typedSameSourceReferences": [],
+      "disposition": "held_identity_unresolved",
+      "canonicalEventId": null,
+      "automaticMergeApproved": false,
+      "newEventApproved": false
+    },
+    {
+      "observationKey": "FISTBALL78-03",
+      "parentSnapshotPointer": "/observations/2",
+      "researchCandidate": "SP-0099",
+      "startDate": "2027-10-12",
+      "endDate": "2027-10-17",
+      "legacyFamilyCandidates": [
+        {
+          "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv",
+          "dataRowIndex": 3,
+          "row": {
+            "sport": "Fistball",
+            "jurisdiction": "Brazil",
+            "event": "Campeonato Brasileiro Adulto de Punhobol",
+            "local_start_date": "2026-09-26",
+            "local_end_date": "2026-09-27",
+            "local_start_time": "",
+            "timezone": "",
+            "date_status": "PUBLISHED_DATE_OBSERVATION_NOT_PRODUCTION",
+            "source_url": "https://clubeduquedecaxias.com.br/evento/campeonato-brasileiro-adulto-de-punhobol-trofeu-fernando-tedesco/",
+            "validation_note": "Historical adult championship; organiser notice"
+          },
+          "dateWindowExactlyEqual": false,
+          "assessment": "Unverified original seed row; family/date comparison only, no canonical merge"
+        }
+      ],
+      "coreSourceReuse": [
+        {
+          "sourceId": "atlas-url-4084c9a72428f633c4fa",
+          "url": "https://ifa.fistball.sport/events/",
+          "originalSourceIds": [
+            "EUR-SRC-017"
+          ]
+        }
+      ],
+      "typedSameSourceReferences": [],
+      "disposition": "held_identity_unresolved",
+      "canonicalEventId": null,
+      "automaticMergeApproved": false,
+      "newEventApproved": false
+    },
+    {
+      "observationKey": "FISTBALL78-04",
+      "parentSnapshotPointer": "/observations/3",
+      "researchCandidate": "SP-0099",
+      "startDate": "2027-10-21",
+      "endDate": "2027-10-24",
+      "legacyFamilyCandidates": [
+        {
+          "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv",
+          "dataRowIndex": 3,
+          "row": {
+            "sport": "Fistball",
+            "jurisdiction": "Brazil",
+            "event": "Campeonato Brasileiro Adulto de Punhobol",
+            "local_start_date": "2026-09-26",
+            "local_end_date": "2026-09-27",
+            "local_start_time": "",
+            "timezone": "",
+            "date_status": "PUBLISHED_DATE_OBSERVATION_NOT_PRODUCTION",
+            "source_url": "https://clubeduquedecaxias.com.br/evento/campeonato-brasileiro-adulto-de-punhobol-trofeu-fernando-tedesco/",
+            "validation_note": "Historical adult championship; organiser notice"
+          },
+          "dateWindowExactlyEqual": false,
+          "assessment": "Unverified original seed row; family/date comparison only, no canonical merge"
+        }
+      ],
+      "coreSourceReuse": [
+        {
+          "sourceId": "atlas-url-4084c9a72428f633c4fa",
+          "url": "https://ifa.fistball.sport/events/",
+          "originalSourceIds": [
+            "EUR-SRC-017"
+          ]
+        }
+      ],
+      "typedSameSourceReferences": [],
+      "disposition": "held_identity_unresolved",
+      "canonicalEventId": null,
+      "automaticMergeApproved": false,
+      "newEventApproved": false
+    },
+    {
+      "observationKey": "research82-cmas-elite-2027",
+      "parentSnapshotPointer": "/observations/4",
+      "researchCandidate": "SP-0050",
+      "startDate": "2027-04-14",
+      "endDate": "2027-04-24",
+      "legacyFamilyCandidates": [
+        {
+          "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_EVENT_OBSERVATIONS.csv",
+          "dataRowIndex": 6,
+          "row": {
+            "sport": "Underwater hockey",
+            "jurisdiction": "Australia",
+            "event": "Australian Underwater Hockey National Championships",
+            "local_start_date": "2027-01-05",
+            "local_end_date": "2027-01-13",
+            "date_status": "Announced event window",
+            "source_url": "https://underwaterhockeyaustralia.org.au/events",
+            "validation_note": "Tasmania; junior and senior sessions not separately timed in excerpt."
+          },
+          "dateWindowExactlyEqual": false,
+          "assessment": "Unverified original seed row; family/date comparison only, no canonical merge"
+        },
+        {
+          "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_EVENT_OBSERVATIONS.csv",
+          "dataRowIndex": 7,
+          "row": {
+            "sport": "Underwater hockey",
+            "jurisdiction": "Australia",
+            "event": "Kings Cup Club Championships",
+            "local_start_date": "2027-06-26",
+            "local_end_date": "2027-06-27",
+            "date_status": "Announcement / save the date",
+            "source_url": "https://underwaterhockeyaustralia.org.au/events",
+            "validation_note": "Open and women's division information exists; verify final schedule and session times."
+          },
+          "dateWindowExactlyEqual": false,
+          "assessment": "Unverified original seed row; family/date comparison only, no canonical merge"
+        }
+      ],
+      "coreSourceReuse": [],
+      "typedSameSourceReferences": [],
+      "disposition": "held_identity_unresolved",
+      "canonicalEventId": null,
+      "automaticMergeApproved": false,
+      "newEventApproved": false
+    }
+  ],
+  "contextOnly": [
+    {
+      "observationId": "atlas-intake-839481a937bc12e153ccba4d",
+      "sourceUrl": "https://www.efa-fistball.com/2025/05/17/keine-wm-2027-in-deutschland/",
+      "provenance": {
+        "file": "docs/atlas-global-expansion-12b.json",
+        "pointer": "/leads/14",
+        "originalLeadId": "EXP12B-015",
+        "snapshotSHA256": "cf47cc4e09d2bc22569c11821cd5a18624eeaa3b556a07ef8a03ef31e6cc14f8"
+      },
+      "classification": "historical_host_withdrawal_context_not_an_event_row"
+    }
+  ],
+  "limits": [
+    "No exact dated match is not proof of novelty, absence or five distinct canonical events.",
+    "Source reuse is provenance, not event identity; native event UIDs remain unknown.",
+    "Original CSV dates/names/jurisdictions are unverified seed claims, not fresh facts or event-location clearance.",
+    "Different windows can reflect editions, reschedules or separate events; no inference or merge approved."
+  ],
+  "earnedPoints": 0,
+  "newEventsCredited": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "automaticMerges": 0,
+  "networkRequests": 0
+}

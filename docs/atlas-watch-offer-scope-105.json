@@ -1,0 +1,1447 @@
+{
+  "batch": 105,
+  "asOf": "2026-12-20T10:25:42.014Z",
+  "status": "REVISION3_IMPLEMENTED_OFFLINE_PENDING_FRESH_INDEPENDENT_QA",
+  "plannedSize": 3,
+  "earnedPoints": 0,
+  "reasonZeroCredit": "Repair of staging counterexamples; no new programme/source/canonical credit.",
+  "gates": {
+    "independentQaAccepted": false,
+    "rightsApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "socialActivationEligible": false
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3"
+    },
+    {
+      "path": "AGENT_PROJECT_PLAYBOOK.md",
+      "sha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae"
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4"
+    },
+    {
+      "path": "docs/atlas-watch-blackout-scope-103.md",
+      "sha256": "646ceee51217f9433335c8305f2ddb1cef217358cd8f9fea29e6116f5018bd83"
+    },
+    {
+      "path": "docs/atlas-watch-blackout-scope-103.json",
+      "sha256": "242592fbd69ba1b4daa699a59cc494f7f0bf26dbf4a1a1aaf3235ffd3a76004a"
+    },
+    {
+      "path": "docs/atlas-watch-blackout-scope-validation-103.md",
+      "sha256": "5bcd10c198983c928eb29fee7494ea522965cb2bacad535e3df93821de50bb40"
+    },
+    {
+      "path": "docs/atlas-watch-blackout-scope-validation-103.json",
+      "sha256": "d2338571f1425aeb7841b0728544058afc2d06a5fba23fb9cc547cd4e754e98b"
+    }
+  ],
+  "codeHashes": [
+    {
+      "path": "scripts/atlas/watch-evidence.mjs",
+      "beforeSha256": "febf1e6f0d250425e8bd16ef0eb12f48fb49cd2f6911f18747ad214649457112",
+      "afterSha256": "232b6131f91b2457806c7a486aa5df03c8d6668736565351cb76dd22303d3155"
+    },
+    {
+      "path": "scripts/atlas/watch-evidence.node-test.mjs",
+      "beforeSha256": "4b0de8b67440ca82e5851db22e543a86ef55e9defc1641dbc9351dba5173a238",
+      "afterSha256": "2393b5c6eba5673f482aa9e0a3932988986e8cff3c8324086a1ad2fcecb97a87"
+    }
+  ],
+  "diffSummary": [
+    "Name-list blocking replaced with exact providerRef/serviceRef/packageRef plus sanitized destination tuple stored internally. Label aliases are neither guessed nor normalized.",
+    "Blocked notice accepted only for a single platform with query-matching, current official nested service evidence; row content and reviewed subnational restrictions required. Missing/multiple/invalid identities held. Existing row source/privacy/country/rights/context gates retained.",
+    "One post-pass filters all emitted observation links and verified destinations. Fully blocked verified observation changes to unavailable or unknown with playbackVerified false; provenance preserved.",
+    "Unknown or held alternatives prevent top-level unavailable; unavailable explicitly means reviewed_offers_only, with marketWideUnavailable false. No comprehensive-country adapter added.",
+    "Five regression groups added: all17 QA103 cases/11 controls; exact tuple isolation;11 rejected scope mutations plus row-content check; early announcement/directory filters in both orders; unresolved sibling aggregation."
+  ],
+  "contract": {
+    "blackout": "A blocked row is a scoped official source assertion. Exactly one platform is required. Its existing reviewed_available serviceEvidence means service identity/coverage is reviewed, not that event playback is available during the blackout. All normal row source/currentness/subject/content/country/subnational and validity gates apply; service evidence independently supplies those scopes and exact references/destination. No successful playback required to establish a source-backed block.",
+    "identity": "Exact local reviewed references and publicUrl destination equality; no canonical IDs or guessed aliases. Different packages at the same URL are distinct; same references at distinct URLs remain distinct until a separately reviewed adapter exists.",
+    "multiOffer": "Always held, including mixed-country or otherwise plausible all-offer rows; no unreviewed selector or comprehensive scope inferred.",
+    "output": "availabilityScope reviewed_offers_only and marketWideUnavailable false on every result. No exhaustive country-unavailable assertion supported. Unknown/held alternative rows and unresolved siblings retain uncertainty. Official announcement/directory observations may remain with source URL and no links; they are never successful playback.",
+    "compatibility": "Staging contract only. Added aggregate metadata and effective observation state/links are intentional. No production consumer adapted in105."
+  },
+  "verification": {
+    "command": "node --test scripts/atlas/watch-evidence.node-test.mjs scripts/atlas/observation-schema.node-test.mjs scripts/atlas/research-intake.node-test.mjs scripts/atlas/refresh-plan.node-test.mjs",
+    "passed": 46,
+    "failed": 0,
+    "watchTests": 22,
+    "adjacentTests": 24,
+    "fullDesktopSuiteRun": false,
+    "preEditBaselineWatchTestsPassed": 17,
+    "note": "Python editing command unavailable and made no changes; a baseline17 test pass preceded actual apply_patch. Final46 result is the changed implementation."
+  },
+  "qa103Replays": [
+    {
+      "id": "equal-name-distinct-offer",
+      "inputReference": {
+        "path": "docs/atlas-watch-blackout-scope-103.json",
+        "caseId": "equal-name-distinct-offer"
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [
+          {
+            "observationId": "clear-b",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-b.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "clear-b",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-b.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "renamed-same-offer",
+      "inputReference": {
+        "path": "docs/atlas-watch-blackout-scope-103.json",
+        "caseId": "renamed-same-offer"
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "unavailable",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "renamed-a",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "mixed-country-blocked-row",
+      "inputReference": {
+        "path": "docs/atlas-watch-blackout-scope-103.json",
+        "caseId": "mixed-country-blocked-row"
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [
+          {
+            "observationId": "ca-clear",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "CA independent",
+                "url": "https://offer-ca.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "mixed-blackout",
+            "state": "held",
+            "reason": "blackout_offer_scope_unresolved",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "ca-clear",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "CA independent",
+                "url": "https://offer-ca.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "one-blackout-plus-unknown",
+      "inputReference": {
+        "path": "docs/atlas-watch-blackout-scope-103.json",
+        "caseId": "one-blackout-plus-unknown"
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "unknown",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "unknown-b",
+            "state": "unknown",
+            "reason": "service_availability_not_evidenced_for_context",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "one-exclusion-plus-unknown",
+      "inputReference": {
+        "path": "docs/atlas-watch-blackout-scope-103.json",
+        "caseId": "one-exclusion-plus-unknown"
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "unknown",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "excluded-a",
+            "state": "unavailable",
+            "reason": "service_availability_not_evidenced_for_context",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "unknown-b",
+            "state": "unknown",
+            "reason": "service_availability_not_evidenced_for_context",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "missing-identity-blackout",
+      "inputReference": {
+        "path": "docs/atlas-watch-blackout-scope-103.json",
+        "caseId": "missing-identity-blackout"
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [
+          {
+            "observationId": "clear-b",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-b.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "ambiguous-blackout",
+            "state": "held",
+            "reason": "blackout_offer_scope_unresolved",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "clear-b",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-b.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "exact-offer-block",
+      "inputReference": {
+        "path": "docs/atlas-watch-blackout-scope-103.json",
+        "caseId": "exact-offer-block"
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "unavailable",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "clear-a",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "distinct-display-alternative",
+      "inputReference": {
+        "path": "docs/atlas-watch-blackout-scope-103.json",
+        "caseId": "distinct-display-alternative"
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [
+          {
+            "observationId": "other",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Other broadcaster",
+                "url": "https://offer-c.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "other",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Other broadcaster",
+                "url": "https://offer-c.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "stale-blackout",
+      "inputReference": {
+        "path": "docs/atlas-watch-blackout-scope-103.json",
+        "caseId": "stale-blackout"
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unknown",
+            "reason": "stale_or_invalid_source_observation",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "expired-blackout",
+      "inputReference": {
+        "path": "docs/atlas-watch-blackout-scope-103.json",
+        "caseId": "expired-blackout"
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "expired",
+            "reason": "rights_expired",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "live-blackout-not-replay",
+      "inputReference": {
+        "path": "docs/atlas-watch-blackout-scope-103.json",
+        "caseId": "live-blackout-not-replay"
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "replay",
+        "state": "verified_destination",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [
+          {
+            "observationId": "replay-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unknown",
+            "reason": "content_kind_not_evidenced",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "replay-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "GB-ENG-no-context",
+      "inputReference": {
+        "path": "docs/atlas-watch-blackout-scope-103.json",
+        "caseId": "GB-ENG-no-context"
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [
+          {
+            "observationId": "gb-clear",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "england-blackout",
+            "state": "unknown",
+            "reason": "subnational_context_required",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "gb-clear",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "GB-ENG-matching-context",
+      "inputReference": {
+        "path": "docs/atlas-watch-blackout-scope-103.json",
+        "caseId": "GB-ENG-matching-context"
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "unavailable",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "england-blackout",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "gb-clear",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "GB-ENG-other-context",
+      "inputReference": {
+        "path": "docs/atlas-watch-blackout-scope-103.json",
+        "caseId": "GB-ENG-other-context"
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [
+          {
+            "observationId": "gb-clear",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "england-blackout",
+            "state": "unknown",
+            "reason": "subnational_not_evidenced",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "gb-clear",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "failed-source-blackout",
+      "inputReference": {
+        "path": "docs/atlas-watch-blackout-scope-103.json",
+        "caseId": "failed-source-blackout"
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unknown",
+            "reason": "source_check_failed",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "private-blackout",
+      "inputReference": {
+        "path": "docs/atlas-watch-blackout-scope-103.json",
+        "caseId": "private-blackout"
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": null,
+            "state": "held",
+            "reason": "non_public_or_invalid"
+          },
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "foreign-country-row-blackout",
+      "inputReference": {
+        "path": "docs/atlas-watch-blackout-scope-103.json",
+        "caseId": "foreign-country-row-blackout"
+      },
+      "output": {
+        "market": "CA",
+        "contentKind": "live",
+        "state": "verified_destination",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "observations": [
+          {
+            "observationId": "blocked-a",
+            "state": "unknown",
+            "reason": "territory_unknown_or_not_evidenced",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": []
+          },
+          {
+            "observationId": "clear-a",
+            "state": "verified_destination",
+            "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+            "playbackVerified": true,
+            "productionImportEligible": false,
+            "sourceUrl": "https://event.example/watch",
+            "platforms": [
+              {
+                "name": "Shared display",
+                "url": "https://offer-a.example/live"
+              }
+            ],
+            "accessCost": "unknown",
+            "loginRequired": "unknown"
+          }
+        ],
+        "productionImportEligible": false
+      }
+    }
+  ],
+  "remainingHolds": [
+    "Separate independent offline QA required; this is producer105 only.",
+    "Full reviewed agreement/passport/package/language adapter, external collection/provenance, alias mapping, comprehensive market claims and production integration remain held.",
+    "No actual country service/login/entitlement/playback accepted; synthetic tests do not establish legal rights or consumer freshness."
+  ],
+  "bounds": {
+    "onlyWrittenFiles": [
+      "scripts/atlas/watch-evidence.mjs",
+      "scripts/atlas/watch-evidence.node-test.mjs",
+      "docs/atlas-watch-offer-scope-105.md",
+      "docs/atlas-watch-offer-scope-105.json"
+    ],
+    "networkRequests": 0,
+    "newDependencies": 0,
+    "git": false,
+    "index": false,
+    "ui": false,
+    "database": false,
+    "media": false,
+    "jobs": false,
+    "accounts": false,
+    "spending": 0,
+    "totalTokenCost": "unknown"
+  },
+  "revisionHistory": [
+    {
+      "revision": 1,
+      "asOf": "2026-12-20T10:25:42.014Z",
+      "status": "INDEPENDENT_QA_HOLD_EDITION_WINDOW_BLACKOUT_BYPASS",
+      "producerHashes": [
+        {
+          "path": "docs/atlas-watch-offer-scope-105.md",
+          "sha256": "d0da3a7449be19516bfa77d8b6b9ac535278300adb4464fb6eb6f757dd5845b0"
+        },
+        {
+          "path": "docs/atlas-watch-offer-scope-105.json",
+          "sha256": "fcd5cb19444311ddd204e610b3273702b411c787491e39d1579f24ee7bf50eb4"
+        }
+      ],
+      "codeHashes": [
+        {
+          "path": "scripts/atlas/watch-evidence.mjs",
+          "beforeSha256": "febf1e6f0d250425e8bd16ef0eb12f48fb49cd2f6911f18747ad214649457112",
+          "afterSha256": "232b6131f91b2457806c7a486aa5df03c8d6668736565351cb76dd22303d3155"
+        },
+        {
+          "path": "scripts/atlas/watch-evidence.node-test.mjs",
+          "beforeSha256": "4b0de8b67440ca82e5851db22e543a86ef55e9defc1641dbc9351dba5173a238",
+          "afterSha256": "2393b5c6eba5673f482aa9e0a3932988986e8cff3c8324086a1ad2fcecb97a87"
+        }
+      ],
+      "verification": {
+        "command": "node --test scripts/atlas/watch-evidence.node-test.mjs scripts/atlas/observation-schema.node-test.mjs scripts/atlas/research-intake.node-test.mjs scripts/atlas/refresh-plan.node-test.mjs",
+        "passed": 46,
+        "failed": 0,
+        "watchTests": 22,
+        "adjacentTests": 24,
+        "fullDesktopSuiteRun": false,
+        "preEditBaselineWatchTestsPassed": 17,
+        "note": "Python editing command unavailable and made no changes; a baseline17 test pass preceded actual apply_patch. Final46 result is the changed implementation."
+      },
+      "immutableQaHashes": [
+        {
+          "path": "docs/atlas-watch-offer-scope-validation-105.md",
+          "sha256": "7f494c919289b6c1a024ad9f4b4b1bbc4836d3495ea268c31cbae46640df3e01"
+        },
+        {
+          "path": "docs/atlas-watch-offer-scope-validation-105.json",
+          "sha256": "35e04661644a301736bb9d9f8813830785b0064750359e18190d7a88b154208f"
+        }
+      ]
+    },
+    {
+      "revision": 2,
+      "asOf": "2026-12-20T10:29:33.860Z",
+      "status": "INDEPENDENT_QA_HOLD_MALFORMED_NONNULL_LEGAL_WINDOW",
+      "producerHashes": [
+        {
+          "path": "docs/atlas-watch-offer-scope-105.md",
+          "sha256": "32917dcd67c3a4608f81a2d9671d685724950b8d25655bd3ce4948e0e9bc5099"
+        },
+        {
+          "path": "docs/atlas-watch-offer-scope-105.json",
+          "sha256": "38be133011f1668bd18ddb7919bfa699fbce8bc0d4a69a1ef28d0f85e2088e80"
+        }
+      ],
+      "codeHashes": [
+        {
+          "path": "scripts/atlas/watch-evidence.mjs",
+          "beforeRevision2Sha256": "232b6131f91b2457806c7a486aa5df03c8d6668736565351cb76dd22303d3155",
+          "afterSha256": "942a408b8e8e3bae2cb0c8601dd4b50df484c7ef5278859d4f8bb72f90af8bb2"
+        },
+        {
+          "path": "scripts/atlas/watch-evidence.node-test.mjs",
+          "beforeRevision2Sha256": "2393b5c6eba5673f482aa9e0a3932988986e8cff3c8324086a1ad2fcecb97a87",
+          "afterSha256": "6fae812593f0e5ce694557e737fdee1fd79d45d3d4035853df96798d14705824"
+        }
+      ],
+      "verification": {
+        "command": "node --test --test-reporter=dot scripts/atlas/watch-evidence.node-test.mjs scripts/atlas/observation-schema.node-test.mjs scripts/atlas/research-intake.node-test.mjs scripts/atlas/refresh-plan.node-test.mjs",
+        "passed": 48,
+        "failed": 0,
+        "watchTests": 24,
+        "adjacentTests": 24
+      },
+      "immutableQaHashes": [
+        {
+          "path": "docs/atlas-watch-offer-scope-validation-105.md",
+          "sha256": "d628aa1bb058d401b95ef5171a86c7a50fd18eece85b4134a8c8f626ab39201e"
+        },
+        {
+          "path": "docs/atlas-watch-offer-scope-validation-105.json",
+          "sha256": "21f8937465e9923429716d54be0687ee24f6e2a60708b1872aeb02b0ff5566ba"
+        }
+      ]
+    }
+  ],
+  "revision2": {
+    "asOf": "2026-12-20T10:29:33.860Z",
+    "status": "IMPLEMENTED_OFFLINE_PENDING_FRESH_INDEPENDENT_QA",
+    "change": "Shared announcement edition-date gate runs before accepting blocked offer as well as normal announcement output. Future/elapsed/invalid live edition or missing local context cannot enter effective blackout set. End-only/missing end/reversed dates held; in-date inclusive window still blocks. Event date-only applicability remains separate from rights term.",
+    "codeHashes": [
+      {
+        "path": "scripts/atlas/watch-evidence.mjs",
+        "beforeRevision2Sha256": "232b6131f91b2457806c7a486aa5df03c8d6668736565351cb76dd22303d3155",
+        "afterSha256": "942a408b8e8e3bae2cb0c8601dd4b50df484c7ef5278859d4f8bb72f90af8bb2"
+      },
+      {
+        "path": "scripts/atlas/watch-evidence.node-test.mjs",
+        "beforeRevision2Sha256": "2393b5c6eba5673f482aa9e0a3932988986e8cff3c8324086a1ad2fcecb97a87",
+        "afterSha256": "6fae812593f0e5ce694557e737fdee1fd79d45d3d4035853df96798d14705824"
+      }
+    ],
+    "verification": {
+      "command": "node --test --test-reporter=dot scripts/atlas/watch-evidence.node-test.mjs scripts/atlas/observation-schema.node-test.mjs scripts/atlas/research-intake.node-test.mjs scripts/atlas/refresh-plan.node-test.mjs",
+      "passed": 48,
+      "failed": 0,
+      "watchTests": 24,
+      "adjacentTests": 24
+    },
+    "exactIndependentFindingsReplay": [
+      {
+        "id": "future edition",
+        "inputReference": {
+          "path": "docs/atlas-watch-offer-scope-validation-105.json",
+          "findingId": "future edition"
+        },
+        "output": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "verified_destination",
+          "availabilityScope": "reviewed_offers_only",
+          "marketWideUnavailable": false,
+          "destinations": [
+            {
+              "observationId": "renamed-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Renamed display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "observations": [
+            {
+              "observationId": "blocked-a",
+              "state": "announcement_future",
+              "reason": "official_future_announcement",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "renamed-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Renamed display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "expired edition",
+        "inputReference": {
+          "path": "docs/atlas-watch-offer-scope-validation-105.json",
+          "findingId": "expired edition"
+        },
+        "output": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "verified_destination",
+          "availabilityScope": "reviewed_offers_only",
+          "marketWideUnavailable": false,
+          "destinations": [
+            {
+              "observationId": "renamed-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Renamed display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "observations": [
+            {
+              "observationId": "blocked-a",
+              "state": "expired",
+              "reason": "live_edition_ended",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "renamed-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Renamed display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "invalid edition",
+        "inputReference": {
+          "path": "docs/atlas-watch-offer-scope-validation-105.json",
+          "findingId": "invalid edition"
+        },
+        "output": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "verified_destination",
+          "availabilityScope": "reviewed_offers_only",
+          "marketWideUnavailable": false,
+          "destinations": [
+            {
+              "observationId": "renamed-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Renamed display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "observations": [
+            {
+              "observationId": "blocked-a",
+              "state": "held",
+              "reason": "invalid_edition_dates",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "renamed-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Renamed display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      }
+    ],
+    "extraControls": [
+      "Missing local context does not suppress unchanged clear alternative.",
+      "In-date inclusive edition notice still blocks same offer.",
+      "End-only/missing end/reversed edition dates held with clear alternative intact."
+    ],
+    "bounds": "Same four owned paths only; zero network/UI/DB/index/Git/dependency/spend; historical QA96/103/initial105 untouched."
+  },
+  "revision3": {
+    "asOf": "2026-12-20T10:36:08.352Z",
+    "status": "IMPLEMENTED_OFFLINE_PENDING_FRESH_INDEPENDENT_QA",
+    "change": "All supplied nonnull legalRightsStart/End values require strict timestamp validation before ordering/now comparisons; all guards consistently use nonnull semantics. Null/absent remains an optional unbounded end/start. Narrow4-line resolver guard change only.",
+    "codeHashes": [
+      {
+        "path": "scripts/atlas/watch-evidence.mjs",
+        "beforeRevision3Sha256": "942a408b8e8e3bae2cb0c8601dd4b50df484c7ef5278859d4f8bb72f90af8bb2",
+        "afterSha256": "531f855cfe516c2c74c85617e4b9e9f5f6bf8f18c895899baa354432a2576923"
+      },
+      {
+        "path": "scripts/atlas/watch-evidence.node-test.mjs",
+        "beforeRevision3Sha256": "6fae812593f0e5ce694557e737fdee1fd79d45d3d4035853df96798d14705824",
+        "afterSha256": "d96535bbb37151271eb4527744c34326851052b0b289ccf3cbcb2fab300c29ef"
+      }
+    ],
+    "verification": {
+      "command": "node --test --test-reporter=dot scripts/atlas/watch-evidence.node-test.mjs scripts/atlas/observation-schema.node-test.mjs scripts/atlas/research-intake.node-test.mjs scripts/atlas/refresh-plan.node-test.mjs",
+      "passed": 50,
+      "failed": 0,
+      "watchTests": 26,
+      "adjacentTests": 24
+    },
+    "exactIndependentFindingsReplay": [
+      {
+        "inputReference": {
+          "path": "docs/atlas-watch-offer-scope-validation-105.json",
+          "pointer": "/revisionHistory/0/newFindings/0"
+        },
+        "output": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "unavailable",
+          "availabilityScope": "reviewed_offers_only",
+          "marketWideUnavailable": false,
+          "destinations": [],
+          "observations": [
+            {
+              "observationId": "blocked-a",
+              "state": "unavailable",
+              "reason": "verified_blackout",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "renamed-a",
+              "state": "unavailable",
+              "reason": "verified_blackout",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        },
+        "id": "legalRightsEnd malformed \"\""
+      },
+      {
+        "inputReference": {
+          "path": "docs/atlas-watch-offer-scope-validation-105.json",
+          "pointer": "/revisionHistory/0/newFindings/1"
+        },
+        "output": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "verified_destination",
+          "availabilityScope": "reviewed_offers_only",
+          "marketWideUnavailable": false,
+          "destinations": [
+            {
+              "observationId": "renamed-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Renamed display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "observations": [
+            {
+              "observationId": "blocked-a",
+              "state": "held",
+              "reason": "invalid_rights_window",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "renamed-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Renamed display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        },
+        "id": "legalRightsStart malformed 0"
+      }
+    ],
+    "regressions": [
+      "Both legal bounds ×8 malformed values ×clear/blocked rows, each alone and with independently valid clear alternative. Values empty string,0,false,NaN,array,object,true,1; NaN supplied directly in test (cannot be serialized as JSON timestamp).",
+      "Optional absence/null controls, valid inclusive start, valid future end, future start, exact exclusive end, equal/reversed ordering, applied to clear and blocked cases."
+    ],
+    "bounds": "Same four owned paths only; zero network/UI/DB/index/Git/dependency/spend; historical QA96/103/initial105 untouched."
+  }
+}

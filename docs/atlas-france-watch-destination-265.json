@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "batch": 265,
+  "status": "bounded_destination_gap_unresolved",
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "observedAtUtc": "2026-12-20T21:23:17Z",
+  "observedAtMeaning": "Research receipt assembly; not publication, event or playback time",
+  "productionEligible": false,
+  "importEligible": false,
+  "consumerPromotionEligible": false,
+  "inputs": [
+    {"path":"docs/atlas-table-tennis-watch-delta-219.json","sha256":"403c62f9d4874a19f960424e50686d2efc0995f47eede8809c67c723fa32123d"},
+    {"path":"docs/atlas-table-tennis-watch-delta-219.md","sha256":"29513c7633295eecbf069fb92b34affdad1e801acb431b7e1a1e86277c28a569"},
+    {"path":"docs/atlas-table-tennis-watch-validation-221.json","sha256":"b2d711847b8bd89fcd4818224ec748d313b14bf2e8a8a799d35b5d61bce3e8c5"},
+    {"path":"docs/atlas-table-tennis-watch-validation-221.md","sha256":"cf68cb32ad43b1d65b4012892413bf9c6eb6af854e22006533c176376dd0d373"}
+  ],
+  "scope": {"territory":"FR","event":"ITTF Singles World Cup Montpellier 2027","gap":"Actual official broadcaster destination href and reachability only","other18G20Markets":"unknown; unchanged"},
+  "reusedEvidence": {
+    "countryEditionAnnouncement":"219 and QA221 accepted French coverage through La chaîne L’Équipe and L’Équipe live on publisher site/app TV space.",
+    "sourcePolicy":"219 and QA221 record FFTT copyright reservation with no open licence or reuse/publication clearance. Not re-opened; minimal factual notes only."
+  },
+  "newObservations": [
+    {"url":"https://www.fftt.com/actualites/competitions/la-coupe-du-monde-individuelle-ittf-de-tennis-de-table-2027-se-jouera-a-montpellier/","locator":"web text lines215–216; rendered link list0–107","result":"Coverage wording re-observed. Line215 provider/TV-space names have no exposed outbound href in the returned text/link representation. No exact TV-space or event-player URL extracted; not an HTML/DOM completeness claim."},
+    {"url":"https://www.lequipe.fr/mes-avantages","locator":"single precise search result0; subsequent open failure","result":"Official publisher member-benefits directory candidate discovered by search; direct open returned tool inaccessible/internal error. No readable destination body, redirect target or HTTP status established. Search-only access/package wording not promoted."}
+  ],
+  "destination": {
+    "samePageBroadcasterHref": null,
+    "officialDirectoryCandidateUrl":"https://www.lequipe.fr/mes-avantages",
+    "candidateEvidenceKind":"search_discovered_official_member_benefits_directory_only",
+    "candidateReachability":"tool_open_failed; not proof site offline",
+    "resolvedUrl": null,
+    "httpStatus": null,
+    "verifiedTvServiceUrl": null,
+    "eventStreamUrl": null,
+    "package": null,
+    "accountRequirement": null,
+    "countryEligibility": null,
+    "matchInventory": null,
+    "liveReplaySplit": null,
+    "playbackVerified": false
+  },
+  "requestLedger": {
+    "opens":[
+      {"url":"https://www.fftt.com/actualites/competitions/la-coupe-du-monde-individuelle-ittf-de-tennis-de-table-2027-se-jouera-a-montpellier/","result":"readable"},
+      {"url":"https://www.lequipe.fr/mes-avantages","result":"tool_inaccessible_internal_error"}
+    ],
+    "queries":["site.lequipe.fr \"espace TV\" \"L'Équipe live\""],
+    "queryExceptionReason":"No broadcaster href exposed by official announcement; one precise official-domain query needed to locate an official TV-space directory link.",
+    "openCount":2,
+    "searchCount":1,
+    "findCount":0,
+    "retryCount":0,
+    "maximumOfficialOpens":3,
+    "maximumExceptionQueries":1,
+    "meaning":"Declared tool operations, not underlying HTTP requests, billed cost or tokens"
+  },
+  "retention":"Minimal original facts, source URLs and locators only; no full source body, press release, media or search snippets retained. No open licence inferred from normal copyright notices. No alternate acquisition after publisher failure.",
+  "remainingHolds":["Exact official TV-space href and successful reachability/redirect receipt","Event-specific stream URL and programme inventory","FR package/account/country eligibility","Live/replay and playback","Native event identity/canonical dedup from219/221","Other18G20markets","Reuse and consumer publication review"],
+  "refreshTrigger":"New official destination href or programme publication; failed publisher candidate is not retried in this batch.",
+  "wholeQuestionClosure":false,
+  "verifiedConsumerWatchLinks":0,
+  "completeCountryBaselines":0,
+  "canonicalImports":0,
+  "databaseWrites":0,
+  "mediaFetches":0,
+  "jobsCreated":0,
+  "spend":0
+}

@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "batch": 195,
+  "recordKind": "offline_as_of_run_ledger_receipt_coverage_audit",
+  "status": "bounded_audit_complete_four_pointer_omissions_release_and_research_holds_preserved",
+  "snapshot": {
+    "capturedAt": "2026-12-20T13:59:13.299Z",
+    "path": "docs/atlas-six-hour-status-20261220.json",
+    "sha256": "122608845c7a49c95bcaeff56d84c739bf81b9001352d1817af06c2aaa080239",
+    "bytes": 42373,
+    "ledgerUpdatedAt": "2026-12-20T13:58:29.533Z",
+    "scope": "One read of run-status bytes; later concurrent changes are outside this snapshot, not hash failures."
+  },
+  "scope": {
+    "network": false,
+    "privateArchiveRead": false,
+    "rawByteArchiveRead": false,
+    "sourceBodiesRead": false,
+    "codeChanges": false,
+    "gitMutations": false,
+    "dbAccess": false,
+    "imports": false,
+    "deployment": false,
+    "spend": false,
+    "jobsChanged": false
+  },
+  "ledger": {
+    "activityUnits": 105,
+    "uniqueBatchIds": 105,
+    "duplicateBatchIds": [],
+    "acceptedStatusActivityUnits": 101,
+    "otherReturnedRestrictedActivityUnits": 2,
+    "qaInProgressBatchIds": [
+      193,
+      194
+    ],
+    "allBatchEarnedPointsZero": true,
+    "producerReferences": 103,
+    "qaReferences": 95,
+    "totalRoleReferences": 198,
+    "distinctReferencedPaths": 196,
+    "missingReferencedPaths": [],
+    "sharedPaths": [
+      {
+        "path": "docs/atlas-public-export-guard-extension-validation-182.json",
+        "roles": [
+          "181.qa",
+          "182.producer"
+        ]
+      },
+      {
+        "path": "docs/atlas-calendar-normalized-identity-validation-QA-189.json",
+        "roles": [
+          "188.qa",
+          "189.producer"
+        ]
+      }
+    ],
+    "interpretation": "Activity units and role references are not completed objectives, events or earned milestones."
+  },
+  "findings": [
+    {
+      "batch": 128,
+      "field": "producer",
+      "path": "docs/atlas-limalama-depth-128.json",
+      "severity": "bookkeeping",
+      "pathExists": true,
+      "alreadyIndexed": true,
+      "recommendation": "Add the exact existing path to the corresponding run-status batch field; do not add points or acceptance."
+    },
+    {
+      "batch": 129,
+      "field": "producer",
+      "path": "docs/atlas-cornhole-watch-129.json",
+      "severity": "bookkeeping",
+      "pathExists": true,
+      "alreadyIndexed": true,
+      "recommendation": "Add the exact existing path to the corresponding run-status batch field; do not add points or acceptance."
+    },
+    {
+      "batch": 143,
+      "field": "qa",
+      "path": "docs/atlas-kabaddi-g20-watch-validation-143.json",
+      "severity": "bookkeeping",
+      "pathExists": true,
+      "alreadyIndexed": true,
+      "recommendation": "Add the exact existing path to the corresponding run-status batch field; do not add points or acceptance."
+    },
+    {
+      "batch": 144,
+      "field": "qa",
+      "path": "docs/atlas-squash-g20-watch-validation-144.json",
+      "severity": "bookkeeping",
+      "pathExists": true,
+      "alreadyIndexed": true,
+      "recommendation": "Add the exact existing path to the corresponding run-status batch field; do not add points or acceptance."
+    }
+  ],
+  "missingQaClassification": {
+    "researchQaPointersOmitted": [
+      143,
+      144
+    ],
+    "independentQaOrAuditActivityUnits": [
+      166,
+      180,
+      182,
+      189
+    ],
+    "privateOrSanitizedAuditReceipts": [
+      122,
+      123
+    ],
+    "reviewStillInProgress": [
+      193,
+      194
+    ],
+    "meaning": "No qa field is not automatically a failed review; role/type and private-summary scope matter."
+  },
+  "publicMetadataChecks": {
+    "scope": "Direct ledger producer/QA public JSON headers and literal public docs/*.json or .md references only; archive branches skipped; no source bodies printed or private archive access.",
+    "topLevelPacketIdFilenameMismatches": [],
+    "missingLiteralPublicDocumentPaths": [],
+    "inherited165PointerCheck": {
+      "checked": 278,
+      "missing": 0,
+      "meaning": "Existing accepted165QA declaration, not rerun of those20cases or remote truth."
+    }
+  },
+  "index": {
+    "sha256": "ef6340d5ce073c0144551c38eb51789b64bc0d4b10b0b62c59ec47be12465a9f",
+    "allowlistSha256": "9d3f16a17d1acf48e125d9bcac34bf1341229678b49c04c26b4a52b13124c45a",
+    "allowlistEntries": 392,
+    "indexedFiles": 392,
+    "duplicateAllowlistPaths": 0,
+    "missingAllowlistPaths": [],
+    "allowlistVsIndexDifferences": [],
+    "counts": {
+      "originalUrlGroups": 457,
+      "totalUrlGroups": 2102,
+      "newResearchUrls": 1645,
+      "referencedExistingUrls": 73
+    },
+    "allSourceRowsProductionEligibleFalse": true,
+    "correctedProducerPaths148154178179Present": true,
+    "notIndexedLedgerRoleReferences": [
+      {
+        "batch": 184,
+        "role": "producer",
+        "path": "docs/atlas-athletics-calendar-diagnostic-184.json"
+      },
+      {
+        "batch": 184,
+        "role": "qa",
+        "path": "docs/atlas-athletics-calendar-diagnostic-validation-184.json"
+      },
+      {
+        "batch": 185,
+        "role": "producer",
+        "path": "docs/atlas-orienteering-calendar-watch-185.json"
+      },
+      {
+        "batch": 185,
+        "role": "qa",
+        "path": "docs/atlas-orienteering-calendar-watch-validation-185.json"
+      },
+      {
+        "batch": 186,
+        "role": "producer",
+        "path": "docs/atlas-dodgeball-calendar-watch-186.json"
+      },
+      {
+        "batch": 186,
+        "role": "qa",
+        "path": "docs/atlas-dodgeball-calendar-watch-validation-186.json"
+      },
+      {
+        "batch": 188,
+        "role": "producer",
+        "path": "docs/atlas-calendar-normalized-identity-validation-188.json"
+      },
+      {
+        "batch": 188,
+        "role": "qa",
+        "path": "docs/atlas-calendar-normalized-identity-validation-QA-189.json"
+      },
+      {
+        "batch": 189,
+        "role": "producer",
+        "path": "docs/atlas-calendar-normalized-identity-validation-QA-189.json"
+      },
+      {
+        "batch": 190,
+        "role": "producer",
+        "path": "docs/atlas-ultimate-calendar-watch-190.json"
+      },
+      {
+        "batch": 190,
+        "role": "qa",
+        "path": "docs/atlas-ultimate-calendar-watch-validation-190.json"
+      },
+      {
+        "batch": 191,
+        "role": "producer",
+        "path": "docs/atlas-climbing-calendar-watch-191.json"
+      },
+      {
+        "batch": 191,
+        "role": "qa",
+        "path": "docs/atlas-climbing-calendar-watch-validation-191.json"
+      },
+      {
+        "batch": 192,
+        "role": "producer",
+        "path": "docs/atlas-existing-operations-audit-192.json"
+      },
+      {
+        "batch": 192,
+        "role": "qa",
+        "path": "docs/atlas-existing-operations-audit-validation-192.json"
+      },
+      {
+        "batch": 193,
+        "role": "producer",
+        "path": "docs/atlas-ultimate-guide-facts-193.json"
+      },
+      {
+        "batch": 194,
+        "role": "producer",
+        "path": "docs/atlas-photo-metadata-194.json"
+      }
+    ],
+    "meaning": "184-194 returned paths are intentionally outside checkpoint7 pending the next reviewed index checkpoint; this is not an omission finding.2102 groups are URLs/provenance, not providers, events or approved connectors."
+  },
+  "baseline": {
+    "acceptedObjectives": 39,
+    "earnedPoints": 98,
+    "currentAcceptedObjectives": 39,
+    "currentEarnedPoints": 98,
+    "deltaObjectives": 0,
+    "deltaPoints": 0,
+    "canonicalImports": 0,
+    "newCanonicalCredit": 0,
+    "completeCountryBaselines": 0,
+    "verifiedConsumerWatchLinks": 0,
+    "typedSnapshots": 42,
+    "typedObservations": 853,
+    "typedUrlGroups": 848,
+    "typedScope": "Unchanged declared ledger/run baseline; this audit does not reopen source observations.",
+    "registeredTargets": 171,
+    "registeredScope": "registration100_nine_existing_parents_only_not_whole_Atlas_or_UCL_pilot",
+    "researchCountryRowsBound": 19,
+    "completeCountries": false,
+    "programmeObjectives": 133,
+    "plannedPoints": 350,
+    "atlasStatusVerifiedObjectives": 39
+  },
+  "benchmark": {
+    "acceptedPacket": 165,
+    "acceptedQa": "docs/atlas-ucl-pilot-reconciliation-validation-165.json",
+    "cases": 20,
+    "distinctG20Markets": 19,
+    "supplementalMarket": "NG",
+    "declaredProducerQueries": 41,
+    "declaredProducerOpenAttempts": 95,
+    "declaredQaOpenRequests": 48,
+    "aggregateHeterogeneousBudgetFields": false,
+    "measuredHours": null,
+    "billedTokens": null,
+    "cost": null,
+    "efficiency": null,
+    "meaning": "Accepted165 receipt declarations only; not unique HTTP requests, providers, completions or efficiency."
+  },
+  "release": {
+    "checkpoint7Commit": "75f24c3b1a2dc69e4cc460d4712fdfb724ec2a36",
+    "checkpoint7Ci": "success",
+    "checkpoint7Note": "Success belongs to committed checkpoint7 only; checkpoint status text still says ci_pending.",
+    "runtime188": "Offline independently reviewed; full release gates PENDING.337 expected unit count is not a passed full-gate or CI receipt for current uncommitted runtime.",
+    "qa193194": "in_progress at pinned snapshot; not accepted",
+    "statusLabelRecommendations": [
+      "Reconcile checkpoint5/6/7 stale ci_pending status strings with their own ci:success fields without extending that success to188.",
+      "Update regression114 historical pending wording if summarizing current resolution; preserve original incident/history."
+    ]
+  },
+  "evidence": [
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "8a0242200a2558cc2f09006aa0ec456f000fb6fdd48c491d6275ffa2ef1decb8"
+    },
+    {
+      "path": "docs/atlas-status.json",
+      "sha256": "c7ded85276b3bd7abf3579b067c4b8e53fb511c8ec13879aebba14ab91668b9d"
+    },
+    {
+      "path": "docs/atlas-program.md",
+      "sha256": "2394ead34ab452460e4bdd6f9fc30af610a73444ed2a82bf67ef3eacce9c8157"
+    },
+    {
+      "path": "docs/atlas-ucl-pilot-reconciliation-validation-165.json",
+      "sha256": "667f22bce4d9b93cd0658a9ae911532e4a01561d8831088e41b4151970da1379"
+    },
+    {
+      "path": "docs/atlas-calendar-normalized-identity-validation-188.json",
+      "sha256": "05f8f5c356181572e6603fb7b429ce174bd5c42316779940a1f891753ee717a2"
+    },
+    {
+      "path": "docs/atlas-calendar-normalized-identity-validation-QA-189.json",
+      "sha256": "cab74cb639f52668c65dbab6196d8b6868aa8585e0ee164984947bc94250beb3"
+    },
+    {
+      "path": "docs/atlas-limalama-depth-128.json",
+      "sha256": "7e09af9fc61ecaf36ee8c2896940033ca32e298c00787fe36898d5bb6acdbe3d"
+    },
+    {
+      "path": "docs/atlas-cornhole-watch-129.json",
+      "sha256": "c6280382abe1b249f299aa6361c1c5e8d272b4123c526daa1ba4ac2f7b7bafbb"
+    },
+    {
+      "path": "docs/atlas-kabaddi-g20-watch-validation-143.json",
+      "sha256": "c3d586366dbbba93891d34c628765a1e87760099f6e67b3fa2182d9d13942674"
+    },
+    {
+      "path": "docs/atlas-squash-g20-watch-validation-144.json",
+      "sha256": "40ef110c31f56611f16191250b5a89a7a24c586ed96c71c49833f982b16d7a01"
+    }
+  ],
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "playbackEligible": false,
+  "newPollingJobsApproved": false
+}

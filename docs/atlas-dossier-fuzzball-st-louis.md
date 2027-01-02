@@ -1,0 +1,11 @@
+# Fuzzball in St. Louis
+
+Research candidate `WIKI-4792e510dd5cf287` covers documented St. Louis fuzzball. The Gateway Corkball Club records six wins in the separately named World Fuzzball Championships from 2006 to 2018 at South Broadway Athletic Club. KMOX independently describes organized play in the same hall and recreational variants in surrounding areas. Country is the US. Exact dates and scores for the six editions remain open. [Club records](https://gatewaycorkball.com/about/) · [KMOX report](https://www.audacy.com/kmox/news/local/fuzzball-a-brother-to-corkball-a-safer-version-of-baseball)
+
+The ball differs from the smaller corkball used by Gateway in its own league. Pitching, batting and recording outs are familiar points of entry for a baseball fan. Historical reports describe local differences in which plays count as outs. Keep the named South Broadway competition separate from street play and from club corkball results. [Gateway's club description](https://gatewaycorkball.com/about/) · [St. Louis variants](https://corkball.wordpress.com/tag/fuzzball/)
+
+Archive context includes local channel 24 as a reported historical broadcaster, with no dated programme on file. The venue's published calendar does not presently confirm a future Fuzzball event. KMOX labels a photo of recreational players and credits Stuart McMillian/KMOX. It provides historical visual context and has no verified reuse permission. Competition imagery, current rules, fixture clocks and rights remain open. [Venue calendar](https://www.sbacstl.org/venue/south-broadway-athletic-club/) · [Photo and historical coverage reference](https://www.audacy.com/kmox/news/local/fuzzball-a-brother-to-corkball-a-safer-version-of-baseball)
+
+### Source review, January 2, 2027
+
+[Gateway club history](https://gatewaycorkball.com/about/) provides six named win years. [KMOX](https://www.audacy.com/kmox/news/local/fuzzball-a-brother-to-corkball-a-safer-version-of-baseball) documents historic local television and participation only. The [club-hosted posed image](https://gatewaycorkball.com/wp-content/uploads/2008/04/world-fuzzball-champions.jpg) retains an upload path and no verified exact competition caption or reusable grant.

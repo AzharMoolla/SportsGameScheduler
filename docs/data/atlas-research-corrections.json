@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-20T13:42:57.539Z",
+  "scope": "Append-only research proposal errata; original producer receipts preserved. Not live source IDs or event mappings.",
+  "corrections": [
+    {
+      "id": "CORR-07B-011-SOURCEHASH",
+      "producerFile": "docs/atlas-global-expansion-07b.json",
+      "producerLeadId": "car07b-11",
+      "field": "sourceId",
+      "rawProducerClaim": "atlas-url-98912a1eae49d428f0fe",
+      "normalizedUrl": "http://www.netballbarbados.com/",
+      "resolvedStagingSourceId": "atlas-url-0fde7197837e2be10cb3",
+      "reason": "Producer hashed raw root URL without slash; shared normalizer/index identity requires normalized URL",
+      "evidence": "docs/atlas-global-validation-07.json",
+      "appliesTo": "Staging source proposal only; no canonical/provider/event identity change",
+      "productionImportEligible": false
+    },
+    {
+      "id": "CORR-64-DESERT-PROGRAMME",
+      "producerFile": "docs/atlas-bahrain-heritage-64.json",
+      "producerLeadId": "desert",
+      "jsonPointer": "/records/1/nativeProgramme",
+      "field": "nativeProgramme",
+      "rawProducerClaim": "مسابقة ناصر بن حمد للصقور والصيد",
+      "resolvedValue": null,
+      "reason": "Homepage places Shadeed Al Arab beside falcon/hunting heading; no parent programme relationship established.",
+      "evidence": "docs/atlas-bahrain-heritage-validation-64.json",
+      "appliesTo": "Staged research interpretation only; source-native competition label retained, no canonical identity changes",
+      "productionImportEligible": false
+    },
+    {
+      "id": "CORR-64-DESERT-COUNTRY",
+      "producerFile": "docs/atlas-bahrain-heritage-64.json",
+      "producerLeadId": "desert",
+      "jsonPointer": "/records/1/country",
+      "field": "country",
+      "rawProducerClaim": "Bahrain",
+      "resolvedValue": null,
+      "reason": "Committee Bahrain remit is organizational context, insufficient evidence of this undated competition event country.",
+      "evidence": "docs/atlas-bahrain-heritage-validation-64.json",
+      "appliesTo": "Staged research interpretation only; source-native competition label retained, no canonical identity changes",
+      "productionImportEligible": false,
+      "relatedFieldCorrections": [
+        {
+          "jsonPointer": "/records/1/countryBasis",
+          "resolvedValue": "Committee remit is organizational/source context only; event country and venue remain unresolved."
+        }
+      ]
+    },
+    {
+      "id": "CORR-69-STOP-LIVE-0",
+      "producerFile": "docs/atlas-refresh-followups-69.json",
+      "producerLeadId": "F69-62-watch-0",
+      "jsonPointer": "/rows/2",
+      "field": "supplementalLifecycleTrigger",
+      "resolvedValue": {
+        "sourceFile": "docs/atlas-senegal-watch-62.json",
+        "sourcePointer": "/observations/0/review/stopLiveAfter",
+        "stopLiveAfter": "2027-01-03",
+        "datePrecision": "local_event_day_only",
+        "effect": "Hold live claim after local event day unless fresh exact timing; replay requires separate evidence.",
+        "timezone": null,
+        "utcDeadline": null,
+        "legalRightsExpiry": null,
+        "jobCreated": false
+      },
+      "reason": "QA69-C1: preserve explicit producer calendar lifecycle trigger separately from existing editorial review opportunity.",
+      "evidence": "docs/atlas-refresh-followups-validation-69.json",
+      "appliesTo": "Derived manual research follow-up only, not actual schedule or permission grant",
+      "productionImportEligible": false
+    },
+    {
+      "id": "CORR-69-STOP-LIVE-1",
+      "producerFile": "docs/atlas-refresh-followups-69.json",
+      "producerLeadId": "F69-62-watch-1",
+      "jsonPointer": "/rows/3",
+      "field": "supplementalLifecycleTrigger",
+      "resolvedValue": {
+        "sourceFile": "docs/atlas-senegal-watch-62.json",
+        "sourcePointer": "/observations/1/review/stopLiveAfter",
+        "stopLiveAfter": "2027-02-07",
+        "datePrecision": "local_event_day_only",
+        "effect": "Hold live claim after local event day unless fresh exact timing; replay requires separate evidence.",
+        "timezone": null,
+        "utcDeadline": null,
+        "legalRightsExpiry": null,
+        "jobCreated": false
+      },
+      "reason": "QA69-C2: preserve explicit producer calendar lifecycle trigger separately from existing editorial review opportunity.",
+      "evidence": "docs/atlas-refresh-followups-validation-69.json",
+      "appliesTo": "Derived manual research follow-up only, not actual schedule or permission grant",
+      "productionImportEligible": false
+    },
+    {
+      "id": "CORR-80-CLOCK-METADATA",
+      "producerFile": "docs/atlas-run-benchmark-80.json",
+      "field": "clock_projection",
+      "resolvedOverlay": "docs/data/atlas-benchmark-80-clock-overlay.json",
+      "reason": "Ten omitted source end timestamps/start qualifiers restored as separate exact-value overlay after independent full mapping audit; producer immutable and no full-effort or throughput claim.",
+      "evidence": "docs/atlas-run-benchmark-validation-80.json",
+      "appliesTo": "Benchmark timing metadata only; counter arithmetic already verified, no added programme credit",
+      "productionImportEligible": false
+    },
+    {
+      "id": "CORR-88-LABEL-FALLBACKS",
+      "producerFile": "docs/atlas-wikidata-seed-pilot-88.json",
+      "field": "rows[].englishLabel",
+      "resolvedOverlay": "docs/atlas-bulk-seed-reconciliation-89.json",
+      "supplementalNativeEvidence": "docs/atlas-native-labels-92.json",
+      "reason": "Three QID fallback strings are not English names. The reconciliation retains the returned string separately and sets missing English labels to null. Native labels are later evidence, not a retroactive source refresh.",
+      "evidence": "docs/atlas-bulk-seed-reconciliation-validation-89.json",
+      "productionImportEligible": false
+    },
+    {
+      "id": "CORR-89-INDEXED-POINTER-COUNT",
+      "producerFile": "docs/atlas-bulk-seed-reconciliation-89.json",
+      "jsonPointer": "/selfCheck/indexedSourcePointersChecked",
+      "rawProducerClaim": 6,
+      "resolvedValue": 5,
+      "reason": "Independent enumeration finds five indexed source pointers; the separate pointerChecks count of five was already correct. The Markdown self-check claim of six has the same correction.",
+      "evidence": "docs/atlas-bulk-seed-reconciliation-validation-89.json",
+      "productionImportEligible": false
+    },
+    {
+      "id": "CORR-91-PUBLIC-EXPORT-BOUNDARY",
+      "producerFile": "docs/atlas-india-audience-91.json",
+      "validationFile": "docs/atlas-india-audience-validation-91.json",
+      "reason": "Public repository export boundary: original restricted research and QA hash-preserved in private archive; current files are sanitized metadata receipts. This is an explicit redaction/export correction, not a revised observation or semantic dataset change.",
+      "privateArchiveKey": "silbo-20261220/audience91",
+      "evidence": "docs/atlas-public-export-audit-123.json",
+      "historicalGitErasure": false,
+      "productionImportEligible": false
+    },
+    {
+      "id": "CORR-114-PUBLIC-EXPORT-BOUNDARY",
+      "producerFile": "docs/atlas-gb-sport-audience-114.json",
+      "validationFile": "docs/atlas-gb-sport-audience-validation-114.json",
+      "reason": "Private-marked audience research payloads were in public Git paths; current four-path copies sanitized, exact originals retained outsideGit, independent audit and guard extension pending",
+      "privateArchiveKey": "silbo-20261220/audience114",
+      "evidence": [
+        "docs/atlas-public-export-audit-180.json",
+        "docs/atlas-public-export-guard-extension-181.json"
+      ],
+      "historicalGitErasure": false,
+      "productionImportEligible": false,
+      "resolution": {
+        "status": "current_remote_quartet_sanitized_verified",
+        "commit": "75f24c3b1a2dc69e4cc460d4712fdfb724ec2a36",
+        "audit": "docs/atlas-public-export-audit-180.json",
+        "guardReview": "docs/atlas-public-export-guard-extension-validation-182.json",
+        "historicalCopiesRemain": true,
+        "repairCredit": 0
+      }
+    }
+  ],
+  "freshnessAddendum": "See independent07QA Grenada observation; newer readable news does not rewrite producer retrieval history.",
+  "productionImportEligible": false
+}

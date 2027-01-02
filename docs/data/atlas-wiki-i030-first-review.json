@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I030",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:47:25.742Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "har": "https://www.harrowschool.org.uk/post/~board/latest-news/post/harrow-football",
+    "win": "https://www.winchestercollege.org/news-diary/news/sports/our-game/",
+    "law": "https://www.theifab.com/?tab=3",
+    "bubble": "https://www.bubblesoccertoronto.ca/bubble-soccer-safety-rules/",
+    "circle": "https://www.circlerulesfederation.com/the-game",
+    "ncaa": "https://www.ncaa.org/championships/playing-rules/soccer-playing-rules/",
+    "jork": "https://jorkyball.org/en/rules-of-game-eng",
+    "orig": "https://theifab.com/history/milestones/origins-of-the-modern-game/",
+    "fifa": "https://fto.tickets.fifa.com/human-rights/disability-football-toolkit/disability-football/disability-specific-football",
+    "amp": "https://amputeefootball.org/documents-forms/",
+    "blind": "https://ibsasport.org/football/rules-and-downloads",
+    "cp": "https://www.ifcpf.com/static/upload/raw/93ee2bb7-52ad-4d63-8183-f82d5c2fe9d1/IFCPF%2BCompetition%2BRules%2B-%2B2025.pdf#page=4",
+    "power": "https://www.englandfootball.com/play/Disability-Football/Powerchair-Football",
+    "small": "https://www.thefa.com/-/media/files/pdf/my-football/small-sided-laws-of-the-game.ashx#page=4",
+    "three": "https://www.3v3live.com/more/docs",
+    "beach": "https://beachsoccer.com/laws-of-the-game",
+    "crab": "https://www.playworks.org/game-library/crab-soccer/",
+    "fire": "https://kalteng.go.id/berita/read/2215/sepak-sawut-olahraga-tradisional-unik-di-kalteng",
+    "futsal": "https://futsal.footballaustralia.com.au/about",
+    "ice": "https://www.youtube.com/watch?v=iKG5HW-nJ24"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-70f30902f37aeae9",
+      "sourceLabel": "Harrow football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0685"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "har"
+      ],
+      "note": "School documents its named football code. Scoped rules and fixtures belong to this school’s game.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4aecf91724570423",
+      "sourceLabel": "Winchester College football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0686"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "win"
+      ],
+      "note": "School confirms the independently named game and tradition. Keep rules and calendar separate from other school codes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-69f692c2632633d2",
+      "sourceLabel": "Association football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0687"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0001"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "law"
+      ],
+      "note": "Reuse the existing soccer route with IFAB Laws as governing evidence. Match data remains competition- and edition-specific.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5ec53ff3500aac71",
+      "sourceLabel": "Bubble football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0688"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "bubble"
+      ],
+      "note": "Toronto operator documents one equipment-based format. Verify individual organizer rules and competitions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-10a2b12d2878c214",
+      "sourceLabel": "Circle rules football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0689"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "circle"
+      ],
+      "note": "Named federation publishes independent rules. Require organizer evidence for an active fixture.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5df60953b69bc197",
+      "sourceLabel": "College soccer",
+      "sourceOccurrences": [
+        "WIKI-OCC-0690",
+        "WIKI-OCC-2524"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "ncaa"
+      ],
+      "note": "Participation-level grouping. Preserve jurisdictional leagues and playing conditions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-208658c0833b68f4",
+      "sourceLabel": "Jorkyball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0691"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "jork"
+      ],
+      "note": "International organization documents exact two-a-side rules. Site and competition status remain edition-dependent.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cf2327fa0e18b88e",
+      "sourceLabel": "Old rules",
+      "sourceOccurrences": [
+        "WIKI-OCC-0692"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "orig"
+      ],
+      "note": "Historical category for named earlier rulesets. Keep rule lineage evidence separate from current football results.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4a3c26937c36ae50",
+      "sourceLabel": "Cambridge rules",
+      "sourceOccurrences": [
+        "WIKI-OCC-0693"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "orig"
+      ],
+      "note": "IFAB history records a distinct earlier rules source. Preserve dated variants and their context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d10695fca34fea82",
+      "sourceLabel": "Sheffield Rules",
+      "sourceOccurrences": [
+        "WIKI-OCC-0694"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "orig"
+      ],
+      "note": "IFAB history documents rules lineage. Historic clubs and named rules remain archival context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6aba1ecf4550f6ef",
+      "sourceLabel": "Paralympic football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0695"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "fifa",
+        "blind"
+      ],
+      "note": "Adaptive umbrella in this branch. Confirm actual Paralympic programme inclusion by edition and maintain separate disability disciplines.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a895abecddb781c0",
+      "sourceLabel": "Amputee football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0696",
+        "WIKI-OCC-2325"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0006"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "amp"
+      ],
+      "note": "World federation documents its governance and rules. Preserve categories and do not infer eligibility from adjacent adaptive codes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-80f723d5edb0c7a4",
+      "sourceLabel": "Blind football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0697",
+        "WIKI-OCC-2278"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0007"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "blind"
+      ],
+      "note": "IBSA publishes exact rules and resources. Preserve classification and related formats at event resolution.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-632d20d5b7a2a73f",
+      "sourceLabel": "CP football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0698",
+        "WIKI-OCC-2326"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0009"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "cp"
+      ],
+      "note": "International federation publishes 2025 competition conditions. Keep eligibility, match and programme scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-25cdb3771b8c1c72",
+      "sourceLabel": "Wheelchair soccer",
+      "sourceOccurrences": [
+        "WIKI-OCC-0699",
+        "WIKI-OCC-2298"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "fifa",
+        "power"
+      ],
+      "note": "Generic label may refer to manual wheelchair or powered formats. Obtain a source for the exact linked game before mapping.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-32b444969101e971",
+      "sourceLabel": "Powerchair Football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0700"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0008"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "power"
+      ],
+      "note": "England Football documents a powerchair-specific code. Use the international rule version and named competition sources for fixtures.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b658f06bde2ae7ce",
+      "sourceLabel": "Reduced variants",
+      "sourceOccurrences": [
+        "WIKI-OCC-0701"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "small"
+      ],
+      "note": "A grouping of team sizes and variants, each with its own organizer and programme scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-839fd59bbc38f5f5",
+      "sourceLabel": "3v3 Soccer",
+      "sourceOccurrences": [
+        "WIKI-OCC-0702"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "three"
+      ],
+      "note": "Named organizer publishes competition documents. Preserve organization scope and distinguish other three-a-side variants.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7cb381da733b99ab",
+      "sourceLabel": "Beach soccer",
+      "sourceOccurrences": [
+        "WIKI-OCC-0703",
+        "WIKI-OCC-2205"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0003"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "beach"
+      ],
+      "note": "Dedicated rule source supports the sand discipline. Keep editions and team results separate from association football.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-44b235d3de82bdfe",
+      "sourceLabel": "Cageball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0704"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Need an official organizer and game rules to distinguish standardized Cageball from football played on any enclosed court.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e81887cf5cae564d",
+      "sourceLabel": "Crab soccer",
+      "sourceOccurrences": [
+        "WIKI-OCC-0705"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "crab"
+      ],
+      "note": "Playworks supplies a physical-education variant. Preserve educational scope without inferring a league.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8bf934761b0c5ae2",
+      "sourceLabel": "Fireball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0706"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "fire"
+      ],
+      "note": "Central Kalimantan government documents sepak sawut in cultural context. Preserve locality and the exact game before linking other similarly named practices.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0446f4a1718ec786",
+      "sourceLabel": "Five-a-side football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0707"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "small"
+      ],
+      "note": "The FA publishes jurisdiction-specific small-sided rules. Keep recreational five-a-side and formally governed Futsal separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f433e6864f423b3e",
+      "sourceLabel": "Futsal",
+      "sourceOccurrences": [
+        "WIKI-OCC-0708"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0002"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "futsal"
+      ],
+      "note": "Football Australia identifies a distinct sanctioned format. Keep international rules version and competitions individually scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-964839ef2565e628",
+      "sourceLabel": "Ice football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0709"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "ice"
+      ],
+      "note": "Historic event footage supports a specific German ice-football exhibition lead. Require exact programme and organizer evidence before adding an event.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Beach soccer",
+      "pageUrl": "https://beachsoccer.com/laws-of-the-game",
+      "creator": null,
+      "description": "Rules publisher can lead to beach soccer event photography. Confirm the specific match asset and publication grant.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

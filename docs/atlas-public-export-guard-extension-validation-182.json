@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "batch": 182,
+  "role": "independent_qa",
+  "recordKind": "sanitized_guard_validation_summary",
+  "asOf": "2026-12-20T13:31:53.998Z",
+  "status": "accepted_offline_implementation_final_actual_index_gate_pending",
+  "publicGitPublicationEligible": true,
+  "independentQaAccepted": true,
+  "earnedPoints": 0,
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "focusedNodeTestGroupsPassed": 13,
+  "focusedNodeTestGroupsFailed": 0,
+  "freshIndependentAssertionsPassed": 74,
+  "criticalReceiptPairs": 5,
+  "criticalPaths": 10,
+  "knownRestrictedOriginalHashes": 10,
+  "checks": {
+    "selectedRootPrivateTrueRejected": true,
+    "contradictoryPublicTruePrivateTrueRejected": true,
+    "rootFalseOrAbsentPass": true,
+    "stringTrueAndNestedPrivateMarkersPassOutsideScope": true,
+    "existingRootPublicGitFalseRejected": true,
+    "allTenMissingCriticalPathsRejected": true,
+    "allFiveMarkdownAppendCasesRejected": true,
+    "missingExtraOrSubstitutedPolicyPathsRejected": true,
+    "allFivePolicyMatchingExtraKeyAndPrivateFlagInjectionsRejected": true,
+    "oldThreePolicyTemplatesUnchangedFromHead": true,
+    "oldSixCriticalFilesByteIdenticalToHead": true,
+    "rootTypeScriptJsoncPreserved": true,
+    "newFour114HashesMatchPrivateManifestMetadata": true,
+    "syntheticArchiveChecksForAllFourNewHashPositionsPassed": true,
+    "privateOriginalPayloadRead": false,
+    "actualWorking": {
+      "ok": true,
+      "errors": []
+    },
+    "actualStaged": {
+      "ok": false,
+      "errors": [
+        "invalid_export_policy"
+      ]
+    },
+    "actualRepositoryIndexUnchanged": true,
+    "temporaryFixtureWorkingAndIndexDivergencePassed": true,
+    "twoMiBStagedReadPassed": true,
+    "thirtyThreeMiBStagedRead": {
+      "ok": false,
+      "errors": [
+        "docs/large.json: missing_or_malformed_selected_json"
+      ]
+    },
+    "absentIndexPolicyFailsWithoutWorkingFallback": true
+  },
+  "reviewedFiles": [
+    {
+      "path": "scripts/atlas/public-export.mjs",
+      "sha256": "93d7becd02dfc4b9018e2160eb355b3abcbc39776875856f6a690841ff431b81"
+    },
+    {
+      "path": "scripts/atlas/public-export.node-test.mjs",
+      "sha256": "52499970203fe80cebd749fb201da8b9aa26e546f9ef70ecd2aa0f01577a7584"
+    },
+    {
+      "path": "docs/data/atlas-public-export-policy.json",
+      "sha256": "f497e24819d56a604850ad43f7420a957985d2ffc3bf78b454c3599ceb5427cc"
+    }
+  ],
+  "sanitized114": [
+    {
+      "path": "docs/atlas-gb-sport-audience-114.json",
+      "originalBytes": 11876,
+      "originalSha256": "475bfd25a5946ba7355e2bad4203392f27a250e41fc9fd7d5f0751036870bae4",
+      "currentSha256": "ed71f0c6b40382141eeee1a7db5b69ceb2d91ed25dbee3e5717f69aa2089cab7"
+    },
+    {
+      "path": "docs/atlas-gb-sport-audience-114.md",
+      "originalBytes": 933,
+      "originalSha256": "5a16838dae924fb0a37322460adec78aaba10faa356f3275191d389505e2a1a6",
+      "currentSha256": "7ba8f1769a21534e8da55b66ae5bbe12c59e88cc54ebacc94ac317b142791c91"
+    },
+    {
+      "path": "docs/atlas-gb-sport-audience-validation-114.json",
+      "originalBytes": 17752,
+      "originalSha256": "b4bcb82547fb46f55877c0219d5035c8ed2961b30dccdfc18308400623ba1bf5",
+      "currentSha256": "ebe587d37cc1835a485fe32c4849cefb0d3ad6620724e0087bd08d8b98634601"
+    },
+    {
+      "path": "docs/atlas-gb-sport-audience-validation-114.md",
+      "originalBytes": 1323,
+      "originalSha256": "8bdb2d7436fe175aad0a1bf8665a5ca6cc824dc280cb0692f4a07856f4925212",
+      "currentSha256": "f61603e80b7f32a226bc2f646737c346820c7c508f64a48357b8df6173a888b3"
+    }
+  ],
+  "privateManifestScope": "Only audience114 manifest path/byte-count/SHA256 metadata was read; original archive payloads were never opened or decoded.",
+  "archiveRejectionEvidence": "All four exact original114 hashes are pinned. In-memory policy clones replaced each new hash position with a synthetic nonpayload hash and rejected nested rawBase64 synthetic bytes. No claim of testing actual original bytes.",
+  "remainingGate": "Lead must explicitly stage the complete reviewed set, then run the final actual working guard and node scripts/atlas/public-export.mjs --staged against the real index before any push. Current staged mode correctly rejects the old three-pair index policy with invalid_export_policy, using working guard code and index policy bytes; no fallback.",
+  "limitations": [
+    "Selected current/index JSON plus ten mandatory receipt templates only; not all-repository DLP.",
+    "Root privateResearchOnly rejection requires boolean true; string and nested markers are outside this check, as are non-JSON material and unknown restricted sources.",
+    "Recursive rawBase64 detects exact decoded known hashes only, not partial, transformed or paraphrased content.",
+    "Code and policy remain review trust roots; no historical Git erasure or source permission follows.",
+    "Independent acceptance covers reviewed implementation and current sanitized114 metadata, not product/release activation. Full project release checks were not executed."
+  ],
+  "operations": {
+    "offline": true,
+    "networkRequests": 0,
+    "actualIndexMutations": 0,
+    "pushes": 0,
+    "deployments": 0,
+    "imports": 0,
+    "mediaActions": 0,
+    "databaseActions": 0,
+    "uiActions": 0,
+    "spend": 0,
+    "jobsChanged": 0
+  },
+  "validationNote": "An initial QA harness expected an oversized selected read to throw. The guard correctly returned a fail-closed missing_or_malformed_selected_json error; the corrected assertion passed. No implementation change was needed."
+}

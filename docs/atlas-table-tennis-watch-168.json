@@ -1,0 +1,426 @@
+{
+  "schemaVersion": 1,
+  "batch": 168,
+  "asOf": "2026-12-20T12:53:27.702Z",
+  "status": "bounded_regional_historical_leads_all19_consumer_unknown",
+  "estimatedSizePoints": 3,
+  "effort": "M",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-market-inventory.json",
+      "sha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a",
+      "pointers": [
+        "/providers/48",
+        "/rules/48"
+      ]
+    },
+    {
+      "file": "docs/data/watch-destination-audit-2026-10-08.json",
+      "sha256": "1b70cc271a7cf962a80c4544aadafccaaf42c4c9b975a8654fcd24b8aaee8ef9",
+      "pointers": [
+        "/results/107"
+      ]
+    },
+    {
+      "file": "docs/data/schedule-sources.json",
+      "sha256": "cca934a386dea3739dd63adbc9f03ebbfd701d49cbf804f0036a7e91b9c076ed",
+      "pointers": [
+        "/sources/34",
+        "/sources/35"
+      ]
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    }
+  ],
+  "subject": {
+    "sport": "table_tennis",
+    "scope": "WTTregionalawardandhistoricalFinals—notallITTF",
+    "canonicalId": null
+  },
+  "existingIdentityReuse": {
+    "providerKey": "wtt_live",
+    "sourceIds": [
+      "src_397ead277b3e",
+      "src_7070e333f5a4"
+    ],
+    "catalogueMarketListNotRights": true,
+    "newIdentityCreated": false
+  },
+  "sources": [
+    {
+      "id": "S168-ITTF",
+      "url": "https://www.ittf.com/2025/09/17/ittf-and-wtt-sign-four-year-broadcast-deal-with-cazetv-in-brazil/",
+      "receipt": "turn1098view0",
+      "status": "inaccessible",
+      "finding": "Primary search lead only, direct truth held; Brazil2025–2028award snippet is not accepted current Finalsevidence.",
+      "normalizedUrl": "https://www.ittf.com/2025/09/17/ittf-and-wtt-sign-four-year-broadcast-deal-with-cazetv-in-brazil/",
+      "stagingUrlId": "atlas-url-024e324e79df039b8fb5"
+    },
+    {
+      "id": "S168-DYN",
+      "url": "https://www.dyn.sport/deinsender/world-table-tennis-bleibt-bei-dyn/",
+      "receipt": "turn1098view1",
+      "status": "readable",
+      "locator": "lines53–74",
+      "finding": "2025-12-22announcement: WTT top-event regional award through2027, at least10tournaments/year, table1 live/on-demand; table2conditional. German-speaking region not enumerated into countries; no exact legal expiry.",
+      "normalizedUrl": "https://www.dyn.sport/deinsender/world-table-tennis-bleibt-bei-dyn/",
+      "stagingUrlId": "atlas-url-65fef0596067ed21c111"
+    },
+    {
+      "id": "S168-TVTOKYO",
+      "url": "https://www.tv-tokyo.co.jp/sports/smp/articles/2026/12/044424.html",
+      "receipt": "turn1098view2",
+      "status": "readable",
+      "locator": "lines126–175",
+      "finding": "Historical2026HongKongFinals Japanese-player matches advertised U-NEXT, foreign-v-foreign broadcaster channel, separate linear windows. Player nationality not viewer entitlement; present replay unknown.",
+      "normalizedUrl": "https://www.tv-tokyo.co.jp/sports/smp/articles/2026/12/044424.html",
+      "stagingUrlId": "atlas-url-6149f95f95f769d67c69"
+    },
+    {
+      "id": "S168-WTT-LIVE",
+      "url": "https://www.worldtabletennis.com/livevideo",
+      "receipt": "turn1098view3",
+      "status": "text_shell",
+      "locator": "line0",
+      "finding": "Existing directory shows cookie/iframe shell, no readable inventory or conditions.",
+      "normalizedUrl": "https://www.worldtabletennis.com/livevideo",
+      "stagingUrlId": "atlas-url-76afc789f70796249ed9"
+    }
+  ],
+  "queries": [
+    {
+      "q": "site.worldtabletennis.com 2026 2027 where to watch broadcasters WTT Finals",
+      "receipt": "turn1097search3",
+      "issue": "Malformedsitefiltercountednotretried"
+    },
+    {
+      "q": "site:worldtabletennis.com \"2026\" \"watch\" \"Hong Kong\"",
+      "receipt": "turn1097search9"
+    }
+  ],
+  "budget": {
+    "searchEntries": 2,
+    "maxSearchEntries": 2,
+    "textOpens": 4,
+    "maxTextOpens": 5,
+    "readable": 2,
+    "inaccessible": 1,
+    "shell": 1,
+    "retries": 0,
+    "mediaRequests": 0,
+    "billedTokens": null,
+    "billedCost": null
+  },
+  "historicalEventLead": {
+    "publisherEventId": "3255",
+    "officialUrl": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+    "opened": false,
+    "headlineWindow": "2026-12-09/2026-12-13",
+    "detailWindow": "2026-12-08/2026-12-13",
+    "normalizedStart": null,
+    "normalizedEnd": null,
+    "sourceConflictHeld": true,
+    "venueClaim": "KaiTakArena,HongKong",
+    "venueValidated": false,
+    "coordinates": null,
+    "canonicalId": null
+  },
+  "markets": [
+    {
+      "country": "AR",
+      "policyPointer": "/countryMarketBase/0",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "AU",
+      "policyPointer": "/countryMarketBase/1",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "BR",
+      "policyPointer": "/countryMarketBase/2",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "CA",
+      "policyPointer": "/countryMarketBase/3",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "CN",
+      "policyPointer": "/countryMarketBase/4",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "FR",
+      "policyPointer": "/countryMarketBase/5",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "DE",
+      "policyPointer": "/countryMarketBase/6",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "IN",
+      "policyPointer": "/countryMarketBase/7",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "ID",
+      "policyPointer": "/countryMarketBase/8",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "IT",
+      "policyPointer": "/countryMarketBase/9",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "JP",
+      "policyPointer": "/countryMarketBase/10",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "MX",
+      "policyPointer": "/countryMarketBase/11",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "KR",
+      "policyPointer": "/countryMarketBase/12",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "RU",
+      "policyPointer": "/countryMarketBase/13",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "SA",
+      "policyPointer": "/countryMarketBase/14",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "ZA",
+      "policyPointer": "/countryMarketBase/15",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "TR",
+      "policyPointer": "/countryMarketBase/16",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "GB",
+      "policyPointer": "/countryMarketBase/17",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    },
+    {
+      "country": "US",
+      "policyPointer": "/countryMarketBase/18",
+      "allocation": "unknown",
+      "service": "unknown",
+      "package": "unknown",
+      "exactInventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "legalWindow": null,
+      "playback": "not_observed",
+      "countryBaselineComplete": false
+    }
+  ],
+  "guards": [
+    "German-speaking region not mapped to DE/AT/CH without enumerated countryproof",
+    "Japan-player coverage not Japan viewer eligibility",
+    "Brazil inaccessible primary snippet not upgraded; no WTTFinals inheritance from other series",
+    "Existing seven-marketdirectory is not allocation or service countryproof",
+    "HistoricalFinals announcement not presentreplay inventory",
+    "HeadlineDec9 vsdetailDec8start remains unresolved",
+    "Thirdpartyguides and unsolicitedmediaresults excluded; no mediaopened"
+  ],
+  "refreshTriggers": [
+    "ReadableITTFaward andexactFinalsguide",
+    "Enumeratedregionalcountries/exceptions andservicecountryterms",
+    "Organizerdateclarification",
+    "Exactevent/countryreplayinventoryorneweditionnotice"
+  ],
+  "languageReview": "Qualified German/Japanese contractreview pending",
+  "independentQaRequired": true,
+  "sourceBodiesStored": false,
+  "publicGitPublicationEligible": true,
+  "canonicalIds": null,
+  "earnedPoints": 0,
+  "completeCountryBaselines": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "playbackEligible": false,
+  "newPollingJobsApproved": false,
+  "mediaApproved": false
+}

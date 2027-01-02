@@ -1,0 +1,13 @@
+# Reviewed parent capsule validation — batch84
+
+**Bounded offline QA accepted; zero new points or event credit.** The held projector reproduces exactly four Fistball78 and one CMAS82 Elite parent observations from four pinned producer/independent-QA snapshots. All dates and accepted class/location fields match those reviewed parents. Producer, QA, source and research-identity pointers resolve against exact SHA256 bytes, and QA binds the exact producer bytes.
+
+The focused projector plus existing intake/schema suites pass **27/27**, with no skips. Eleven additional independent negative cases pass: four changed/malformed snapshot bodies, four date boundaries and three unsupported CLI arguments. Real CLI stdout, pure projection and checked-in artifact match byte for byte. Reordering and identical replay are stable; changed snapshots fail closed. These are observation-key/snapshot checks, not semantic canonical-event deduplication.
+
+All production, import, publication, promotion, social, rights, editorial and canonical gates remain false. UTC, native UID, participants and canonical fields remain null. Permission is unknown with no allowed uses. Rules, failed CMAS Masters, prior image dates, media and viewing evidence are excluded. EUR-SRC-017 survives; SOU-SRC-013 is organization-level provenance only. Historical index receipts may differ from the growing current index and are not current-registry claims.
+
+Resolved field overclaim: QA82 acceptedFields does not explicitly independently accept CMAS end-date inclusivity. Root changed the projected endDateInclusive to null, updated the expected test row and documentation, and regenerated the artifact. Independent rerun confirms all five inclusivity values are null; immutable producer82 still preserves its raw true value solely as provenance. Final focused/intake/schema rerun passes 27/27, with CLI reproduction and the eleven additional negatives rechecked.
+
+The artifact field newEvents:0 represents zero credited/inserted events for held staging; it is not proof of zero new calendar discoveries. Canonical novelty remains unassessed and canonical reconciliation incomplete. Five observations do not establish five distinct canonical events or complete coverage. Batch84 remains held_pending_root_QA; no producer status or gate changed.
+
+Command: `node --test scripts/atlas/reviewed-event-capsules.node-test.mjs scripts/atlas/research-intake.node-test.mjs scripts/atlas/observation-schema.node-test.mjs`. Reviewed-file SHA256 receipts and complete limits are in the paired JSON. No HTTP, services, binaries/media, UI, database, imports, jobs, commits or spending occurred. Only the two validation receipts were written. Billed cost is unknown.

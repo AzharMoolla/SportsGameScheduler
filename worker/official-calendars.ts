@@ -124,13 +124,15 @@ export function parseIndoorCalendar(html: string): CalendarEvent[] {
   const events: CalendarEvent[] = calendar.results.map((row: any) => {
     const start=exactDate(current ? row.ISOStartDate : row.startDate),end=exactDate(current ? row.ISOEndDate : row.endDate)
     const venue = current ? row.venue?.displayName : row.venue
-    if (!Number.isSafeInteger(row.id) || !row.name || !venue || start<'2026-12-01' || start>'2027-04-01' || end<start || Date.parse(end)-Date.parse(start)>7*86400_000) throw new Error('Indoor event identity/dates need review')
+    if (typeof row.name !== 'string' || typeof venue !== 'string') throw new Error('Indoor event identity/dates need review')
+    const name = text(row.name), location = text(venue)
+    if (!Number.isSafeInteger(row.id) || !name || !location || start<'2026-12-01' || start>'2027-04-01' || end<start || Date.parse(end)-Date.parse(start)>7*86400_000) throw new Error('Indoor event identity/dates need review')
     const verified = verifiedIndoorMeetingClocks.get(row.id)
     const meetingClock = verified?.date === start && end === start ? verified : undefined
     return {
       uid: 'wa-indoor:' + row.id,
-      title: text(row.name) + (meetingClock ? '' : ' · meeting dates'),
-      start, end: nextDay(end), location: text(venue),
+      title: name + (meetingClock ? '' : ' · meeting dates'),
+      start, end: nextDay(end), location,
       url: 'https://worldathletics.org/competition/calendar-results/results/' + row.id,
       meetingClock,
     }

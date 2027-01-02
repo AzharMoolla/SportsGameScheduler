@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I096",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:39:34.684Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "konami": "https://www.konami.com/amusement/corporate/en/news/release/20220214/",
+    "riot": "https://competitiveops.riotgames.com/en-US/VALORANT",
+    "konamigame": "https://www.konami.com/arcadegames/us/en/products/am_ddr.html",
+    "phyg": "https://astana2026.gofuture.games/en/page/participant",
+    "wt": "https://www.worldtaekwondo.org/att_file/documents/WT%20Virtual%20Taekwondo%20Rules%20and%20Regulations%20%28May%2030%2C%202025%29.pdf"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-0aeba40b9ad2f525",
+      "sourceLabel": "Dance pad",
+      "sourceOccurrences": [
+        "WIKI-OCC-2186"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "konami",
+        "konamigame"
+      ],
+      "note": "Device context connects to a title and an organized arcade competition. Keep equipment separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-01d5d58ac3e5d0c8",
+      "sourceLabel": "Electro-mechanical game",
+      "sourceOccurrences": [
+        "WIKI-OCC-2187"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Genre-level hardware label. Establish exact title and organized contest if relevant.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-40ca92c4aff8bbdd",
+      "sourceLabel": "Esports",
+      "sourceOccurrences": [
+        "WIKI-OCC-2188"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "riot"
+      ],
+      "note": "Publisher competition programs support title-level entities under a broad esports family.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-23a730c8520c9fe2",
+      "sourceLabel": "Fitness game",
+      "sourceOccurrences": [
+        "WIKI-OCC-2189",
+        "WIKI-OCC-2221"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Game genre. Establish the exact competition organizer before creating events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2b894a9a8dcfef9b",
+      "sourceLabel": "Phygital sport",
+      "sourceOccurrences": [
+        "WIKI-OCC-2190"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "phyg"
+      ],
+      "note": "Games of the Future organizer presents multiple physical/digital disciplines.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a9ce576fa1024e4b",
+      "sourceLabel": "Screen sports",
+      "sourceOccurrences": [
+        "WIKI-OCC-2191"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Ambiguous umbrella. Confirm equipment and tournament context before catalog admission.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-122c606cbb6f5d5b",
+      "sourceLabel": "Virtual reality game",
+      "sourceOccurrences": [
+        "WIKI-OCC-2192"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "wt"
+      ],
+      "note": "World Taekwondo demonstrates one regulated virtual sport within broader VR activity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ca64d4b45939427f",
+      "sourceLabel": "Virtual Taekwondo",
+      "sourceOccurrences": [
+        "WIKI-OCC-2193"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wt"
+      ],
+      "note": "World Taekwondo publishes dedicated sporting rules for the competitive virtual discipline. Verify dated editions separately.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

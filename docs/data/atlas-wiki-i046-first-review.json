@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I046",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:06:36.040Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "kite": "https://britishkitesports.org/kitesports-disciplines/kite-landboard/",
+    "land": "https://www.fisly.org/rules/rules.html",
+    "landwind": "https://www.topendsports.com/sport/list/windsurfing-land.htm",
+    "street": "https://www.worldskate.org/skateboarding/about/regulations.html?download=6675%3Askateboarding-street-and-park-competition-rules",
+    "caster": "https://razor.com/ripstik/",
+    "free": "https://freebord.com/freebord-explained/what-is-a-freebord/",
+    "style": "https://wfsafreestyle.org/resources/",
+    "down": "https://www.worldskate.org/downhill/about/regulations.html?download=6407%3Askateboarding-downhill-rulebook-2023",
+    "mount": "https://atbauk.org/mountainboard-competitions/",
+    "snake": "https://streetboardworldseries.org/pages/the-streetboard-world-championships",
+    "scoot": "https://www.worldskate.org/scootering/about/regulations.html?download=7547%3Ascootering-rulebook-2025",
+    "skwal": "https://skwal.eu/public/public/Administration%20AES/Dossiers%20sponsors/printable_sponsor_project.pdf#page=2",
+    "fis": "https://www.fis-ski.com/inside-fis/sbfsfk-documents",
+    "para": "https://assets.fis-ski.com/f/252177/x/14e9b33304/2026_07_01-fis-psb-qualification-criteria-2026_2027_v8_clean.pdf#page=3",
+    "snowkite": "https://kiteclasses.org/snowkite-class-rules-updated/",
+    "surf": "https://isasurf.org/about-isa/isa-rulebook/",
+    "body": "https://ibcworldtour.com/about-us-old/ibc-rule-book/",
+    "skim": "https://unitedskimtour.org/rulebook/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-b5986fac2b95ec2a",
+      "sourceLabel": "Hoverboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1132",
+        "WIKI-OCC-1614"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "The label can mean several equipment types. Locate an exact governed event and rules before mapping.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3f83c285b4c20a57",
+      "sourceLabel": "Kite landboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1133",
+        "WIKI-OCC-1496"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "kite"
+      ],
+      "note": "British kite sport authority identifies a distinct dry-land discipline. Check ongoing competitions and rules separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a93e3c0fcffb4b9b",
+      "sourceLabel": "Land sailing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1134",
+        "WIKI-OCC-1960"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "land"
+      ],
+      "note": "International association publishes class documents. Preserve combined surface and equipment scopes by event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-19a1777aa55fd557",
+      "sourceLabel": "Land windsurfing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1135",
+        "WIKI-OCC-1961"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "landwind"
+      ],
+      "note": "Specialist summary identifies a wheeled sailboard format. Need governing rules or organizer evidence for competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-183bda7a05cb8c10",
+      "sourceLabel": "Skateboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1136",
+        "WIKI-OCC-1793"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "street"
+      ],
+      "note": "World Skate issues street and park rules. Keep each discipline and scores separately scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b1a2131f1c523f49",
+      "sourceLabel": "Casterboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1137",
+        "WIKI-OCC-1794"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "caster"
+      ],
+      "note": "Equipment maker verifies design and naming. Governed events require an independent competition source.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5a60b0d7165f1d48",
+      "sourceLabel": "Freeboard (skateboard)",
+      "sourceOccurrences": [
+        "WIKI-OCC-1138",
+        "WIKI-OCC-1795"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "free"
+      ],
+      "note": "Product source identifies Freebord equipment. Preserve brand context without assuming a competing league.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-65e0804e5340f790",
+      "sourceLabel": "Freestyle skateboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1139",
+        "WIKI-OCC-1796"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "style"
+      ],
+      "note": "Freestyle association provides exact discipline documentation. Keep freestyle, street and roller freestyle separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-41a776042c31fd10",
+      "sourceLabel": "Longboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1140",
+        "WIKI-OCC-1798"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "down"
+      ],
+      "note": "World Skate’s downhill rules support one competition scope. Other uses have separate formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5ee403850bea45c8",
+      "sourceLabel": "Mountainboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1141",
+        "WIKI-OCC-1799"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "mount"
+      ],
+      "note": "UK association identifies named competitions. Keep discipline and safety rules scoped to the organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-277af980728d451b",
+      "sourceLabel": "Snakeboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1142",
+        "WIKI-OCC-1803"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "snake"
+      ],
+      "note": "Streetboard series provides technical context. Verify exactly when Snakeboard terminology is an alias, equipment or separate historic brand.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6acd80aeae710870",
+      "sourceLabel": "Streetboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1143"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "snake"
+      ],
+      "note": "Organizer documents named world championship. Access, dates and rules require edition evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fa996848ce27d2b1",
+      "sourceLabel": "Streetluge",
+      "sourceOccurrences": [
+        "WIKI-OCC-1144",
+        "WIKI-OCC-1805"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "down"
+      ],
+      "note": "Downhill governing rules distinguish the equipment code. Preserve event and division independent of downhill skateboarding.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ee54208152269a12",
+      "sourceLabel": "Scootering",
+      "sourceOccurrences": [
+        "WIKI-OCC-1145",
+        "WIKI-OCC-1773",
+        "WIKI-OCC-2359"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "scoot"
+      ],
+      "note": "World Skate publishes the competitive discipline rules. Preserve street and park variants each season.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d9a3818bc0685fac",
+      "sourceLabel": "Skwal",
+      "sourceOccurrences": [
+        "WIKI-OCC-1147"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "skwal"
+      ],
+      "note": "European association document establishes exact equipment format and historical activity. Verify contemporary events separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1c747046e314a03c",
+      "sourceLabel": "Snowboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1148",
+        "WIKI-OCC-2348"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "fis"
+      ],
+      "note": "FIS governing documents separate timed, judged, cross and parasport disciplines.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c67cdd9c7e95df55",
+      "sourceLabel": "Para snowboard",
+      "sourceOccurrences": [
+        "WIKI-OCC-1149",
+        "WIKI-OCC-2333"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0709"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "para"
+      ],
+      "note": "FIS publishes season qualification criteria. Preserve athlete class rules and event scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c6fe2d91df94c98a",
+      "sourceLabel": "Sandboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1150"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find governing or organiser evidence for precise board and racing formats before listing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bc2204bfbb5f02f0",
+      "sourceLabel": "Snowboard cross",
+      "sourceOccurrences": [
+        "WIKI-OCC-1151",
+        "WIKI-OCC-2343"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0489"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fis"
+      ],
+      "note": "FIS publishes event-specific rule scope. Keep separate from alpine and freestyle results.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-db9d2bd1f3f7c0d8",
+      "sourceLabel": "Snowkiting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1152",
+        "WIKI-OCC-1499"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "snowkite"
+      ],
+      "note": "IKA publishes named class rules. Match course racing and other variants to the competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6984d82978d5dd97",
+      "sourceLabel": "Snowskating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1153"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Need an organizer or rules source for exact snowskate competitions apart from informal practice.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8414f8def10d5d62",
+      "sourceLabel": "Surfing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1154"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "surf"
+      ],
+      "note": "ISA publishes the sporting rules. Keep depending discipline and series separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bd9401adf91cd5b7",
+      "sourceLabel": "Bodyboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1155"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0389"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "body"
+      ],
+      "note": "International Bodyboarding Committee publishes World Tour rules. Preserve series, categories and edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bbf16829a040b4ec",
+      "sourceLabel": "Riverboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1158"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Need a primary event or rules source that distinguishes riverboarding from related river-surf or rescue formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0e1b3242a831cbb0",
+      "sourceLabel": "Skimboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1159"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0392"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "skim"
+      ],
+      "note": "United Skim Tour publishes competition rules. Preserve wave and flatland contexts independently.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Streetboarding",
+      "pageUrl": "https://streetboardworldseries.org/pages/the-streetboard-world-championships",
+      "creator": null,
+      "description": "World Series event page is a lead for real contest imagery. Confirm individual attribution and reuse.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

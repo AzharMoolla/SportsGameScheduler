@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-APP01",
+  "recordKind": "reviewed_app_route_crosswalk",
+  "reviewedAt": "2026-12-26T08:22:06.236Z",
+  "appSourceCommit": "35cc9e567fe9e6b7be7d566a021a2474ea60f3f4",
+  "sourceRevision": "1392518512",
+  "publicGitPublicationEligible": true,
+  "publicationEligible": false,
+  "productionEligible": false,
+  "importEligible": false,
+  "researchProfileCredit": 0,
+  "inventoryIdentityCompletionCredit": 0,
+  "stage": "route_coverage_reviewed",
+  "counts": {
+    "routes": 20,
+    "sport": 10,
+    "family": 8,
+    "container": 2
+  },
+  "evidence": [
+    {
+      "file": "src/domain/sports.ts",
+      "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35"
+    },
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-reconciliation.json",
+      "sha256": "b854e0c2d9ff4913750945559ab36f18b998e5515cb648fc6565c7c17ea82c60"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "records": [
+    {
+      "routeId": "soccer",
+      "canonicalRouteKey": "soccer",
+      "scope": "sport",
+      "primaryReferences": [
+        {
+          "id": "WIKI-69f692c2632633d2",
+          "title": "Association football"
+        }
+      ],
+      "relatedReferences": [],
+      "headingReferences": [],
+      "rejectedIdentitySuggestions": [
+        {
+          "id": "WIKI-e6108266501b5273",
+          "title": "Fantasy football (association)"
+        }
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0001"
+      ],
+      "note": "Association football is the app route subject. Fantasy football uses the same words without sharing the sport identity.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "basketball",
+      "canonicalRouteKey": "basketball",
+      "scope": "sport",
+      "primaryReferences": [
+        {
+          "id": "WIKI-5e520dc614e1f16e",
+          "title": "Basketball"
+        }
+      ],
+      "relatedReferences": [],
+      "headingReferences": [],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [
+        "SP-0059"
+      ],
+      "note": "The route covers basketball competitions. Variants and competition records remain separate.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "football",
+      "canonicalRouteKey": "american_football",
+      "scope": "family",
+      "primaryReferences": [
+        {
+          "id": "WIKI-c889e06a36c540ce",
+          "title": "American football"
+        }
+      ],
+      "relatedReferences": [
+        {
+          "id": "WIKI-f9acdaf74a6f892e",
+          "title": "Canadian football"
+        },
+        {
+          "id": "WIKI-93aba7be3c79b3c5",
+          "title": "Flag football"
+        }
+      ],
+      "headingReferences": [],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [
+        "SP-0026"
+      ],
+      "note": "The route key and canonical key lead with American football. CFL is separate Canadian football, and flag rules need their own subject.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "hockey",
+      "canonicalRouteKey": "hockey",
+      "scope": "sport",
+      "primaryReferences": [
+        {
+          "id": "WIKI-e9bf4f98fc5069be",
+          "title": "Ice hockey"
+        }
+      ],
+      "relatedReferences": [],
+      "headingReferences": [],
+      "rejectedIdentitySuggestions": [
+        {
+          "id": "WIKI-247c8c6d233dbfa4",
+          "title": "Field hockey"
+        },
+        {
+          "id": "WIKI-706af696ae76f187",
+          "title": "Hockey"
+        }
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0040"
+      ],
+      "note": "NHL, PWHL and IIHF identify ice hockey as the route scope. Field hockey and the hockey umbrella require separate identity.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "tennis",
+      "canonicalRouteKey": "tennis",
+      "scope": "sport",
+      "primaryReferences": [
+        {
+          "id": "WIKI-1c84d0a8afe07d0a",
+          "title": "Tennis"
+        }
+      ],
+      "relatedReferences": [],
+      "headingReferences": [],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [
+        "SP-0064"
+      ],
+      "note": "ATP, WTA and Grand Slams identify racket tennis. Other sports containing tennis in their name retain their own identities.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "golf",
+      "canonicalRouteKey": "golf",
+      "scope": "sport",
+      "primaryReferences": [
+        {
+          "id": "WIKI-d1112d414a10c30a",
+          "title": "Golf"
+        }
+      ],
+      "relatedReferences": [],
+      "headingReferences": [],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [],
+      "note": "PGA, LPGA and the Ryder Cup identify conventional golf. Different golf-derived rulesets remain separate.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "motorsport",
+      "canonicalRouteKey": "motorsport",
+      "scope": "family",
+      "primaryReferences": [],
+      "relatedReferences": [
+        {
+          "id": "WIKI-bb70a50bc190c972",
+          "title": "Auto racing"
+        },
+        {
+          "id": "WIKI-6548d041f1ac8667",
+          "title": "Formula racing"
+        },
+        {
+          "id": "WIKI-4c9f37f32a89aa87",
+          "title": "Formula One"
+        },
+        {
+          "id": "WIKI-cddf5f3b658fff75",
+          "title": "Motorcycle sport"
+        }
+      ],
+      "headingReferences": [
+        "WIKI-H054"
+      ],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [
+        "SP-0540"
+      ],
+      "note": "A motor sports umbrella with car series in the current route. Formula One is a series context, and other motorsport disciplines need their own records.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "combat",
+      "canonicalRouteKey": "combat_sports",
+      "scope": "family",
+      "primaryReferences": [],
+      "relatedReferences": [
+        {
+          "id": "WIKI-a0875f47b68325ea",
+          "title": "Mixed martial arts"
+        },
+        {
+          "id": "WIKI-3b9476619f400282",
+          "title": "Boxing"
+        }
+      ],
+      "headingReferences": [
+        "WIKI-H044"
+      ],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [
+        "SP-0145",
+        "SP-0177"
+      ],
+      "note": "Mixed martial arts and boxing are separate competitive subjects. The combat route is an umbrella, and individual promotions are organizations.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "track",
+      "canonicalRouteKey": "athletics",
+      "scope": "family",
+      "primaryReferences": [],
+      "relatedReferences": [
+        {
+          "id": "WIKI-3be1266cb30d1a7f",
+          "title": "Sprint (running)"
+        },
+        {
+          "id": "WIKI-c288fb5cd8f09ee8",
+          "title": "Road running"
+        }
+      ],
+      "headingReferences": [
+        "WIKI-H012"
+      ],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [
+        "SP-0314"
+      ],
+      "note": "Use the athletics heading for the World Athletics and Diamond League route. Sprint and road running are child context, with track and field, road and individual disciplines kept distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "olympic",
+      "canonicalRouteKey": "olympic_sports",
+      "scope": "container",
+      "primaryReferences": [],
+      "relatedReferences": [
+        {
+          "id": "WIKI-4ca35e37fa15fc4c",
+          "title": "Swimming (sport)"
+        }
+      ],
+      "headingReferences": [
+        "WIKI-H012"
+      ],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [],
+      "note": "The Olympic route groups multiple sports and sessions. It does not establish one ruleset or confer coverage for every Olympic sport.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "baseball",
+      "canonicalRouteKey": "baseball",
+      "scope": "sport",
+      "primaryReferences": [
+        {
+          "id": "WIKI-6499a6369ed23b93",
+          "title": "Baseball"
+        }
+      ],
+      "relatedReferences": [],
+      "headingReferences": [],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [
+        "SP-0120"
+      ],
+      "note": "MLB, NPB, KBO and NCAA baseball are competition pathways, while softball and other distinct ball games remain separate.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "custom",
+      "canonicalRouteKey": "custom",
+      "scope": "container",
+      "primaryReferences": [],
+      "relatedReferences": [],
+      "headingReferences": [],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [],
+      "note": "Other Sports is a directory and custom schedule route. Its example cards are discovery routes to individual sport records.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "cricket",
+      "canonicalRouteKey": "cricket",
+      "scope": "sport",
+      "primaryReferences": [
+        {
+          "id": "WIKI-19cf6ecd6aedee8a",
+          "title": "Cricket"
+        }
+      ],
+      "relatedReferences": [
+        {
+          "id": "WIKI-a6ceb6de77530093",
+          "title": "Indoor cricket"
+        },
+        {
+          "id": "WIKI-0322c2d0db40cd2e",
+          "title": "Blind cricket"
+        }
+      ],
+      "headingReferences": [],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [
+        "SP-0124",
+        "SP-0125",
+        "SP-0126",
+        "SP-0128",
+        "SP-0129",
+        "SP-0130",
+        "SP-0131"
+      ],
+      "note": "The route covers the cricket sport family across Tests, ODIs and T20. Indoor and blind cricket are distinct formats or disciplines.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "rugby",
+      "canonicalRouteKey": "rugby",
+      "scope": "family",
+      "primaryReferences": [],
+      "relatedReferences": [
+        {
+          "id": "WIKI-07aa74b318236cdb",
+          "title": "Rugby union"
+        },
+        {
+          "id": "WIKI-bd61a78c7ccdff1a",
+          "title": "Rugby league"
+        },
+        {
+          "id": "WIKI-619125542e79c032",
+          "title": "Rugby sevens"
+        },
+        {
+          "id": "WIKI-eea60fecfe1536a7",
+          "title": "Rugby league nines"
+        }
+      ],
+      "headingReferences": [],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [
+        "SP-0017",
+        "SP-0018",
+        "SP-0020",
+        "SP-0021"
+      ],
+      "note": "Both union and league appear in the app route. Sevens and nines must keep the appropriate code and format. Generic rugby is never a competition ruleset.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "volleyball",
+      "canonicalRouteKey": "volleyball",
+      "scope": "family",
+      "primaryReferences": [
+        {
+          "id": "WIKI-25d274acb87f7e2d",
+          "title": "Volleyball"
+        }
+      ],
+      "relatedReferences": [
+        {
+          "id": "WIKI-01e756bd3e32037d",
+          "title": "Beach volleyball"
+        },
+        {
+          "id": "WIKI-00de40652d8a0da3",
+          "title": "Sitting volleyball"
+        }
+      ],
+      "headingReferences": [],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [
+        "SP-0095"
+      ],
+      "note": "The route includes indoor and beach competition context. Sitting volleyball has its own rules and classification.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "handball",
+      "canonicalRouteKey": "handball",
+      "scope": "sport",
+      "primaryReferences": [
+        {
+          "id": "WIKI-8f3fdc8081bc49b8",
+          "title": "Handball"
+        }
+      ],
+      "relatedReferences": [],
+      "headingReferences": [],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [
+        "SP-0056"
+      ],
+      "note": "EHF and Bundesliga identify team handball. One-wall, Australian schoolyard and similarly named games remain separate.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "cycling",
+      "canonicalRouteKey": "cycling",
+      "scope": "family",
+      "primaryReferences": [
+        {
+          "id": "WIKI-a09c4a91fd5222b8",
+          "title": "Cycle sport"
+        }
+      ],
+      "relatedReferences": [
+        {
+          "id": "WIKI-44f3c95884a74189",
+          "title": "Road bicycle racing"
+        },
+        {
+          "id": "WIKI-de2e897a9e7bc8d4",
+          "title": "Track cycling"
+        },
+        {
+          "id": "WIKI-66e2124f6577aefc",
+          "title": "Artistic cycling"
+        }
+      ],
+      "headingReferences": [
+        "WIKI-H063"
+      ],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [
+        "SP-0420",
+        "SP-0421",
+        "SP-0423",
+        "SP-0431",
+        "SP-0436"
+      ],
+      "note": "The app foregrounds UCI road competition. The cycling catalogue contains distinct disciplines and recreational contexts.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "snooker",
+      "canonicalRouteKey": "snooker",
+      "scope": "sport",
+      "primaryReferences": [
+        {
+          "id": "WIKI-54f3d1e60fbfe60a",
+          "title": "Snooker"
+        }
+      ],
+      "relatedReferences": [],
+      "headingReferences": [],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [
+        "SP-0297"
+      ],
+      "note": "The World Snooker Tour identifies snooker within cue sports. Pool and other billiards disciplines remain distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "darts",
+      "canonicalRouteKey": "darts",
+      "scope": "sport",
+      "primaryReferences": [
+        {
+          "id": "WIKI-f0b88bf4eb706c16",
+          "title": "Darts"
+        }
+      ],
+      "relatedReferences": [],
+      "headingReferences": [],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [
+        "SP-0262",
+        "SP-0263"
+      ],
+      "note": "PDC events identify the darts umbrella in public routing. Steel-tip, soft-tip and organization rules need separate review before importing fixtures.",
+      "canonicalSportId": null
+    },
+    {
+      "routeId": "esports",
+      "canonicalRouteKey": "esports",
+      "scope": "family",
+      "primaryReferences": [
+        {
+          "id": "WIKI-40ca92c4aff8bbdd",
+          "title": "Esports"
+        }
+      ],
+      "relatedReferences": [],
+      "headingReferences": [
+        "WIKI-H106"
+      ],
+      "rejectedIdentitySuggestions": [],
+      "existingArchiveCandidateIds": [
+        "SP-0690",
+        "SP-0691",
+        "SP-0692",
+        "SP-0693",
+        "SP-0694"
+      ],
+      "note": "The route lists multiple game titles. Titles, versions, circuits and brackets remain separate subjects and competition records.",
+      "canonicalSportId": null
+    }
+  ]
+}

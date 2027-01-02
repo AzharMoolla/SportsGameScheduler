@@ -1,0 +1,433 @@
+{
+  "researchOnly": true,
+  "publicationEligible": false,
+  "schemaVersion": 1,
+  "id": "atlas-dec28-watch-uae-womens-league-january-2027",
+  "canonicalImportEligible": false,
+  "productionEligible": false,
+  "authenticatedSurfaceUsed": false,
+  "mediaRetrieved": false,
+  "playbackVerified": false,
+  "edition": {
+    "sport": "association football",
+    "competition": "UAE Women’s League",
+    "providerName": "UAE FA Women's League",
+    "organizer": "UAE Football Association",
+    "season": "2026/27",
+    "classification": "UAE senior women's domestic football league",
+    "organizerCompetitionId": "2618",
+    "country": "AE",
+    "timezone": "Asia/Dubai",
+    "scope": "First five early-January fixtures with exact UAEFA kickoff clocks and Smashi live programme cards, January 3–9, 2027",
+    "screenedAlternative": "SAFF women's league and Cup have the next organizer rounds in February, so they were excluded."
+  },
+  "sourceIndex": [
+    {
+      "role": "primary_organizer_schedule_arabic",
+      "url": "https://uaefa.ae/competition/2618",
+      "detail": "Search-indexed federation competition page explicitly shows the five January date/clock/match pairings and date-only rows. English club pages corroborate where available. Direct public HTML returned a generic shell without match-details links."
+    },
+    {
+      "role": "primary_organizer_scope_english",
+      "url": "https://uaefa.ae/en/competition/2618",
+      "detail": "English scope confirms league identity and competition ID 2618."
+    },
+    {
+      "role": "primary_organizer_club_fixture",
+      "url": "https://uaefa.ae/club/556",
+      "detail": "Recognizes Jan 3 Empire–Banaat pairing and 19:00, independent of provider clock."
+    },
+    {
+      "role": "primary_organizer_club_fixtures",
+      "url": "https://www.uaefa.ae/en/club/569?locale=fi",
+      "detail": "English Precision upcoming fixtures confirm Jan 3 Precision–United and Jan 8 Stallions–Precision at 19:00."
+    },
+    {
+      "role": "primary_organizer_club_fixture",
+      "url": "https://uaefa.ae/en/club/518",
+      "detail": "GO-PRO–Mubadara dated Jan 6 at 19:45."
+    },
+    {
+      "role": "primary_organizer_club_fixture",
+      "url": "https://www.uaefa.ae/club/464",
+      "detail": "Confirms United–Mubadara Jan 9 at 18:00 plus Jan 3 women’s match."
+    },
+    {
+      "role": "primary_provider_current_fixture_cards",
+      "url": "https://smashi.tv/en/leagues/UAE-fa-womens-league",
+      "detail": "Public first-party scheduled competition HTML and page data supply numeric programme IDs, web card deep links and explicit UTC programme starts. No media URL or player was accessed."
+    },
+    {
+      "role": "primary_provider_schedule",
+      "url": "https://smashi.tv/en/schedule?show_id=113",
+      "detail": "Filtered public provider schedule for league show ID 113."
+    },
+    {
+      "role": "primary_owner_current_season_rights",
+      "url": "https://augustusmedia.com/media/uae-football-association-and-smashi-sports-announce-exclusive-ott-streaming-partnership-for-2026-27-season/",
+      "detail": "Exclusive OTT streaming rights for 2026/27 over the MENA region in this competition. Country-by-country entitlement or restriction list absent from the agreement text."
+    },
+    {
+      "role": "primary_provider_terms",
+      "url": "https://smashi.tv/en/terms-and-conditions",
+      "detail": "Generic service terms. Listed Lovin' trademark countries are a separate claim and do not establish Smashi sports stream entitlements."
+    },
+    {
+      "role": "primary_organizer_generic_calendar",
+      "url": "https://fanet.ae/UAEFA/img.ashx?guid=875C5C5EC20F4E9687E86AA6E7A62890#page=1",
+      "detail": "Preliminary season planning blocks only. Specific fixture clocks come from current competition/club records."
+    },
+    {
+      "role": "screened_saudi_alternative",
+      "url": "https://www.saff.com.sa/Championships/428",
+      "detail": "Next Saudi top-league matches dated February, not January."
+    },
+    {
+      "role": "screened_saudi_cup_alternative",
+      "url": "https://www.saff.com.sa/Championships/live-383",
+      "detail": "Next SAFF Women's Cup matches dated February."
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "uae-womens-league-2026-27-03-banaat-fc-empire",
+      "idKind": "editorial_fixture_key",
+      "nativeId": null,
+      "organizerCompetitionId": "2618",
+      "home": "Banaat FC",
+      "away": "Empire",
+      "listingOrderNote": "Smashi English ordering corroborates English organizer club listings where available. Arabic league rows render right-to-left.",
+      "venue": null,
+      "city": null,
+      "venueEvidenceState": "hold_exact_fixture_venue",
+      "timezone": "Asia/Dubai",
+      "startLocal": "2027-01-03T19:00:00+04:00",
+      "startUtc": "2027-01-03T15:00:00Z",
+      "precision": "minute",
+      "sourceUrls": [
+        "https://uaefa.ae/competition/2618",
+        "https://uaefa.ae/en/competition/2618",
+        "https://uaefa.ae/club/556"
+      ],
+      "programmes": [
+        {
+          "market": "AE",
+          "licensedRegion": "MENA",
+          "provider": "Smashi Sports",
+          "state": "verified_exact_official_dated_stream_card",
+          "programmeId": "25909",
+          "programmeIdNamespace": "Smashi public schedule id",
+          "programmeCode": "lRIpvh1Zw",
+          "programmeTitle": "Banaat FC VS Empire",
+          "programmeStartLocal": "2027-01-03T18:45:00+04:00",
+          "programmeStartUtc": "2027-01-03T14:45:00Z",
+          "watchRoute": "https://smashi.tv/en/watch/lRIpvh1Zw",
+          "watchRouteKind": "official_programme_landing",
+          "sourceUrls": [
+            "https://smashi.tv/en/leagues/UAE-fa-womens-league",
+            "https://smashi.tv/en/schedule?show_id=113",
+            "https://augustusmedia.com/media/uae-football-association-and-smashi-sports-announce-exclusive-ott-streaming-partnership-for-2026-27-season/"
+          ],
+          "cardOpened": false,
+          "playbackVerified": false
+        }
+      ]
+    },
+    {
+      "id": "uae-womens-league-2026-27-03-precision-united",
+      "idKind": "editorial_fixture_key",
+      "nativeId": null,
+      "organizerCompetitionId": "2618",
+      "home": "Precision",
+      "away": "United",
+      "listingOrderNote": "Smashi English ordering corroborates English organizer club listings where available. Arabic league rows render right-to-left.",
+      "venue": null,
+      "city": null,
+      "venueEvidenceState": "hold_exact_fixture_venue",
+      "timezone": "Asia/Dubai",
+      "startLocal": "2027-01-03T19:00:00+04:00",
+      "startUtc": "2027-01-03T15:00:00Z",
+      "precision": "minute",
+      "sourceUrls": [
+        "https://uaefa.ae/competition/2618",
+        "https://uaefa.ae/en/competition/2618",
+        "https://www.uaefa.ae/en/club/569?locale=fi",
+        "https://www.uaefa.ae/club/464"
+      ],
+      "programmes": [
+        {
+          "market": "AE",
+          "licensedRegion": "MENA",
+          "provider": "Smashi Sports",
+          "state": "verified_exact_official_dated_stream_card",
+          "programmeId": "25910",
+          "programmeIdNamespace": "Smashi public schedule id",
+          "programmeCode": "lRKa4Hqjk",
+          "programmeTitle": "Precision VS United",
+          "programmeStartLocal": "2027-01-03T18:45:00+04:00",
+          "programmeStartUtc": "2027-01-03T14:45:00Z",
+          "watchRoute": "https://smashi.tv/en/watch/lRKa4Hqjk",
+          "watchRouteKind": "official_programme_landing",
+          "sourceUrls": [
+            "https://smashi.tv/en/leagues/UAE-fa-womens-league",
+            "https://smashi.tv/en/schedule?show_id=113",
+            "https://augustusmedia.com/media/uae-football-association-and-smashi-sports-announce-exclusive-ott-streaming-partnership-for-2026-27-season/"
+          ],
+          "cardOpened": false,
+          "playbackVerified": false
+        }
+      ]
+    },
+    {
+      "id": "uae-womens-league-2026-27-06-go-pro-mubadara",
+      "idKind": "editorial_fixture_key",
+      "nativeId": null,
+      "organizerCompetitionId": "2618",
+      "home": "GO-PRO",
+      "away": "Mubadara",
+      "listingOrderNote": "Smashi English ordering corroborates English organizer club listings where available. Arabic league rows render right-to-left.",
+      "venue": null,
+      "city": null,
+      "venueEvidenceState": "hold_exact_fixture_venue",
+      "timezone": "Asia/Dubai",
+      "startLocal": "2027-01-06T19:45:00+04:00",
+      "startUtc": "2027-01-06T15:45:00Z",
+      "precision": "minute",
+      "sourceUrls": [
+        "https://uaefa.ae/competition/2618",
+        "https://uaefa.ae/en/competition/2618",
+        "https://uaefa.ae/en/club/518"
+      ],
+      "programmes": [
+        {
+          "market": "AE",
+          "licensedRegion": "MENA",
+          "provider": "Smashi Sports",
+          "state": "verified_exact_official_dated_stream_card",
+          "programmeId": "25903",
+          "programmeIdNamespace": "Smashi public schedule id",
+          "programmeCode": "lR7GzEBc6",
+          "programmeTitle": "GO-PRO VS Mubadara",
+          "programmeStartLocal": "2027-01-06T19:30:00+04:00",
+          "programmeStartUtc": "2027-01-06T15:30:00Z",
+          "watchRoute": "https://smashi.tv/en/watch/lR7GzEBc6",
+          "watchRouteKind": "official_programme_landing",
+          "sourceUrls": [
+            "https://smashi.tv/en/leagues/UAE-fa-womens-league",
+            "https://smashi.tv/en/schedule?show_id=113",
+            "https://augustusmedia.com/media/uae-football-association-and-smashi-sports-announce-exclusive-ott-streaming-partnership-for-2026-27-season/"
+          ],
+          "cardOpened": false,
+          "playbackVerified": false
+        }
+      ]
+    },
+    {
+      "id": "uae-womens-league-2026-27-08-stallions-precision",
+      "idKind": "editorial_fixture_key",
+      "nativeId": null,
+      "organizerCompetitionId": "2618",
+      "home": "Stallions",
+      "away": "Precision",
+      "listingOrderNote": "Smashi English ordering corroborates English organizer club listings where available. Arabic league rows render right-to-left.",
+      "venue": null,
+      "city": null,
+      "venueEvidenceState": "hold_exact_fixture_venue",
+      "timezone": "Asia/Dubai",
+      "startLocal": "2027-01-08T19:00:00+04:00",
+      "startUtc": "2027-01-08T15:00:00Z",
+      "precision": "minute",
+      "sourceUrls": [
+        "https://uaefa.ae/competition/2618",
+        "https://uaefa.ae/en/competition/2618",
+        "https://www.uaefa.ae/en/club/569?locale=fi"
+      ],
+      "programmes": [
+        {
+          "market": "AE",
+          "licensedRegion": "MENA",
+          "provider": "Smashi Sports",
+          "state": "verified_exact_official_dated_stream_card",
+          "programmeId": "25911",
+          "programmeIdNamespace": "Smashi public schedule id",
+          "programmeCode": "lRLLEresY",
+          "programmeTitle": "Stallions VS Precision",
+          "programmeStartLocal": "2027-01-08T18:45:00+04:00",
+          "programmeStartUtc": "2027-01-08T14:45:00Z",
+          "watchRoute": "https://smashi.tv/en/watch/lRLLEresY",
+          "watchRouteKind": "official_programme_landing",
+          "sourceUrls": [
+            "https://smashi.tv/en/leagues/UAE-fa-womens-league",
+            "https://smashi.tv/en/schedule?show_id=113",
+            "https://augustusmedia.com/media/uae-football-association-and-smashi-sports-announce-exclusive-ott-streaming-partnership-for-2026-27-season/"
+          ],
+          "cardOpened": false,
+          "playbackVerified": false
+        }
+      ]
+    },
+    {
+      "id": "uae-womens-league-2026-27-09-united-mubadara",
+      "idKind": "editorial_fixture_key",
+      "nativeId": null,
+      "organizerCompetitionId": "2618",
+      "home": "United",
+      "away": "Mubadara",
+      "listingOrderNote": "Smashi English ordering corroborates English organizer club listings where available. Arabic league rows render right-to-left.",
+      "venue": null,
+      "city": null,
+      "venueEvidenceState": "hold_exact_fixture_venue",
+      "timezone": "Asia/Dubai",
+      "startLocal": "2027-01-09T18:00:00+04:00",
+      "startUtc": "2027-01-09T14:00:00Z",
+      "precision": "minute",
+      "sourceUrls": [
+        "https://uaefa.ae/competition/2618",
+        "https://uaefa.ae/en/competition/2618",
+        "https://www.uaefa.ae/club/464"
+      ],
+      "programmes": [
+        {
+          "market": "AE",
+          "licensedRegion": "MENA",
+          "provider": "Smashi Sports",
+          "state": "verified_exact_official_dated_stream_card",
+          "programmeId": "25912",
+          "programmeIdNamespace": "Smashi public schedule id",
+          "programmeCode": "lRN6NQS2M",
+          "programmeTitle": "United VS Mubadara",
+          "programmeStartLocal": "2027-01-09T17:45:00+04:00",
+          "programmeStartUtc": "2027-01-09T13:45:00Z",
+          "watchRoute": "https://smashi.tv/en/watch/lRN6NQS2M",
+          "watchRouteKind": "official_programme_landing",
+          "sourceUrls": [
+            "https://smashi.tv/en/leagues/UAE-fa-womens-league",
+            "https://smashi.tv/en/schedule?show_id=113",
+            "https://augustusmedia.com/media/uae-football-association-and-smashi-sports-announce-exclusive-ott-streaming-partnership-for-2026-27-season/"
+          ],
+          "cardOpened": false,
+          "playbackVerified": false
+        }
+      ]
+    }
+  ],
+  "marketEvidence": [
+    {
+      "market": "AE",
+      "provider": "Smashi Sports",
+      "state": "verified_host_market_exact_fixtures_and_current_rights",
+      "detail": "Five fixture-level dated provider cards and schedule IDs, supported by the current UAEFA partnership. Start times are each 15 minutes before first kick. No account entitlement verified.",
+      "sources": [
+        "https://augustusmedia.com/media/uae-football-association-and-smashi-sports-announce-exclusive-ott-streaming-partnership-for-2026-27-season/",
+        "https://smashi.tv/en/leagues/UAE-fa-womens-league",
+        "https://smashi.tv/en/schedule?show_id=113",
+        "https://apps.apple.com/ae/app/smashi/id1497697949"
+      ]
+    },
+    {
+      "market": "MENA",
+      "provider": "Smashi Sports",
+      "state": "verified_regional_current_season_rights",
+      "detail": "Exclusive OTT rights at regional scope in current edition with no individual market annex in the acceptance evidence.",
+      "sources": [
+        "https://augustusmedia.com/media/uae-football-association-and-smashi-sports-announce-exclusive-ott-streaming-partnership-for-2026-27-season/",
+        "https://smashi.tv/en/leagues/UAE-fa-womens-league"
+      ]
+    },
+    {
+      "market": "SA",
+      "provider": "Smashi Sports",
+      "state": "hold_exact_territory_match_entitlement",
+      "detail": "Provider names MENA as the agreement area and has a local app storefront. No independently confirmed country-specific fixture entitlement or market annex.",
+      "sources": [
+        "https://augustusmedia.com/media/uae-football-association-and-smashi-sports-announce-exclusive-ott-streaming-partnership-for-2026-27-season/",
+        "https://apps.apple.com/sa/app/smashi/id1497697949",
+        "https://smashi.tv/en/leagues/UAE-fa-womens-league"
+      ]
+    },
+    {
+      "market": "EG",
+      "provider": "Smashi Sports",
+      "state": "hold_exact_territory_match_entitlement",
+      "detail": "Provider names MENA as the agreement area and has a local app storefront. No independently confirmed country-specific fixture entitlement or market annex.",
+      "sources": [
+        "https://augustusmedia.com/media/uae-football-association-and-smashi-sports-announce-exclusive-ott-streaming-partnership-for-2026-27-season/",
+        "https://apps.apple.com/eg/app/smashi/id1497697949",
+        "https://smashi.tv/en/leagues/UAE-fa-womens-league"
+      ]
+    },
+    {
+      "market": "US",
+      "provider": "Smashi Sports",
+      "state": "hold_exact_territory_match_entitlement",
+      "detail": "Local app availability or generic rights discussion supplies no country-specific entitlement for this league. No current exact match outside MENA verified.",
+      "sources": [
+        "https://augustusmedia.com/media/uae-football-association-and-smashi-sports-announce-exclusive-ott-streaming-partnership-for-2026-27-season/",
+        "https://apps.apple.com/us/app/smashi/id1497697949",
+        "https://smashi.tv/en/leagues/UAE-fa-womens-league"
+      ]
+    },
+    {
+      "market": "CA",
+      "provider": "Smashi Sports",
+      "state": "hold_exact_territory_match_entitlement",
+      "detail": "Local app availability or generic rights discussion supplies no country-specific entitlement for this league. No current exact match outside MENA verified.",
+      "sources": [
+        "https://augustusmedia.com/media/uae-football-association-and-smashi-sports-announce-exclusive-ott-streaming-partnership-for-2026-27-season/",
+        "https://apps.apple.com/ca/app/smashi/id1497697949",
+        "https://smashi.tv/en/leagues/UAE-fa-womens-league"
+      ]
+    },
+    {
+      "market": "GB",
+      "provider": "Smashi Sports",
+      "state": "hold_exact_territory_match_entitlement",
+      "detail": "Local app availability or generic rights discussion supplies no country-specific entitlement for this league. No current exact match outside MENA verified.",
+      "sources": [
+        "https://augustusmedia.com/media/uae-football-association-and-smashi-sports-announce-exclusive-ott-streaming-partnership-for-2026-27-season/",
+        "https://apps.apple.com/gb/app/smashi/id1497697949",
+        "https://smashi.tv/en/leagues/UAE-fa-womens-league"
+      ]
+    }
+  ],
+  "dateOnlyHolds": [
+    {
+      "date": "2027-01-01",
+      "pair": "971 WFC / GO-PRO",
+      "reason": "UAEFA row provides date and participants without kickoff or linked provider card.",
+      "sourceUrl": "https://uaefa.ae/competition/2618"
+    },
+    {
+      "date": "2027-01-02",
+      "pair": "Stallions / Mubadara",
+      "reason": "UAEFA row provides date and participants without kickoff or linked provider card.",
+      "sourceUrl": "https://uaefa.ae/competition/2618"
+    },
+    {
+      "date": "2027-01-08",
+      "pair": "Empire / 971 WFC",
+      "reason": "UAEFA row provides date and participants without kickoff or linked provider card.",
+      "sourceUrl": "https://uaefa.ae/competition/2618"
+    }
+  ],
+  "holds": [
+    "UAEFA individual match IDs and exact stadiums were unverified. Organizer competition ID 2618 and individual Smashi programme IDs are distinct namespaces. Date-only official rows are excluded from exact fixtures.",
+    "The rights notice names MENA and provides no independently verified country-specific entitlement beyond domestic scope.",
+    "Men's UAE Pro League, UAE Second and Third Divisions, and UAE FA Cup are independent competitions."
+  ],
+  "benchmark": {
+    "startedAtUtc": "2026-12-28T09:52:50Z",
+    "explicitSearchQueries": 59,
+    "directTextRequests": 10,
+    "method": "Dated queue, indexed UAEFA federation/club sources, public provider schedule HTML and competition metadata, publisher rights announcement, and local app checks. Counts explicit query phrases and direct public text HTTP attempts. Search-result opens, finds and clicks excluded.",
+    "finishedAtUtc": "2026-12-28T09:56:57Z",
+    "elapsedWallSeconds": 247
+  },
+  "validation": {
+    "status": "pass",
+    "exactOfficialKickoffRows": 5,
+    "uniqueProviderProgrammeIds": 5,
+    "dateOnlyHolds": 3,
+    "exactOrganizerMatchIdsVerified": 0
+  }
+}

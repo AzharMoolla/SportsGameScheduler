@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "atlas-twif-place-metadata-302",
+  "observedAtUtc": "2026-12-20T22:32:06.865Z",
+  "scope": "Research-only municipality identities and representative coordinate metadata for two TWIF producer city strings.",
+  "sizePoints": 2,
+  "earnedPoints": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "consumerEligible": false,
+  "inputHashes": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4"
+    },
+    {
+      "path": "docs/atlas-geography-contract.md",
+      "sha256": "b7547f71a97580d44f336f3e6462712804a508cfef536331250118a676314860"
+    },
+    {
+      "path": "docs/atlas-geography-groups.md",
+      "sha256": "bbd11e6ff329d5698bccf00f88f3f2f463cfe169ee55d35686a4eeef02c81c7b"
+    },
+    {
+      "path": "docs/atlas-tugofwar-calendar-delta-282.json",
+      "sha256": "f01dd5535044e8f210a08abb29b7b07a56cada4d4dce1eb5fab960236409d9a0"
+    },
+    {
+      "path": "docs/atlas-qa-281-283-284.json",
+      "sha256": "1569d5beedd4a18c2052f00579ce10b2bb4e28b5934d69def92dfedc5f6156e9"
+    },
+    {
+      "path": "docs/data/atlas-global-geography-reference.json",
+      "sha256": "5180d5cd9ab44329321841030257b06e65467bdcfa970b9becdbdba59a26d63e"
+    },
+    {
+      "path": "docs/data/atlas-taxonomy-review.json",
+      "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b"
+    }
+  ],
+  "localPreflight": {
+    "method": "Targeted case-insensitive Morbegno/Caorle search in 282, QA284, geography contract/groups and existing geography/taxonomy data packets before enrichment.",
+    "result": "Both producer strings corroborated by QA284. No named identity found in inspected geography/taxonomy packets; no exhaustive repository-wide novelty claim."
+  },
+  "licence": {
+    "sourceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+    "nativeLocator": "Official policy, rendered line 116",
+    "structuredDataLicence": "CC0",
+    "scope": "Main/Property/Lexeme/EntitySchema namespace structured data.",
+    "mediaLicence": null,
+    "limits": "Does not clear linked images/maps, Wikipedia prose, TWIF source reuse or event publication; no media retained."
+  },
+  "requestLedger": {
+    "queryCount": 2,
+    "textOpenAttemptCount": 4,
+    "queryLimit": 2,
+    "textOpenAttemptLimit": 4,
+    "requests": [
+      {
+        "kind": "query",
+        "query": "site:wikidata.org Morbegno",
+        "result": "Q40094 municipality candidate; railway station and Milan square excluded."
+      },
+      {
+        "kind": "query",
+        "query": "site:wikidata.org Caorle",
+        "result": "No target municipality identity in inspected output; lagoon and railway station excluded."
+      },
+      {
+        "kind": "text_open",
+        "url": "https://www.wikidata.org/wiki/Q40094",
+        "result": "Readable native structured property statements as text."
+      },
+      {
+        "kind": "text_open",
+        "url": "https://www.wikidata.org/w/index.php?search=Caorle&title=Special%3ASearch&ns0=1",
+        "result": "Inaccessible via tool; no factual payload."
+      },
+      {
+        "kind": "text_open",
+        "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+        "result": "Readable structured-data CC0 policy."
+      },
+      {
+        "kind": "text_open",
+        "url": "https://www.wikidata.org/wiki/Special:ItemByTitle/enwiki/Caorle",
+        "result": "Inaccessible via tool; no factual payload."
+      }
+    ],
+    "stoppedReason": "Request budget exhausted; no broader query, alternate service or guessed identity."
+  },
+  "places": [
+    {
+      "researchPlaceId": "research302-morbegno",
+      "producerBinding": {
+        "observationId": "research282-twif-world-indoor-2027",
+        "cityText": "Morbegno",
+        "countryText": "Italy",
+        "sourceReceipt": "docs/atlas-tugofwar-calendar-delta-282.json",
+        "nativeLocator": "observations[observationId=research282-twif-world-indoor-2027].cityText/countryText",
+        "bindingKind": "producer_string_research_match_only",
+        "canonicalEventLink": null
+      },
+      "identity": {
+        "value": "Q40094",
+        "sourceUrl": "https://www.wikidata.org/wiki/Q40094",
+        "nativePropertyLocator": "Item Q40094; English label Morbegno and Italian comune description, rendered lines 47,89-104",
+        "referenceAsRendered": null,
+        "statementRank": null
+      },
+      "entityKind": {
+        "value": "comune of Italy",
+        "sourceUrl": "https://www.wikidata.org/wiki/Q40094",
+        "nativePropertyLocator": "P31 / instance of, lines 100-104",
+        "referenceAsRendered": "0 references displayed",
+        "statementRank": null
+      },
+      "country": {
+        "value": "Italy",
+        "sourceUrl": "https://www.wikidata.org/wiki/Q40094",
+        "nativePropertyLocator": "P17 / country, lines 140-148",
+        "referenceAsRendered": "1 reference: imported from Wikimedia project / Russian Wikipedia",
+        "statementRank": null
+      },
+      "administrativeParent": {
+        "value": "Province of Sondrio",
+        "sourceUrl": "https://www.wikidata.org/wiki/Q40094",
+        "nativePropertyLocator": "P131 / located in the administrative territorial entity, lines 174-181",
+        "referenceAsRendered": "1 reference: imported from Wikimedia project / English Wikipedia",
+        "statementRank": null
+      },
+      "representativeCoordinate": {
+        "sourceUrl": "https://www.wikidata.org/wiki/Q40094",
+        "nativePropertyLocator": "P625 / coordinate location, rendered lines 183-191",
+        "originalValue": "46°8'0\"N, 9°34'0\"E",
+        "originalFormat": "DMS",
+        "latitudeDecimalDegrees": 46.13333333333333,
+        "longitudeDecimalDegrees": 9.566666666666666,
+        "conversion": "degrees + minutes/60 + seconds/3600; north/east positive",
+        "semanticScope": "Representative coordinate attached to municipality entity; not a measured centroid, venue or event point.",
+        "coordinatePrecision": null,
+        "displayResolution": "Whole arcsecond DMS rendering, not an accuracy estimate or native numeric precision.",
+        "globeOrCrs": null,
+        "statementRank": null,
+        "referenceAsRendered": "1 reference: imported from Wikimedia project / Russian Wikipedia",
+        "referenceUrl": null,
+        "referenceRetrievalDate": null,
+        "statementGuid": null,
+        "revisionId": null,
+        "limits": "Numeric precision, globe/CRS, rank and statement GUID not exposed in inspected text. No underlying API request. Geographic extreme points excluded."
+      },
+      "manualIdentityQa": "held",
+      "reuseBoundaryQa": "held",
+      "venueCoordinates": null,
+      "eventCoordinates": null,
+      "timezone": null,
+      "startsAtUtc": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "consumerEligible": false
+    },
+    {
+      "researchPlaceId": "research302-caorle",
+      "producerBinding": {
+        "observationId": "research282-twif-world-outdoor-2027",
+        "cityText": "Caorle",
+        "countryText": "Italy",
+        "sourceReceipt": "docs/atlas-tugofwar-calendar-delta-282.json",
+        "nativeLocator": "observations[observationId=research282-twif-world-outdoor-2027].cityText/countryText",
+        "bindingKind": "producer_string_research_match_only",
+        "canonicalEventLink": null
+      },
+      "identity": null,
+      "entityKind": null,
+      "country": null,
+      "administrativeParent": null,
+      "representativeCoordinate": null,
+      "status": "unresolved_within_request_budget",
+      "reason": "No readable target Wikidata municipality identity obtained; lagoon/railway station results are not substitutes. Italy remains producer text only.",
+      "manualIdentityQa": "held",
+      "reuseBoundaryQa": "held",
+      "venueCoordinates": null,
+      "eventCoordinates": null,
+      "timezone": null,
+      "startsAtUtc": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "consumerEligible": false
+    }
+  ],
+  "boundaries": [
+    "Research only; manual identity and reuse-boundary QA held.",
+    "Municipality point cannot become stadium, travel, venue or event coordinates.",
+    "No geocoding service, job, spend, account, media, database, Git/index, tests, UI, outreach or canonical event linkage.",
+    "No timezone or UTC time inferred.",
+    "No production, import, publication or consumer acceptance earned."
+  ]
+}

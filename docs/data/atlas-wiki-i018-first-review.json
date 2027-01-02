@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I018",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:33:08.811Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "b5": "https://baseball5.wbsc.org/",
+    "b5reg": "https://static.wbsc.org/uploads/federations/279/cms/documents/30471b05-bf26-13d6-cc91-fa65f497bd1d.pdf#page=8",
+    "b5wc": "https://i.japan-baseball.jp/en/team/baseball5/2026/worldcup/overview.html",
+    "cuatro": "https://www.cibercuba.com/videos/deportes/74/la-version-cubana-del-beisbol-el-4-esquina",
+    "rubber": "https://peloticadegoma.com/",
+    "kick": "https://kickball.com/rules/",
+    "mat": "https://www.washoeschools.net/cms/lib/NV01912265/Centricity/Domain/74/WCSD%20PHYSICAL%20EDUCATION%20APPROVED%20ACTIVITIES.pdf#page=51",
+    "punch": "https://protoball.org/Punchball",
+    "rigo": "https://eldia.com.do/el-rigobol-un-deporte-que-va-calando-en-rd/",
+    "street": "https://nyirishhistory.us/article/at-play-in-the-city/",
+    "wire": "https://sabr.org/bioproj/person/lee-elia/",
+    "scrub": "https://www.vbba.org/dictionary-terms-1850-1860/",
+    "soft": "https://www.softball.org.au/resources-/official-playing-rules",
+    "inches": "https://16inchsoftballhof.com/our-history/",
+    "fast": "https://static.wbsc.org/uploads/federations/0/cms/documents/155d2e6c-3f40-07f0-ed40-35113c1a4758.pdf",
+    "stick": "https://www.tenement.org/blog/remembering-stickball/",
+    "vitilla": "https://buckets.storage.ogtic.gob.do/gob-do-prod/9fd7978f-d38f-474b-bbda-0ae18da838a8-LaVitillaGUION.pdf#page=2",
+    "tee": "https://www.littleleague.org/downloads/tee-ball-parents.guide/#page=1",
+    "women": "https://www.iwbc.org/worldcup/",
+    "brann": "https://www.iksu.se/sektioner/brannboll/braennboll/",
+    "wales": "https://www.mlb.com/news/featured/welsh-baseball-remarkable-history",
+    "elle": "https://moys.gov.lk/our-sports-inner/202/Elle",
+    "pesis": "https://www.pesis.fi/kilpailu/saannot-maaraykset",
+    "pesiswc": "https://www.pesis.fi/ajankohtaista/pesapallon-world-cup-turnaus-alkaa-sydneyssa-perjantaina-in-english-below",
+    "rap": "https://www.rap7ball.net/about-us"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-e55dda9322251d36",
+      "sourceLabel": "Baseball5",
+      "sourceOccurrences": [
+        "WIKI-OCC-0383"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0123"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "b5",
+        "b5reg",
+        "b5wc"
+      ],
+      "note": "WBSC governs a specific five-a-side discipline with competition editions. Link related street traditions while preserving each identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6a59eb318302c2f7",
+      "sourceLabel": "Bolita de cancha",
+      "sourceOccurrences": [
+        "WIKI-OCC-0384"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "cuatro",
+        "rubber"
+      ],
+      "note": "Sources document related street baseball games. Locate a named primary or institutional description for this exact local label before mapping.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bf5b1194a9f9bd78",
+      "sourceLabel": "Cuatro esquinas",
+      "sourceOccurrences": [
+        "WIKI-OCC-0385"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "cuatro"
+      ],
+      "note": "Cuban reporting documents a named street variant. Preserve regional context and avoid assuming identical Baseball5 rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9df18321b8445b01",
+      "sourceLabel": "Hotbox",
+      "sourceOccurrences": [
+        "WIKI-OCC-0386"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "The linked label is a baseball tag and rundown game. Find a suitable rules source or document it with a named local programme.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ebee9139c75d87d1",
+      "sourceLabel": "Kickball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0387",
+        "WIKI-OCC-2468"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0143"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "kick"
+      ],
+      "note": "Published league rules support a distinct organized game scope. Preserve national or school variants separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0889cccf1e7d3624",
+      "sourceLabel": "Matball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0388",
+        "WIKI-OCC-2436"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "mat"
+      ],
+      "note": "School district physical-education resource is a scoped rules lead. Keep local recreational variants separate from kickball sanctioning.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-938b72760fc1d463",
+      "sourceLabel": "Pelotica de goma",
+      "sourceOccurrences": [
+        "WIKI-OCC-0389"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rubber"
+      ],
+      "note": "Named Venezuelan street-sport league provides competition context. Record its terms and programme separately from baseball.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a2163043ea85454d",
+      "sourceLabel": "Punchball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0390"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "punch"
+      ],
+      "note": "Specialist historical index records the hand-striking game. Document exact local scope and verify archival evidence before a competition claim.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c094f1d038e8240d",
+      "sourceLabel": "Rigoball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0391"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "rigo"
+      ],
+      "note": "Dominican reporting identifies the named variant and regional organizer history. Current recognized competition remains to be verified.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d5356b1104e8f9e7",
+      "sourceLabel": "Stoop ball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0392"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "street"
+      ],
+      "note": "Community history provides a New York street-play context. Keep rules and location variants separately documented.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8c6d23f2ed1a4d72",
+      "sourceLabel": "Wireball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0393"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "wire"
+      ],
+      "note": "Baseball historical biography mentions Philadelphia street-game context. No regulated competition or dates inferred.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f5c23cf76c44e63c",
+      "sourceLabel": "Scrub baseball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0394"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "scrub"
+      ],
+      "note": "Vintage baseball terminology supports an informal participation format. Link local meanings to their era and rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f6baef30544e986a",
+      "sourceLabel": "Snow baseball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0395",
+        "WIKI-OCC-2347"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "A generic setting and a named variant may share this label. Verify an exact competitive ruleset and organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-05cd2afbc3ed9a26",
+      "sourceLabel": "Softball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0396"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "soft",
+        "fast"
+      ],
+      "note": "National and international rules establish several formal variants. Reuse any existing app crosswalk and separate codes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8737c7306082d1b8",
+      "sourceLabel": "16-inch softball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0397"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "inches"
+      ],
+      "note": "The Chicago-area hall of fame documents a recognizable regional rules tradition. Keep ball size, glove rules and events scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6205a7de4ea2381c",
+      "sourceLabel": "Fast-pitch softball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0398"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fast"
+      ],
+      "note": "WBSC publishes a dated rulebook. Separate the format from slowpitch, modified pitching and local youth variants.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-14872c979f0b6299",
+      "sourceLabel": "Stickball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0399"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0134"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "stick"
+      ],
+      "note": "Tenement Museum records New York neighborhood use. The term also names independent traditions, so keep locality and games distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-db32d6f0ebf74167",
+      "sourceLabel": "Vitilla",
+      "sourceOccurrences": [
+        "WIKI-OCC-0400"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "vitilla"
+      ],
+      "note": "Dominican cultural material documents the named game. Establish specific tournament dates and rights from organizers.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-405eb3f861326626",
+      "sourceLabel": "Tee-ball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0401"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "tee"
+      ],
+      "note": "Little League documents a governed developmental division. Distinguish other associations and age groups.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-20a5604c8b6c9caf",
+      "sourceLabel": "Women baseball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0402"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "women"
+      ],
+      "note": "Participation and competition grouping, with a named WBSC World Cup organizing partner. Keep country and edition evidence separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-291fffe5e38fa73e",
+      "sourceLabel": "Brännboll",
+      "sourceOccurrences": [
+        "WIKI-OCC-0403"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "brann"
+      ],
+      "note": "A Swedish organizer identifies the discipline and context. Separate official event rules from local traditions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7bb85b88b1dd1861",
+      "sourceLabel": "British baseball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0404"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wales"
+      ],
+      "note": "Historical and regional source distinguishes Welsh and English codes from other baseball rules. Verify league and fixture status locally.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b26f0c91b4a3ad0e",
+      "sourceLabel": "Elle",
+      "sourceOccurrences": [
+        "WIKI-OCC-0405"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "elle"
+      ],
+      "note": "Sri Lanka’s sports ministry identifies the sport. Capture regional authorities, rules and event schedules separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a04d4d69dd8e6c20",
+      "sourceLabel": "Pesäpallo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0406"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "pesis",
+        "pesiswc"
+      ],
+      "note": "Finnish federation rules and a named World Cup establish an independent sporting code. Keep domestic competitions and international editions separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c2ec9f24ba386ccb",
+      "sourceLabel": "Rap7 ball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0407"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "rap"
+      ],
+      "note": "Organizer identifies its named game. Additional evidence is needed for sustained sanctioned competition and geographic scope.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Pesäpallo",
+      "pageUrl": "https://www.pesis.fi/ajankohtaista/pesapallon-world-cup-turnaus-alkaa-sydneyssa-perjantaina-in-english-below",
+      "creator": null,
+      "description": "Finnish federation World Cup coverage can lead to an in-game image. Confirm the individual image credit and permission.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

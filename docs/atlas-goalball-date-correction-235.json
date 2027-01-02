@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "batch": 235,
+  "title": "Goalball European C2027: official competition-day window, parent interval still held",
+  "status": "producer_complete_independent_QA_required_parent_interval_terminal_park",
+  "observedAtUtc": "2026-12-20T20:46:56.738Z",
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "inputs": [
+    {
+      "path": "docs/atlas-para-calendar-delta-216.json",
+      "sha256": "d3745556aeec385c4b37893f1889bee112f74d4fb927420634fc51453882ca36"
+    },
+    {
+      "path": "docs/atlas-para-calendar-delta-216.md",
+      "sha256": "eb111c4887c6c07e0b20de3f006b0d69d2937c4793f81d329085b08ca62bc390"
+    },
+    {
+      "path": "docs/atlas-para-calendar-validation-217.json",
+      "sha256": "81a8b455c28522afeb4ee01a0acc714ebad5e590018be2a02d8dab7fd5187bc4"
+    },
+    {
+      "path": "docs/atlas-para-calendar-validation-217.md",
+      "sha256": "949d69f5b1f45591026d9fca461057ec085f668a2a60f7141fc5bbf536f11b24"
+    }
+  ],
+  "scope": "Independent organizer and provincial source only; parent216/217 unchanged, no repeated IBSA detail open",
+  "finding": {
+    "edition": "2027 IBSA Goalball European Championship C",
+    "organizerCompetitionStart": "2027-03-10",
+    "organizerCompetitionEndInclusive": "2027-03-14",
+    "precision": "date_only_competition_days_not_match_kickoffs",
+    "city": "Oss",
+    "venue": "Rusheuvel",
+    "nativeEditionId": null,
+    "competitionWindowStatus": "direct_organizer_day_schedule_and_host_province_agree_QA_required",
+    "parentInterval": "IBSA structured8–15March2027 and conflicting prose2026/14March remain historical and unresolved",
+    "resolutionLimit": "This is a narrower competition-day observation, not an explicit correction of the IBSA parent interval. No arrival/departure explanation inferred from unopened guide search excerpts.",
+    "fixtures": "Organizer says match schedule forthcoming; no opponents or kickoff times inferred"
+  },
+  "sources": [
+    {
+      "url": "https://goalball2027.com/en/event/event-info",
+      "status": "readable",
+      "locator": "29–31,52,62–64",
+      "fact": "Edition2027 in Oss at Rusheuvel; links Dutch Goalball League and policy pages",
+      "publishedAt": null
+    },
+    {
+      "url": "https://brabant.nl/plus/nieuws/100-dagen-start-ek-goalball/",
+      "requestedUrl": "https://www.brabant.nl/plus/nieuws/100-dagen-start-ek-goalball/",
+      "status": "readable_redirect",
+      "locator": "5,13,17,20",
+      "fact": "Host province explicitly names10–14March2027 in Oss, TeamTOC initiative and official event-site link",
+      "publishedAt": null
+    },
+    {
+      "url": "https://goalball2027.com/en/event/schedule",
+      "status": "readable",
+      "locator": "28–29,37,69",
+      "fact": "DivisionC2027 organizer day schedule runs10–14March; opening/game first day and finals last day; match schedule not yet supplied",
+      "publishedAt": null
+    },
+    {
+      "url": "https://goalball2027.com/en/disclaimer",
+      "status": "readable",
+      "locator": "29–30",
+      "fact": "Site identifies Golden Slam B.V. ownership; information may be incomplete and revised. No source-reuse licence established.",
+      "publishedAt": null
+    }
+  ],
+  "sourcePolicy": {
+    "permissionStatus": "reuse_licence_unknown_no_bulk_or_consumer_clearance",
+    "retention": "Minimal original factual notes/locators only; no source body, contacts, images or documents retained",
+    "commercialProhibitionInInspectedDisclaimer": false,
+    "legalClearanceClaimed": false
+  },
+  "requests": {
+    "searchQueries": [
+      "goalball Oss 2027 European C championship March organizer Netherlands"
+    ],
+    "openAttempts": [
+      "https://goalball2027.com/en/event/event-info",
+      "https://www.brabant.nl/plus/nieuws/100-dagen-start-ek-goalball/",
+      "https://goalball2027.com/en/event/schedule",
+      "https://goalball2027.com/en/disclaimer"
+    ],
+    "searchCount": 1,
+    "openCount": 4,
+    "maximumSearches": 3,
+    "maximumOpens": 5,
+    "failedOpens": 0,
+    "excluded": "Invitation PDF surfaced in search but not opened/downloaded; contact/entrant values ignored",
+    "meaning": "Declared tool requests, not HTTP counts, unique-source efficiency, tokens or cost"
+  },
+  "terminalPark": {
+    "scope": "Broader parent interval conflict only",
+    "resumeTrigger": "Explicit official parent correction or final edition chronology; no repeat broad search or automatic retry",
+    "competitionWindow": "Separate current organizer observation awaits independent QA"
+  },
+  "remainingHolds": [
+    "Independent QA",
+    "Native edition identity and duplicate resolution",
+    "Explicit broader parent interval correction",
+    "Rules adoption and source reuse scope",
+    "All19G20viewing service/package/inventory/playback cases unknown"
+  ],
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "canonicalImports": 0,
+  "newCanonicalIdentities": 0,
+  "verifiedConsumerWatchLinks": 0,
+  "completeCountryBaselines": 0,
+  "mediaFetches": 0,
+  "databaseWrites": 0
+}

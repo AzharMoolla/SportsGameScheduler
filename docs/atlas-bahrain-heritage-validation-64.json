@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "batch": 64,
+  "queueId": "NEXT36-10",
+  "reviewedAtUtc": "2026-12-17T21:23:16.567Z",
+  "reviewType": "independent_bounded_QA",
+  "result": "partial_evidence_supported_with_two_required_semantic_corrections",
+  "completedWholeQuestion": false,
+  "earnedPoints": 0,
+  "closureAllowed": false,
+  "producerImmutable": true,
+  "producerFile": "docs/atlas-bahrain-heritage-64.json",
+  "producerSha256": "b9781313c85e8d3101dc5318f45cdb680c01a935422362db57f6d9cb4a06cb34",
+  "canonicalProviderId": null,
+  "canonicalSportId": null,
+  "canonicalRulesetId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "promotionEligible": false,
+  "budget": {
+    "maxPrimaryTextOpens": 3,
+    "actualPrimaryTextOpenAttempts": 3,
+    "readableResponses": 3,
+    "failedResponses": 0,
+    "maxQueries": 1,
+    "actualQueries": 0,
+    "uniqueDestinations": 3,
+    "mediaFetches": 0,
+    "downloads": 0,
+    "accounts": 0,
+    "outreach": 0,
+    "spend": 0,
+    "productionWrites": 0,
+    "jobs": 0,
+    "underlyingHttpRequests": null
+  },
+  "checks": [
+    {
+      "id": "official_report",
+      "status": "pass",
+      "url": "https://nasser.bh/article/awxaGxIAACkAYGNP",
+      "evidenceRef": "turn750view0",
+      "lines": "10–18,33–36",
+      "finding": "Report dated 29 November 2026 explicitly identifies ninth maritime-season closing traditional rowing race on the King cup, a 3000m course from Khalifa bin Salman bridge in Hidd to waters beside Bahrain National Museum between Manama and Muharraq. Bahrain location is explicit. Publication date is not a separately printed race date. Preceding editions and theatrical pearl-diving presentation do not establish ninth-edition sport classes."
+    },
+    {
+      "id": "programme_separation",
+      "status": "correction_required",
+      "url": "https://almawrooth.org/",
+      "evidenceRef": "turn750view1",
+      "lines": "19–40,98–108",
+      "finding": "Homepage lists falcon/hunting, Ramadan television programme, شديد العرب, Ramadan festival and maritime season as separate headings. Desert competition has camel, horse, falcon, shooting and طرح القعدان components. No current edition or event location established. Committee address and national remit establish source context only."
+    },
+    {
+      "id": "historical_metadata",
+      "status": "pass",
+      "url": "https://almawrooth.org/2015/11/19/welcome-to-flatsome/",
+      "evidenceRef": "turn750view2",
+      "lines": "7–13,19",
+      "finding": "Conflicting 2015/2021 displayed metadata accompanies fourth-season text using relative dates. Cannot date current competition. Separate combined fishing/oyster challenge and traditional rowing remain distinct; historic participant count does not establish current classes."
+    }
+  ],
+  "requiredCorrections": [
+    {
+      "producerPointer": "/records/1/nativeProgramme",
+      "currentValue": "مسابقة ناصر بن حمد للصقور والصيد",
+      "recommendedValue": null,
+      "reason": "Separate sibling homepage heading; no parent relationship to شديد العرب verified."
+    },
+    {
+      "producerPointer": "/records/1/country",
+      "currentValue": "Bahrain",
+      "recommendedValue": null,
+      "relatedPointer": "/records/1/countryBasis",
+      "recommendedBasis": "Bahrain is organizer/source remit context only; desert event location remains unverified.",
+      "reason": "Source country/remit must not substitute for event location."
+    }
+  ],
+  "inputHashChecks": [
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "actualSha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "actualSha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "actualSha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "matches": true
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "actualSha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-taxonomy-review.json",
+      "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+      "actualSha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "f3a939dbb5bda5b090166533e7cbfb9f21f38f390b207f82abe6e88303ce0d52",
+      "actualSha256": "f3a939dbb5bda5b090166533e7cbfb9f21f38f390b207f82abe6e88303ce0d52",
+      "matches": true
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "actualSha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35",
+      "matches": true
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "actualSha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-sources-reconciled.json",
+      "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a",
+      "actualSha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a",
+      "matches": true
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "actualSha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-global-expansion-18a.json",
+      "sha256": "e9791542e2a03b679f67b00e33cd645947dfe9e4ad0d69aa18731dd2cc647633",
+      "actualSha256": "e9791542e2a03b679f67b00e33cd645947dfe9e4ad0d69aa18731dd2cc647633",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-global-validation-18.json",
+      "sha256": "2abbb62d94c5fb087bfec7e60e540a0ba3af7588bd502740257ff817ba0e9a81",
+      "actualSha256": "2abbb62d94c5fb087bfec7e60e540a0ba3af7588bd502740257ff817ba0e9a81",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "actualSha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-research-corrections.json",
+      "sha256": "553ee4b91a314c2bf992b0034dcacd3a6b2247e0c7004c956ee2a2dc5f4f86d6",
+      "actualSha256": "522c2d9dcdad825255bfc7fa98c3ab174f737edb8021bb47d76194b14c747b8e",
+      "matches": false
+    }
+  ],
+  "sourceIdentityChecks": [
+    {
+      "key": "committee",
+      "url": "https://almawrooth.org/",
+      "normalizedUrl": "https://almawrooth.org/",
+      "stagingSourceId": "atlas-url-d3514a7a9efff0514c75",
+      "normalizationMatches": true,
+      "sharedIdMatches": true,
+      "indexMatches": [
+        "atlas-url-d3514a7a9efff0514c75"
+      ],
+      "indexMatchesProducer": true,
+      "originalLedgerMatches": [],
+      "originalMatchesProducer": true
+    },
+    {
+      "key": "sea_registration",
+      "url": "https://almawrooth.org/registration-sea/",
+      "normalizedUrl": "https://almawrooth.org/registration-sea/",
+      "stagingSourceId": "atlas-url-58c485d9f51ab65245fe",
+      "normalizationMatches": true,
+      "sharedIdMatches": true,
+      "indexMatches": [
+        "atlas-url-58c485d9f51ab65245fe"
+      ],
+      "indexMatchesProducer": true,
+      "originalLedgerMatches": [],
+      "originalMatchesProducer": true
+    },
+    {
+      "key": "palm_registration",
+      "url": "https://almawrooth.org/registration-palm/",
+      "normalizedUrl": "https://almawrooth.org/registration-palm/",
+      "stagingSourceId": "atlas-url-bf22799875d7fef1c798",
+      "normalizationMatches": true,
+      "sharedIdMatches": true,
+      "indexMatches": [],
+      "indexMatchesProducer": true,
+      "originalLedgerMatches": [],
+      "originalMatchesProducer": true
+    },
+    {
+      "key": "historical_news",
+      "url": "https://almawrooth.org/2015/11/19/welcome-to-flatsome/",
+      "normalizedUrl": "https://almawrooth.org/2015/11/19/welcome-to-flatsome/",
+      "stagingSourceId": "atlas-url-03592459c134e32cdfe7",
+      "normalizationMatches": true,
+      "sharedIdMatches": true,
+      "indexMatches": [],
+      "indexMatchesProducer": true,
+      "originalLedgerMatches": [],
+      "originalMatchesProducer": true
+    },
+    {
+      "key": "official_close",
+      "url": "https://nasser.bh/article/awxaGxIAACkAYGNP",
+      "normalizedUrl": "https://nasser.bh/article/awxaGxIAACkAYGNP",
+      "stagingSourceId": "atlas-url-465a0aa8370f405728f4",
+      "normalizationMatches": true,
+      "sharedIdMatches": true,
+      "indexMatches": [],
+      "indexMatchesProducer": true,
+      "originalLedgerMatches": [],
+      "originalMatchesProducer": true
+    },
+    {
+      "key": "about",
+      "url": "https://almawrooth.org/about/",
+      "normalizedUrl": "https://almawrooth.org/about/",
+      "stagingSourceId": "atlas-url-b3261fe039d874e81381",
+      "normalizationMatches": true,
+      "sharedIdMatches": true,
+      "indexMatches": [],
+      "indexMatchesProducer": true,
+      "originalLedgerMatches": [],
+      "originalMatchesProducer": true
+    }
+  ],
+  "indexSnapshot": {
+    "sha256": "f3a939dbb5bda5b090166533e7cbfb9f21f38f390b207f82abe6e88303ce0d52",
+    "counts": {
+      "originalUrlGroups": 457,
+      "totalUrlGroups": 1695,
+      "newResearchUrls": 1238,
+      "referencedExistingUrls": 56
+    },
+    "actualSourceCount": 1695,
+    "asOfOnly": true,
+    "regenerated": false
+  },
+  "gateChecks": {
+    "allProducerCanonicalIdsNull": true,
+    "allProducerEligibilityGatesFalse": true,
+    "producerWholeQuestionFalse": true,
+    "producerEarnedPointsZero": true
+  },
+  "reviewLimits": [
+    "Only three primary text pages reopened; no query used. Sea/palm/about details not independently reopened under this budget.",
+    "Producer reports ten opens, four queries, two failures. Those earlier failures were not reproduced; producer retrieval accounting is not independently auditable from local artifacts alone.",
+    "No independent expert Arabic cultural/semantic clearance; terminology preserved and two narrow structural/location issues identified.",
+    "No exhaustive calendar/API discovery, rights clearance, event schedule or viewing entitlement verification.",
+    "Index counts are a 1695-group snapshot, not a future total. URL equality and shared hash do not establish semantic identity.",
+    "No source media opened, downloaded or reused. No accounts, UI, imports, outreach or spending.",
+    "At final capture 13/14 input hashes still matched; docs/data/atlas-research-corrections.json had changed concurrently from 553ee4b91a314c2bf992b0034dcacd3a6b2247e0c7004c956ee2a2dc5f4f86d6 to 522c2d9dcdad825255bfc7fa98c3ab174f737edb8021bb47d76194b14c747b8e. Producer remains immutable; this does not retroactively invalidate its as-of hash."
+  ],
+  "measurement": {
+    "activeLabourHours": null,
+    "billedTokens": null,
+    "cost": null,
+    "meaning": "Recorded review completion timestamp only; no full task duration measured."
+  },
+  "initialInputHashVerification": {
+    "all14Matched": true,
+    "meaning": "Initial offline comparison before validation write verified all 14 hashes; corrections overlay changed concurrently before final capture."
+  },
+  "inputDriftDisposition": {
+    "status": "expected_root_correction_overlay",
+    "reportedByRoot": true,
+    "correctionIds": [
+      "CORR-64-DESERT-PROGRAMME",
+      "CORR-64-DESERT-COUNTRY"
+    ],
+    "producerPreserved": true
+  }
+}

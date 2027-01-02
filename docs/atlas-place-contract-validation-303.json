@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "batch": 303,
+  "observedAtUtc": "2026-12-20T22:34:07.398Z",
+  "status": "bounded_place_and_contract_QA_pass_with_holds",
+  "earnedPoints": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "consumerEligible": false,
+  "overlayOnly": true,
+  "producerHistoryModified": false,
+  "inputs": [
+    {
+      "path": "docs/atlas-twif-place-metadata-302.json",
+      "sha256": "6e68558970ef134acb1e384cf85101aedf7c1f55bd3f7e346c3334c3805187fe"
+    },
+    {
+      "path": "docs/atlas-twif-place-metadata-302.md",
+      "sha256": "644b562aa14de5a114fefa76074af39384620b6878b80850d158f2912455e3ef"
+    },
+    {
+      "path": "docs/atlas-research-contract-correction-304.json",
+      "sha256": "1b89c0b57339d7b7c0bfec71c63fc72ae319f3ecb8be09abf28b8729fb96a1ac"
+    },
+    {
+      "path": "docs/atlas-research-contract-correction-304.md",
+      "sha256": "cde3c53a9f2163d8f23a2352a030a5aa3ae030be7cac843ecbb6200153bab79d"
+    },
+    {
+      "path": "docs/atlas-ringball-guide-facts-299.json",
+      "sha256": "cc5d7be1f5faf711544042035eb0d66c1c2d24b099e418757e18a90322a5b569"
+    },
+    {
+      "path": "docs/atlas-ringball-guide-facts-299.md",
+      "sha256": "378f0bf7d262115531d31cb8499e0b97476fda88671edd72818d415bd72ceddc"
+    },
+    {
+      "path": "docs/atlas-ringball-naginata-validation-301.json",
+      "sha256": "01ddb543bba79ed92e2395ddea82d86c9389b0231ce77a90bd102c166027ba00"
+    },
+    {
+      "path": "docs/atlas-ringball-naginata-validation-301.md",
+      "sha256": "6bf67c1a8e1019181004d1a4d862e142568cc62a40dca6bc56e3065626dad3a3"
+    },
+    {
+      "path": "docs/data/atlas-benchmark-80-clock-overlay.json",
+      "sha256": "61d87a1c432dc9af0b5ea7c355a0cf85a9860509312b8194500d257fecb82070"
+    }
+  ],
+  "place302": {
+    "morbegno": {
+      "entity": "Q40094",
+      "identityKind": "municipality / comune of Italy",
+      "country": "Italy",
+      "administrativeParent": "Province of Sondrio",
+      "coordinateAssessment": "P625 is a municipality representative point; DMS conversion checked. No measured centroid, accuracy, native precision, CRS, rank, venue or event point established.",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q40094",
+      "locators": "Identity 47,89-104; P17 140-148; P131 174-181; P625 183-191.",
+      "referenceAssessment": "P625 displays one imported-from-Russian-Wikipedia reference; provenance is not independent venue verification."
+    },
+    "licence": {
+      "sourceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "locator": "Official policy line116",
+      "verifiedScope": "CC0 structured data in Main, Property, Lexeme and EntitySchema namespaces.",
+      "limits": "No image, map, Wikipedia prose or TWIF event reuse clearance inherited."
+    },
+    "caorle": {
+      "status": "unresolved_null_preserved",
+      "requests": 0,
+      "note": "Producer failed requests remain historical; no retry, guessed ID or substitute lagoon/station."
+    },
+    "producerBinding": "Research match to existing282producer city strings only; no canonical event link or map eligibility."
+  },
+  "correction304": {
+    "current299Sha256": "cc5d7be1f5faf711544042035eb0d66c1c2d24b099e418757e18a90322a5b569",
+    "current299Bytes": 5898,
+    "reconstructedOriginalSha256": "7a5a2c7826b2ce89e7d28ef3b496447731c5a1bd59847d23026cd080f53f5f80",
+    "reconstructedOriginalBytes": 5902,
+    "method": "Single inverse root key rename productionEligible to rootProductionEligible in exact UTF8 bytes; then parsed inverse renamed forward and all values compared.",
+    "notesSha256": "312c1e40e8f6ee4393a0ab5dcf3b032dc6d8b6b844941f89608ccada62cd3ed5",
+    "historical301": "Original input hash remains historical and matches reconstructed pre-correction bytes. No301rewrite; no299source reopened.",
+    "scope": "One root key renamed, false retained; notes/source/licence and all other values unchanged."
+  },
+  "checks": {
+    "current299HashMatches304": true,
+    "current299BytesMatch304": true,
+    "inverse299HashMatches304": true,
+    "inverse299BytesMatch304": true,
+    "historical301HashMatchesReconstructed299": true,
+    "singleRootPropertyRenameOnly": true,
+    "notesFingerprintStillMatches": true,
+    "standardRootProductionImportPublicationFalse": true,
+    "placeChildrenClosed": true,
+    "noEventOrVenueCoordinates": true,
+    "noTimezoneOrUtcInference": true,
+    "caorleUnresolvedNull": true,
+    "morbegnoDmsConversionMatches": true,
+    "morbegnoUnexposedCoordinateMetadataNull": true
+  },
+  "requestCounts": {
+    "searchQueries": 0,
+    "textOpens": 2,
+    "find": 0,
+    "media": 0
+  },
+  "requestLedger": [
+    {
+      "type": "text_open",
+      "url": "https://www.wikidata.org/wiki/Q40094",
+      "result": "Identity, country, administrative parent and municipality P625 rendering corroborated."
+    },
+    {
+      "type": "text_open",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "result": "Structured-data CC0 policy corroborated."
+    }
+  ],
+  "remainingHolds": [
+    "302manual identity and reuse-boundary intake QA remain held; source corroboration is not intake promotion.",
+    "No event/venue coordinate binding, map eligibility, timezone or UTC inference.",
+    "299primary rules/competition adoption and all prior301media/use holds remain unchanged.",
+    "Root full gates and archive/intake review remain lead work; no production/import/publication acceptance."
+  ],
+  "actions": {
+    "databaseWrites": 0,
+    "gitActions": 0,
+    "indexChanges": 0,
+    "tests": 0,
+    "uiChanges": 0,
+    "mediaFetches": 0,
+    "spend": 0,
+    "outreach": 0,
+    "jobChanges": 0
+  },
+  "writeScope": "Only docs/atlas-place-contract-validation-303.json and .md; all writes frozen on return."
+}

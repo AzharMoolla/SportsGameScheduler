@@ -1,0 +1,1511 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "atlas-affinity-claim-ledger-322",
+  "version": "322.1",
+  "recordedAtUtc": "2026-12-20T23:08:52.679Z",
+  "status": "offline_worked_normalized_research_ledger_not_accepted_affinity",
+  "supportsPlannedTask": "REC310-02 worked example only; not completed REC310-01, REC310-02 or REC310-03",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "earnedPoints": 0,
+  "newProgrammePoints": 0,
+  "acceptedEdgeCount": 0,
+  "affinityAccepted": false,
+  "primaryRulesVerified": false,
+  "formatIdentityHeld": true,
+  "hardStopUtc": "2026-12-20T23:59:25Z",
+  "extendsHardStop": false,
+  "inputHashesSha256": {
+    "docs/atlas-sport-affinity-plan-310.json": "fb7499e88c68863dcdf713ce7d489705f74d618019c34b7db5e357eebee03e87",
+    "docs/atlas-affinity-canonical-identity-313.json": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+    "docs/atlas-baseball-cricket-traits-314.json": "e0bc6d03b7889e1813cd03239b0eda9c0ff0953366ecdf8e0e3637e39c6ff991",
+    "docs/atlas-affinity-pilot-validation-315.json": "575dacc91caa2a4b5434bafcf4955545b8583424ef903c53baaf7f3e18b41aa2",
+    "docs/atlas-rugby-football-traits-317.json": "e713c2d613b103c31c7c078b33b2e9be81be510412467fc03167c15ac7992ff6",
+    "docs/atlas-polo-waterpolo-traits-318.json": "78c817c152ead77612c0e9177e3932ef787ca2eed286c15202b24370e1e79c8e",
+    "docs/atlas-affinity-pairs-validation-319.json": "5ff447927b95a261438b6076fcd26fee3fc76714eb43ea5e632869a5652f8028"
+  },
+  "identityDedupContract": "stableId = claim322- + SHA-256(UTF-8(source file raw-byte SHA-256 lowercase hex + # + original RFC6901 JSON pointer)). Identity dedup is solely the same position in the same exact document version, never semantic equivalence. Changed inputs get new identities even if text is equal. No aliases merged, reverse edges or transitive edges created.",
+  "evidenceContract": "Original source evidence/metadata and separate QA metadata/claim locator overlays preserved with exact pointers and raw-byte input hashes. Local input hashes are not article body hashes. Source confidence/support never becomes affinity confidence. No source body stored.",
+  "missingKeysAndRejectedCases": {
+    "missingOriginalFields": "314 has no original dimension; 317 has no original kind. Retain null and original collection context, with no new factual dimension/kind assignment.",
+    "canonicalBinding": "Only baseball/cricket/american_football have explicit membership in 313 used here. Rugby union stays null; generic rugby not bound. Both polo IDs stay null; bounded key non-result is not universal absence.",
+    "rejectedCases": [
+      "Missing URL, exact revision/native locator, licensing, observation/version or unresolved required identity blocks relevant acceptance; no zero-fill or inferred fact.",
+      "Contradictions/retractions require new versions and a review hold; no silent overwrite. No contradictory record fabricated in these eight candidates.",
+      "Lexical-only, geography-only, popularity-only, wrong-rugby-variant, automatic reverse and transitive affinity are not accepted.",
+      "317-T1 independent body verification remains held; metadata verification cannot substitute."
+    ],
+    "ownerHypothesesRejectedAsBadMatches": false
+  },
+  "sourceQaLocatorOverlaysPreservedWithoutMutation": true,
+  "records": [
+    {
+      "stableId": "claim322-a2991ec9e3e991666759503a2740dfeabb9c0419fa188109fcc2fddd38beb0de",
+      "sourceDocument": "docs/atlas-baseball-cricket-traits-314.json",
+      "sourceInputSha256": "e0bc6d03b7889e1813cd03239b0eda9c0ff0953366ecdf8e0e3637e39c6ff991",
+      "originalJsonPointer": "/claims/0",
+      "sourceRecordVersion": "314.1",
+      "originalClaimId": "shared-bat-ball",
+      "originalClaimText": "Both articles describe striking a delivered ball with a bat.",
+      "originalKind": "shared_trait_candidate",
+      "originalDimension": null,
+      "missingOriginalFields": [
+        "dimension"
+      ],
+      "originalCollection": "claims",
+      "originalDefinition": "Bat striking a delivered ball.",
+      "originalQualification": null,
+      "pairNodes": [
+        {
+          "label": "Baseball",
+          "canonicalNodeId": "cfc8be56-7b93-4be2-bdf2-4fa27b090467",
+          "canonicalMembershipKey": "baseball",
+          "membershipReceipt": "docs/atlas-affinity-canonical-identity-313.json#/rows",
+          "membershipInputSha256": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+          "scope": "No baseball ruleset or cricket format selected.",
+          "formatIdentityHeld": true,
+          "rulesetVersionScope": null,
+          "identityQualification": "Existing database membership only; no variant, ruleset or alias equivalence."
+        },
+        {
+          "label": "Cricket",
+          "canonicalNodeId": "f3653874-2796-4d7d-b01b-6624c3179a86",
+          "canonicalMembershipKey": "cricket",
+          "membershipReceipt": "docs/atlas-affinity-canonical-identity-313.json#/rows",
+          "membershipInputSha256": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+          "scope": "No baseball ruleset or cricket format selected.",
+          "formatIdentityHeld": true,
+          "rulesetVersionScope": null,
+          "identityQualification": "Existing database membership only; no variant, ruleset or alias equivalence."
+        }
+      ],
+      "sourceEvidence": [
+        {
+          "sourceId": "baseball",
+          "sourceEvidencePointer": "docs/atlas-baseball-cricket-traits-314.json#/claims/0/evidence/0",
+          "originalEvidence": {
+            "source": "baseball",
+            "nativeLocator": "Lead paragraph 1; rendered line 332"
+          },
+          "sourceMetadataPointer": "docs/atlas-baseball-cricket-traits-314.json#/sources/0",
+          "originalSourceMetadata": {
+            "id": "baseball",
+            "url": "https://en.wikipedia.org/wiki/Baseball",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Baseball&oldid=1392576564",
+            "revisionId": "1392576564",
+            "sourceEditedAt": "2026-12-20T21:57:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "nativeLocator": "Lead paragraphs 1–2; rendered lines 332–333",
+            "revisionLicenseLocator": "Rendered lines 1006, 1042–1044",
+            "license": "CC BY-SA 4.0 article text; additional terms may apply",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenseEvidence": "Article footer explicitly names licence; destination unvisited",
+            "attribution": "Wikipedia contributors, Baseball, revision 1392576564; original local paraphrases; no media reused",
+            "observedAt": "2026-12-20T22:57:22.9082708Z"
+          },
+          "sourceInputSha256": "e0bc6d03b7889e1813cd03239b0eda9c0ff0953366ecdf8e0e3637e39c6ff991",
+          "qaInputSha256": "575dacc91caa2a4b5434bafcf4955545b8583424ef903c53baaf7f3e18b41aa2",
+          "qaSourceMetadataPointer": "docs/atlas-affinity-pilot-validation-315.json#/sources/0",
+          "qaSourceMetadataOverlay": {
+            "id": "baseball",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Baseball&oldid=1392576564",
+            "revisionId": "1392576564",
+            "sourceEditedAt": "2026-12-20T21:57:00Z",
+            "editClockPrecision": "Minute, seconds normalized; independently visible revision header and footer.",
+            "revisionHeaderLocator": "Exact revision rendered line293",
+            "bodyLocator": "Lead paragraphs1–2, exact revision rendered lines335–336",
+            "revisionFooterLocator": "Exact revision rendered line1009",
+            "licenseLocator": "Exact revision rendered line1047",
+            "license": "CC BY-SA4.0 article text; additional terms may apply",
+            "attribution": "Wikipedia contributors, Baseball, revision1392576564",
+            "licenseDestinationVisited": false
+          },
+          "qaClaimOverlayPointer": "docs/atlas-affinity-pilot-validation-315.json#/locatorOverlay/claims/0"
+        },
+        {
+          "sourceId": "cricket",
+          "sourceEvidencePointer": "docs/atlas-baseball-cricket-traits-314.json#/claims/0/evidence/1",
+          "originalEvidence": {
+            "source": "cricket",
+            "nativeLocator": "Lead paragraphs 1–2; rendered lines 318–319"
+          },
+          "sourceMetadataPointer": "docs/atlas-baseball-cricket-traits-314.json#/sources/1",
+          "originalSourceMetadata": {
+            "id": "cricket",
+            "url": "https://en.wikipedia.org/wiki/Cricket",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Cricket&oldid=1390137534",
+            "revisionId": "1390137534",
+            "sourceEditedAt": "2026-12-07T19:04:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "nativeLocator": "Lead paragraphs 1–4; rendered lines 318–321",
+            "revisionLicenseLocator": "Rendered lines 926, 956–958",
+            "license": "CC BY-SA 4.0 article text; additional terms may apply",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenseEvidence": "Article footer explicitly names licence; destination unvisited",
+            "attribution": "Wikipedia contributors, Cricket, revision 1390137534; original local paraphrases; no media reused",
+            "observedAt": "2026-12-20T22:57:22.9082708Z"
+          },
+          "sourceInputSha256": "e0bc6d03b7889e1813cd03239b0eda9c0ff0953366ecdf8e0e3637e39c6ff991",
+          "qaInputSha256": "575dacc91caa2a4b5434bafcf4955545b8583424ef903c53baaf7f3e18b41aa2",
+          "qaSourceMetadataPointer": "docs/atlas-affinity-pilot-validation-315.json#/sources/1",
+          "qaSourceMetadataOverlay": {
+            "id": "cricket",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Cricket&oldid=1390137534",
+            "revisionId": "1390137534",
+            "sourceEditedAt": "2026-12-07T19:04:00Z",
+            "editClockPrecision": "Minute, seconds normalized; independently visible revision header and footer.",
+            "revisionHeaderLocator": "Exact revision rendered line295",
+            "bodyLocator": "Lead paragraphs1–4, exact revision rendered lines321–324",
+            "revisionFooterLocator": "Exact revision rendered line929",
+            "licenseLocator": "Exact revision rendered line961",
+            "license": "CC BY-SA4.0 article text; additional terms may apply",
+            "attribution": "Wikipedia contributors, Cricket, revision1390137534",
+            "licenseDestinationVisited": false
+          },
+          "qaClaimOverlayPointer": "docs/atlas-affinity-pilot-validation-315.json#/locatorOverlay/claims/0"
+        }
+      ],
+      "qaInputDocument": "docs/atlas-affinity-pilot-validation-315.json",
+      "qaInputSha256": "575dacc91caa2a4b5434bafcf4955545b8583424ef903c53baaf7f3e18b41aa2",
+      "qaClaimOverlayPointer": "docs/atlas-affinity-pilot-validation-315.json#/locatorOverlay/claims/0",
+      "qaClaimOverlay": {
+        "claimId": "shared-bat-ball",
+        "result": "supported_at_article_description_scope",
+        "baseball": "Lead paragraph1, exact revision line335",
+        "cricket": "Lead paragraphs1–2, exact revision lines321–322"
+      },
+      "verificationStatus": "corroborated_secondary_description",
+      "verificationQualification": "Bounded exact-revision secondary-description corroboration only; same publisher, not current primary-rule verification.",
+      "sourceEvidenceConfidence": {
+        "label": "supported_at_article_description_scope",
+        "rationale": "Both own-sport pointers support the bounded description; no ruleset corroboration or independent factual review."
+      },
+      "sourceEvidenceConfidencePointer": "docs/atlas-baseball-cricket-traits-314.json#/claimDefaults/evidenceConfidence",
+      "affinityConfidence": null,
+      "affinityAccepted": false,
+      "acceptedEdgeCount": 0,
+      "primaryRulesVerified": false,
+      "formatIdentityHeld": true,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "earnedPoints": 0,
+      "traceability": {
+        "ledgerVersion": "322.1",
+        "supersedes": null,
+        "retracts": null,
+        "correctionReason": null,
+        "effectiveInterval": null,
+        "reviewer": "322 offline normalization; factual QA credited to 315/319",
+        "sourceAndQaImmutable": true,
+        "onCorrection": "Create a new exact-input-version record with supersedes/retracts links and reason; preserve original observations and overlays; reassess dependent candidates before acceptance."
+      }
+    },
+    {
+      "stableId": "claim322-8042d0c3a4ed77c923e6d4d2609b8e358a513d79ade4e809e30dce71be181065",
+      "sourceDocument": "docs/atlas-baseball-cricket-traits-314.json",
+      "sourceInputSha256": "e0bc6d03b7889e1813cd03239b0eda9c0ff0953366ecdf8e0e3637e39c6ff991",
+      "originalJsonPointer": "/claims/1",
+      "sourceRecordVersion": "314.1",
+      "originalClaimId": "shared-roles",
+      "originalClaimText": "Both describe opposing batting and fielding roles.",
+      "originalKind": "shared_trait_candidate",
+      "originalDimension": null,
+      "missingOriginalFields": [
+        "dimension"
+      ],
+      "originalCollection": "claims",
+      "originalDefinition": "Opposed batting and fielding roles.",
+      "originalQualification": null,
+      "pairNodes": [
+        {
+          "label": "Baseball",
+          "canonicalNodeId": "cfc8be56-7b93-4be2-bdf2-4fa27b090467",
+          "canonicalMembershipKey": "baseball",
+          "membershipReceipt": "docs/atlas-affinity-canonical-identity-313.json#/rows",
+          "membershipInputSha256": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+          "scope": "No baseball ruleset or cricket format selected.",
+          "formatIdentityHeld": true,
+          "rulesetVersionScope": null,
+          "identityQualification": "Existing database membership only; no variant, ruleset or alias equivalence."
+        },
+        {
+          "label": "Cricket",
+          "canonicalNodeId": "f3653874-2796-4d7d-b01b-6624c3179a86",
+          "canonicalMembershipKey": "cricket",
+          "membershipReceipt": "docs/atlas-affinity-canonical-identity-313.json#/rows",
+          "membershipInputSha256": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+          "scope": "No baseball ruleset or cricket format selected.",
+          "formatIdentityHeld": true,
+          "rulesetVersionScope": null,
+          "identityQualification": "Existing database membership only; no variant, ruleset or alias equivalence."
+        }
+      ],
+      "sourceEvidence": [
+        {
+          "sourceId": "baseball",
+          "sourceEvidencePointer": "docs/atlas-baseball-cricket-traits-314.json#/claims/1/evidence/0",
+          "originalEvidence": {
+            "source": "baseball",
+            "nativeLocator": "Lead paragraphs 1–2; rendered lines 332–333"
+          },
+          "sourceMetadataPointer": "docs/atlas-baseball-cricket-traits-314.json#/sources/0",
+          "originalSourceMetadata": {
+            "id": "baseball",
+            "url": "https://en.wikipedia.org/wiki/Baseball",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Baseball&oldid=1392576564",
+            "revisionId": "1392576564",
+            "sourceEditedAt": "2026-12-20T21:57:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "nativeLocator": "Lead paragraphs 1–2; rendered lines 332–333",
+            "revisionLicenseLocator": "Rendered lines 1006, 1042–1044",
+            "license": "CC BY-SA 4.0 article text; additional terms may apply",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenseEvidence": "Article footer explicitly names licence; destination unvisited",
+            "attribution": "Wikipedia contributors, Baseball, revision 1392576564; original local paraphrases; no media reused",
+            "observedAt": "2026-12-20T22:57:22.9082708Z"
+          },
+          "sourceInputSha256": "e0bc6d03b7889e1813cd03239b0eda9c0ff0953366ecdf8e0e3637e39c6ff991",
+          "qaInputSha256": "575dacc91caa2a4b5434bafcf4955545b8583424ef903c53baaf7f3e18b41aa2",
+          "qaSourceMetadataPointer": "docs/atlas-affinity-pilot-validation-315.json#/sources/0",
+          "qaSourceMetadataOverlay": {
+            "id": "baseball",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Baseball&oldid=1392576564",
+            "revisionId": "1392576564",
+            "sourceEditedAt": "2026-12-20T21:57:00Z",
+            "editClockPrecision": "Minute, seconds normalized; independently visible revision header and footer.",
+            "revisionHeaderLocator": "Exact revision rendered line293",
+            "bodyLocator": "Lead paragraphs1–2, exact revision rendered lines335–336",
+            "revisionFooterLocator": "Exact revision rendered line1009",
+            "licenseLocator": "Exact revision rendered line1047",
+            "license": "CC BY-SA4.0 article text; additional terms may apply",
+            "attribution": "Wikipedia contributors, Baseball, revision1392576564",
+            "licenseDestinationVisited": false
+          },
+          "qaClaimOverlayPointer": "docs/atlas-affinity-pilot-validation-315.json#/locatorOverlay/claims/1"
+        },
+        {
+          "sourceId": "cricket",
+          "sourceEvidencePointer": "docs/atlas-baseball-cricket-traits-314.json#/claims/1/evidence/1",
+          "originalEvidence": {
+            "source": "cricket",
+            "nativeLocator": "Lead paragraphs 2–4; rendered lines 319–321"
+          },
+          "sourceMetadataPointer": "docs/atlas-baseball-cricket-traits-314.json#/sources/1",
+          "originalSourceMetadata": {
+            "id": "cricket",
+            "url": "https://en.wikipedia.org/wiki/Cricket",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Cricket&oldid=1390137534",
+            "revisionId": "1390137534",
+            "sourceEditedAt": "2026-12-07T19:04:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "nativeLocator": "Lead paragraphs 1–4; rendered lines 318–321",
+            "revisionLicenseLocator": "Rendered lines 926, 956–958",
+            "license": "CC BY-SA 4.0 article text; additional terms may apply",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenseEvidence": "Article footer explicitly names licence; destination unvisited",
+            "attribution": "Wikipedia contributors, Cricket, revision 1390137534; original local paraphrases; no media reused",
+            "observedAt": "2026-12-20T22:57:22.9082708Z"
+          },
+          "sourceInputSha256": "e0bc6d03b7889e1813cd03239b0eda9c0ff0953366ecdf8e0e3637e39c6ff991",
+          "qaInputSha256": "575dacc91caa2a4b5434bafcf4955545b8583424ef903c53baaf7f3e18b41aa2",
+          "qaSourceMetadataPointer": "docs/atlas-affinity-pilot-validation-315.json#/sources/1",
+          "qaSourceMetadataOverlay": {
+            "id": "cricket",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Cricket&oldid=1390137534",
+            "revisionId": "1390137534",
+            "sourceEditedAt": "2026-12-07T19:04:00Z",
+            "editClockPrecision": "Minute, seconds normalized; independently visible revision header and footer.",
+            "revisionHeaderLocator": "Exact revision rendered line295",
+            "bodyLocator": "Lead paragraphs1–4, exact revision rendered lines321–324",
+            "revisionFooterLocator": "Exact revision rendered line929",
+            "licenseLocator": "Exact revision rendered line961",
+            "license": "CC BY-SA4.0 article text; additional terms may apply",
+            "attribution": "Wikipedia contributors, Cricket, revision1390137534",
+            "licenseDestinationVisited": false
+          },
+          "qaClaimOverlayPointer": "docs/atlas-affinity-pilot-validation-315.json#/locatorOverlay/claims/1"
+        }
+      ],
+      "qaInputDocument": "docs/atlas-affinity-pilot-validation-315.json",
+      "qaInputSha256": "575dacc91caa2a4b5434bafcf4955545b8583424ef903c53baaf7f3e18b41aa2",
+      "qaClaimOverlayPointer": "docs/atlas-affinity-pilot-validation-315.json#/locatorOverlay/claims/1",
+      "qaClaimOverlay": {
+        "claimId": "shared-roles",
+        "result": "supported_at_article_description_scope",
+        "baseball": "Lead paragraphs1–2, exact revision lines335–336",
+        "cricket": "Lead paragraphs2–4, exact revision lines322–324"
+      },
+      "verificationStatus": "corroborated_secondary_description",
+      "verificationQualification": "Bounded exact-revision secondary-description corroboration only; same publisher, not current primary-rule verification.",
+      "sourceEvidenceConfidence": {
+        "label": "supported_at_article_description_scope",
+        "rationale": "Both own-sport pointers support the bounded description; no ruleset corroboration or independent factual review."
+      },
+      "sourceEvidenceConfidencePointer": "docs/atlas-baseball-cricket-traits-314.json#/claimDefaults/evidenceConfidence",
+      "affinityConfidence": null,
+      "affinityAccepted": false,
+      "acceptedEdgeCount": 0,
+      "primaryRulesVerified": false,
+      "formatIdentityHeld": true,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "earnedPoints": 0,
+      "traceability": {
+        "ledgerVersion": "322.1",
+        "supersedes": null,
+        "retracts": null,
+        "correctionReason": null,
+        "effectiveInterval": null,
+        "reviewer": "322 offline normalization; factual QA credited to 315/319",
+        "sourceAndQaImmutable": true,
+        "onCorrection": "Create a new exact-input-version record with supersedes/retracts links and reason; preserve original observations and overlays; reassess dependent candidates before acceptance."
+      }
+    },
+    {
+      "stableId": "claim322-b2ea1508b9a1f97f275f788ef4bec528fdedba3fed614cffc9a4c110766c0223",
+      "sourceDocument": "docs/atlas-baseball-cricket-traits-314.json",
+      "sourceInputSha256": "e0bc6d03b7889e1813cd03239b0eda9c0ff0953366ecdf8e0e3637e39c6ff991",
+      "originalJsonPointer": "/claims/2",
+      "sourceRecordVersion": "314.1",
+      "originalClaimId": "scoring-difference",
+      "originalClaimText": "Baseball describes advancing around four bases; cricket describes batters swapping ends, with additional boundary and illegal-delivery runs.",
+      "originalKind": "material_difference_candidate",
+      "originalDimension": null,
+      "missingOriginalFields": [
+        "dimension"
+      ],
+      "originalCollection": "claims",
+      "originalDefinition": "How runs accrue.",
+      "originalQualification": null,
+      "pairNodes": [
+        {
+          "label": "Baseball",
+          "canonicalNodeId": "cfc8be56-7b93-4be2-bdf2-4fa27b090467",
+          "canonicalMembershipKey": "baseball",
+          "membershipReceipt": "docs/atlas-affinity-canonical-identity-313.json#/rows",
+          "membershipInputSha256": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+          "scope": "No baseball ruleset or cricket format selected.",
+          "formatIdentityHeld": true,
+          "rulesetVersionScope": null,
+          "identityQualification": "Existing database membership only; no variant, ruleset or alias equivalence."
+        },
+        {
+          "label": "Cricket",
+          "canonicalNodeId": "f3653874-2796-4d7d-b01b-6624c3179a86",
+          "canonicalMembershipKey": "cricket",
+          "membershipReceipt": "docs/atlas-affinity-canonical-identity-313.json#/rows",
+          "membershipInputSha256": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+          "scope": "No baseball ruleset or cricket format selected.",
+          "formatIdentityHeld": true,
+          "rulesetVersionScope": null,
+          "identityQualification": "Existing database membership only; no variant, ruleset or alias equivalence."
+        }
+      ],
+      "sourceEvidence": [
+        {
+          "sourceId": "baseball",
+          "sourceEvidencePointer": "docs/atlas-baseball-cricket-traits-314.json#/claims/2/evidence/0",
+          "originalEvidence": {
+            "source": "baseball",
+            "nativeLocator": "Lead paragraph 1; rendered line 332"
+          },
+          "sourceMetadataPointer": "docs/atlas-baseball-cricket-traits-314.json#/sources/0",
+          "originalSourceMetadata": {
+            "id": "baseball",
+            "url": "https://en.wikipedia.org/wiki/Baseball",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Baseball&oldid=1392576564",
+            "revisionId": "1392576564",
+            "sourceEditedAt": "2026-12-20T21:57:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "nativeLocator": "Lead paragraphs 1–2; rendered lines 332–333",
+            "revisionLicenseLocator": "Rendered lines 1006, 1042–1044",
+            "license": "CC BY-SA 4.0 article text; additional terms may apply",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenseEvidence": "Article footer explicitly names licence; destination unvisited",
+            "attribution": "Wikipedia contributors, Baseball, revision 1392576564; original local paraphrases; no media reused",
+            "observedAt": "2026-12-20T22:57:22.9082708Z"
+          },
+          "sourceInputSha256": "e0bc6d03b7889e1813cd03239b0eda9c0ff0953366ecdf8e0e3637e39c6ff991",
+          "qaInputSha256": "575dacc91caa2a4b5434bafcf4955545b8583424ef903c53baaf7f3e18b41aa2",
+          "qaSourceMetadataPointer": "docs/atlas-affinity-pilot-validation-315.json#/sources/0",
+          "qaSourceMetadataOverlay": {
+            "id": "baseball",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Baseball&oldid=1392576564",
+            "revisionId": "1392576564",
+            "sourceEditedAt": "2026-12-20T21:57:00Z",
+            "editClockPrecision": "Minute, seconds normalized; independently visible revision header and footer.",
+            "revisionHeaderLocator": "Exact revision rendered line293",
+            "bodyLocator": "Lead paragraphs1–2, exact revision rendered lines335–336",
+            "revisionFooterLocator": "Exact revision rendered line1009",
+            "licenseLocator": "Exact revision rendered line1047",
+            "license": "CC BY-SA4.0 article text; additional terms may apply",
+            "attribution": "Wikipedia contributors, Baseball, revision1392576564",
+            "licenseDestinationVisited": false
+          },
+          "qaClaimOverlayPointer": "docs/atlas-affinity-pilot-validation-315.json#/locatorOverlay/claims/2"
+        },
+        {
+          "sourceId": "cricket",
+          "sourceEvidencePointer": "docs/atlas-baseball-cricket-traits-314.json#/claims/2/evidence/1",
+          "originalEvidence": {
+            "source": "cricket",
+            "nativeLocator": "Lead paragraphs 2–3; rendered lines 319–320"
+          },
+          "sourceMetadataPointer": "docs/atlas-baseball-cricket-traits-314.json#/sources/1",
+          "originalSourceMetadata": {
+            "id": "cricket",
+            "url": "https://en.wikipedia.org/wiki/Cricket",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Cricket&oldid=1390137534",
+            "revisionId": "1390137534",
+            "sourceEditedAt": "2026-12-07T19:04:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "nativeLocator": "Lead paragraphs 1–4; rendered lines 318–321",
+            "revisionLicenseLocator": "Rendered lines 926, 956–958",
+            "license": "CC BY-SA 4.0 article text; additional terms may apply",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenseEvidence": "Article footer explicitly names licence; destination unvisited",
+            "attribution": "Wikipedia contributors, Cricket, revision 1390137534; original local paraphrases; no media reused",
+            "observedAt": "2026-12-20T22:57:22.9082708Z"
+          },
+          "sourceInputSha256": "e0bc6d03b7889e1813cd03239b0eda9c0ff0953366ecdf8e0e3637e39c6ff991",
+          "qaInputSha256": "575dacc91caa2a4b5434bafcf4955545b8583424ef903c53baaf7f3e18b41aa2",
+          "qaSourceMetadataPointer": "docs/atlas-affinity-pilot-validation-315.json#/sources/1",
+          "qaSourceMetadataOverlay": {
+            "id": "cricket",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Cricket&oldid=1390137534",
+            "revisionId": "1390137534",
+            "sourceEditedAt": "2026-12-07T19:04:00Z",
+            "editClockPrecision": "Minute, seconds normalized; independently visible revision header and footer.",
+            "revisionHeaderLocator": "Exact revision rendered line295",
+            "bodyLocator": "Lead paragraphs1–4, exact revision rendered lines321–324",
+            "revisionFooterLocator": "Exact revision rendered line929",
+            "licenseLocator": "Exact revision rendered line961",
+            "license": "CC BY-SA4.0 article text; additional terms may apply",
+            "attribution": "Wikipedia contributors, Cricket, revision1390137534",
+            "licenseDestinationVisited": false
+          },
+          "qaClaimOverlayPointer": "docs/atlas-affinity-pilot-validation-315.json#/locatorOverlay/claims/2"
+        }
+      ],
+      "qaInputDocument": "docs/atlas-affinity-pilot-validation-315.json",
+      "qaInputSha256": "575dacc91caa2a4b5434bafcf4955545b8583424ef903c53baaf7f3e18b41aa2",
+      "qaClaimOverlayPointer": "docs/atlas-affinity-pilot-validation-315.json#/locatorOverlay/claims/2",
+      "qaClaimOverlay": {
+        "claimId": "scoring-difference",
+        "result": "supported_at_article_description_scope",
+        "baseball": "Lead paragraph1, exact revision line335",
+        "cricket": "Lead paragraphs2–3, exact revision lines322–323"
+      },
+      "verificationStatus": "corroborated_secondary_description",
+      "verificationQualification": "Bounded exact-revision secondary-description corroboration only; same publisher, not current primary-rule verification.",
+      "sourceEvidenceConfidence": {
+        "label": "supported_at_article_description_scope",
+        "rationale": "Both own-sport pointers support the bounded description; no ruleset corroboration or independent factual review."
+      },
+      "sourceEvidenceConfidencePointer": "docs/atlas-baseball-cricket-traits-314.json#/claimDefaults/evidenceConfidence",
+      "affinityConfidence": null,
+      "affinityAccepted": false,
+      "acceptedEdgeCount": 0,
+      "primaryRulesVerified": false,
+      "formatIdentityHeld": true,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "earnedPoints": 0,
+      "traceability": {
+        "ledgerVersion": "322.1",
+        "supersedes": null,
+        "retracts": null,
+        "correctionReason": null,
+        "effectiveInterval": null,
+        "reviewer": "322 offline normalization; factual QA credited to 315/319",
+        "sourceAndQaImmutable": true,
+        "onCorrection": "Create a new exact-input-version record with supersedes/retracts links and reason; preserve original observations and overlays; reassess dependent candidates before acceptance."
+      }
+    },
+    {
+      "stableId": "claim322-e0b023f68f5e452d78ed61de2648e8d8be2f9594db7c797c61365d7ed5a30595",
+      "sourceDocument": "docs/atlas-rugby-football-traits-317.json",
+      "sourceInputSha256": "e713c2d613b103c31c7c078b33b2e9be81be510412467fc03167c15ac7992ff6",
+      "originalJsonPointer": "/sharedTraitCandidates/0",
+      "sourceRecordVersion": "317.1",
+      "originalClaimId": "317-T1",
+      "originalClaimText": "Both article descriptions include running with the ball in hand.",
+      "originalKind": null,
+      "originalDimension": "ball_carrying",
+      "missingOriginalFields": [
+        "kind"
+      ],
+      "originalCollection": "sharedTraitCandidates",
+      "originalDefinition": "The selected passage explicitly permits a player to run while holding the ball.",
+      "originalQualification": null,
+      "pairNodes": [
+        {
+          "label": "Rugby union",
+          "canonicalNodeId": null,
+          "canonicalMembershipKey": null,
+          "membershipReceipt": "docs/atlas-affinity-canonical-identity-313.json#/rows",
+          "membershipInputSha256": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+          "scope": {
+            "researchLabel": "Rugby union article, ordinary gameplay passages only",
+            "canonicalSportId": null,
+            "reviewStatus": "manual_identity_hold",
+            "excluded": [
+              "rugby league",
+              "rugby sevens"
+            ],
+            "genericRugbyIdNotBound": "aaafe6b2-e562-4fac-8e63-9e47f969e6bf"
+          },
+          "formatIdentityHeld": true,
+          "rulesetVersionScope": null,
+          "identityQualification": "Manual binding held; no canonical identity inferred."
+        },
+        {
+          "label": "American football",
+          "canonicalNodeId": "811bc3ed-2c3d-459a-bb64-397c4e9c3b2b",
+          "canonicalMembershipKey": "american_football",
+          "membershipReceipt": "docs/atlas-affinity-canonical-identity-313.json#/rows",
+          "membershipInputSha256": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+          "scope": {
+            "researchLabel": "American football article, general gameplay passages only",
+            "existingKey": "american_football",
+            "canonicalSportId": "811bc3ed-2c3d-459a-bb64-397c4e9c3b2b",
+            "identityReceipt": "atlas-affinity-canonical-identity-313.json",
+            "chosenRuleset": null,
+            "reviewStatus": "database_membership_only_not_ruleset_acceptance",
+            "excluded": [
+              "Canadian football",
+              "flag football",
+              "other variations"
+            ]
+          },
+          "formatIdentityHeld": true,
+          "rulesetVersionScope": null,
+          "identityQualification": "Existing database membership only; no variant, ruleset or alias equivalence."
+        }
+      ],
+      "sourceEvidence": [
+        {
+          "sourceId": "RU",
+          "sourceEvidencePointer": "docs/atlas-rugby-football-traits-317.json#/sharedTraitCandidates/0/evidence/0",
+          "originalEvidence": {
+            "sourceId": "RU",
+            "nativeExactRevisionLocator": "Lead, first paragraph, sentence describing running with ball in hand; rendered line 262",
+            "url": "https://en.wikipedia.org/w/index.php?title=Rugby_union&oldid=1391912323",
+            "evidenceConfidence": "high for narrow article-level carrying observation; not primary-rule verification"
+          },
+          "sourceMetadataPointer": "docs/atlas-rugby-football-traits-317.json#/sources/0",
+          "originalSourceMetadata": {
+            "id": "RU",
+            "title": "Rugby union",
+            "authorAttribution": "Wikipedia contributors",
+            "url": "https://en.wikipedia.org/wiki/Rugby_union",
+            "exactRevisionUrl": "https://en.wikipedia.org/w/index.php?title=Rugby_union&oldid=1391912323",
+            "revisionId": "1391912323",
+            "sourceEditClockUtc": "2026-12-16T17:53:00Z",
+            "revisionEvidence": "Retrieved-from footer, rendered line 1079; last-edited footer line 1112",
+            "textLicence": "CC BY-SA 4.0; additional terms may apply",
+            "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenceEvidence": "Article footer rendered line 1114 explicitly identifies Creative Commons Attribution-ShareAlike 4.0 License",
+            "permissionScope": "Article-text paraphrase only; no media rights or primary-rule adoption clearance inferred",
+            "confidence": "High confidence that these passages and footer metadata were observed; secondary overview only, article carries a more-citations notice."
+          },
+          "sourceInputSha256": "e713c2d613b103c31c7c078b33b2e9be81be510412467fc03167c15ac7992ff6",
+          "qaInputSha256": "5ff447927b95a261438b6076fcd26fee3fc76714eb43ea5e632869a5652f8028",
+          "qaSourceMetadataPointer": "docs/atlas-affinity-pairs-validation-319.json#/sources/0",
+          "qaSourceMetadataOverlay": {
+            "id": "RU",
+            "title": "Rugby union",
+            "authorAttribution": "Wikipedia contributors",
+            "exactRevisionUrl": "https://en.wikipedia.org/w/index.php?title=Rugby_union&oldid=1391912323",
+            "revisionId": "1391912323",
+            "sourceEditedAtUtc": "2026-12-16T17:53:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "revisionVerification": "Exact-version URL resolved; revision banner line 225 names matching edit date/time",
+            "footerEditLocator": "Last-edited footer line 1114",
+            "textLicence": "CC BY-SA 4.0; additional terms may apply",
+            "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenceEvidence": "Exact-version text footer line 1116",
+            "metadataVerification": "pass",
+            "confidence": "high for observed version/edit-clock/licence notice only; not primary rules or audience affinity",
+            "permissionScope": "Minimal metadata and review conclusions only; no body/media archive; publication remains closed"
+          },
+          "qaClaimOverlayPointer": "docs/atlas-affinity-pairs-validation-319.json#/claims/0"
+        },
+        {
+          "sourceId": "AF",
+          "sourceEvidencePointer": "docs/atlas-rugby-football-traits-317.json#/sharedTraitCandidates/0/evidence/1",
+          "originalEvidence": {
+            "sourceId": "AF",
+            "nativeExactRevisionLocator": "Lead, second paragraph, offense advancing by running or throwing; rendered line 268",
+            "url": "https://en.wikipedia.org/w/index.php?title=American_football&oldid=1390426718",
+            "evidenceConfidence": "high for narrow article-level carrying observation; chosen governing ruleset unresolved"
+          },
+          "sourceMetadataPointer": "docs/atlas-rugby-football-traits-317.json#/sources/1",
+          "originalSourceMetadata": {
+            "id": "AF",
+            "title": "American football",
+            "authorAttribution": "Wikipedia contributors",
+            "url": "https://en.wikipedia.org/wiki/American_football",
+            "exactRevisionUrl": "https://en.wikipedia.org/w/index.php?title=American_football&oldid=1390426718",
+            "revisionId": "1390426718",
+            "sourceEditClockUtc": "2026-12-09T08:13:00Z",
+            "revisionEvidence": "Retrieved-from footer, rendered line 805; last-edited footer line 839",
+            "textLicence": "CC BY-SA 4.0; additional terms may apply",
+            "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenceEvidence": "Article footer rendered line 841 explicitly identifies Creative Commons Attribution-ShareAlike 4.0 License",
+            "permissionScope": "Article-text paraphrase only; no media rights or primary-rule adoption clearance inferred",
+            "confidence": "High confidence that these passages and footer metadata were observed; general secondary overview does not select an NFL, NCAA or other governing ruleset."
+          },
+          "sourceInputSha256": "e713c2d613b103c31c7c078b33b2e9be81be510412467fc03167c15ac7992ff6",
+          "qaInputSha256": "5ff447927b95a261438b6076fcd26fee3fc76714eb43ea5e632869a5652f8028",
+          "qaSourceMetadataPointer": "docs/atlas-affinity-pairs-validation-319.json#/sources/1",
+          "qaSourceMetadataOverlay": {
+            "id": "AF",
+            "title": "American football",
+            "authorAttribution": "Wikipedia contributors",
+            "exactRevisionUrl": "https://en.wikipedia.org/w/index.php?title=American_football&oldid=1390426718",
+            "revisionId": "1390426718",
+            "sourceEditedAtUtc": "2026-12-09T08:13:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "revisionVerification": "Exact-version URL resolved; revision banner line 237 names matching edit date/time",
+            "footerEditLocator": "Last-edited footer line 841",
+            "textLicence": "CC BY-SA 4.0; additional terms may apply",
+            "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenceEvidence": "Exact-version text footer line 843",
+            "metadataVerification": "pass",
+            "confidence": "high for observed version/edit-clock/licence notice only; not primary rules or audience affinity",
+            "permissionScope": "Minimal metadata and review conclusions only; no body/media archive; publication remains closed"
+          },
+          "qaClaimOverlayPointer": "docs/atlas-affinity-pairs-validation-319.json#/claims/0"
+        }
+      ],
+      "qaInputDocument": "docs/atlas-affinity-pairs-validation-319.json",
+      "qaInputSha256": "5ff447927b95a261438b6076fcd26fee3fc76714eb43ea5e632869a5652f8028",
+      "qaClaimOverlayPointer": "docs/atlas-affinity-pairs-validation-319.json#/claims/0",
+      "qaClaimOverlay": {
+        "claimId": "317-T1",
+        "inputRecordVersion": "317.1",
+        "bothSourcePointersPresent": true,
+        "sourceIds": [
+          "RU",
+          "AF"
+        ],
+        "decision": "independent_body_verification_held",
+        "reason": "Four initial opens exposed page beginnings; one additional targeted body FIND per article exposed scoring but not the carrying passages. Neither side of this shared claim was independently seen in the bounded output. Producer observation retained as preliminary, not contradicted or independently confirmed.",
+        "correctionOverlay": null
+      },
+      "verificationStatus": "independent_body_unverified",
+      "verificationQualification": "Neither carrying passage independently seen under bounded QA319 output; preliminary producer observation retained, not contradicted.",
+      "sourceEvidenceConfidence": null,
+      "sourceEvidenceConfidencePointer": null,
+      "affinityConfidence": null,
+      "affinityAccepted": false,
+      "acceptedEdgeCount": 0,
+      "primaryRulesVerified": false,
+      "formatIdentityHeld": true,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "earnedPoints": 0,
+      "traceability": {
+        "ledgerVersion": "322.1",
+        "supersedes": null,
+        "retracts": null,
+        "correctionReason": null,
+        "effectiveInterval": null,
+        "reviewer": "322 offline normalization; factual QA credited to 315/319",
+        "sourceAndQaImmutable": true,
+        "onCorrection": "Create a new exact-input-version record with supersedes/retracts links and reason; preserve original observations and overlays; reassess dependent candidates before acceptance."
+      }
+    },
+    {
+      "stableId": "claim322-9eb0f2a35ea47f49bc14bf819810802376bab31bd5d5a563428c8731db755a75",
+      "sourceDocument": "docs/atlas-rugby-football-traits-317.json",
+      "sourceInputSha256": "e713c2d613b103c31c7c078b33b2e9be81be510412467fc03167c15ac7992ff6",
+      "originalJsonPointer": "/materialDifferences/0",
+      "sourceRecordVersion": "317.1",
+      "originalClaimId": "317-D1",
+      "originalClaimText": "The rugby union article describes a try by grounding the ball in-goal; the American football article describes a touchdown by advancing it into the opposing end zone.",
+      "originalKind": null,
+      "originalDimension": "ball_destination_scoring_action",
+      "missingOriginalFields": [
+        "kind"
+      ],
+      "originalCollection": "materialDifferences",
+      "originalDefinition": null,
+      "originalQualification": "Narrow contrast in the actions described by these passages; neither passage supplies a complete scoring rule. No negative claim about all other scoring actions.",
+      "pairNodes": [
+        {
+          "label": "Rugby union",
+          "canonicalNodeId": null,
+          "canonicalMembershipKey": null,
+          "membershipReceipt": "docs/atlas-affinity-canonical-identity-313.json#/rows",
+          "membershipInputSha256": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+          "scope": {
+            "researchLabel": "Rugby union article, ordinary gameplay passages only",
+            "canonicalSportId": null,
+            "reviewStatus": "manual_identity_hold",
+            "excluded": [
+              "rugby league",
+              "rugby sevens"
+            ],
+            "genericRugbyIdNotBound": "aaafe6b2-e562-4fac-8e63-9e47f969e6bf"
+          },
+          "formatIdentityHeld": true,
+          "rulesetVersionScope": null,
+          "identityQualification": "Manual binding held; no canonical identity inferred."
+        },
+        {
+          "label": "American football",
+          "canonicalNodeId": "811bc3ed-2c3d-459a-bb64-397c4e9c3b2b",
+          "canonicalMembershipKey": "american_football",
+          "membershipReceipt": "docs/atlas-affinity-canonical-identity-313.json#/rows",
+          "membershipInputSha256": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+          "scope": {
+            "researchLabel": "American football article, general gameplay passages only",
+            "existingKey": "american_football",
+            "canonicalSportId": "811bc3ed-2c3d-459a-bb64-397c4e9c3b2b",
+            "identityReceipt": "atlas-affinity-canonical-identity-313.json",
+            "chosenRuleset": null,
+            "reviewStatus": "database_membership_only_not_ruleset_acceptance",
+            "excluded": [
+              "Canadian football",
+              "flag football",
+              "other variations"
+            ]
+          },
+          "formatIdentityHeld": true,
+          "rulesetVersionScope": null,
+          "identityQualification": "Existing database membership only; no variant, ruleset or alias equivalence."
+        }
+      ],
+      "sourceEvidence": [
+        {
+          "sourceId": "RU",
+          "sourceEvidencePointer": "docs/atlas-rugby-football-traits-317.json#/materialDifferences/0/evidence/0",
+          "originalEvidence": {
+            "sourceId": "RU",
+            "nativeExactRevisionLocator": "Laws and gameplay > Scoring, first paragraph, try definition; rendered line 374",
+            "url": "https://en.wikipedia.org/w/index.php?title=Rugby_union&oldid=1391912323#Scoring",
+            "evidenceConfidence": "high for quoted passage meaning; no claim of current governing rule adoption"
+          },
+          "sourceMetadataPointer": "docs/atlas-rugby-football-traits-317.json#/sources/0",
+          "originalSourceMetadata": {
+            "id": "RU",
+            "title": "Rugby union",
+            "authorAttribution": "Wikipedia contributors",
+            "url": "https://en.wikipedia.org/wiki/Rugby_union",
+            "exactRevisionUrl": "https://en.wikipedia.org/w/index.php?title=Rugby_union&oldid=1391912323",
+            "revisionId": "1391912323",
+            "sourceEditClockUtc": "2026-12-16T17:53:00Z",
+            "revisionEvidence": "Retrieved-from footer, rendered line 1079; last-edited footer line 1112",
+            "textLicence": "CC BY-SA 4.0; additional terms may apply",
+            "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenceEvidence": "Article footer rendered line 1114 explicitly identifies Creative Commons Attribution-ShareAlike 4.0 License",
+            "permissionScope": "Article-text paraphrase only; no media rights or primary-rule adoption clearance inferred",
+            "confidence": "High confidence that these passages and footer metadata were observed; secondary overview only, article carries a more-citations notice."
+          },
+          "sourceInputSha256": "e713c2d613b103c31c7c078b33b2e9be81be510412467fc03167c15ac7992ff6",
+          "qaInputSha256": "5ff447927b95a261438b6076fcd26fee3fc76714eb43ea5e632869a5652f8028",
+          "qaSourceMetadataPointer": "docs/atlas-affinity-pairs-validation-319.json#/sources/0",
+          "qaSourceMetadataOverlay": {
+            "id": "RU",
+            "title": "Rugby union",
+            "authorAttribution": "Wikipedia contributors",
+            "exactRevisionUrl": "https://en.wikipedia.org/w/index.php?title=Rugby_union&oldid=1391912323",
+            "revisionId": "1391912323",
+            "sourceEditedAtUtc": "2026-12-16T17:53:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "revisionVerification": "Exact-version URL resolved; revision banner line 225 names matching edit date/time",
+            "footerEditLocator": "Last-edited footer line 1114",
+            "textLicence": "CC BY-SA 4.0; additional terms may apply",
+            "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenceEvidence": "Exact-version text footer line 1116",
+            "metadataVerification": "pass",
+            "confidence": "high for observed version/edit-clock/licence notice only; not primary rules or audience affinity",
+            "permissionScope": "Minimal metadata and review conclusions only; no body/media archive; publication remains closed"
+          },
+          "qaClaimOverlayPointer": "docs/atlas-affinity-pairs-validation-319.json#/claims/1"
+        },
+        {
+          "sourceId": "AF",
+          "sourceEvidencePointer": "docs/atlas-rugby-football-traits-317.json#/materialDifferences/0/evidence/1",
+          "originalEvidence": {
+            "sourceId": "AF",
+            "nativeExactRevisionLocator": "Lead, third paragraph, touchdown definition; rendered line 269",
+            "url": "https://en.wikipedia.org/w/index.php?title=American_football&oldid=1390426718",
+            "evidenceConfidence": "high for quoted passage meaning; not a complete touchdown eligibility rule"
+          },
+          "sourceMetadataPointer": "docs/atlas-rugby-football-traits-317.json#/sources/1",
+          "originalSourceMetadata": {
+            "id": "AF",
+            "title": "American football",
+            "authorAttribution": "Wikipedia contributors",
+            "url": "https://en.wikipedia.org/wiki/American_football",
+            "exactRevisionUrl": "https://en.wikipedia.org/w/index.php?title=American_football&oldid=1390426718",
+            "revisionId": "1390426718",
+            "sourceEditClockUtc": "2026-12-09T08:13:00Z",
+            "revisionEvidence": "Retrieved-from footer, rendered line 805; last-edited footer line 839",
+            "textLicence": "CC BY-SA 4.0; additional terms may apply",
+            "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenceEvidence": "Article footer rendered line 841 explicitly identifies Creative Commons Attribution-ShareAlike 4.0 License",
+            "permissionScope": "Article-text paraphrase only; no media rights or primary-rule adoption clearance inferred",
+            "confidence": "High confidence that these passages and footer metadata were observed; general secondary overview does not select an NFL, NCAA or other governing ruleset."
+          },
+          "sourceInputSha256": "e713c2d613b103c31c7c078b33b2e9be81be510412467fc03167c15ac7992ff6",
+          "qaInputSha256": "5ff447927b95a261438b6076fcd26fee3fc76714eb43ea5e632869a5652f8028",
+          "qaSourceMetadataPointer": "docs/atlas-affinity-pairs-validation-319.json#/sources/1",
+          "qaSourceMetadataOverlay": {
+            "id": "AF",
+            "title": "American football",
+            "authorAttribution": "Wikipedia contributors",
+            "exactRevisionUrl": "https://en.wikipedia.org/w/index.php?title=American_football&oldid=1390426718",
+            "revisionId": "1390426718",
+            "sourceEditedAtUtc": "2026-12-09T08:13:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "revisionVerification": "Exact-version URL resolved; revision banner line 237 names matching edit date/time",
+            "footerEditLocator": "Last-edited footer line 841",
+            "textLicence": "CC BY-SA 4.0; additional terms may apply",
+            "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenceEvidence": "Exact-version text footer line 843",
+            "metadataVerification": "pass",
+            "confidence": "high for observed version/edit-clock/licence notice only; not primary rules or audience affinity",
+            "permissionScope": "Minimal metadata and review conclusions only; no body/media archive; publication remains closed"
+          },
+          "qaClaimOverlayPointer": "docs/atlas-affinity-pairs-validation-319.json#/claims/1"
+        }
+      ],
+      "qaInputDocument": "docs/atlas-affinity-pairs-validation-319.json",
+      "qaInputSha256": "5ff447927b95a261438b6076fcd26fee3fc76714eb43ea5e632869a5652f8028",
+      "qaClaimOverlayPointer": "docs/atlas-affinity-pairs-validation-319.json#/claims/1",
+      "qaClaimOverlay": {
+        "claimId": "317-D1",
+        "inputRecordVersion": "317.1",
+        "decision": "narrow_qualified_description_supported_both_sources",
+        "sourceIds": [
+          "RU",
+          "AF"
+        ],
+        "correctionOverlay": [
+          {
+            "sourceId": "RU",
+            "nativeLocator": "Laws and gameplay > Scoring, first paragraph, try definition",
+            "observedRenderedLine": 376,
+            "producerRenderedLine": 374
+          },
+          {
+            "sourceId": "AF",
+            "nativeLocator": "Rules > Scoring, paragraph beginning In football, touchdown definition sentence",
+            "observedRenderedLine": 373,
+            "producerLocator": "Lead paragraph 3; not independently exposed",
+            "overlayType": "alternate independently observed same-revision support, not verification of producer lead locator"
+          }
+        ],
+        "qualification": "AF observed scoring text also includes catching and recovery. Existing claim is a qualified non-exhaustive contrast; retain that limitation and do not infer all touchdowns involve a run or grounding cannot occur. Neither passage supplies complete eligibility rules."
+      },
+      "verificationStatus": "corroborated_secondary_description",
+      "verificationQualification": "Bounded exact-revision secondary-description corroboration only; same publisher, not current primary-rule verification.",
+      "sourceEvidenceConfidence": null,
+      "sourceEvidenceConfidencePointer": null,
+      "affinityConfidence": null,
+      "affinityAccepted": false,
+      "acceptedEdgeCount": 0,
+      "primaryRulesVerified": false,
+      "formatIdentityHeld": true,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "earnedPoints": 0,
+      "traceability": {
+        "ledgerVersion": "322.1",
+        "supersedes": null,
+        "retracts": null,
+        "correctionReason": null,
+        "effectiveInterval": null,
+        "reviewer": "322 offline normalization; factual QA credited to 315/319",
+        "sourceAndQaImmutable": true,
+        "onCorrection": "Create a new exact-input-version record with supersedes/retracts links and reason; preserve original observations and overlays; reassess dependent candidates before acceptance."
+      }
+    },
+    {
+      "stableId": "claim322-1633071e0664fe28a8ccb4f2158a5593527e7276354417bee82a6be5580cd8f8",
+      "sourceDocument": "docs/atlas-polo-waterpolo-traits-318.json",
+      "sourceInputSha256": "78c817c152ead77612c0e9177e3932ef787ca2eed286c15202b24370e1e79c8e",
+      "originalJsonPointer": "/claims/0",
+      "sourceRecordVersion": "318.1",
+      "originalClaimId": "318-S1",
+      "originalClaimText": "Both are team ball sports involving opposing teams.",
+      "originalKind": "shared_trait",
+      "originalDimension": "team_ball_structure",
+      "missingOriginalFields": [],
+      "originalCollection": "claims",
+      "originalDefinition": null,
+      "originalQualification": null,
+      "pairNodes": [
+        {
+          "label": "Horseback polo",
+          "canonicalNodeId": null,
+          "canonicalMembershipKey": null,
+          "membershipReceipt": "docs/atlas-affinity-canonical-identity-313.json#/rows",
+          "membershipInputSha256": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+          "scope": "Horseback sport described by the Polo article; field/arena and other variants not merged or ruleset-accepted.",
+          "formatIdentityHeld": true,
+          "rulesetVersionScope": null,
+          "identityQualification": "Manual binding held; no canonical identity inferred."
+        },
+        {
+          "label": "Water polo",
+          "canonicalNodeId": null,
+          "canonicalMembershipKey": null,
+          "membershipReceipt": "docs/atlas-affinity-canonical-identity-313.json#/rows",
+          "membershipInputSha256": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+          "scope": "General Water_polo article description; competition ruleset and variants unresolved.",
+          "formatIdentityHeld": true,
+          "rulesetVersionScope": null,
+          "identityQualification": "Manual binding held; no canonical identity inferred."
+        }
+      ],
+      "sourceEvidence": [
+        {
+          "sourceId": "polo",
+          "sourceEvidencePointer": "docs/atlas-polo-waterpolo-traits-318.json#/claims/0/support/0",
+          "originalEvidence": {
+            "sourceId": "polo",
+            "locator": "Lead lines 248–250"
+          },
+          "sourceMetadataPointer": "docs/atlas-polo-waterpolo-traits-318.json#/sources/0",
+          "originalSourceMetadata": {
+            "id": "polo",
+            "title": "Polo — Wikipedia contributors",
+            "url": "https://en.wikipedia.org/wiki/Polo",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Polo&oldid=1390526252",
+            "revisionId": "1390526252",
+            "sourceEditedAt": "2026-12-09T19:28:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "nativeLocator": "Lead paragraphs 1–2, rendered lines 248–250; scope disambiguation line 221; footer lines 728 and 761–763",
+            "license": "CC BY-SA 4.0; additional terms may apply",
+            "licenseEvidence": "Article text footer line 763 explicitly names the licence; article revision retained for contributor attribution. No media reused.",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "permissionStatus": "article_text_license_notice_observed_only_publication_gate_closed",
+            "confidence": "medium for general descriptive traits; article carries a more-citations notice; not primary current rules"
+          },
+          "sourceInputSha256": "78c817c152ead77612c0e9177e3932ef787ca2eed286c15202b24370e1e79c8e",
+          "qaInputSha256": "5ff447927b95a261438b6076fcd26fee3fc76714eb43ea5e632869a5652f8028",
+          "qaSourceMetadataPointer": "docs/atlas-affinity-pairs-validation-319.json#/sources/2",
+          "qaSourceMetadataOverlay": {
+            "id": "polo",
+            "title": "Polo",
+            "authorAttribution": "Wikipedia contributors",
+            "exactRevisionUrl": "https://en.wikipedia.org/w/index.php?title=Polo&oldid=1390526252",
+            "revisionId": "1390526252",
+            "sourceEditedAtUtc": "2026-12-09T19:28:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "revisionVerification": "Exact-version URL resolved; revision banner line 221 names matching edit date/time",
+            "footerEditLocator": "Last-edited footer line 764",
+            "textLicence": "CC BY-SA 4.0; additional terms may apply",
+            "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenceEvidence": "Exact-version text footer line 766",
+            "metadataVerification": "pass",
+            "confidence": "high for observed version/edit-clock/licence notice only; not primary rules or audience affinity",
+            "permissionScope": "Minimal metadata and review conclusions only; no body/media archive; publication remains closed"
+          },
+          "qaClaimOverlayPointer": "docs/atlas-affinity-pairs-validation-319.json#/claims/2"
+        },
+        {
+          "sourceId": "water_polo",
+          "sourceEvidencePointer": "docs/atlas-polo-waterpolo-traits-318.json#/claims/0/support/1",
+          "originalEvidence": {
+            "sourceId": "water_polo",
+            "locator": "Lead line 241"
+          },
+          "sourceMetadataPointer": "docs/atlas-polo-waterpolo-traits-318.json#/sources/1",
+          "originalSourceMetadata": {
+            "id": "water_polo",
+            "title": "Water polo — Wikipedia contributors",
+            "url": "https://en.wikipedia.org/wiki/Water_polo",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Water_polo&oldid=1391079954",
+            "revisionId": "1391079954",
+            "sourceEditedAt": "2026-12-12T06:16:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "nativeLocator": "Lead paragraphs 1–3, rendered lines 241–243; footer lines 464 and 490–492",
+            "license": "CC BY-SA 4.0; additional terms may apply",
+            "licenseEvidence": "Article text footer line 492 explicitly names the licence; article revision retained for contributor attribution. No media reused.",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "permissionStatus": "article_text_license_notice_observed_only_publication_gate_closed",
+            "confidence": "medium for general descriptive traits; article carries more-citations and technicality notices; not primary current rules"
+          },
+          "sourceInputSha256": "78c817c152ead77612c0e9177e3932ef787ca2eed286c15202b24370e1e79c8e",
+          "qaInputSha256": "5ff447927b95a261438b6076fcd26fee3fc76714eb43ea5e632869a5652f8028",
+          "qaSourceMetadataPointer": "docs/atlas-affinity-pairs-validation-319.json#/sources/3",
+          "qaSourceMetadataOverlay": {
+            "id": "water_polo",
+            "title": "Water polo",
+            "authorAttribution": "Wikipedia contributors",
+            "exactRevisionUrl": "https://en.wikipedia.org/w/index.php?title=Water_polo&oldid=1391079954",
+            "revisionId": "1391079954",
+            "sourceEditedAtUtc": "2026-12-12T06:16:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "revisionVerification": "Exact-version URL resolved; revision banner line 217 names matching edit date/time",
+            "footerEditLocator": "Last-edited footer line 492",
+            "textLicence": "CC BY-SA 4.0; additional terms may apply",
+            "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenceEvidence": "Exact-version text footer line 494",
+            "metadataVerification": "pass",
+            "confidence": "high for observed version/edit-clock/licence notice only; not primary rules or audience affinity",
+            "permissionScope": "Minimal metadata and review conclusions only; no body/media archive; publication remains closed"
+          },
+          "qaClaimOverlayPointer": "docs/atlas-affinity-pairs-validation-319.json#/claims/2"
+        }
+      ],
+      "qaInputDocument": "docs/atlas-affinity-pairs-validation-319.json",
+      "qaInputSha256": "5ff447927b95a261438b6076fcd26fee3fc76714eb43ea5e632869a5652f8028",
+      "qaClaimOverlayPointer": "docs/atlas-affinity-pairs-validation-319.json#/claims/2",
+      "qaClaimOverlay": {
+        "claimId": "318-S1",
+        "inputRecordVersion": "318.1",
+        "decision": "supported_both_sources_broad_low_discrimination",
+        "sourceIds": [
+          "polo",
+          "water_polo"
+        ],
+        "correctionOverlay": [
+          {
+            "sourceId": "polo",
+            "nativeLocator": "Lead paragraphs 1–2",
+            "observedRenderedLines": "251–252",
+            "producerRenderedLines": "248–250"
+          },
+          {
+            "sourceId": "water_polo",
+            "nativeLocator": "Lead paragraph 1",
+            "observedRenderedLine": 243,
+            "producerRenderedLine": 241
+          }
+        ]
+      },
+      "verificationStatus": "corroborated_secondary_description",
+      "verificationQualification": "Bounded exact-revision secondary-description corroboration only; same publisher, not current primary-rule verification.",
+      "sourceEvidenceConfidence": "medium",
+      "sourceEvidenceConfidencePointer": "docs/atlas-polo-waterpolo-traits-318.json#/claims/0/sourceConfidence",
+      "affinityConfidence": null,
+      "affinityAccepted": false,
+      "acceptedEdgeCount": 0,
+      "primaryRulesVerified": false,
+      "formatIdentityHeld": true,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "earnedPoints": 0,
+      "traceability": {
+        "ledgerVersion": "322.1",
+        "supersedes": null,
+        "retracts": null,
+        "correctionReason": null,
+        "effectiveInterval": null,
+        "reviewer": "322 offline normalization; factual QA credited to 315/319",
+        "sourceAndQaImmutable": true,
+        "onCorrection": "Create a new exact-input-version record with supersedes/retracts links and reason; preserve original observations and overlays; reassess dependent candidates before acceptance."
+      }
+    },
+    {
+      "stableId": "claim322-0f552f95a582456cc160a0033c5f998634c04dd1793128fd34d9be2132084aeb",
+      "sourceDocument": "docs/atlas-polo-waterpolo-traits-318.json",
+      "sourceInputSha256": "78c817c152ead77612c0e9177e3932ef787ca2eed286c15202b24370e1e79c8e",
+      "originalJsonPointer": "/claims/1",
+      "sourceRecordVersion": "318.1",
+      "originalClaimId": "318-S2",
+      "originalClaimText": "Both award goals at the opponent's goal; the team with more goals wins.",
+      "originalKind": "shared_trait",
+      "originalDimension": "goal_scoring_objective",
+      "missingOriginalFields": [],
+      "originalCollection": "claims",
+      "originalDefinition": null,
+      "originalQualification": null,
+      "pairNodes": [
+        {
+          "label": "Horseback polo",
+          "canonicalNodeId": null,
+          "canonicalMembershipKey": null,
+          "membershipReceipt": "docs/atlas-affinity-canonical-identity-313.json#/rows",
+          "membershipInputSha256": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+          "scope": "Horseback sport described by the Polo article; field/arena and other variants not merged or ruleset-accepted.",
+          "formatIdentityHeld": true,
+          "rulesetVersionScope": null,
+          "identityQualification": "Manual binding held; no canonical identity inferred."
+        },
+        {
+          "label": "Water polo",
+          "canonicalNodeId": null,
+          "canonicalMembershipKey": null,
+          "membershipReceipt": "docs/atlas-affinity-canonical-identity-313.json#/rows",
+          "membershipInputSha256": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+          "scope": "General Water_polo article description; competition ruleset and variants unresolved.",
+          "formatIdentityHeld": true,
+          "rulesetVersionScope": null,
+          "identityQualification": "Manual binding held; no canonical identity inferred."
+        }
+      ],
+      "sourceEvidence": [
+        {
+          "sourceId": "polo",
+          "sourceEvidencePointer": "docs/atlas-polo-waterpolo-traits-318.json#/claims/1/support/0",
+          "originalEvidence": {
+            "sourceId": "polo",
+            "locator": "Lead line 249"
+          },
+          "sourceMetadataPointer": "docs/atlas-polo-waterpolo-traits-318.json#/sources/0",
+          "originalSourceMetadata": {
+            "id": "polo",
+            "title": "Polo — Wikipedia contributors",
+            "url": "https://en.wikipedia.org/wiki/Polo",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Polo&oldid=1390526252",
+            "revisionId": "1390526252",
+            "sourceEditedAt": "2026-12-09T19:28:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "nativeLocator": "Lead paragraphs 1–2, rendered lines 248–250; scope disambiguation line 221; footer lines 728 and 761–763",
+            "license": "CC BY-SA 4.0; additional terms may apply",
+            "licenseEvidence": "Article text footer line 763 explicitly names the licence; article revision retained for contributor attribution. No media reused.",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "permissionStatus": "article_text_license_notice_observed_only_publication_gate_closed",
+            "confidence": "medium for general descriptive traits; article carries a more-citations notice; not primary current rules"
+          },
+          "sourceInputSha256": "78c817c152ead77612c0e9177e3932ef787ca2eed286c15202b24370e1e79c8e",
+          "qaInputSha256": "5ff447927b95a261438b6076fcd26fee3fc76714eb43ea5e632869a5652f8028",
+          "qaSourceMetadataPointer": "docs/atlas-affinity-pairs-validation-319.json#/sources/2",
+          "qaSourceMetadataOverlay": {
+            "id": "polo",
+            "title": "Polo",
+            "authorAttribution": "Wikipedia contributors",
+            "exactRevisionUrl": "https://en.wikipedia.org/w/index.php?title=Polo&oldid=1390526252",
+            "revisionId": "1390526252",
+            "sourceEditedAtUtc": "2026-12-09T19:28:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "revisionVerification": "Exact-version URL resolved; revision banner line 221 names matching edit date/time",
+            "footerEditLocator": "Last-edited footer line 764",
+            "textLicence": "CC BY-SA 4.0; additional terms may apply",
+            "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenceEvidence": "Exact-version text footer line 766",
+            "metadataVerification": "pass",
+            "confidence": "high for observed version/edit-clock/licence notice only; not primary rules or audience affinity",
+            "permissionScope": "Minimal metadata and review conclusions only; no body/media archive; publication remains closed"
+          },
+          "qaClaimOverlayPointer": "docs/atlas-affinity-pairs-validation-319.json#/claims/3"
+        },
+        {
+          "sourceId": "water_polo",
+          "sourceEvidencePointer": "docs/atlas-polo-waterpolo-traits-318.json#/claims/1/support/1",
+          "originalEvidence": {
+            "sourceId": "water_polo",
+            "locator": "Lead line 241"
+          },
+          "sourceMetadataPointer": "docs/atlas-polo-waterpolo-traits-318.json#/sources/1",
+          "originalSourceMetadata": {
+            "id": "water_polo",
+            "title": "Water polo — Wikipedia contributors",
+            "url": "https://en.wikipedia.org/wiki/Water_polo",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Water_polo&oldid=1391079954",
+            "revisionId": "1391079954",
+            "sourceEditedAt": "2026-12-12T06:16:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "nativeLocator": "Lead paragraphs 1–3, rendered lines 241–243; footer lines 464 and 490–492",
+            "license": "CC BY-SA 4.0; additional terms may apply",
+            "licenseEvidence": "Article text footer line 492 explicitly names the licence; article revision retained for contributor attribution. No media reused.",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "permissionStatus": "article_text_license_notice_observed_only_publication_gate_closed",
+            "confidence": "medium for general descriptive traits; article carries more-citations and technicality notices; not primary current rules"
+          },
+          "sourceInputSha256": "78c817c152ead77612c0e9177e3932ef787ca2eed286c15202b24370e1e79c8e",
+          "qaInputSha256": "5ff447927b95a261438b6076fcd26fee3fc76714eb43ea5e632869a5652f8028",
+          "qaSourceMetadataPointer": "docs/atlas-affinity-pairs-validation-319.json#/sources/3",
+          "qaSourceMetadataOverlay": {
+            "id": "water_polo",
+            "title": "Water polo",
+            "authorAttribution": "Wikipedia contributors",
+            "exactRevisionUrl": "https://en.wikipedia.org/w/index.php?title=Water_polo&oldid=1391079954",
+            "revisionId": "1391079954",
+            "sourceEditedAtUtc": "2026-12-12T06:16:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "revisionVerification": "Exact-version URL resolved; revision banner line 217 names matching edit date/time",
+            "footerEditLocator": "Last-edited footer line 492",
+            "textLicence": "CC BY-SA 4.0; additional terms may apply",
+            "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenceEvidence": "Exact-version text footer line 494",
+            "metadataVerification": "pass",
+            "confidence": "high for observed version/edit-clock/licence notice only; not primary rules or audience affinity",
+            "permissionScope": "Minimal metadata and review conclusions only; no body/media archive; publication remains closed"
+          },
+          "qaClaimOverlayPointer": "docs/atlas-affinity-pairs-validation-319.json#/claims/3"
+        }
+      ],
+      "qaInputDocument": "docs/atlas-affinity-pairs-validation-319.json",
+      "qaInputSha256": "5ff447927b95a261438b6076fcd26fee3fc76714eb43ea5e632869a5652f8028",
+      "qaClaimOverlayPointer": "docs/atlas-affinity-pairs-validation-319.json#/claims/3",
+      "qaClaimOverlay": {
+        "claimId": "318-S2",
+        "inputRecordVersion": "318.1",
+        "decision": "supported_both_sources_broad_low_discrimination",
+        "sourceIds": [
+          "polo",
+          "water_polo"
+        ],
+        "correctionOverlay": [
+          {
+            "sourceId": "polo",
+            "nativeLocator": "Lead paragraph 2, scoring and winner sentences",
+            "observedRenderedLine": 252,
+            "producerRenderedLine": 249
+          },
+          {
+            "sourceId": "water_polo",
+            "nativeLocator": "Lead paragraph 1, goal objective and winner sentences",
+            "observedRenderedLine": 243,
+            "producerRenderedLine": 241
+          }
+        ]
+      },
+      "verificationStatus": "corroborated_secondary_description",
+      "verificationQualification": "Bounded exact-revision secondary-description corroboration only; same publisher, not current primary-rule verification.",
+      "sourceEvidenceConfidence": "medium",
+      "sourceEvidenceConfidencePointer": "docs/atlas-polo-waterpolo-traits-318.json#/claims/1/sourceConfidence",
+      "affinityConfidence": null,
+      "affinityAccepted": false,
+      "acceptedEdgeCount": 0,
+      "primaryRulesVerified": false,
+      "formatIdentityHeld": true,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "earnedPoints": 0,
+      "traceability": {
+        "ledgerVersion": "322.1",
+        "supersedes": null,
+        "retracts": null,
+        "correctionReason": null,
+        "effectiveInterval": null,
+        "reviewer": "322 offline normalization; factual QA credited to 315/319",
+        "sourceAndQaImmutable": true,
+        "onCorrection": "Create a new exact-input-version record with supersedes/retracts links and reason; preserve original observations and overlays; reassess dependent candidates before acceptance."
+      }
+    },
+    {
+      "stableId": "claim322-24db3a1abe54375ca282ecf16af71bb8d7075289ca359a13a245d7cc19ffcf37",
+      "sourceDocument": "docs/atlas-polo-waterpolo-traits-318.json",
+      "sourceInputSha256": "78c817c152ead77612c0e9177e3932ef787ca2eed286c15202b24370e1e79c8e",
+      "originalJsonPointer": "/claims/2",
+      "sourceRecordVersion": "318.1",
+      "originalClaimId": "318-D1",
+      "originalClaimText": "Horseback polo uses riding and a mallet to strike the ball; water polo involves swimming and throwing the ball in water.",
+      "originalKind": "material_difference",
+      "originalDimension": "movement_environment_ball_manipulation",
+      "missingOriginalFields": [],
+      "originalCollection": "claims",
+      "originalDefinition": null,
+      "originalQualification": null,
+      "pairNodes": [
+        {
+          "label": "Horseback polo",
+          "canonicalNodeId": null,
+          "canonicalMembershipKey": null,
+          "membershipReceipt": "docs/atlas-affinity-canonical-identity-313.json#/rows",
+          "membershipInputSha256": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+          "scope": "Horseback sport described by the Polo article; field/arena and other variants not merged or ruleset-accepted.",
+          "formatIdentityHeld": true,
+          "rulesetVersionScope": null,
+          "identityQualification": "Manual binding held; no canonical identity inferred."
+        },
+        {
+          "label": "Water polo",
+          "canonicalNodeId": null,
+          "canonicalMembershipKey": null,
+          "membershipReceipt": "docs/atlas-affinity-canonical-identity-313.json#/rows",
+          "membershipInputSha256": "abca01d12b24aabb23d3a497b19a2c258f96190936ddac3ec25047f6e90b7c12",
+          "scope": "General Water_polo article description; competition ruleset and variants unresolved.",
+          "formatIdentityHeld": true,
+          "rulesetVersionScope": null,
+          "identityQualification": "Manual binding held; no canonical identity inferred."
+        }
+      ],
+      "sourceEvidence": [
+        {
+          "sourceId": "polo",
+          "sourceEvidencePointer": "docs/atlas-polo-waterpolo-traits-318.json#/claims/2/support/0",
+          "originalEvidence": {
+            "sourceId": "polo",
+            "locator": "Scope line 221 and lead lines 248–249"
+          },
+          "sourceMetadataPointer": "docs/atlas-polo-waterpolo-traits-318.json#/sources/0",
+          "originalSourceMetadata": {
+            "id": "polo",
+            "title": "Polo — Wikipedia contributors",
+            "url": "https://en.wikipedia.org/wiki/Polo",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Polo&oldid=1390526252",
+            "revisionId": "1390526252",
+            "sourceEditedAt": "2026-12-09T19:28:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "nativeLocator": "Lead paragraphs 1–2, rendered lines 248–250; scope disambiguation line 221; footer lines 728 and 761–763",
+            "license": "CC BY-SA 4.0; additional terms may apply",
+            "licenseEvidence": "Article text footer line 763 explicitly names the licence; article revision retained for contributor attribution. No media reused.",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "permissionStatus": "article_text_license_notice_observed_only_publication_gate_closed",
+            "confidence": "medium for general descriptive traits; article carries a more-citations notice; not primary current rules"
+          },
+          "sourceInputSha256": "78c817c152ead77612c0e9177e3932ef787ca2eed286c15202b24370e1e79c8e",
+          "qaInputSha256": "5ff447927b95a261438b6076fcd26fee3fc76714eb43ea5e632869a5652f8028",
+          "qaSourceMetadataPointer": "docs/atlas-affinity-pairs-validation-319.json#/sources/2",
+          "qaSourceMetadataOverlay": {
+            "id": "polo",
+            "title": "Polo",
+            "authorAttribution": "Wikipedia contributors",
+            "exactRevisionUrl": "https://en.wikipedia.org/w/index.php?title=Polo&oldid=1390526252",
+            "revisionId": "1390526252",
+            "sourceEditedAtUtc": "2026-12-09T19:28:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "revisionVerification": "Exact-version URL resolved; revision banner line 221 names matching edit date/time",
+            "footerEditLocator": "Last-edited footer line 764",
+            "textLicence": "CC BY-SA 4.0; additional terms may apply",
+            "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenceEvidence": "Exact-version text footer line 766",
+            "metadataVerification": "pass",
+            "confidence": "high for observed version/edit-clock/licence notice only; not primary rules or audience affinity",
+            "permissionScope": "Minimal metadata and review conclusions only; no body/media archive; publication remains closed"
+          },
+          "qaClaimOverlayPointer": "docs/atlas-affinity-pairs-validation-319.json#/claims/4"
+        },
+        {
+          "sourceId": "water_polo",
+          "sourceEvidencePointer": "docs/atlas-polo-waterpolo-traits-318.json#/claims/2/support/1",
+          "originalEvidence": {
+            "sourceId": "water_polo",
+            "locator": "Lead lines 241–243"
+          },
+          "sourceMetadataPointer": "docs/atlas-polo-waterpolo-traits-318.json#/sources/1",
+          "originalSourceMetadata": {
+            "id": "water_polo",
+            "title": "Water polo — Wikipedia contributors",
+            "url": "https://en.wikipedia.org/wiki/Water_polo",
+            "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Water_polo&oldid=1391079954",
+            "revisionId": "1391079954",
+            "sourceEditedAt": "2026-12-12T06:16:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "nativeLocator": "Lead paragraphs 1–3, rendered lines 241–243; footer lines 464 and 490–492",
+            "license": "CC BY-SA 4.0; additional terms may apply",
+            "licenseEvidence": "Article text footer line 492 explicitly names the licence; article revision retained for contributor attribution. No media reused.",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "permissionStatus": "article_text_license_notice_observed_only_publication_gate_closed",
+            "confidence": "medium for general descriptive traits; article carries more-citations and technicality notices; not primary current rules"
+          },
+          "sourceInputSha256": "78c817c152ead77612c0e9177e3932ef787ca2eed286c15202b24370e1e79c8e",
+          "qaInputSha256": "5ff447927b95a261438b6076fcd26fee3fc76714eb43ea5e632869a5652f8028",
+          "qaSourceMetadataPointer": "docs/atlas-affinity-pairs-validation-319.json#/sources/3",
+          "qaSourceMetadataOverlay": {
+            "id": "water_polo",
+            "title": "Water polo",
+            "authorAttribution": "Wikipedia contributors",
+            "exactRevisionUrl": "https://en.wikipedia.org/w/index.php?title=Water_polo&oldid=1391079954",
+            "revisionId": "1391079954",
+            "sourceEditedAtUtc": "2026-12-12T06:16:00Z",
+            "editClockPrecision": "minute; seconds normalized to 00",
+            "revisionVerification": "Exact-version URL resolved; revision banner line 217 names matching edit date/time",
+            "footerEditLocator": "Last-edited footer line 492",
+            "textLicence": "CC BY-SA 4.0; additional terms may apply",
+            "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "licenceEvidence": "Exact-version text footer line 494",
+            "metadataVerification": "pass",
+            "confidence": "high for observed version/edit-clock/licence notice only; not primary rules or audience affinity",
+            "permissionScope": "Minimal metadata and review conclusions only; no body/media archive; publication remains closed"
+          },
+          "qaClaimOverlayPointer": "docs/atlas-affinity-pairs-validation-319.json#/claims/4"
+        }
+      ],
+      "qaInputDocument": "docs/atlas-affinity-pairs-validation-319.json",
+      "qaInputSha256": "5ff447927b95a261438b6076fcd26fee3fc76714eb43ea5e632869a5652f8028",
+      "qaClaimOverlayPointer": "docs/atlas-affinity-pairs-validation-319.json#/claims/4",
+      "qaClaimOverlay": {
+        "claimId": "318-D1",
+        "inputRecordVersion": "318.1",
+        "decision": "supported_both_sources_with_scope_preserved",
+        "sourceIds": [
+          "polo",
+          "water_polo"
+        ],
+        "correctionOverlay": [
+          {
+            "sourceId": "polo",
+            "nativeLocator": "Horseback scope notice and lead paragraphs 1–2",
+            "observedRenderedLines": "224; 251–252",
+            "producerRenderedLines": "221; 248–249"
+          },
+          {
+            "sourceId": "water_polo",
+            "nativeLocator": "Lead paragraphs 1–3",
+            "observedRenderedLines": "243–245",
+            "producerRenderedLines": "241–243"
+          }
+        ]
+      },
+      "verificationStatus": "corroborated_secondary_description",
+      "verificationQualification": "Bounded exact-revision secondary-description corroboration only; same publisher, not current primary-rule verification.",
+      "sourceEvidenceConfidence": "medium",
+      "sourceEvidenceConfidencePointer": "docs/atlas-polo-waterpolo-traits-318.json#/claims/2/sourceConfidence",
+      "affinityConfidence": null,
+      "affinityAccepted": false,
+      "acceptedEdgeCount": 0,
+      "primaryRulesVerified": false,
+      "formatIdentityHeld": true,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "earnedPoints": 0,
+      "traceability": {
+        "ledgerVersion": "322.1",
+        "supersedes": null,
+        "retracts": null,
+        "correctionReason": null,
+        "effectiveInterval": null,
+        "reviewer": "322 offline normalization; factual QA credited to 315/319",
+        "sourceAndQaImmutable": true,
+        "onCorrection": "Create a new exact-input-version record with supersedes/retracts links and reason; preserve original observations and overlays; reassess dependent candidates before acceptance."
+      }
+    }
+  ],
+  "summary": {
+    "recordCount": 8,
+    "corroboratedSecondaryDescriptionCount": 7,
+    "independentBodyUnverifiedCount": 1,
+    "pairCounts": {
+      "314": 3,
+      "317": 2,
+      "318": 3
+    }
+  },
+  "actions": {
+    "network": 0,
+    "database": 0,
+    "gitOrIndex": 0,
+    "tests": 0,
+    "codeChanges": 0,
+    "newDependencies": 0,
+    "newValidationEngine": 0,
+    "uiOrMedia": 0,
+    "spend": 0,
+    "outreach": 0,
+    "jobs": 0,
+    "subagents": 0
+  },
+  "writesFrozenAfterVerification": true,
+  "selfCheck": {
+    "method": "Native JSON parse and inline assertions only; no test suite or new validator file",
+    "uniqueStableIds": 8,
+    "sourceEvidenceItemsPerClaim": 2,
+    "corroborated": 7,
+    "held": 1,
+    "allAcceptanceAndEligibilityGatesFalse": true,
+    "sourceQaInputHashesMatch": true,
+    "qaRecordedJsonHashesMatch": true,
+    "paraphrasesUnder100WordsPerPair": true
+  }
+}

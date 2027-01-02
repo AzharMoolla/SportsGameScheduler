@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "batch": 304,
+  "observedAtUtc": "2026-12-20T22:32:43.531Z",
+  "kind": "root_research_contract_field_correction",
+  "file": "docs/atlas-ringball-guide-facts-299.json",
+  "problem": "Producer299used rootProductionEligible:false alias rather than standard productionEligible:false. QA301generic closed-gate assessment did not establish that standard key. Root strict archive preparation would reject this draft; it was not stored.",
+  "change": "Rename this one root property; retain false value. No note/source/licence/count/other field change.",
+  "beforeSha256": "7a5a2c7826b2ce89e7d28ef3b496447731c5a1bd59847d23026cd080f53f5f80",
+  "beforeBytes": 5902,
+  "afterSha256": "cc5d7be1f5faf711544042035eb0d66c1c2d24b099e418757e18a90322a5b569",
+  "afterBytes": 5898,
+  "reconstruction": "Change the single root key productionEligible back to rootProductionEligible; exact original UTF8 bytes verified before write.",
+  "qaHistory": "301input hashes remain historical pre-correction snapshot; do not rewrite them. New303QA must reference this receipt and current source hash.",
+  "notesAndFingerprintUnchanged": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "earnedPoints": 0,
+  "databaseWrites": 0,
+  "canonicalImports": 0,
+  "sourceRequests": 0
+}

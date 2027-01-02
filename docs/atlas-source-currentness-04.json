@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-17T08:18:29Z",
+  "scope": "Manual currentness/purpose review of prepared ten-source queue, not source permission clearance",
+  "counts": {"queuedLeadsReviewed": 10, "fullyReadableCurrentnessReviews": 9, "partialAfterInitialHtmlResponse": 1, "detailUrls": 3, "retainedFutureParentObservations": 2, "newPermissionClearedConnectors": 0, "newHeldDateConflicts": 2},
+  "queueInput": "docs/data/atlas-next-source-batch.json",
+  "queueException": {"originalSourceId": "P3-SRC-0094", "reason": "already referenced in atlas-event-research-01; do not count source or accepted races as new"},
+  "policyInput": "docs/data/atlas-source-permissions-01.json",
+  "restrictedHostsSkipped": ["kyudo.jp", "groundgolf.or.jp", "wheelchairbasketball.ca", "surflifesaving.org.nz", "onefc.com"],
+  "urlEvidenceLimit": "viewer-reported URL only, no HTTP redirect-chain verification; no aliases automatically merged",
+  "productionEligible": false, "importEligible": false, "publicationEligible": false,
+  "leads": [
+    {
+      "originalSourceId": "P3-SRC-0005", "stagingSourceId": "atlas-url-45d46e732e43ae44225f", "sportCandidateId": "SP-0217",
+      "sportHint": "Armwrestling", "registryRegion": "Africa", "currentUrl": "https://africaarmwrestling.com/category/competition/", "finalUrl": "https://africaarmwrestling.com/category/competition/", "format": "html_news_archive",
+      "authorityEvidence": "page identifies Armwrestling Federation of Africa, member countries and federation documents",
+      "currentness": "2026_and_older_news_not_live_schedule", "datePrecision": "publication_timestamps_not_event_starts", "futureEventYield": 0,
+      "finding": "latest visible report November2026; older widget dates inconsistent with2026 event title. No date/title transplantation.",
+      "sourcePolicyStatus": "unknown", "contactLead": "Contact Us navigation", "rulesLead": "Rules navigation visible; not followed", "watchLead": null,
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0026", "stagingSourceId": "atlas-url-fdeb72ffc435836138ed", "sportCandidateId": "SP-0220",
+      "sportHint": "Naginata", "registryRegion": "Asia", "currentUrl": "https://www.naginata.jp/leagu/format.html", "finalUrl": "https://www.naginata.jp/leagu/format.html", "format": "html_table_and_document_links",
+      "authorityEvidence": "site footer explicitly identifies 全日本なぎなた連盟",
+      "currentness": "fiscal2026_mixed_competitions_training_and_grading", "datePrecision": "day_ranges_with_fiscal_year_context", "futureEventYield": 0,
+      "finding": "March21–22 high-school selection row not promoted; January/February training/referee courses/gradings not spectator competition events",
+      "sourcePolicyStatus": "unknown", "contactLead": "federation general contact in footer", "rulesLead": null, "watchLead": null,
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0058", "stagingSourceId": "atlas-url-03413650ca5e38b28c35", "sportCandidateId": null,
+      "sportHint": "County hurling; Gaelic football", "registryRegion": "Europe", "currentUrl": "https://www.kerrygaa.ie/api-fixtures-and-results/football/club/senior/", "finalUrl": "https://www.kerrygaa.ie/api-fixtures-and-results/football/club/senior/", "format": "html_initial_response",
+      "authorityEvidence": "Kerry GAA title/navigation and Football Club Senior heading; this route does not prove hurling coverage",
+      "currentness": "partial_followup_unavailable", "datePrecision": "not_established", "futureEventYield": 0,
+      "finding": "initial text/html response then viewer find/open failures; no API call, alternate fetch or definitive zero-coverage claim",
+      "sourcePolicyStatus": "unknown", "contactLead": "Contact navigation", "rulesLead": null, "watchLead": "Streaming navigation exists; no event/territory verified",
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0094", "stagingSourceId": "atlas-url-225297ac56ea857544e2", "sportCandidateId": "SP-0743",
+      "sportHint": "Ice canoe racing", "registryRegion": "North America", "currentUrl": "https://canotaglace.com/le-circuit/", "finalUrl": "https://canotaglace.com/le-circuit/", "format": "html_circuit_and_detail",
+      "authorityEvidence": "organizer circuit page links races, teams, classes and official results",
+      "currentness": "2027_labels_mixed_with_stale2023_heading_and_detail_conflicts", "datePrecision": "day_labels_with_edition_conflicts", "futureEventYield": 0,
+      "advertisedFutureLabels": 6, "priorAcceptedReobservations": ["ice-canoe-rimouski-2027", "Carnaval de Quebec ice canoe race"],
+      "priorHeldEvent": "Tigidou detail still2026 per research01; no repeat detail fetch",
+      "detailUrls": ["https://canotaglace.com/project/course-de-la-banquise-de-portneuf/"],
+      "finding": "Banquise newly held for2027title versus2026Quand/body; remaining two list-only races not promoted",
+      "sourcePolicyStatus": "unknown", "contactLead": "Nous joindre navigation", "rulesLead": "Classes navigation only", "watchLead": null,
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0123", "stagingSourceId": "atlas-url-86d4d5fba59aef19b8ce", "sportCandidateId": "SP-0109",
+      "sportHint": "Peteca", "registryRegion": "South America", "currentUrl": "https://pecbrasil.com.br/divisao/federacao-mineira-de-peteca", "finalUrl": "https://pecbrasil.com.br/divisao/federacao-mineira-de-peteca", "format": "html_competition_platform",
+      "authorityEvidence": "PEC Brasil platform attributes events to Federação Mineira de Peteca as promoter; not verified federation-owned host",
+      "currentness": "completed2026_event_records", "datePrecision": "explicit_day_ranges", "futureEventYield": 0,
+      "finding": "visible completed events include9–11October2026 and18–20September2026; total35 is publisher listing label, not verified fresh-event count",
+      "sourcePolicyStatus": "unknown", "contactLead": "platform Contato navigation", "rulesLead": "Regras da Peteca external federation link visible, not followed", "watchLead": null,
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0153", "stagingSourceId": "atlas-url-e5c10edcd2783d72cf8a", "sportCandidateId": "SP-0378",
+      "sportHint": "Surf lifesaving", "registryRegion": "Oceania", "currentUrl": "https://www.mybeach.com.au/events/category/surf-sports/list/", "finalUrl": "https://www.mybeach.com.au/events/category/surf-sports/list/", "format": "html_event_calendar",
+      "authorityEvidence": "Surf Life Saving Western Australia branding/footer and Surf Sports calendar",
+      "currentness": "future_december2026_january2027_mixed_age_and_event_kind", "datePrecision": "day_or_clock_fields_with_all_day_placeholders", "futureEventYield": 0,
+      "finding": "First Aid championship19December2026; Youth/Open9January2027; run-series15January17:00–19:00 local; youth/trials/training not promoted, CMSall-day clock not kickoff",
+      "sourcePolicyStatus": "unknown", "contactLead": "Contact Us navigation", "rulesLead": null, "watchLead": null,
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0178", "stagingSourceId": "atlas-url-224aef91c89a80c96727", "sportCandidateId": null,
+      "sportHint": "Kurash", "registryRegion": "Global", "currentUrl": "https://kurash-ika.org/2026/01/19/ika-calendar-2026/", "finalUrl": "https://kurash-ika.org/2026/01/19/ika-calendar-2026/", "format": "html_annual_plan_article",
+      "authorityEvidence": "International Kurash Association identifies its own approved2026 programme",
+      "currentness": "current_year_annual_summary_not_remaining_fixture_dates", "datePrecision": "year_summary_and_old_seminar_timestamp", "futureEventYield": 0,
+      "finding": "competitions and education mixed; no explicit post-review future competition date established",
+      "sourcePolicyStatus": "unknown", "contactLead": "Contact navigation", "rulesLead": "Kurash rules navigation", "watchLead": null,
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0008", "stagingSourceId": "atlas-url-89cbca01a5a1ed04a9b2", "sportCandidateId": "SP-0679",
+      "sportHint": "Scrabble", "registryRegion": "Africa", "currentUrl": "https://diriscrabbleclassic.com/", "finalUrl": "https://diriscrabbleclassic.com/", "format": "html_organizer_event_page",
+      "authorityEvidence": "page says presented by Bayelsa Scrabble Association with Nigeria Scrabble Federation; organizer claim, no separate authorization checked",
+      "currentness": "past_august2026_sixth_edition", "datePrecision": "explicit_day_range", "futureEventYield": 0,
+      "finding": "1–2August2026; registration deadline27July2026 and zero countdown are not futureavailability",
+      "sourcePolicyStatus": "unknown", "contactLead": null, "rulesLead": "Format navigation visible", "watchLead": null,
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0027", "stagingSourceId": "atlas-url-2cf4a9e33a3553f28587", "sportCandidateId": "SP-0080",
+      "sportHint": "Soft tennis", "registryRegion": "Asia", "currentUrl": "https://jsta.or.jp/events/", "finalUrl": "https://jsta.or.jp/events/", "format": "html_federation_event_listing",
+      "authorityEvidence": "Japan Soft Tennis Association title/footer and hosted/cohosted event labels",
+      "currentness": "future2026_2027_parent_dates_some_detail_edition_uncertainty", "datePrecision": "explicit_days_and_ranges", "futureEventYield": 2,
+      "detailUrls": ["https://jsta.or.jp/event/72nd_all_japan_indoor/", "https://jsta.or.jp/event/7th_peace_cup_hiroshima/"],
+      "finding": "Indoor detail names event but date remains evidenced by listing; PeaceCup detail2026result metadata conflicts with apparent2027 edition scope",
+      "sourcePolicyStatus": "article_photo_chart_republication_restricted_calendar_fact_and_automated_access_scope_unresolved",
+      "policyEvidenceUrl": "https://jsta.or.jp/event/72nd_all_japan_indoor/",
+      "restrictionScope": "footer prohibits unauthorized republication of articles/photos/charts; no public-reading or automated-fetch prohibition inferred; no legal assertion that every bare fact protected",
+      "contactLead": "general and competition enquiries navigation", "rulesLead": "competition/rules enquiry navigation", "watchLead": "PeaceCup page has video section, no playback/territorial verification",
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "originalSourceId": "P3-SRC-0059", "stagingSourceId": "atlas-url-2b5e44ed90dd0a3b4848", "sportCandidateId": null,
+      "sportHint": "County hurling; Gaelic football", "registryRegion": "Europe", "currentUrl": "https://www.dublingaa.ie/fixtures", "finalUrl": "https://www.dublingaa.ie/fixtures", "format": "html_archive_fixtures",
+      "authorityEvidence": "Dublin GAA branded fixtures/archive page includes football and hurling labels",
+      "currentness": "archive_dates2026_even_when_competition_title2027", "datePrecision": "day_of_fixture_not_season_label", "futureEventYield": 0,
+      "finding": "2027competition-title example dated21November2026 and youth-labelled; not promoted. Historical GAA overlaps require provider identity review, never name-only merging.",
+      "sourcePolicyStatus": "unknown", "contactLead": null, "rulesLead": null, "watchLead": null,
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    }
+  ],
+  "observations": [
+    {
+      "observationKey": "currentness04-softtennis-stplayoff-2026", "sourceRef": "P3-SRC-0027", "originalSourceId": "P3-SRC-0027", "sportCandidateId": "SP-0080", "sport": "Soft tennis",
+      "eventName": "STリーグ　プレーオフ", "organizerText": "Japan Soft Tennis Association hosted-event listing", "sourceEventUrl": "https://jsta.or.jp/events/", "sourceEventUid": null,
+      "dateEvidence": "2026/12/18 ～ 2026/12/20", "evidenceLocator": "hosted-event row with Fukuyama city",
+      "startDate": "2026-12-18", "endDate": "2026-12-20", "datePrecision": "range", "endDateInclusive": true, "kind": "parent_playoff_window",
+      "venueText": null, "cityText": "広島県福山市", "countryText": null,
+      "category": {"sourceLabels": [], "gender": null, "age": null, "paraClassification": null},
+      "timezone": null, "localStartTime": null, "startsAtUtc": null, "participants": null, "canonicalEventId": null,
+      "observationKind": "new_to_inspected_research", "priorObservation": null, "sourcePolicyStatus": "calendar_fact_service_scope_unresolved_articles_photos_charts_republication_restricted",
+      "cautions": ["parent window only, no pairings or facility inferred", "local factual evidence retained, not public republication clearance"],
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    },
+    {
+      "observationKey": "currentness04-softtennis-alljapanindoor72-2027", "sourceRef": "P3-SRC-0027", "originalSourceId": "P3-SRC-0027", "sportCandidateId": "SP-0080", "sport": "Soft tennis",
+      "eventName": "第72回 全日本インドア選手権大会", "organizerText": "Japan Soft Tennis Association hosted-event listing", "sourceEventUrl": "https://jsta.or.jp/events/", "sourceEventUid": null,
+      "dateEvidence": "2027/2/7", "evidenceLocator": "listing row with Osaka city; linked detail independently names same event",
+      "startDate": "2027-02-07", "endDate": "2027-02-07", "datePrecision": "date", "endDateInclusive": true, "kind": "parent_championship",
+      "venueText": null, "cityText": "大阪府大阪市", "countryText": null,
+      "category": {"sourceLabels": [], "gender": null, "age": null, "paraClassification": null},
+      "timezone": null, "localStartTime": null, "startsAtUtc": null, "participants": null, "canonicalEventId": null,
+      "observationKind": "new_to_inspected_research", "priorObservation": null, "sourcePolicyStatus": "calendar_fact_service_scope_unresolved_articles_photos_charts_republication_restricted",
+      "cautions": ["date evidence is listing, not date-free detail", "specific facility and participant categories unresolved"],
+      "productionEligible": false, "importEligible": false, "publicationEligible": false
+    }
+  ],
+  "heldConflicts": [
+    {"originalSourceId": "P3-SRC-0094", "eventName": "Course de la banquise de Portneuf", "listingUrl": "https://canotaglace.com/le-circuit/", "detailUrl": "https://canotaglace.com/project/course-de-la-banquise-de-portneuf/", "advertisedDate": "2027-02-13", "detailDate": "2026-03-08", "detailOriginalClock": "11 h", "timezone": null, "startsAtUtc": null, "reason": "future title/circuit versus historical Quand and season body; no confirmedfutureobservation added", "productionEligible": false, "importEligible": false, "publicationEligible": false},
+    {"originalSourceId": "P3-SRC-0027", "eventName": "第7回 平和カップひろしま国際大会", "listingUrl": "https://jsta.or.jp/events/", "detailUrl": "https://jsta.or.jp/event/7th_peace_cup_hiroshima/", "advertisedRange": ["2027-03-13", "2027-03-14"], "detailResultTimestamp": "2026.08.20 17:07", "reason": "edition/result metadata scope unresolved; timestamp not substituted for an event date", "productionEligible": false, "importEligible": false, "publicationEligible": false}
+  ],
+  "comparison": {"inputs": ["immutable phase_1 regional Markdown", "phase_2/data/SILBO_V02_EVENT_OBSERVATIONS.csv", "phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv", "docs event/currentness/research JSON ledgers including03 and Korfball"], "method": "exact-name/source-ID checks; known icecanoe prior records linked, no prior softtennis names found", "limit": "no semantic/global uniqueness claim, no production snapshot queried"},
+  "measurements": {"webToolCalls": 4, "searchQueries": 0, "candidateUrls": 10, "detailUrls": 3, "underlyingNetworkRequests": "unmeasured", "billedTokens": "unmeasured"},
+  "boundaries": {"knownRestrictedHostsFetched": 0, "sourceApiCalls": 0, "scriptedPolling": 0, "bulkExtraction": 0, "mediaDownloads": 0, "sourceArchiveDownloads": 0, "accounts": 0, "spend": 0, "outreach": 0, "productionWrites": 0},
+  "imageReferences": []
+}

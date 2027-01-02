@@ -1,0 +1,3759 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-17T07:21:11.500Z",
+  "sources": [
+    "src/lib/watchProviders.ts",
+    "src/data/watchLinks.ts"
+  ],
+  "scope": "Current static code catalogue, not hosted watch_links or comprehensive rights coverage",
+  "counts": {
+    "providers": 111,
+    "catalogRules": 148,
+    "markets": 35,
+    "globalOrUnscopedProviders": 17,
+    "globalOrUnscopedRules": 18
+  },
+  "markets": [
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "providerDestinations": 1,
+      "catalogRules": 0,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "AR",
+      "name": "Argentina",
+      "providerDestinations": 2,
+      "catalogRules": 2,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "AT",
+      "name": "Austria",
+      "providerDestinations": 3,
+      "catalogRules": 6,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "providerDestinations": 12,
+      "catalogRules": 7,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "providerDestinations": 3,
+      "catalogRules": 2,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "providerDestinations": 2,
+      "catalogRules": 2,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "providerDestinations": 20,
+      "catalogRules": 22,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "providerDestinations": 2,
+      "catalogRules": 1,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "providerDestinations": 12,
+      "catalogRules": 15,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "providerDestinations": 4,
+      "catalogRules": 4,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "EG",
+      "name": "Egypt",
+      "providerDestinations": 1,
+      "catalogRules": 0,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "providerDestinations": 14,
+      "catalogRules": 12,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "providerDestinations": 4,
+      "catalogRules": 4,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "providerDestinations": 11,
+      "catalogRules": 13,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "providerDestinations": 25,
+      "catalogRules": 27,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "GH",
+      "name": "Ghana",
+      "providerDestinations": 2,
+      "catalogRules": 0,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "providerDestinations": 9,
+      "catalogRules": 16,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "providerDestinations": 7,
+      "catalogRules": 1,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "providerDestinations": 11,
+      "catalogRules": 12,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "providerDestinations": 1,
+      "catalogRules": 1,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "KE",
+      "name": "Kenya",
+      "providerDestinations": 2,
+      "catalogRules": 0,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "providerDestinations": 1,
+      "catalogRules": 0,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "MA",
+      "name": "Morocco",
+      "providerDestinations": 1,
+      "catalogRules": 0,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "providerDestinations": 3,
+      "catalogRules": 3,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "NG",
+      "name": "Nigeria",
+      "providerDestinations": 2,
+      "catalogRules": 0,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "providerDestinations": 5,
+      "catalogRules": 5,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "providerDestinations": 4,
+      "catalogRules": 4,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "NZ",
+      "name": "New Zealand",
+      "providerDestinations": 3,
+      "catalogRules": 2,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "providerDestinations": 4,
+      "catalogRules": 3,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "providerDestinations": 3,
+      "catalogRules": 3,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "QA",
+      "name": "Qatar",
+      "providerDestinations": 1,
+      "catalogRules": 0,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "providerDestinations": 1,
+      "catalogRules": 0,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "providerDestinations": 4,
+      "catalogRules": 4,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "providerDestinations": 32,
+      "catalogRules": 37,
+      "eventRightsVerifiedByThisInventory": false
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa",
+      "providerDestinations": 5,
+      "catalogRules": 0,
+      "eventRightsVerifiedByThisInventory": false
+    }
+  ],
+  "providers": [
+    {
+      "key": "ligue1_plus",
+      "name": "Ligue 1+",
+      "markets": [
+        "FR"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "url": "https://ligue1.com/en/offres-ligue1plus",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "nba_watch_guide",
+      "name": "NBA broadcast guide",
+      "markets": [],
+      "sports": [
+        "basketball"
+      ],
+      "url": "https://www.nba.com/news/how-to-watch-games-2026-27-season",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "nhl_watch_guide",
+      "name": "NHL broadcast guide",
+      "markets": [],
+      "sports": [
+        "hockey"
+      ],
+      "url": "https://www.nhl.com/info/how-to-watch-and-stream-nhl-games",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "uefa_watch_guide",
+      "name": "UEFA broadcast guide",
+      "markets": [],
+      "sports": [
+        "soccer"
+      ],
+      "url": "https://www.uefa.com/uefachampionsleague/news/0253-0d82037aaedd-f371c464f919-1000--where-to-watch-the-champions-league-tv-broadcast-partners-streams/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "espn_watch",
+      "name": "ABC / ESPN",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "basketball"
+      ],
+      "url": "https://www.espn.com/watch/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "fox_sports",
+      "name": "FOX Sports",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "world_cup"
+      ],
+      "url": "https://www.foxsports.com/soccer/fifa-world-cup",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "telemundo",
+      "name": "Telemundo Deportes",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "world_cup"
+      ],
+      "url": "https://www.telemundo.com/deportes",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "ctv_tsn_rds",
+      "name": "CTV / TSN / RDS",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "world_cup"
+      ],
+      "url": "https://www.tsn.ca/soccer",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "rte_player",
+      "name": "RTE Player",
+      "markets": [
+        "IE"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.rte.ie/player/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "m6",
+      "name": "M6+",
+      "markets": [
+        "FR"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.m6.fr/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "ard",
+      "name": "ARD Mediathek",
+      "markets": [
+        "DE"
+      ],
+      "sports": [
+        "world_cup"
+      ],
+      "url": "https://www.ardmediathek.de/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "zdf",
+      "name": "ZDF",
+      "markets": [
+        "DE"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.zdf.de/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "magenta_sport",
+      "name": "MagentaSport",
+      "markets": [
+        "DE"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.magentasport.de/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "rai_play",
+      "name": "RaiPlay",
+      "markets": [
+        "IT"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.raiplay.it/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "dazn_it",
+      "name": "DAZN Italy",
+      "markets": [
+        "IT"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.dazn.com/it-IT/home",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "dazn_es",
+      "name": "DAZN Spain",
+      "markets": [
+        "ES"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer",
+        "f1",
+        "motorsport"
+      ],
+      "url": "https://www.dazn.com/es-ES/home",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "nos",
+      "name": "NOS",
+      "markets": [
+        "NL"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://nos.nl/sport",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "vrt_max",
+      "name": "VRT MAX",
+      "markets": [
+        "BE"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.vrt.be/vrtmax/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "rtbf_auvio",
+      "name": "RTBF Auvio",
+      "markets": [
+        "BE"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://auvio.rtbf.be/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "sport_tv_pt",
+      "name": "Sport TV",
+      "markets": [
+        "PT"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.sporttv.pt/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "tvi",
+      "name": "TVI",
+      "markets": [
+        "PT"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://tvi.iol.pt/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "rtp_play",
+      "name": "RTP Play",
+      "markets": [
+        "PT"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.rtp.pt/play/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "dr_tv",
+      "name": "DR TV",
+      "markets": [
+        "DK"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.dr.dk/drtv/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "tv2_dk",
+      "name": "TV 2 Denmark",
+      "markets": [
+        "DK"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://tv2.dk/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "svt_play",
+      "name": "SVT Play",
+      "markets": [
+        "SE"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.svtplay.se/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "tv4_play",
+      "name": "TV4 Play",
+      "markets": [
+        "SE"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.tv4play.se/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "tv2_play_no",
+      "name": "TV 2 Play Norway",
+      "markets": [
+        "NO"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://play.tv2.no/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "nrk_tv",
+      "name": "NRK TV",
+      "markets": [
+        "NO"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://tv.nrk.no/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "yle_areena",
+      "name": "Yle Areena",
+      "markets": [
+        "FI"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://areena.yle.fi/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "mtv_katsomo",
+      "name": "MTV Katsomo",
+      "markets": [
+        "FI"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.mtv.fi/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "orf_on",
+      "name": "ORF ON",
+      "markets": [
+        "AT"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://on.orf.at/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "servus_tv",
+      "name": "ServusTV",
+      "markets": [
+        "AT"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.servustv.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "srg_ssr",
+      "name": "SRG SSR",
+      "markets": [
+        "CH"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.srgssr.ch/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "tvp_sport",
+      "name": "TVP Sport",
+      "markets": [
+        "PL"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://sport.tvp.pl/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "canal_plus",
+      "name": "CANAL+",
+      "markets": [
+        "FR",
+        "PL",
+        "LU",
+        "CH"
+      ],
+      "sports": [
+        "soccer",
+        "rugby",
+        "motorsport",
+        "tennis"
+      ],
+      "url": "https://www.canalplus.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "televisa",
+      "name": "Televisa",
+      "markets": [
+        "MX"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.tudn.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "tv_azteca",
+      "name": "TV Azteca Deportes",
+      "markets": [
+        "MX"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.tvazteca.com/aztecadeportes/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "globo",
+      "name": "Globo",
+      "markets": [
+        "BR"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://ge.globo.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "cazetv",
+      "name": "CazeTV",
+      "markets": [
+        "BR"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.youtube.com/@CazeTV",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "telefe",
+      "name": "Telefe",
+      "markets": [
+        "AR"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://mitelefe.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "tyc_sports",
+      "name": "TyC Sports",
+      "markets": [
+        "AR"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.tycsports.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "sbs_on_demand",
+      "name": "SBS On Demand",
+      "markets": [
+        "AU"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.sbs.com.au/ondemand/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "tvnz",
+      "name": "TVNZ+",
+      "markets": [
+        "NZ"
+      ],
+      "sports": [
+        "world_cup",
+        "soccer"
+      ],
+      "url": "https://www.tvnz.co.nz/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "apple_mls",
+      "name": "MLS on Apple TV",
+      "markets": [
+        "US",
+        "CA",
+        "GB",
+        "AU"
+      ],
+      "sports": [
+        "mls"
+      ],
+      "url": "https://tv.apple.com/us/channel/mls/tvs.sbd.7000",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "nfl_game_pass_dazn",
+      "name": "NFL Game Pass on DAZN",
+      "markets": [
+        "CA",
+        "GB",
+        "DE",
+        "FR",
+        "IT",
+        "ES"
+      ],
+      "sports": [
+        "football",
+        "nfl",
+        "american_football"
+      ],
+      "url": "https://www.dazn.com/en-GB/l/nfl-game-pass",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "nhl_tv_dazn",
+      "name": "NHL.TV on DAZN",
+      "markets": [
+        "GB",
+        "DE",
+        "FR",
+        "IT",
+        "ES",
+        "NL",
+        "BE"
+      ],
+      "sports": [
+        "hockey"
+      ],
+      "url": "https://www.dazn.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "icc_tv",
+      "name": "ICC.tv",
+      "markets": [],
+      "sports": [
+        "cricket"
+      ],
+      "url": "https://www.icc.tv/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "willow_tv",
+      "name": "Willow TV",
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "sports": [
+        "cricket"
+      ],
+      "url": "https://www.willow.tv/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "wtt_live",
+      "name": "World Table Tennis",
+      "markets": [
+        "US",
+        "CA",
+        "GB",
+        "DE",
+        "FR",
+        "IT",
+        "ES"
+      ],
+      "sports": [
+        "table_tennis"
+      ],
+      "url": "https://www.worldtabletennis.com/livevideo",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "dazn",
+      "name": "DAZN",
+      "markets": [
+        "US",
+        "CA",
+        "GB",
+        "DE",
+        "ES",
+        "IT",
+        "ZA"
+      ],
+      "sports": [
+        "soccer",
+        "combat",
+        "boxing",
+        "mma"
+      ],
+      "url": "https://www.dazn.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "paramount_plus",
+      "name": "Paramount+",
+      "markets": [
+        "US",
+        "CA",
+        "GB",
+        "AU"
+      ],
+      "sports": [
+        "soccer",
+        "combat",
+        "football"
+      ],
+      "url": "https://www.paramountplus.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "ufc_fight_pass",
+      "name": "UFC Fight Pass",
+      "markets": [
+        "US",
+        "CA",
+        "GB",
+        "AU",
+        "IN"
+      ],
+      "sports": [
+        "combat",
+        "mma"
+      ],
+      "url": "https://ufcfightpass.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "prime_video",
+      "name": "Prime Video",
+      "markets": [
+        "US",
+        "CA",
+        "GB",
+        "ES",
+        "IN",
+        "ZA"
+      ],
+      "sports": [
+        "combat",
+        "boxing",
+        "soccer",
+        "football",
+        "basketball"
+      ],
+      "url": "https://www.primevideo.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "ppv_com",
+      "name": "PPV.com",
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "sports": [
+        "combat",
+        "boxing",
+        "mma"
+      ],
+      "url": "https://www.ppv.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "espn_plus",
+      "name": "ESPN+",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "soccer",
+        "combat",
+        "football",
+        "basketball",
+        "hockey",
+        "tennis",
+        "golf"
+      ],
+      "url": "https://plus.espn.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "cbs_sports",
+      "name": "CBS Sports",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "basketball",
+        "football",
+        "golf"
+      ],
+      "url": "https://www.cbssports.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "ion",
+      "name": "ION",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "basketball",
+        "hockey"
+      ],
+      "url": "https://iontelevision.com/sports",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "usa_network",
+      "name": "USA Network",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "basketball",
+        "olympic"
+      ],
+      "url": "https://www.usanetwork.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "fubo",
+      "name": "Fubo",
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "sports": [
+        "soccer",
+        "football",
+        "basketball",
+        "hockey",
+        "baseball"
+      ],
+      "url": "https://www.fubo.tv/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "mlb_tv",
+      "name": "MLB.TV",
+      "markets": [
+        "US",
+        "CA",
+        "GB",
+        "AU",
+        "JP"
+      ],
+      "sports": [
+        "baseball"
+      ],
+      "url": "https://www.mlb.com/live-stream-games",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "nba_league_pass",
+      "name": "NBA League Pass",
+      "markets": [
+        "US",
+        "CA",
+        "GB",
+        "AU",
+        "IN"
+      ],
+      "sports": [
+        "basketball"
+      ],
+      "url": "https://www.nba.com/watch/league-pass-stream",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "wnba_league_pass",
+      "name": "WNBA League Pass",
+      "markets": [
+        "US",
+        "CA",
+        "GB",
+        "AU"
+      ],
+      "sports": [
+        "basketball",
+        "wnba"
+      ],
+      "url": "https://www.wnba.com/leaguepass",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "formula1_tv",
+      "name": "F1 TV",
+      "markets": [
+        "US",
+        "CA",
+        "GB",
+        "AU",
+        "IN",
+        "ZA",
+        "ES"
+      ],
+      "sports": [
+        "f1"
+      ],
+      "url": "https://f1tv.formula1.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "apple_tv",
+      "name": "Apple TV",
+      "markets": [
+        "US",
+        "CA",
+        "GB",
+        "AU"
+      ],
+      "sports": [
+        "soccer",
+        "baseball"
+      ],
+      "url": "https://tv.apple.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "sling",
+      "name": "Sling TV",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "soccer",
+        "football",
+        "basketball",
+        "hockey",
+        "baseball",
+        "combat"
+      ],
+      "url": "https://www.sling.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "peacock",
+      "name": "Peacock",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "soccer",
+        "football",
+        "olympic",
+        "track"
+      ],
+      "url": "https://www.peacocktv.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "max_tnt",
+      "name": "TNT Sports / Max",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "basketball",
+        "hockey",
+        "soccer",
+        "combat"
+      ],
+      "url": "https://www.max.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "tsn",
+      "name": "TSN",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "soccer",
+        "football",
+        "basketball",
+        "hockey",
+        "combat",
+        "tennis",
+        "golf"
+      ],
+      "url": "https://www.tsn.ca/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "sportsnet_plus",
+      "name": "Sportsnet+",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "hockey",
+        "baseball",
+        "basketball",
+        "soccer",
+        "combat",
+        "golf"
+      ],
+      "url": "https://www.sportsnetplus.ca/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "crave",
+      "name": "Crave",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "soccer",
+        "combat",
+        "basketball",
+        "hockey"
+      ],
+      "url": "https://www.crave.ca/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "cbc_gem",
+      "name": "CBC Gem",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "olympic",
+        "soccer",
+        "hockey",
+        "track"
+      ],
+      "url": "https://gem.cbc.ca/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "sky_sports",
+      "name": "Sky Sports",
+      "markets": [
+        "GB",
+        "IE"
+      ],
+      "sports": [
+        "soccer",
+        "football",
+        "f1",
+        "motorsport",
+        "boxing",
+        "combat",
+        "golf",
+        "tennis"
+      ],
+      "url": "https://www.skysports.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "now_sports",
+      "name": "NOW Sports",
+      "markets": [
+        "GB",
+        "IE"
+      ],
+      "sports": [
+        "soccer",
+        "football",
+        "f1",
+        "motorsport",
+        "boxing",
+        "combat",
+        "golf",
+        "tennis"
+      ],
+      "url": "https://www.nowtv.com/membership/watch-sky-sports",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "tnt_sports_uk",
+      "name": "TNT Sports UK",
+      "markets": [
+        "GB",
+        "IE"
+      ],
+      "sports": [
+        "soccer",
+        "combat",
+        "boxing",
+        "mma"
+      ],
+      "url": "https://www.tntsports.co.uk/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "bbc_iplayer",
+      "name": "BBC iPlayer",
+      "markets": [
+        "GB"
+      ],
+      "sports": [
+        "soccer",
+        "olympic",
+        "tennis",
+        "track"
+      ],
+      "url": "https://www.bbc.co.uk/iplayer",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "itvx",
+      "name": "ITVX",
+      "markets": [
+        "GB"
+      ],
+      "sports": [
+        "soccer",
+        "rugby",
+        "boxing"
+      ],
+      "url": "https://www.itv.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "movistar_plus",
+      "name": "Movistar Plus+",
+      "markets": [
+        "ES"
+      ],
+      "sports": [
+        "soccer",
+        "f1",
+        "motorsport",
+        "basketball",
+        "tennis",
+        "golf"
+      ],
+      "url": "https://www.movistarplus.es/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "rtve",
+      "name": "RTVE Play",
+      "markets": [
+        "ES"
+      ],
+      "sports": [
+        "soccer",
+        "olympic",
+        "tennis",
+        "track"
+      ],
+      "url": "https://www.rtve.es/play/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "showmax",
+      "name": "Showmax",
+      "markets": [
+        "ZA",
+        "NG",
+        "KE",
+        "GH"
+      ],
+      "sports": [
+        "soccer",
+        "football",
+        "rugby",
+        "combat"
+      ],
+      "url": "https://www.showmax.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "dstv_supersport",
+      "name": "DStv / SuperSport",
+      "markets": [
+        "ZA",
+        "NG",
+        "KE",
+        "GH"
+      ],
+      "sports": [
+        "soccer",
+        "rugby",
+        "cricket",
+        "combat",
+        "motorsport",
+        "tennis",
+        "golf"
+      ],
+      "url": "https://www.dstv.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "bein_sports",
+      "name": "beIN SPORTS",
+      "markets": [
+        "QA",
+        "SA",
+        "AE",
+        "EG",
+        "MA",
+        "FR",
+        "ES",
+        "US"
+      ],
+      "sports": [
+        "soccer",
+        "tennis",
+        "motorsport",
+        "combat"
+      ],
+      "url": "https://www.beinsports.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "sonyliv",
+      "name": "SonyLIV",
+      "markets": [
+        "IN"
+      ],
+      "sports": [
+        "soccer",
+        "cricket",
+        "combat",
+        "tennis"
+      ],
+      "url": "https://www.sonyliv.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "fancode",
+      "name": "FanCode",
+      "markets": [
+        "IN"
+      ],
+      "sports": [
+        "cricket",
+        "soccer",
+        "basketball",
+        "baseball"
+      ],
+      "url": "https://www.fancode.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "hotstar_jio",
+      "name": "JioHotstar",
+      "markets": [
+        "IN"
+      ],
+      "sports": [
+        "cricket",
+        "football",
+        "soccer",
+        "tennis",
+        "olympic"
+      ],
+      "url": "https://www.hotstar.com/in",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "nbc_sports",
+      "name": "NBC Sports",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "soccer",
+        "football"
+      ],
+      "url": "https://www.nbcsports.com/soccer/premier-league",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "premier_sports",
+      "name": "Premier Sports",
+      "markets": [
+        "GB",
+        "IE"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "url": "https://www.premiersports.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "viaplay",
+      "name": "Viaplay",
+      "markets": [
+        "NL",
+        "SE",
+        "NO",
+        "DK",
+        "FI",
+        "GB",
+        "PL"
+      ],
+      "sports": [
+        "soccer",
+        "football",
+        "f1",
+        "motorsport"
+      ],
+      "url": "https://viaplay.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "sky_de",
+      "name": "Sky Deutschland",
+      "markets": [
+        "DE",
+        "AT"
+      ],
+      "sports": [
+        "soccer",
+        "f1",
+        "motorsport"
+      ],
+      "url": "https://www.sky.de/sport",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "sky_it",
+      "name": "Sky Italia",
+      "markets": [
+        "IT"
+      ],
+      "sports": [
+        "soccer",
+        "f1",
+        "motorsport"
+      ],
+      "url": "https://programmi.sky.it/sport",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "ziggo_sport",
+      "name": "Ziggo Sport",
+      "markets": [
+        "NL"
+      ],
+      "sports": [
+        "soccer",
+        "f1",
+        "motorsport"
+      ],
+      "url": "https://www.ziggosport.nl/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "channel4",
+      "name": "Channel 4",
+      "markets": [
+        "GB"
+      ],
+      "sports": [
+        "motorsport",
+        "f1"
+      ],
+      "url": "https://www.channel4.com/now/C4",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "tudn",
+      "name": "TUDN",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "url": "https://www.tudn.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "wimbledon_tv",
+      "name": "Wimbledon Watch",
+      "markets": [],
+      "sports": [
+        "tennis"
+      ],
+      "url": "https://www.wimbledon.com/en_GB/about/tv_coverage",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "tennis_tv",
+      "name": "Tennis TV",
+      "markets": [],
+      "sports": [
+        "tennis"
+      ],
+      "url": "https://www.tennistv.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "golf_channel",
+      "name": "Golf Channel",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "golf"
+      ],
+      "url": "https://www.golfchannel.com/watch/on-air-schedule",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "pga_tour",
+      "name": "PGA TOUR",
+      "markets": [],
+      "sports": [
+        "golf"
+      ],
+      "url": "https://www.pgatour.com/watch",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "cfl_plus",
+      "name": "CFL+",
+      "markets": [
+        "US",
+        "GB",
+        "IE",
+        "DE",
+        "FR",
+        "IT",
+        "ES",
+        "MX",
+        "AU"
+      ],
+      "sports": [
+        "american_football",
+        "football",
+        "cfl"
+      ],
+      "url": "https://www.cfl.ca/plus/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "rugbypass_tv",
+      "name": "RugbyPass TV",
+      "markets": [],
+      "sports": [
+        "rugby"
+      ],
+      "url": "https://rugbypass.tv/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "pwhl_site",
+      "name": "thePWHL.com",
+      "markets": [
+        "US",
+        "GB",
+        "IE",
+        "DE",
+        "FR",
+        "IT",
+        "ES",
+        "AU",
+        "NZ"
+      ],
+      "sports": [
+        "hockey",
+        "pwhl"
+      ],
+      "url": "https://www.thepwhl.com/en/where-to-watch",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "pwhl_youtube",
+      "name": "PWHL YouTube",
+      "markets": [
+        "US",
+        "GB",
+        "IE",
+        "DE",
+        "FR",
+        "IT",
+        "ES",
+        "AU",
+        "NZ"
+      ],
+      "sports": [
+        "hockey",
+        "pwhl"
+      ],
+      "url": "https://www.youtube.com/@thepwhlofficial",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "vbtv",
+      "name": "VBTV",
+      "markets": [],
+      "sports": [
+        "volleyball"
+      ],
+      "url": "https://tv.volleyballworld.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "wst_play",
+      "name": "WST Play",
+      "markets": [],
+      "sports": [
+        "snooker"
+      ],
+      "url": "https://www.wst.tv/watch-live/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "pdc_tv",
+      "name": "PDC TV",
+      "markets": [],
+      "sports": [
+        "darts"
+      ],
+      "url": "https://video.pdc.tv/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "world_athletics_watch",
+      "name": "World Athletics Watch",
+      "markets": [],
+      "sports": [
+        "athletics",
+        "track"
+      ],
+      "url": "https://worldathletics.org/watch/live",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "nbc_olympics",
+      "name": "NBC Olympics",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "olympic",
+        "olympic_sports",
+        "track"
+      ],
+      "url": "https://www.nbcolympics.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "discovery_plus",
+      "name": "Discovery+ / Eurosport",
+      "markets": [
+        "GB",
+        "IE",
+        "DE",
+        "FR",
+        "IT",
+        "ES",
+        "NL",
+        "SE",
+        "NO",
+        "DK",
+        "FI",
+        "PL"
+      ],
+      "sports": [
+        "olympic",
+        "olympic_sports",
+        "cycling",
+        "tennis",
+        "snooker"
+      ],
+      "url": "https://www.discoveryplus.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "olympics_com",
+      "name": "Olympics.com",
+      "markets": [],
+      "sports": [
+        "olympic",
+        "olympic_sports"
+      ],
+      "url": "https://olympics.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "lolesports",
+      "name": "LoL Esports",
+      "markets": [],
+      "sports": [
+        "esports"
+      ],
+      "url": "https://lolesports.com/",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "valorant_twitch",
+      "name": "VALORANT Twitch",
+      "markets": [],
+      "sports": [
+        "esports"
+      ],
+      "url": "https://www.twitch.tv/valorant",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "blastpremier_twitch",
+      "name": "BLAST Premier Twitch",
+      "markets": [],
+      "sports": [
+        "esports"
+      ],
+      "url": "https://www.twitch.tv/blastpremier",
+      "scope": "destination_directory_not_verified_event_rights"
+    },
+    {
+      "key": "eslcs_twitch",
+      "name": "ESL CS Twitch",
+      "markets": [],
+      "sports": [
+        "esports"
+      ],
+      "url": "https://www.twitch.tv/eslcs",
+      "scope": "destination_directory_not_verified_event_rights"
+    }
+  ],
+  "rules": [
+    {
+      "key": "wc2026_us_fox",
+      "providerKey": "fox_sports",
+      "label": "FOX Sports",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_us_telemundo",
+      "providerKey": "telemundo",
+      "label": "Telemundo Deportes",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_ca_bell",
+      "providerKey": "ctv_tsn_rds",
+      "label": "CTV / TSN / RDS",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_gb_bbc",
+      "providerKey": "bbc_iplayer",
+      "label": "BBC iPlayer",
+      "markets": [
+        "GB"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_gb_itv",
+      "providerKey": "itvx",
+      "label": "ITVX",
+      "markets": [
+        "GB"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_ie_rte",
+      "providerKey": "rte_player",
+      "label": "RTE Player",
+      "markets": [
+        "IE"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_fr_m6",
+      "providerKey": "m6",
+      "label": "M6+",
+      "markets": [
+        "FR"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_fr_bein",
+      "providerKey": "bein_sports",
+      "label": "beIN SPORTS",
+      "markets": [
+        "FR"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_de_ard",
+      "providerKey": "ard",
+      "label": "ARD Mediathek",
+      "markets": [
+        "DE"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_de_zdf",
+      "providerKey": "zdf",
+      "label": "ZDF",
+      "markets": [
+        "DE"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_de_magenta",
+      "providerKey": "magenta_sport",
+      "label": "MagentaSport",
+      "markets": [
+        "DE"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_it_rai",
+      "providerKey": "rai_play",
+      "label": "RaiPlay",
+      "markets": [
+        "IT"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_it_dazn",
+      "providerKey": "dazn_it",
+      "label": "DAZN Italy",
+      "markets": [
+        "IT"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_es_rtve",
+      "providerKey": "rtve",
+      "label": "RTVE Play",
+      "markets": [
+        "ES"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_es_dazn",
+      "providerKey": "dazn_es",
+      "label": "DAZN Spain",
+      "markets": [
+        "ES"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_nl_nos",
+      "providerKey": "nos",
+      "label": "NOS",
+      "markets": [
+        "NL"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_be_vrt",
+      "providerKey": "vrt_max",
+      "label": "VRT MAX",
+      "markets": [
+        "BE"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_be_rtbf",
+      "providerKey": "rtbf_auvio",
+      "label": "RTBF Auvio",
+      "markets": [
+        "BE"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_pt_sporttv",
+      "providerKey": "sport_tv_pt",
+      "label": "Sport TV",
+      "markets": [
+        "PT"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_pt_tvi",
+      "providerKey": "tvi",
+      "label": "TVI",
+      "markets": [
+        "PT"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_pt_rtp",
+      "providerKey": "rtp_play",
+      "label": "RTP Play",
+      "markets": [
+        "PT"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_dk_dr",
+      "providerKey": "dr_tv",
+      "label": "DR TV",
+      "markets": [
+        "DK"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_dk_tv2",
+      "providerKey": "tv2_dk",
+      "label": "TV 2 Denmark",
+      "markets": [
+        "DK"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_se_svt",
+      "providerKey": "svt_play",
+      "label": "SVT Play",
+      "markets": [
+        "SE"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_se_tv4",
+      "providerKey": "tv4_play",
+      "label": "TV4 Play",
+      "markets": [
+        "SE"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_no_tv2",
+      "providerKey": "tv2_play_no",
+      "label": "TV 2 Play Norway",
+      "markets": [
+        "NO"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_no_nrk",
+      "providerKey": "nrk_tv",
+      "label": "NRK TV",
+      "markets": [
+        "NO"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_fi_yle",
+      "providerKey": "yle_areena",
+      "label": "Yle Areena",
+      "markets": [
+        "FI"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_fi_mtv",
+      "providerKey": "mtv_katsomo",
+      "label": "MTV Katsomo",
+      "markets": [
+        "FI"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_at_orf",
+      "providerKey": "orf_on",
+      "label": "ORF ON",
+      "markets": [
+        "AT"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_at_servus",
+      "providerKey": "servus_tv",
+      "label": "ServusTV",
+      "markets": [
+        "AT"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_ch_srg",
+      "providerKey": "srg_ssr",
+      "label": "SRG SSR",
+      "markets": [
+        "CH"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_pl_tvp",
+      "providerKey": "tvp_sport",
+      "label": "TVP Sport",
+      "markets": [
+        "PL"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_mx_televisa",
+      "providerKey": "televisa",
+      "label": "Televisa / TUDN",
+      "markets": [
+        "MX"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_mx_azteca",
+      "providerKey": "tv_azteca",
+      "label": "TV Azteca Deportes",
+      "markets": [
+        "MX"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_br_globo",
+      "providerKey": "globo",
+      "label": "Globo / ge",
+      "markets": [
+        "BR"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_br_cazetv",
+      "providerKey": "cazetv",
+      "label": "CazeTV",
+      "markets": [
+        "BR"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_ar_telefe",
+      "providerKey": "telefe",
+      "label": "Telefe",
+      "markets": [
+        "AR"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_ar_tyc",
+      "providerKey": "tyc_sports",
+      "label": "TyC Sports",
+      "markets": [
+        "AR"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_au_sbs",
+      "providerKey": "sbs_on_demand",
+      "label": "SBS On Demand",
+      "markets": [
+        "AU"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wc2026_nz_tvnz",
+      "providerKey": "tvnz",
+      "label": "TVNZ+",
+      "markets": [
+        "NZ"
+      ],
+      "sports": [
+        "soccer",
+        "world_cup"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "soccer_mls_global_apple",
+      "providerKey": "apple_mls",
+      "label": "MLS on Apple TV",
+      "markets": [
+        "US",
+        "CA",
+        "GB",
+        "AU"
+      ],
+      "sports": [
+        "soccer",
+        "mls"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "football_international_nfl_game_pass_dazn",
+      "providerKey": "nfl_game_pass_dazn",
+      "label": "NFL Game Pass on DAZN",
+      "markets": [
+        "CA",
+        "GB",
+        "DE",
+        "FR",
+        "IT",
+        "ES"
+      ],
+      "sports": [
+        "american_football",
+        "football",
+        "nfl"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "hockey_international_nhl_tv_dazn",
+      "providerKey": "nhl_tv_dazn",
+      "label": "NHL.TV on DAZN",
+      "markets": [
+        "GB",
+        "IE",
+        "DE",
+        "FR",
+        "AT"
+      ],
+      "sports": [
+        "hockey"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "nhl_current_broadcast_guide",
+      "providerKey": "nhl_watch_guide",
+      "label": "NHL broadcast guide",
+      "markets": [],
+      "sports": [
+        "hockey"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "nba_current_broadcast_guide",
+      "providerKey": "nba_watch_guide",
+      "label": "NBA broadcast guide",
+      "markets": [],
+      "sports": [
+        "basketball"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ucl_current_broadcast_guide",
+      "providerKey": "uefa_watch_guide",
+      "label": "UEFA broadcast guide",
+      "markets": [],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "cricket_us_ca_willow",
+      "providerKey": "willow_tv",
+      "label": "Willow TV",
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "sports": [
+        "cricket"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "table_tennis_wtt_live",
+      "providerKey": "wtt_live",
+      "label": "World Table Tennis",
+      "markets": [
+        "US",
+        "CA",
+        "GB",
+        "DE",
+        "FR",
+        "IT",
+        "ES"
+      ],
+      "sports": [
+        "table_tennis"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wnba_global_leaguepass",
+      "providerKey": "wnba_league_pass",
+      "label": "WNBA League Pass",
+      "markets": [
+        "US",
+        "CA",
+        "GB",
+        "AU"
+      ],
+      "sports": [
+        "basketball",
+        "wnba"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wnba_us_prime",
+      "providerKey": "prime_video",
+      "label": "Prime Video",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "basketball",
+        "wnba"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wnba_us_peacock",
+      "providerKey": "peacock",
+      "label": "Peacock",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "basketball",
+        "wnba"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wnba_us_paramount",
+      "providerKey": "paramount_plus",
+      "label": "Paramount+",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "basketball",
+        "wnba"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wnba_us_ion",
+      "providerKey": "ion",
+      "label": "ION",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "basketball",
+        "wnba"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "wnba_us_cbs",
+      "providerKey": "cbs_sports",
+      "label": "CBS Sports",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "basketball",
+        "wnba"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "cfl_ca_tsn",
+      "providerKey": "tsn",
+      "label": "TSN",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "american_football",
+        "football",
+        "cfl"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "cfl_us_cbs",
+      "providerKey": "cbs_sports",
+      "label": "CBS Sports",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "american_football",
+        "football",
+        "cfl"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "cfl_intl_cflplus",
+      "providerKey": "cfl_plus",
+      "label": "CFL+",
+      "markets": [
+        "US",
+        "GB",
+        "IE",
+        "DE",
+        "FR",
+        "IT",
+        "ES",
+        "MX",
+        "AU"
+      ],
+      "sports": [
+        "american_football",
+        "football",
+        "cfl"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "pwhl_ca_tsn",
+      "providerKey": "tsn",
+      "label": "TSN / RDS",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "hockey",
+        "pwhl"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "pwhl_ca_cbc",
+      "providerKey": "cbc_gem",
+      "label": "CBC Gem",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "hockey",
+        "pwhl"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "pwhl_ca_prime",
+      "providerKey": "prime_video",
+      "label": "Prime Video",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "hockey",
+        "pwhl"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "pwhl_ca_sportsnet",
+      "providerKey": "sportsnet_plus",
+      "label": "Sportsnet+",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "hockey",
+        "pwhl"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "pwhl_us_site",
+      "providerKey": "pwhl_site",
+      "label": "thePWHL.com",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "hockey",
+        "pwhl"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "pwhl_us_youtube",
+      "providerKey": "pwhl_youtube",
+      "label": "PWHL YouTube",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "hockey",
+        "pwhl"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "pwhl_us_ion",
+      "providerKey": "ion",
+      "label": "ION",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "hockey",
+        "pwhl"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "pwhl_global_site",
+      "providerKey": "pwhl_site",
+      "label": "thePWHL.com",
+      "markets": [
+        "GB",
+        "IE",
+        "DE",
+        "FR",
+        "IT",
+        "ES",
+        "AU",
+        "NZ"
+      ],
+      "sports": [
+        "hockey",
+        "pwhl"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "golf_global_pga",
+      "providerKey": "pga_tour",
+      "label": "PGA TOUR",
+      "markets": [],
+      "sports": [
+        "golf"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "golf_us_espn",
+      "providerKey": "espn_plus",
+      "label": "ESPN+",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "golf"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "golf_us_golfchannel",
+      "providerKey": "golf_channel",
+      "label": "Golf Channel",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "golf"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "golf_ca_tsn",
+      "providerKey": "tsn",
+      "label": "TSN",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "golf"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "golf_gb_sky",
+      "providerKey": "sky_sports",
+      "label": "Sky Sports Golf",
+      "markets": [
+        "GB",
+        "IE"
+      ],
+      "sports": [
+        "golf"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "rugby_global_rugbypass",
+      "providerKey": "rugbypass_tv",
+      "label": "RugbyPass TV",
+      "markets": [],
+      "sports": [
+        "rugby"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "rugby_gb_itv",
+      "providerKey": "itvx",
+      "label": "ITVX",
+      "markets": [
+        "GB"
+      ],
+      "sports": [
+        "rugby"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "tennis_atp_tennistv",
+      "providerKey": "tennis_tv",
+      "label": "Tennis TV",
+      "markets": [],
+      "sports": [
+        "tennis"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "tennis_ca_tsn",
+      "providerKey": "tsn",
+      "label": "TSN",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "tennis"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "tennis_gb_sky",
+      "providerKey": "sky_sports",
+      "label": "Sky Sports Tennis",
+      "markets": [
+        "GB",
+        "IE"
+      ],
+      "sports": [
+        "tennis"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "volleyball_global_vbtv",
+      "providerKey": "vbtv",
+      "label": "VBTV",
+      "markets": [],
+      "sports": [
+        "volleyball"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "snooker_global_wst",
+      "providerKey": "wst_play",
+      "label": "WST Play",
+      "markets": [],
+      "sports": [
+        "snooker"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "snooker_eu_discovery",
+      "providerKey": "discovery_plus",
+      "label": "Discovery+ / Eurosport",
+      "markets": [
+        "GB",
+        "IE",
+        "DE",
+        "FR",
+        "IT",
+        "ES",
+        "NL",
+        "SE",
+        "NO",
+        "DK",
+        "FI",
+        "PL"
+      ],
+      "sports": [
+        "snooker"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "darts_global_pdc",
+      "providerKey": "pdc_tv",
+      "label": "PDC TV",
+      "markets": [],
+      "sports": [
+        "darts"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "darts_gb_sky",
+      "providerKey": "sky_sports",
+      "label": "Sky Sports",
+      "markets": [
+        "GB",
+        "IE"
+      ],
+      "sports": [
+        "darts"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "darts_ca_dazn",
+      "providerKey": "dazn",
+      "label": "DAZN",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "darts"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "athletics_global_worldathletics",
+      "providerKey": "world_athletics_watch",
+      "label": "World Athletics Watch",
+      "markets": [],
+      "sports": [
+        "athletics",
+        "track"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "olympic_us_peacock",
+      "providerKey": "peacock",
+      "label": "Peacock",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "olympic_sports",
+        "olympic",
+        "track"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "olympic_us_nbc",
+      "providerKey": "nbc_olympics",
+      "label": "NBC Olympics",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "olympic_sports",
+        "olympic",
+        "track"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "olympic_ca_cbc",
+      "providerKey": "cbc_gem",
+      "label": "CBC Gem",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "olympic_sports",
+        "olympic",
+        "track"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "olympic_gb_bbc",
+      "providerKey": "bbc_iplayer",
+      "label": "BBC iPlayer",
+      "markets": [
+        "GB"
+      ],
+      "sports": [
+        "olympic_sports",
+        "olympic",
+        "track"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "olympic_eu_discovery",
+      "providerKey": "discovery_plus",
+      "label": "Discovery+ / Eurosport",
+      "markets": [
+        "GB",
+        "IE",
+        "DE",
+        "FR",
+        "IT",
+        "ES",
+        "NL",
+        "SE",
+        "NO",
+        "DK",
+        "FI",
+        "PL"
+      ],
+      "sports": [
+        "olympic_sports",
+        "olympic"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "olympic_global_official",
+      "providerKey": "olympics_com",
+      "label": "Olympics.com",
+      "markets": [],
+      "sports": [
+        "olympic_sports",
+        "olympic"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ufc_us_paramount",
+      "providerKey": "paramount_plus",
+      "label": "Paramount+",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "combat_sports",
+        "combat",
+        "mma"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ufc_global_fightpass",
+      "providerKey": "ufc_fight_pass",
+      "label": "UFC Fight Pass",
+      "markets": [],
+      "sports": [
+        "combat_sports",
+        "combat",
+        "mma"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "esports_lol",
+      "providerKey": "lolesports",
+      "label": "LoL Esports",
+      "markets": [],
+      "sports": [
+        "esports"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "esports_valorant",
+      "providerKey": "valorant_twitch",
+      "label": "VALORANT Twitch",
+      "markets": [],
+      "sports": [
+        "esports"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "esports_blast",
+      "providerKey": "blastpremier_twitch",
+      "label": "BLAST Premier Twitch",
+      "markets": [],
+      "sports": [
+        "esports"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "esports_esl",
+      "providerKey": "eslcs_twitch",
+      "label": "ESL CS Twitch",
+      "markets": [],
+      "sports": [
+        "esports"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "epl_us_nbc",
+      "providerKey": "nbc_sports",
+      "label": "NBC Sports",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "epl_us_peacock",
+      "providerKey": "peacock",
+      "label": "Peacock",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "epl_us_fubo",
+      "providerKey": "fubo",
+      "label": "Fubo",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "epl_ca_fubo",
+      "providerKey": "fubo",
+      "label": "Fubo",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "epl_gb_sky",
+      "providerKey": "sky_sports",
+      "label": "Sky Sports",
+      "markets": [
+        "GB",
+        "IE"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "epl_gb_tnt",
+      "providerKey": "tnt_sports_uk",
+      "label": "TNT Sports",
+      "markets": [
+        "GB",
+        "IE"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "epl_gb_bbc",
+      "providerKey": "bbc_iplayer",
+      "label": "BBC (highlights)",
+      "markets": [
+        "GB"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "epl_fr_canal",
+      "providerKey": "canal_plus",
+      "label": "CANAL+",
+      "markets": [
+        "FR"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "epl_de_sky",
+      "providerKey": "sky_de",
+      "label": "Sky Deutschland",
+      "markets": [
+        "DE",
+        "AT"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "epl_it_sky",
+      "providerKey": "sky_it",
+      "label": "Sky Italia",
+      "markets": [
+        "IT"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "epl_es_dazn",
+      "providerKey": "dazn_es",
+      "label": "DAZN",
+      "markets": [
+        "ES"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "epl_nl_viaplay",
+      "providerKey": "viaplay",
+      "label": "Viaplay",
+      "markets": [
+        "NL"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ucl_us_paramount",
+      "providerKey": "paramount_plus",
+      "label": "Paramount+",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ucl_us_tudn",
+      "providerKey": "tudn",
+      "label": "TUDN",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ucl_ca_dazn",
+      "providerKey": "dazn",
+      "label": "DAZN",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ucl_gb_tnt",
+      "providerKey": "tnt_sports_uk",
+      "label": "TNT Sports",
+      "markets": [
+        "GB"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ucl_gb_prime",
+      "providerKey": "prime_video",
+      "label": "Prime Video",
+      "markets": [
+        "GB"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ucl_ie_premier",
+      "providerKey": "premier_sports",
+      "label": "Premier Sports",
+      "markets": [
+        "IE"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ucl_ie_rte",
+      "providerKey": "rte_player",
+      "label": "RTE Player",
+      "markets": [
+        "IE"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ucl_fr_canal",
+      "providerKey": "canal_plus",
+      "label": "CANAL+",
+      "markets": [
+        "FR"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ucl_de_dazn",
+      "providerKey": "dazn",
+      "label": "DAZN",
+      "markets": [
+        "DE"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ucl_de_prime",
+      "providerKey": "prime_video",
+      "label": "Prime Video",
+      "markets": [
+        "DE"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ucl_it_sky",
+      "providerKey": "sky_it",
+      "label": "Sky Italia",
+      "markets": [
+        "IT"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ucl_it_prime",
+      "providerKey": "prime_video",
+      "label": "Prime Video",
+      "markets": [
+        "IT"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ucl_es_movistar",
+      "providerKey": "movistar_plus",
+      "label": "Movistar Plus+",
+      "markets": [
+        "ES"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ucl_nl_ziggo",
+      "providerKey": "ziggo_sport",
+      "label": "Ziggo Sport",
+      "markets": [
+        "NL"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "laliga_us_espn",
+      "providerKey": "espn_plus",
+      "label": "ESPN+",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "laliga_gb_premier",
+      "providerKey": "premier_sports",
+      "label": "Premier Sports",
+      "markets": [
+        "GB",
+        "IE"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "laliga_es_movistar",
+      "providerKey": "movistar_plus",
+      "label": "Movistar Plus+",
+      "markets": [
+        "ES"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "bundesliga_us_espn",
+      "providerKey": "espn_plus",
+      "label": "ESPN+",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "bundesliga_de_sky",
+      "providerKey": "sky_de",
+      "label": "Sky Deutschland",
+      "markets": [
+        "DE",
+        "AT"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "seriea_us_paramount",
+      "providerKey": "paramount_plus",
+      "label": "Paramount+",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "seriea_ca_fubo",
+      "providerKey": "fubo",
+      "label": "Fubo",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "seriea_gb_dazn",
+      "providerKey": "dazn",
+      "label": "DAZN",
+      "markets": [
+        "GB",
+        "IE"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "seriea_it_dazn",
+      "providerKey": "dazn_it",
+      "label": "DAZN",
+      "markets": [
+        "IT"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ligue1_ca_bein",
+      "providerKey": "bein_sports",
+      "label": "beIN SPORTS",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ligue1_us_bein",
+      "providerKey": "bein_sports",
+      "label": "beIN SPORTS",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "ligue1_fr_plus",
+      "providerKey": "ligue1_plus",
+      "label": "Ligue 1+",
+      "markets": [
+        "FR"
+      ],
+      "sports": [
+        "soccer"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "nba_global_leaguepass",
+      "providerKey": "nba_league_pass",
+      "label": "NBA League Pass",
+      "markets": [
+        "US",
+        "CA",
+        "GB",
+        "AU",
+        "IN"
+      ],
+      "sports": [
+        "basketball"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "nba_us_prime",
+      "providerKey": "prime_video",
+      "label": "Prime Video",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "basketball"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "nba_us_espn",
+      "providerKey": "espn_watch",
+      "label": "ABC / ESPN",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "basketball"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "nba_us_nbc",
+      "providerKey": "nbc_sports",
+      "label": "NBC Sports",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "basketball"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "nba_us_peacock",
+      "providerKey": "peacock",
+      "label": "Peacock",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "basketball"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "mlb_global_mlbtv",
+      "providerKey": "mlb_tv",
+      "label": "MLB.TV",
+      "markets": [
+        "US",
+        "CA",
+        "GB",
+        "AU",
+        "JP"
+      ],
+      "sports": [
+        "baseball"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "f1_global_f1tv",
+      "providerKey": "formula1_tv",
+      "label": "F1 TV",
+      "markets": [],
+      "sports": [
+        "motorsport"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "f1_us_apple",
+      "providerKey": "apple_tv",
+      "label": "Apple TV",
+      "markets": [
+        "US"
+      ],
+      "sports": [
+        "motorsport"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "f1_ca_tsn",
+      "providerKey": "tsn",
+      "label": "TSN / RDS",
+      "markets": [
+        "CA"
+      ],
+      "sports": [
+        "motorsport"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "f1_gb_sky",
+      "providerKey": "sky_sports",
+      "label": "Sky Sports F1",
+      "markets": [
+        "GB",
+        "IE"
+      ],
+      "sports": [
+        "motorsport"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "f1_gb_c4",
+      "providerKey": "channel4",
+      "label": "Channel 4 (highlights)",
+      "markets": [
+        "GB"
+      ],
+      "sports": [
+        "motorsport"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "f1_es_dazn",
+      "providerKey": "dazn_es",
+      "label": "DAZN",
+      "markets": [
+        "ES"
+      ],
+      "sports": [
+        "motorsport"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "f1_fr_canal",
+      "providerKey": "canal_plus",
+      "label": "CANAL+",
+      "markets": [
+        "FR"
+      ],
+      "sports": [
+        "motorsport"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "f1_de_sky",
+      "providerKey": "sky_de",
+      "label": "Sky Deutschland",
+      "markets": [
+        "DE",
+        "AT"
+      ],
+      "sports": [
+        "motorsport"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    },
+    {
+      "key": "tennis_wimbledon",
+      "providerKey": "wimbledon_tv",
+      "label": "Wimbledon",
+      "markets": [],
+      "sports": [
+        "tennis"
+      ],
+      "scope": "catalog_rule_not_new_rights_verification"
+    }
+  ],
+  "unknownMarketBehavior": "Frontend defaults missing market to US; recommendation is explicit user market plus unknown when evidence absent",
+  "emptyMarketArrayMeaning": "Current code treats as global applicability; it does not prove universal stream availability",
+  "productionWrites": 0
+}

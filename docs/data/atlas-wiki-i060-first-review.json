@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I060",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:18:52.865Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "re": "https://www.eddiscsports.org/crosbee/",
+    "pdga": "https://www.pdga.com/rules/official-rules-disc-golf",
+    "ddc": "https://wfdf.sport/wp-content/uploads/2020/07/wfdf_rulebook_article_ii-2016.pdf",
+    "free": "https://wfdf.sport/wp-content/uploads/2021/06/WFDFRulebook_Article_VII_Freestyle.pdf",
+    "fri": "https://www.eddiscsports.org/fricket/",
+    "wf": "https://aafdf.wfdf.sport/about/disciplines",
+    "jam": "https://www.kanjam.com/pages/how-to-play",
+    "pol": "https://beersbee.com/about-copy/",
+    "ult": "https://rules.wfdf.sport/wp-content/uploads/2025/03/WFDF-Rules-of-Ultimate-2025-2028-Pocket-Format.pdf",
+    "goal": "https://goaltimate.org/rules/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-f1d0c87b24e4b719",
+      "sourceLabel": "Crossbee",
+      "sourceOccurrences": [
+        "WIKI-OCC-1425"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "re"
+      ],
+      "note": "A disc-sports organizer provides a closely named Crosbee game and scoped rules. Verify spelling and edition if adopting the exact competition title.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-be710625bc2ecb35",
+      "sourceLabel": "Disc golf (urban)",
+      "sourceOccurrences": [
+        "WIKI-OCC-1428"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "pdga"
+      ],
+      "note": "The parent PDGA code gives context. Urban course or tournament rules need event-level verification.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ed726c06a24835b0",
+      "sourceLabel": "Double disc court",
+      "sourceOccurrences": [
+        "WIKI-OCC-1429"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ddc"
+      ],
+      "note": "WFDF provides exact competition rules for DDC. Preserve doubles pairing and event data.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c444d3afaf5ad3a6",
+      "sourceLabel": "Freestyle",
+      "sourceOccurrences": [
+        "WIKI-OCC-1430"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "free"
+      ],
+      "note": "The branch is flying disc. Use WFDF rulebook and preserve competition format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a4f7dddc5b2e34bd",
+      "sourceLabel": "Fricket",
+      "sourceOccurrences": [
+        "WIKI-OCC-1431"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "fri"
+      ],
+      "note": "A disc-sports organizer provides rules for the named game. Keep separate from traditional cricket.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cb9f2d9b652dbef8",
+      "sourceLabel": "Frisbee",
+      "sourceOccurrences": [
+        "WIKI-OCC-1432"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "wf"
+      ],
+      "note": "Shared equipment and general terminology. Preserve branded attribution and code distinctions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9d800ae06eb4a9c0",
+      "sourceLabel": "Guts",
+      "sourceOccurrences": [
+        "WIKI-OCC-1433",
+        "WIKI-OCC-1434"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wf"
+      ],
+      "note": "WFDF identifies Guts as a sport discipline. Use the applicable competition source for roster and scoring specifics.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-39176cf45e138b83",
+      "sourceLabel": "Flutterguts",
+      "sourceOccurrences": [
+        "WIKI-OCC-1435"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "wf"
+      ],
+      "note": "Find exact organizer or historical rules before matching to Guts variants.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b13f4e198b024ccc",
+      "sourceLabel": "KanJam",
+      "sourceOccurrences": [
+        "WIKI-OCC-1436",
+        "WIKI-OCC-1441",
+        "WIKI-OCC-2432"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "jam"
+      ],
+      "note": "Manufacturer supplies branded game rules. Preserve official competition organizers separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0bb5c7f78ead9b16",
+      "sourceLabel": "Polish horseshoes",
+      "sourceOccurrences": [
+        "WIKI-OCC-1437"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "pol"
+      ],
+      "note": "Promoter documents one flying-disc version. Preserve local rules and equipment homonyms.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3c905424ed80d226",
+      "sourceLabel": "Ultimate",
+      "sourceOccurrences": [
+        "WIKI-OCC-1438"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0232"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ult"
+      ],
+      "note": "WFDF publishes an official edition. Match rules and eligibility to organizer, and keep Beach and Indoor variants separately scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-713819c26bac75a6",
+      "sourceLabel": "Goaltimate",
+      "sourceOccurrences": [
+        "WIKI-OCC-1439"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "goal"
+      ],
+      "note": "Organizer-backed rules define an independent goal-based game. Preserve programme, court and version.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f0dcbffb2a52e866",
+      "sourceLabel": "Hot box",
+      "sourceOccurrences": [
+        "WIKI-OCC-1440"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find precise disc-game source and distinguish baseball’s similarly titled variation.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b40d56001a1160fc",
+      "sourceLabel": "Schtick",
+      "sourceOccurrences": [
+        "WIKI-OCC-1442"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "A named organizer or exact published game rules are still needed.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Goaltimate",
+      "pageUrl": "https://goaltimate.org/rules/",
+      "creator": null,
+      "description": "Sport organizer rules page identifies game scope for finding a real tournament image. Confirm credit and rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

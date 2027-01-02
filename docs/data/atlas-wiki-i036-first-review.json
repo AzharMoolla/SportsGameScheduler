@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I036",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:53:48.746Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "floor": "https://resources.specialolympics.org/sports-essentials/sports-and-coaching/floor-hockey",
+    "ball": "https://www.isbhf.com/street-and-ball-hockey",
+    "fb": "https://inside.floorball.sport/governance/rules-of-the-game/",
+    "band": "https://worldbandy.com/wp-content/uploads/2023/08/FIB-OFFICIAL-RULE-BOOK-2023-2024.pdf",
+    "rink": "https://kaukalopalloliitto.fi/saannot-ja-sopimukset/",
+    "iihf": "https://blob.iihf.com/iihf-media/iihfmvc/media/downloads/rule%20book/2026-27_iihf_rule_book.pdf",
+    "blind": "https://www.usahockey.com/blindhockey",
+    "pond": "https://www.usahockey.com/pondhockey",
+    "shinny": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/hockey-shinny/",
+    "sled": "https://www.paralympic.org/ice-hockey/rules",
+    "spec": "https://www.specialhockey.org/page/show/5888067-rules-and-guidelines",
+    "ncaa": "https://www.ncaa.org/championships/playing-rules/ice-hockey-playing-rules/",
+    "ring": "https://www.ringette.ca/about-us/rule-book/",
+    "broom": "https://cloud3.rampinteractive.com/broomballcanada/CBF%20Rulebook%20%282025-2027%29_rev2026%20%28Sept%202026%29.pdf#page=4",
+    "sponge": "https://spongehockey.ca/",
+    "power": "https://powerchairhockey.org/powerchairhockey/how-to-play/",
+    "roll": "https://www.worldskate.org/rink-hockey/about/regulations.html",
+    "inline": "https://www.skateaustralia.org.au/inline-hockey"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-6e589284674a2665",
+      "sourceLabel": "Floor hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-0836"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "floor"
+      ],
+      "note": "Special Olympics defines one floor-hockey code. The generic label spans other formats and needs organizer scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2260076b9b316f35",
+      "sourceLabel": "Ball hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-0837"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ball"
+      ],
+      "note": "ISBHF governs a street-and-ball code. Preserve other rink or self-organized modes and no-skates status.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5fe4cefad980fa90",
+      "sourceLabel": "Floorball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0838"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0044"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "fb"
+      ],
+      "note": "IFF publishes an independent sport rulebook. Keep its apparatus and match data separate from other floor hockey.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cf8e5bfc8ef186c0",
+      "sourceLabel": "Foot hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-0839"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find precise local or governing rules for the source label before mapping it to ball hockey or school games.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c8b6197e2ab9214e",
+      "sourceLabel": "Hoverboard hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-0840"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Require exact organizer, published rules and an independently confirmed fixture.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c30e676308a52a50",
+      "sourceLabel": "On ice",
+      "sourceOccurrences": [
+        "WIKI-OCC-0841"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "iihf",
+        "band",
+        "ring"
+      ],
+      "note": "Surface grouping. Keep winter games and distinct rule sets separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1e8724f51ce0ec10",
+      "sourceLabel": "Ice skates",
+      "sourceOccurrences": [
+        "WIKI-OCC-0842"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "iihf",
+        "band"
+      ],
+      "note": "Equipment grouping. Distinguish sporting codes and safety or equipment specifications by organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-291d2aacc4ba8b2d",
+      "sourceLabel": "Bandy",
+      "sourceOccurrences": [
+        "WIKI-OCC-0843",
+        "WIKI-OCC-1761",
+        "WIKI-OCC-2244"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0038"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "band"
+      ],
+      "note": "FIB rulebook establishes an independent ice sport. Preserve competition formats and dimensions distinct from hockey.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9086614be378e79a",
+      "sourceLabel": "Rink bandy",
+      "sourceOccurrences": [
+        "WIKI-OCC-0844",
+        "WIKI-OCC-1762",
+        "WIKI-OCC-2245"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0039"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "band"
+      ],
+      "note": "FIB rulebook explicitly lists rink-bandy rules. Distinguish it from Finnish rinkball.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e78cc21e95537908",
+      "sourceLabel": "Rinkball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0845",
+        "WIKI-OCC-1765"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "rink"
+      ],
+      "note": "Finnish federation publishes a separate kaukalopallo ruleset. The game and competition have independent scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e9bf4f98fc5069be",
+      "sourceLabel": "Ice hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-0846",
+        "WIKI-OCC-1763",
+        "WIKI-OCC-2248"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0040"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "iihf"
+      ],
+      "note": "Reuse the existing public ice hockey identity. Governed and league-specific rules and calendars remain separately sourced.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d5015564467335b8",
+      "sourceLabel": "Blind hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-0847"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "blind"
+      ],
+      "note": "USA Hockey describes an adaptive ice game. Rules and classification vary by organizer and edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-769fb3ce41d7a9a9",
+      "sourceLabel": "Pond hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-0848"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "pond"
+      ],
+      "note": "USA Hockey runs a named programme. Surface, roster and tournament rules are edition attributes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1a6eaa69230dbaad",
+      "sourceLabel": "Shinny",
+      "sourceOccurrences": [
+        "WIKI-OCC-0849"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "shinny"
+      ],
+      "note": "Toronto provides documented pickup hockey sessions. Distinguish municipal drop-in from league events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c56b47ea4602fb31",
+      "sourceLabel": "Sledge hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-0850",
+        "WIKI-OCC-2249",
+        "WIKI-OCC-2309"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0041"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "sled"
+      ],
+      "note": "World Para Ice Hockey confirms a governed adaptive sport. Store its event classes and recognized aliases independently from regular hockey.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6cad35a15d81e098",
+      "sourceLabel": "Special hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-0851",
+        "WIKI-OCC-2310"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "spec"
+      ],
+      "note": "Special Hockey association publishes modified programme rules. Preserve player eligibility and each organizer’s competition scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-18abe8f59d0442cf",
+      "sourceLabel": "College ice hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-0852",
+        "WIKI-OCC-2522"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "ncaa"
+      ],
+      "note": "Competition-level grouping. NCAA rules cover its own associations and classes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-28427e0c3d46c177",
+      "sourceLabel": "Ringette",
+      "sourceOccurrences": [
+        "WIKI-OCC-0853",
+        "WIKI-OCC-1764",
+        "WIKI-OCC-2251",
+        "WIKI-OCC-2478",
+        "WIKI-OCC-2592"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0042"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ring"
+      ],
+      "note": "Ringette Canada publishes independent rules. Preserve named tournaments and classes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-92afd6429abfd03f",
+      "sourceLabel": "Sans skates",
+      "sourceOccurrences": [
+        "WIKI-OCC-0854"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "broom",
+        "sponge"
+      ],
+      "note": "Equipment qualifier covering multiple standalone game types.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-52e0986f502d9a9f",
+      "sourceLabel": "Broomball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0855",
+        "WIKI-OCC-2246"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0043"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "broom"
+      ],
+      "note": "Canada federation publishes a distinct ruleset. Keep event divisions and international rules explicit.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d3cfe0d6b737b907",
+      "sourceLabel": "Moscow broomball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0856"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "broom"
+      ],
+      "note": "Need a locally scoped league or archive to establish the named Moscow format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cee5232c95d152eb",
+      "sourceLabel": "Spongee",
+      "sourceOccurrences": [
+        "WIKI-OCC-0857",
+        "WIKI-OCC-2250"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "sponge"
+      ],
+      "note": "Winnipeg community source documents a named regional variant. Verify its edition and local league scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1f44313b4134fb7e",
+      "sourceLabel": "Power hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-0858",
+        "WIKI-OCC-2284"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "power"
+      ],
+      "note": "International Powerchair Hockey establishes governing rules and classification. Retain its indoor context separately from ice games.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-21aa71e50117e5da",
+      "sourceLabel": "Ring-goal",
+      "sourceOccurrences": [
+        "WIKI-OCC-0859",
+        "WIKI-OCC-2441",
+        "WIKI-OCC-2591"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find an institutional or community rules document for this exact variant before mapping.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d5d141c11a1a769c",
+      "sourceLabel": "Roller hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-0860"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "roll",
+        "inline"
+      ],
+      "note": "Umbrella includes rink and inline formats with distinct rules, equipment and competition systems.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Sledge hockey",
+      "pageUrl": "https://www.paralympic.org/ice-hockey/rules",
+      "creator": null,
+      "description": "Governing resource is a lead to event photo coverage. Confirm action image ownership and use rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

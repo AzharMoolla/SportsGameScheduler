@@ -1,0 +1,41 @@
+{
+  "schemaVersion":1,
+  "batch":244,
+  "status":"pass_bounded_overview_descriptions_and_FIP_permission_park",
+  "reviewedAtUtc":"2026-12-20T20:52:58Z",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "productionEligible":false,
+  "producerUnchanged":true,
+  "inputs":[
+    {"path":"docs/atlas-goalball-guide-facts-240.json","sha256":"7b949608bcc803916b07108aa1c8ebdbbb084d829f1d084cef61dc44d2dc74e1"},
+    {"path":"docs/atlas-goalball-guide-facts-240.md","sha256":"ac62fad9d4f128b2ba7347c6f283bab862518013f5158bc7390ecea1c98c26d9"},
+    {"path":"docs/atlas-padel-watch-delta-241.json","sha256":"a3c88c5c218efe3efaeccf1478ad5d27fdfb3ca7db6d921a99b0be95a7a9c904"},
+    {"path":"docs/atlas-padel-watch-delta-241.md","sha256":"7b5c8fe00421fa000c0ca96911af38684cd8168574459c7e56643ddc4908938b"}
+  ],
+  "checks":[
+    {"producer":240,"result":"All six short paraphrases match the official overview: scoring at63, three-player description at55, eyeshades/audible ball/tactile markings at52, spectator silence at53. Accepted as descriptions made by this unversioned overview only, not six verified current-rule facts. No additional overview statistics or historical facts retained."},
+    {"producer":240,"result":"Rules landing identifies2025v2 alongside older versions but no rulebook body, effective date or2027 adoption was checked. AI-translation notice is visible on both inspected IBSA pages; independent language review remains held. Copyright footer supplies no open reuse licence. No approved guide, classification universality or consumer clearance follows."},
+    {"producer":241,"result":"FIP legal route independently supports the conservative copying/retransmission/extraction permission park at Ownership and Use items1–2. This is a project acquisition hold, not a legal conclusion. QA opened terms only, without provider/event/rights payload acquisition or alternative route."},
+    {"producer":241,"result":"Selected JSON/MD retain URL/status/locators and empty rights/country/audience/event arrays, with retainedFipPayloadValues zero. URL slug text is provenance, not an accepted structured rights observation. All19G20 entitlement/playback cases remain unknown."},
+    {"producer":"both","result":"Selected files contain minimal candidate notes or policy references, no raw bodies/media or explicit private payload markers. Producer ledger arithmetic supports240one query/three opens and241two queries/four opens. Historical tool execution was not replayed;241 discloses policy and RedBull in the same last call, with no later call claimed. Underlying dispatch order was not verified. This review is not repository-wide DLP or source permission clearance."}
+  ],
+  "qaRequests":[
+    {"url":"https://ibsasport.org/goalball","result":"readable_overview","locators":"52–55,63,159–161"},
+    {"url":"https://ibsasport.org/goalball/rules-and-downloads","result":"readable_version_metadata_only","locators":"44,54–60,146–148"},
+    {"url":"https://www.padelfip.com/legal/","result":"readable_permission_hold","locators":"11–18"}
+  ],
+  "qaOpenAttempts":3,
+  "qaSearchQueries":0,
+  "qaOpenBudget":4,
+  "requestMeaning":"Declared tool operations, not HTTP requests, tokens or billed cost; three opens were listed in one call, dispatch sequencing unknown",
+  "overviewDescriptionsSupported":6,
+  "verifiedCurrentRuleFacts":0,
+  "remainingHolds":["Versioned rulebook/effective date and2027 adoption","Independent language review","Applicable reuse permission and editorial approval","FIP acquisition permission","Country-specific viewing entitlement and playback"],
+  "canonicalImports":0,
+  "verifiedConsumerWatchLinks":0,
+  "completeCountryBaselines":0,
+  "mediaFetches":0,
+  "databaseWrites":0,
+  "wholeQuestionClosure":false
+}

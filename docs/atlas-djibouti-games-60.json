@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "batch": 60,
+  "queueId": "NEXT36-03",
+  "startedAt": "2026-12-17T21:09:40Z",
+  "finishedAt": "2026-12-17T21:12:06.308Z",
+  "scope": "Three Djibouti named-game pair decisions beyond Shax; bounded research-only partial outcome",
+  "canonicalSportId": null,
+  "canonicalRulesetId": null,
+  "canonicalAliasTargetId": null,
+  "promotionEligible": false,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "completedWholeQuestion": false,
+  "countryBaselineComplete": false,
+  "earnedPoints": 0,
+  "budget": {
+    "maxPrimaryTextOpens": 12,
+    "primaryTextOpens": 7,
+    "searchQueries": 5,
+    "maxSearchQueries": 5,
+    "readableDestinations": 4,
+    "failedOrChallengedDestinations": 3,
+    "mediaFetches": 0,
+    "downloads": 0,
+    "spend": 0
+  },
+  "comparison": {
+    "archiveLabels": 745,
+    "aliasRows": 26,
+    "currentRouteCount": 20,
+    "currentIndexUrlGroups": 1670,
+    "normalizer": "scripts/atlas/reconcile-sources.mjs normalizeUrl; existing source IDs reused before hash proposal",
+    "method": "NFKD accent-insensitive case/punctuation exact label equality across raw observed forms; no substring identity joins",
+    "sourceIndexRegenerated": false,
+    "moreSportsProposalCount": 9,
+    "sourceIndexNote": "1670 groups measured at this read; index is concurrently maintained. No index edits by this task."
+  },
+  "inputHashes": [
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a"
+    },
+    {
+      "file": "docs/data/atlas-taxonomy-review.json",
+      "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "c477e97acab131b7b69c38eb1ee44c2e5cc01095435495c6b8faeb0250cd6e30"
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35"
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc"
+    }
+  ],
+  "searchLog": [
+    "Djibouti jeux traditionnels \"riyo\" \"gocos\"",
+    "Djibouti jeux traditionnels xabuxa xambaaro cayla",
+    "Djibouti \"gocos\" \"koqso\" règles",
+    "Djibouti \"xambaaro\" \"cayla\" jeu",
+    "Djibouti \"riyo\" \"xabuxa\" règles jeu"
+  ],
+  "sources": [
+    {
+      "id": "POLICY",
+      "url": "https://www.journalofficiel.dj/wp-content/uploads/2026/01/Politique-nationale-de-la-Jeunesse-et-de-la-Culture.pdf",
+      "normalizedUrl": "https://www.journalofficiel.dj/wp-content/uploads/2026/01/Politique-nationale-de-la-Jeunesse-et-de-la-Culture.pdf",
+      "stagingSourceId": "atlas-url-bf57be9fa8e645d3f66f",
+      "sourceIdOrigin": "existing_index",
+      "existingIndexReferences": [
+        {
+          "file": "docs/atlas-global-expansion-19a.json",
+          "pointer": "/leads/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-19a.json",
+          "pointer": "/leads/3/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-validation-19.json",
+          "pointer": "/rowReconciliation/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-next-research-batches-36.json",
+          "pointer": "/definitions/2/evidence/sourceUrl",
+          "role": "research_reference"
+        }
+      ],
+      "canonicalSourceId": null,
+      "authorityLayer": "Djibouti official-journal hosted national policy",
+      "access": "failed_open_search_text_only",
+      "pointer": "Indexed page 58 / printed page 55, Jeux traditionnels; body open failed",
+      "summary": "Indexed policy names riyo ka dhalis/xabuxa, gocos/koqso and xambaaro/cayla, describing the parenthetical forms as Afar. Search text suggests board versus physical-game categories. All pairing and category evidence remains search-only; PDF path is not a verified publication date.",
+      "publishedDate": null,
+      "permission": "Unreviewed; reading public text does not authorize republication or automated acquisition."
+    },
+    {
+      "id": "ADA",
+      "url": "https://www.lanation.dj/jeux-dete-phase-eliminatoire-a-adaillou/",
+      "normalizedUrl": "https://www.lanation.dj/jeux-dete-phase-eliminatoire-a-adaillou/",
+      "stagingSourceId": "atlas-url-6f27da6d4df357cfa040",
+      "sourceIdOrigin": "shared_normalizer_sha256_proposal",
+      "existingIndexReferences": [],
+      "canonicalSourceId": null,
+      "authorityLayer": "Local press report explicitly attributed to SES",
+      "access": "inspected_text",
+      "pointer": "lines 28,34-40",
+      "summary": "Historical Adaillou report lists xabouxxa, QafarKoqsso or Goos, and riya-gadalis. No mechanics or universal name equivalence supplied.",
+      "publishedDate": "2023-08-01",
+      "permission": "Unreviewed; reading public text does not authorize republication or automated acquisition."
+    },
+    {
+      "id": "ARTA",
+      "url": "https://www.lanation.dj/la-tournee-pour-la-promotion-des-jeux-de-societe-traditionnels-fait-cap-sur-arta/",
+      "normalizedUrl": "https://www.lanation.dj/la-tournee-pour-la-promotion-des-jeux-de-societe-traditionnels-fait-cap-sur-arta/",
+      "stagingSourceId": "atlas-url-7c8028f221815d43f976",
+      "sourceIdOrigin": "shared_normalizer_sha256_proposal",
+      "existingIndexReferences": [],
+      "canonicalSourceId": null,
+      "authorityLayer": "Local reporting of MJC cultural-safeguarding mission",
+      "access": "inspected_text",
+      "pointer": "lines 27,35-49",
+      "summary": "MJC mission visited Arta, Wea and Damerjok community centres in August 2022. Report lists BUB, RIYO-KADHALIS, GOOS and XABARO alongside Shax. No rule or pair explanation.",
+      "publishedDate": "2022-08-24",
+      "permission": "Unreviewed; reading public text does not authorize republication or automated acquisition."
+    },
+    {
+      "id": "NORD",
+      "url": "https://www.lanation.dj/la-caravane-de-promotion-et-de-sauvegarde-des-jst-se-poursuit-dans-les-regions-du-nord/",
+      "normalizedUrl": "https://www.lanation.dj/la-caravane-de-promotion-et-de-sauvegarde-des-jst-se-poursuit-dans-les-regions-du-nord/",
+      "stagingSourceId": "atlas-url-e8f14935eafd80483c94",
+      "sourceIdOrigin": "shared_normalizer_sha256_proposal",
+      "existingIndexReferences": [],
+      "canonicalSourceId": null,
+      "authorityLayer": "Local reporting of MJC cultural-safeguarding mission",
+      "access": "inspected_text",
+      "pointer": "lines 225,232-243",
+      "summary": "Tadjourah mission report lists RIYO-KADHALIS, GOOS, Xabuxxa, Xambaro and Cayla, but does not map variants or define mechanics. It describes planned documentation and educational kits. A stated UNESCO objective is not inscription evidence.",
+      "publishedDate": "2022-08-25",
+      "permission": "Unreviewed; reading public text does not authorize republication or automated acquisition."
+    },
+    {
+      "id": "UNESCO-PROJECT",
+      "url": "https://ich.unesco.org/fr/projets/sauvegarde-des-jeux-traditionnels-des-communautes-afar-et-somali-dans-la-corne-de-l-afrique-00038",
+      "normalizedUrl": "https://ich.unesco.org/fr/projets/sauvegarde-des-jeux-traditionnels-des-communautes-afar-et-somali-dans-la-corne-de-l-afrique-00038",
+      "stagingSourceId": "atlas-url-e3ecb10b7b0a5ad8743b",
+      "sourceIdOrigin": "existing_index",
+      "existingIndexReferences": [
+        {
+          "file": "docs/atlas-global-expansion-19a.json",
+          "pointer": "/leads/14/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-expansion-19a.json",
+          "pointer": "/leads/14/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-global-validation-19.json",
+          "pointer": "/rowReconciliation/14/url",
+          "role": "research_reference"
+        }
+      ],
+      "canonicalSourceId": null,
+      "authorityLayer": "UNESCO project landing",
+      "access": "human_challenge_no_bypass",
+      "pointer": "six-line challenge body",
+      "summary": "Content not inspected; search preview remains a discovery lead. No retry, account or challenge bypass.",
+      "publishedDate": null,
+      "permission": "Unreviewed; reading public text does not authorize republication or automated acquisition."
+    },
+    {
+      "id": "UNESCO-NEWSLETTER",
+      "url": "https://ich.unesco.org/doc/src/00384-FR.pdf",
+      "normalizedUrl": "https://ich.unesco.org/doc/src/00384-FR.pdf",
+      "stagingSourceId": "atlas-url-a9ed3c11d97687d34477",
+      "sourceIdOrigin": "shared_normalizer_sha256_proposal",
+      "existingIndexReferences": [],
+      "canonicalSourceId": null,
+      "authorityLayer": "UNESCO newsletter destination",
+      "access": "human_challenge_no_bypass",
+      "pointer": "six-line challenge body",
+      "summary": "Content not inspected; search preview remains a discovery lead. No retry, account or challenge bypass.",
+      "publishedDate": null,
+      "permission": "Unreviewed; reading public text does not authorize republication or automated acquisition."
+    },
+    {
+      "id": "OHINATA",
+      "url": "https://jambo.africa.kyoto-u.ac.jp/kiroku/asm_suppl/abstracts/pdf/ASM_s41/4.Ohinata.pdf",
+      "normalizedUrl": "https://jambo.africa.kyoto-u.ac.jp/kiroku/asm_suppl/abstracts/pdf/ASM_s41/4.Ohinata.pdf",
+      "stagingSourceId": "atlas-url-48d9188d07b9c1718ba1",
+      "sourceIdOrigin": "shared_normalizer_sha256_proposal",
+      "existingIndexReferences": [],
+      "canonicalSourceId": null,
+      "authorityLayer": "University-hosted article by Fumiko Ohinata, UNESCO Nairobi Office; historical project account",
+      "access": "inspected_text",
+      "pointer": "PDF pages 4-5 / printed 38-39, lines 123-171",
+      "summary": "2010 article describes CERD fieldwork in 2007-08 and Paix et Lait educational material in Afar, French and Somali. It identifies Riyo ka dhalis as a board game and Koos as a ball game; variants were documented. The manual itself was not read or downloaded.",
+      "publishedDate": "2010-03",
+      "permission": "Unreviewed; reading public text does not authorize republication or automated acquisition."
+    }
+  ],
+  "records": [
+    {
+      "id": "DJ60-01",
+      "labels": [
+        "riyo ka dhalis",
+        "xabuxa"
+      ],
+      "observedForms": [
+        "Riyo ka dhalis",
+        "RIYO-KADHALIS",
+        "riya-gadalis",
+        "xabuxa",
+        "xabouxxa",
+        "Xabuxxa"
+      ],
+      "decision": "source_attributed_pair_candidate_unresolved",
+      "authoritySources": [
+        "POLICY",
+        "ADA",
+        "ARTA",
+        "NORD",
+        "OHINATA"
+      ],
+      "context": "Riyo ka dhalis has inspected historical board-game context. Xabuxa pairing remains policy-search-only; other spellings are retained observations, not accepted aliases.",
+      "familyCandidates": [],
+      "rules": "No sowing, capture, board geometry or victory rule inspected; no Mancala/Oware merge.",
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalAliasTargetId": null,
+      "promotionEligible": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "originalScript": {
+        "observed": "Latin script only in inspected French/English material",
+        "nativeLanguageOriginal": null,
+        "transliterationReview": "Somali/Afar attribution in unread policy search text; no independent native-language or community review"
+      },
+      "archiveExactMatches": [],
+      "aliasInventoryExactMatches": [],
+      "routeExactMatches": [],
+      "moreSportsExactMatches": []
+    },
+    {
+      "id": "DJ60-02",
+      "labels": [
+        "gocos",
+        "koqso"
+      ],
+      "observedForms": [
+        "gocos",
+        "koqso",
+        "QafarKoqsso",
+        "Goos",
+        "GOOS",
+        "Koos"
+      ],
+      "decision": "source_attributed_pair_candidate_unresolved",
+      "authoritySources": [
+        "POLICY",
+        "ADA",
+        "ARTA",
+        "NORD",
+        "OHINATA"
+      ],
+      "context": "ADA explicitly links QafarKoqsso with Goos in its report. Ohinata calls Koos a ball game. Neither establishes that every spelling denotes one ruleset; gocos/koqso remains policy-search-only.",
+      "familyCandidates": [],
+      "rules": "No ball, team, field, score or victory specifications inspected.",
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalAliasTargetId": null,
+      "promotionEligible": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "originalScript": {
+        "observed": "Latin script only in inspected French/English material",
+        "nativeLanguageOriginal": null,
+        "transliterationReview": "Somali/Afar attribution in unread policy search text; no independent native-language or community review"
+      },
+      "archiveExactMatches": [],
+      "aliasInventoryExactMatches": [],
+      "routeExactMatches": [],
+      "moreSportsExactMatches": []
+    },
+    {
+      "id": "DJ60-03",
+      "labels": [
+        "xambaaro",
+        "cayla"
+      ],
+      "observedForms": [
+        "xambaaro",
+        "cayla",
+        "Xambaro",
+        "Cayla",
+        "XABARO"
+      ],
+      "decision": "source_attributed_pair_candidate_unresolved",
+      "authoritySources": [
+        "POLICY",
+        "ARTA",
+        "NORD"
+      ],
+      "context": "Inspected cultural report lists Xambaro and Cayla without explicit equivalence. XABARO is a separate raw observed spelling; association with xambaaro is unverified.",
+      "familyCandidates": [],
+      "rules": "No mechanics inspected; no wrestling or other sport identity inferred.",
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalAliasTargetId": null,
+      "promotionEligible": false,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "originalScript": {
+        "observed": "Latin script only in inspected French/English material",
+        "nativeLanguageOriginal": null,
+        "transliterationReview": "Somali/Afar attribution in unread policy search text; no independent native-language or community review"
+      },
+      "archiveExactMatches": [],
+      "aliasInventoryExactMatches": [],
+      "routeExactMatches": [],
+      "moreSportsExactMatches": []
+    }
+  ],
+  "holds": [
+    "Unread policy body and UNESCO challenges prevent full source inspection.",
+    "Obtain readable CERD/Paix et Lait rule descriptions through an already-public authorized text route; no full-book acquisition approved.",
+    "Native-language/community review of original terms and source-scoped equivalence required.",
+    "No current fixtures, gender eligibility or popularity inferred from historical projects or participation.",
+    "No complete Djibouti baseline or new canonical sport claimed."
+  ],
+  "additionalSearchOnlyLead": {
+    "url": "https://ich.unesco.org/doc/src/Rapport%20p%C3%A9riodique%20sign%C3%A9%20-%20Rapport%20p%C3%A9riodique-62597.pdf#page=6",
+    "status": "search_only_not_opened_after_host_challenges",
+    "summary": "Indexed periodic-report excerpt names Riyo ka dhalis ou Xabuxa in an inventory. Does not establish UNESCO international inscription or rules.",
+    "normalizedUrl": "https://ich.unesco.org/doc/src/Rapport%20p%C3%A9riodique%20sign%C3%A9%20-%20Rapport%20p%C3%A9riodique-62597.pdf#page=6",
+    "stagingSourceId": "atlas-url-5984011937bcb5603f4d",
+    "sourceIdOrigin": "shared_normalizer_sha256_proposal",
+    "canonicalSourceId": null
+  },
+  "evidenceLimit": "Three La Nation pages are one publisher; MJC and SES attributions are retained. University hosting does not make the historical article a current governing rulebook. No three independent rule authorities claimed."
+}

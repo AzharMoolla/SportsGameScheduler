@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "batch": 293,
+  "asOfUtc": "2026-12-20T22:24:54.179Z",
+  "status": "independent_metadata_QA_complete_calendar_direct_validation_held",
+  "estimatedSizePoints": 1,
+  "earnedPoints": 0,
+  "completedObjectives": [],
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "consumerEligible": false,
+  "overlayOnly": true,
+  "producerFilesUnchanged": true,
+  "producerFileHashes": {
+    "algorithm": "SHA-256",
+    "meaning": "Current raw local file bytes at QA; not historical input hashes or remote-response proof",
+    "files": {
+      "atlas-naginata-calendar-delta-291.json": "1fc7e13d861ef509ceb91505c086a0c1f1550b900f9beb37308c2a7d4e4b63d9",
+      "atlas-naginata-calendar-delta-291.md": "5203e2430fc534b15e141d76820bb98bba2a7258ba88b7c54b8af4795da632c6",
+      "atlas-sepaktakraw-photo-metadata-292.json": "56d9b4b4bde05532fc125ce1bcfba04c159a474d2313bfd3bb9f2dd82c85c4fb",
+      "atlas-sepaktakraw-photo-metadata-292.md": "b7fdc6d08b3627acc0176125028076ba94fe57a4b294b35a87d20b4039338931"
+    }
+  },
+  "localChecks": {
+    "observationCount": true,
+    "candidateCount": true,
+    "zeroPoints": true,
+    "producer291GatesClosed": true,
+    "observationGatesClosed": true,
+    "producer292GatesClosed": true,
+    "consumerGatesClosed": true,
+    "candidateHashMatches": true,
+    "viewingUnknown": true
+  },
+  "candidateHashRecomputed": "cd01a16cd28db0f5e661e00470fa793364eb1bd29ee3fa9af08ad882c4527ea1",
+  "historicalProofLimits": [
+    "291 has aggregate two queries/four failed text opens but no per-attempt target ledger; exact historical attempt-to-target mapping unavailable.",
+    "291 omits input-file hashes. Current hashes here cannot reconstruct historical hashes.",
+    "291 overlap/holds/prior-review assertions and 292 targeted overlap were not independently rerun; referenced files outside bounded inspection.",
+    "No remote full-response archive; current tool references and line locators describe QA observations only."
+  ],
+  "requestLedger": {
+    "meaning": "Tool operations, not underlying HTTP requests",
+    "queries": 0,
+    "textOpens": 3,
+    "targetedFinds": 0,
+    "maximumQueries": 0,
+    "maximumTextOpens": 3,
+    "maximumTargetedFinds": 1,
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://internationalnaginata.org/wpinf/2026/08/16/key-dates-and-information-for-2027/",
+        "result": "Internal Error; inaccessible via tool",
+        "toolReference": "turn1339view0"
+      },
+      {
+        "attempt": 2,
+        "target": "https://internationalnaginata.org/wpinf/competition/",
+        "result": "Internal Error; inaccessible via tool",
+        "toolReference": "turn1339view1"
+      },
+      {
+        "attempt": 3,
+        "target": "https://commons.wikimedia.org/wiki/File:Vietnam_and_Laos_in_King%27s_Cup_Sepak_Takraw.jpg",
+        "result": "Readable file-page text; apostrophe spelling redirect",
+        "toolReference": "turn1339view2",
+        "revisionObserved": 1173884323
+      }
+    ],
+    "stopReason": "Three text opens exhausted; licence present so no FIND needed. No alternative acquisition."
+  },
+  "calendarValidation": {
+    "producerObservationCount": 2,
+    "evidenceRetained": "search_index_excerpt_only",
+    "directValidationSucceeded": false,
+    "currentness": "UNVERIFIED",
+    "authority": "UNVERIFIED",
+    "reuse": "UNVERIFIED",
+    "venues": "UNVERIFIED",
+    "times": "UNVERIFIED",
+    "categories": "UNVERIFIED",
+    "datesIndependentlyVerified": false,
+    "parentObservationsPromoted": 0,
+    "note": "Failed opens neither confirm nor contradict dates; no expansion or eligibility change."
+  },
+  "photoMetadataValidation": {
+    "candidateId": "PHOTO292-SEPAKTAKRAW-01",
+    "fileSpecificLicenceConfirmed": true,
+    "licenceObserved": "CC BY-SA 3.0 Unported",
+    "licenceLocator": "turn1339view2 lines128-141 and212-213",
+    "authorDeclarationConfirmed": true,
+    "authorObserved": "B20180",
+    "sourceDeclarationConfirmed": true,
+    "sourceObserved": "Own work",
+    "descriptionDeclarationConfirmed": true,
+    "descriptionObserved": "Vietnam and Laos in King's Cup Sepak Takraw",
+    "dateDeclarationConfirmed": true,
+    "dateObserved": "2011-09-12",
+    "descriptionAuthorDateSourceLocator": "turn1339view2 lines120-123",
+    "revisionConfirmed": true,
+    "revisionObserved": 1173884323,
+    "revisionLocator": "turn1339view2 line245",
+    "declaredDimensionsConfirmed": true,
+    "dimensions": [
+      2112,
+      2816
+    ],
+    "fileSizeObserved": "1.36 MB",
+    "mimeTypeObserved": "image/jpeg",
+    "sizeLocator": "turn1339view2 lines101-103",
+    "footerLicenceUsed": false,
+    "ownershipVerified": false,
+    "sceneVerified": false,
+    "visualQualityVerified": false,
+    "personalityRightsReviewed": false,
+    "rightsReviewed": false,
+    "designApproved": false,
+    "intendedUseApproved": false,
+    "assetBytesObtained": false,
+    "attributionReview": "Draft includes credit/file/licence links and modification notice; intended-use and adaptation ShareAlike review remain held.",
+    "result": "Metadata declarations corroborated; ownership and scene unverified."
+  },
+  "viewing": {
+    "fieldsAssessed": 19,
+    "unknownFields": 19,
+    "verifiedFields": 0,
+    "status": "all_unknown"
+  },
+  "remainingHolds": [
+    "Calendar direct currentness, authority, reuse, venue/time/category evidence",
+    "Photo scene/quality/ownership/personality/publicity and intended-use rights review",
+    "Attribution/ShareAlike, design and owner use approval"
+  ],
+  "operations": {
+    "databaseWrites": false,
+    "gitOperations": false,
+    "indexMutation": false,
+    "tests": false,
+    "uiChanges": false,
+    "spend": false,
+    "outreach": false,
+    "jobs": false,
+    "mediaOpens": 0,
+    "mediaDownloads": 0,
+    "artGeneration": 0,
+    "imagesSent": 0
+  },
+  "executionNote": "Initial Python invocation unavailable; no script ran and no files were written by that invocation. Node used for local checks and receipt writing."
+}

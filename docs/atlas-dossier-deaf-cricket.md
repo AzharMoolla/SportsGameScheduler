@@ -1,0 +1,37 @@
+# Deaf cricket research dossier
+
+Reviewed 27 December 2026. Accepted candidate `WIKI-6ccfb5cf3764482c`,
+frozen occurrences `WIKI-OCC-0434` and `WIKI-OCC-2304`. First review [WIKI-I020](data/atlas-wiki-i020-first-review.json), pack `WIKI-D088`.
+The selected match is Western Australia vs. New South Wales in the men’s Deaf and Hard of Hearing grand final at the 2026 Australian NCIC. No archive match is mapped for this candidate.
+
+| Facet | Evidence and coverage |
+| --- | --- |
+| Identity | Deaf cricket retains cricket’s batting, bowling and fielding structure, with hearing eligibility and on-field arrangements specified by the competition. This fixture is the 2026 NCIC men’s Deaf and Hard of Hearing draw. [Cricket Australia disability programme](https://www.cricket.com.au/social-impact-and-sustainability/diversity-and-inclusion/cricketers-with-a-disability), [Cricket NSW final results](https://www.cricketnsw.com.au/news/4439847/title-triumph-caps-strong-ncic-campaign) |
+| History | WA’s deaf cricket community has documented earlier state teams and national representation. Cricket Australia named a national squad for the Deaf World Cup in 2024. The discipline’s global founding date remains open. [ABC history of WA’s Deaf Society](https://www.abc.net.au/news/2023-07-31/wa-association-of-the-deaf-began-with-mary-jane-levitzke/102616686), [Cricket Australia Deaf World Cup squad](https://www.cricket.com.au/news/3896143/cricket-australia-announces-australian-deaf-squad-for-upcoming-world-cup) |
+| Rules | This men’s final uses 20 overs per side. Cricket Australia’s international eligibility reporting describes a hearing-loss threshold and play without hearing aids or implants. The exact 2026 NCIC eligibility document remains to be verified. [NSW final result](https://www.cricketnsw.com.au/news/4439847/title-triumph-caps-strong-ncic-campaign), [Australian national-team eligibility report](https://www.abc.net.au/news/2022-06-10/nick-budden-australian-deaf-cricket-team/101141136) |
+| Beginner guide | Read the run chase and remaining balls as in other T20 cricket. Watch fielders and batters communicate through signals and position changes. Individual experiences may differ, so use athlete accounts and the organizer’s event rules. [ECB athlete account](https://www.ecb.co.uk/news/4039719), [NSW game report](https://www.cricketnsw.com.au/news/4439847/title-triumph-caps-strong-ncic-campaign) |
+| Organizations and competitions | Cricket Australia runs the NCIC with state associations. The men’s and women’s Deaf and Hard of Hearing divisions have different formats. The Deaf World Cup is a separate national-team event. [Australian edition draw notes](https://vic.taverners.org.au/2026/01/10/2026-ncic-getting-underway-from-12-16-january/), [Cricket Australia Deaf World Cup squad](https://www.cricket.com.au/news/3896143/cricket-australia-announces-australian-deaf-squad-for-upcoming-world-cup) |
+| Calendar and precision | Cricket Australia's fixture card lists January 16, 2026 at 14:30 AWST in `Australia/Perth`, 06:30 UTC. Actual first ball remains open. [Exact organizer scorecard](https://www.playhq.com/cricket-australia/org/cricket-australia-state-competitions/summer-202526/ncic-deaf-and-hard-of-hearing-men/game-centre/42c7f27c) |
+| Venue | UWA Sports Park West at UWA Sports Park (McGillivray Oval), Perth. The official schedule supplies its map pin. [Exact organizer scorecard](https://www.playhq.com/cricket-australia/org/cricket-australia-state-competitions/summer-202526/ncic-deaf-and-hard-of-hearing-men/game-centre/42c7f27c), [Official map pin](https://maps.google.com/?q=-31.9537826133991,115.787433385849) |
+| Titles and athletes | Western Australia chased 194 for six with 197 for three in 18.4 overs, a seven-wicket victory with eight balls left. Muhammad Faizan Khan hit 92 off 47 for NSW. [Cricket NSW final report](https://www.cricketnsw.com.au/news/4439847/title-triumph-caps-strong-ncic-campaign), [Exact organizer scorecard](https://www.playhq.com/cricket-australia/org/cricket-australia-state-competitions/summer-202526/ncic-deaf-and-hard-of-hearing-men/game-centre/42c7f27c) |
+| Viewing | WA Cricket and Cricket Victoria announced that every 2026 NCIC match would stream on Cricket Australia’s YouTube channel. The men’s Deaf final asset still needs independent title, date and team confirmation. Region-specific replay and playback remain open. [WA Cricket announcement](https://www.wacricket.com.au/news/4434254/a-landmark-moment-for-wa-as-national-cricket-inclusion-championships-get-underway), [Cricket Victoria announcement](https://www.cricketvictoria.com.au/news/all-abilities-cricket/four-victorian-teams-head-west-for-2026-national-cricket-inclusion-championships/) |
+| Audience | WA Cricket documented 59 matches across the entire NCIC. Store this with the edition. Final attendance, streaming reach and market share remain unknown. [WA Cricket edition report](https://www.wacricket.com.au/news/4434254/a-landmark-moment-for-wa-as-national-cricket-inclusion-championships-get-underway) |
+| Photo lead | ABC credits Cricket Australia / Luke Williams for its image of deaf cricketer Shahrukh Syed in WACA-organized cricket before the 2022 International Cricket Inclusion Series. Open reuse permission remains unverified. Keep the credit and permission hold. [Credited photo and context](https://www.abc.net.au/news/2022-03-25/syed-inspired-pakistan-series-prepares-for-comeback-in-brisbane/100939750) |
+| Discovery context | Connect through T20 run rate, boundary scoring and team tactics. Use the discipline guide to explain competition-specific eligibility and visual communication. The NCIC broadcast announcement is shared. Fixture video, rules and scores stay separate. [Cricket dossier](atlas-dossier-cricket.md), [Blind cricket research](atlas-dossier-blind-cricket.md) |
+
+## Viewing coverage
+
+Every country in the [40-market panel](data/atlas-wiki-research-plan.json) appears once. Recording a local provider or public asset leaves current playback as a separate field.
+
+| Markets | Scoped evidence and destination |
+| --- | --- |
+| AU | WA Cricket and Cricket Victoria published Australian edition-wide live coverage through Cricket Australia’s YouTube channel. An exact final listing and current replay entitlement remain unverified. [WA Cricket event watch announcement](https://www.wacricket.com.au/news/4434254/a-landmark-moment-for-wa-as-national-cricket-inclusion-championships-get-underway) |
+| AE AR AT BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN IT JP KE KR LU MA MX NG NL NO NZ PL PT QA RU SA SE TR US ZA | Local rights, exact provider and playable destination remain unknown in these countries. Keep the Australian edition announcement scoped to its published evidence. [WA Cricket coverage](https://www.wacricket.com.au/news/4434254/a-landmark-moment-for-wa-as-national-cricket-inclusion-championships-get-underway) |
+
+## Maintenance
+
+Keep one NCIC edition identifier and distinct draw and fixture keys for the Deaf and Hard of Hearing final and other finals. Recheck match-scoped viewing and keep the scheduled start separate from the first ball.
+
+## Ballarat 2027
+
+The provisional draw has 13 men's and seven women's Deaf and Hard of Hearing slots. Store their draws separately from the other classifications and the showcase. Cricket Victoria announces tournament streams on Cricket Australia's YouTube channel. Each match player and overseas availability remain open. [2027 fixture and rights receipt](atlas-ncic-ballarat-2027-bundle.json)

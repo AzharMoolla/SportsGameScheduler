@@ -1,0 +1,2759 @@
+{
+  "schemaVersion": 1,
+  "batch": "atlas-run-benchmark-80",
+  "asOfUtc": "2026-12-17T21:58:22.624Z",
+  "offline": true,
+  "independentQARequired": true,
+  "earnedPoints": 0,
+  "inputs": [
+    {
+      "path": "docs/atlas-four-hour-status.json",
+      "sha256": "9c3a79d70e840dc07614b1c6e7d66d0159ddb3be8dfa082de84c071f469f7cc5",
+      "updatedAt": "2026-12-17T21:58:00.046Z"
+    },
+    {
+      "path": "docs/atlas-frozen-benchmark-49.json",
+      "sha256": "34d83754b0ca7771f32a13ff090bb2c6c9c1d998c90ebb607d8ada777ae2ccb6",
+      "asOf": "2026-12-17T12:34:07.650Z"
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "55d8023507d180171b6db5b29e19b754ff801899a4300ff54cb1bcc3e35c9a74"
+    }
+  ],
+  "global": {
+    "acceptedObjectives": 39,
+    "earnedPoints": 98,
+    "windowDeltaObjectives": 1,
+    "windowDeltaPoints": 2,
+    "sourceUrlGroups": 1741,
+    "canonicalPromotions": 0,
+    "imports": 0
+  },
+  "previous": {
+    "acceptedObjectives": 38,
+    "earnedPoints": 96,
+    "sourceUrlGroups": 1630
+  },
+  "counterTotals": {
+    "producerOpens": {
+      "sum": 176,
+      "coverage": 26,
+      "denominator": 28,
+      "missingBatches": [
+        69,
+        75
+      ]
+    },
+    "producerQueries": {
+      "sum": 62,
+      "coverage": 27,
+      "denominator": 28,
+      "missingBatches": [
+        69
+      ]
+    },
+    "qaOpens": {
+      "sum": 63,
+      "coverage": 26,
+      "denominator": 28,
+      "missingBatches": [
+        69,
+        75
+      ]
+    },
+    "qaQueries": {
+      "sum": 3,
+      "coverage": 25,
+      "denominator": 28,
+      "missingBatches": [
+        55,
+        69,
+        75
+      ]
+    },
+    "producerExplicitFailedOpenResponses": {
+      "sum": 27,
+      "coverage": 13,
+      "denominator": 28,
+      "missingBatches": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        60,
+        69,
+        70,
+        71,
+        72,
+        75,
+        76,
+        77,
+        78,
+        79
+      ]
+    },
+    "qaExplicitFailedOpenResponses": {
+      "sum": 10,
+      "coverage": 10,
+      "denominator": 28,
+      "missingBatches": [
+        52,
+        54,
+        55,
+        56,
+        59,
+        60,
+        61,
+        66,
+        67,
+        68,
+        69,
+        70,
+        72,
+        75,
+        76,
+        77,
+        78,
+        79
+      ]
+    }
+  },
+  "rows": [
+    {
+      "batch": 51,
+      "label": "Andada",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-andada-research-51.json",
+        "sha256": "375a9d84fd7dbca7406ab608e16913707c55c588b5901c6b2bb08464e38a3d28",
+        "recordedAsOf": null,
+        "budget": {
+          "maximumPrimaryTextOpens": 10,
+          "primaryTextOpenAttempts": 9,
+          "webOpenOrClickAttempts": 8,
+          "directHttpTextAttempts": 1,
+          "uniqueTextTargets": 6,
+          "maximumQueries": 4,
+          "searchQueries": 4,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "previews": 0,
+          "spend": 0,
+          "httpRequestCount": null,
+          "measurementNote": "Tool-level requested URL attempts counted, including failed and repeated opens. Browser/search infrastructure request totals are unknown. Search snippets are discovery pointers, not independent evidence."
+        },
+        "opens": {
+          "value": 9,
+          "field": "primaryTextOpenAttempts"
+        },
+        "openCap": {
+          "value": 10,
+          "field": "maximumPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 4,
+          "field": "searchQueries"
+        },
+        "queryCap": {
+          "value": 4,
+          "field": "maximumQueries"
+        },
+        "failedOpenResponses": null,
+        "result": "partial_ruleset_capsule_terminal_condition_and_original_evidence_held",
+        "clock": {
+          "start": "2026-12-17T20:57:24Z",
+          "end": "2026-12-17T20:59:01.946Z",
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-andada-validation-51.json",
+        "sha256": "5b9ba8d5d5052f0c7d22a9bbf192633ce9b6222dcf4e652353d904040ca2b286",
+        "recordedAsOf": null,
+        "budget": {
+          "maxPrimaryTextOpens": 3,
+          "actualPrimaryTextOpenAttempts": 3,
+          "readablePrimaryTextResponses": 2,
+          "failedPrimaryTextResponses": 1,
+          "maxQueries": 1,
+          "actualQueries": 0,
+          "nativeAcquisition": 0,
+          "media": 0,
+          "outreach": 0,
+          "spend": 0,
+          "underlyingHttpRequests": null
+        },
+        "opens": {
+          "value": 3,
+          "field": "actualPrimaryTextOpenAttempts"
+        },
+        "openCap": {
+          "value": 3,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 0,
+          "field": "actualQueries"
+        },
+        "queryCap": {
+          "value": 1,
+          "field": "maxQueries"
+        },
+        "failedOpenResponses": {
+          "value": 1,
+          "field": "failedPrimaryTextResponses"
+        },
+        "result": "pass_as_partial_held_research_only",
+        "clock": {
+          "start": "2026-12-17T21:00:17Z",
+          "end": "2026-12-17T21:01:20.637Z",
+          "qualifier": "Observed research-start clock to offline artifact generation; not active labour"
+        }
+      }
+    },
+    {
+      "batch": 52,
+      "label": "Guatemala calendar",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-guatemala-calendar-52.json",
+        "sha256": "ff61d916f9a07a3563b755029260e3a7f1878168bc11c0b25976710a854a9ee3",
+        "recordedAsOf": null,
+        "budget": {
+          "maxPrimaryTextOpens": 8,
+          "actualPrimaryTextOpens": 2,
+          "maxQueries": 3,
+          "actualQueries": 0,
+          "nativeFeedGetRequests": 0,
+          "nativeFeedHeadRequests": 0,
+          "nativeBodyBytesReceived": 0,
+          "nativeRetainedPrefixBytes": 0,
+          "nativeBodyHash": null,
+          "webToolTransportBytes": null,
+          "webToolUnderlyingHttpRequestCount": null,
+          "accountingNote": "Two web tool text operations; underlying fetch/cache/redirect traffic and bytes are not exposed. Zero native feed requests, body prefixes, raw retained payloads or filtered native entries.",
+          "mediaOperations": 0,
+          "outreach": 0,
+          "spend": 0
+        },
+        "opens": {
+          "value": 2,
+          "field": "actualPrimaryTextOpens"
+        },
+        "openCap": {
+          "value": 8,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 0,
+          "field": "actualQueries"
+        },
+        "queryCap": {
+          "value": 3,
+          "field": "maxQueries"
+        },
+        "failedOpenResponses": null,
+        "result": "held_commercial_use_permission_and_exact_endpoint_unknown",
+        "clock": {
+          "start": "2026-12-17T20:57:47Z",
+          "end": "2026-12-17T20:58:15Z",
+          "qualifier": "Observed UTC clocks bracketing web research and offline identity comparison; excludes earlier local context reads and artifact writing; not active labour measurement"
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-guatemala-calendar-validation-52.json",
+        "sha256": "5368cd6d35fbfe87db1152126cee33b3033f3e53fceef71c8d71fa0b248142d0",
+        "recordedAsOf": null,
+        "budget": {
+          "maximumPrimaryTextOpens": 2,
+          "actualPrimaryTextOpens": 2,
+          "maximumQueries": 0,
+          "actualQueries": 0,
+          "feedRequests": 0,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "previews": 0,
+          "outreach": 0,
+          "spend": 0,
+          "underlyingWebHttpRequests": null
+        },
+        "opens": {
+          "value": 2,
+          "field": "actualPrimaryTextOpens"
+        },
+        "openCap": {
+          "value": 2,
+          "field": "maximumPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 0,
+          "field": "actualQueries"
+        },
+        "queryCap": {
+          "value": 0,
+          "field": "maximumQueries"
+        },
+        "failedOpenResponses": null,
+        "result": "pass_with_existing_permission_and_native_contract_holds",
+        "clock": {
+          "start": "2026-12-17T21:00:04Z",
+          "end": "2026-12-17T21:00:41.931Z",
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 53,
+      "label": "Yoles",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-yoles-research-53.json",
+        "sha256": "f9d85c5c64d734dea643b275121c99618f49bd157e39ce75b5275c538947ce23",
+        "recordedAsOf": null,
+        "budget": {
+          "primaryTextOpens": 10,
+          "maximumPrimaryOpens": 10,
+          "searchQueries": 2,
+          "maximumQueries": 3,
+          "textFindOperations": 9,
+          "uniqueOpenedUrls": 10,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "spend": 0,
+          "dbWrites": 0,
+          "jobChanges": 0
+        },
+        "opens": {
+          "value": 10,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 10,
+          "field": "maximumPrimaryOpens"
+        },
+        "queries": {
+          "value": 2,
+          "field": "searchQueries"
+        },
+        "queryCap": {
+          "value": 3,
+          "field": "maximumQueries"
+        },
+        "failedOpenResponses": null,
+        "result": "partial_current_class_rules_and_complete_current_calendar_unresolved",
+        "clock": {
+          "start": "2026-12-17T20:57:37Z",
+          "end": "2026-12-17T21:01:03.332Z",
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-yoles-validation-53.json",
+        "sha256": "c76ea8aa0518e35da3931df9dca439ecca91640114b06e6455168f6a575f8c69",
+        "recordedAsOf": null,
+        "budget": {
+          "maxPrimaryTextOpens": 3,
+          "actualPrimaryTextOpenAttempts": 3,
+          "readableResponses": 1,
+          "failedResponses": 2,
+          "maxQueries": 1,
+          "queries": 0,
+          "underlyingHttpRequestCount": null,
+          "media": 0,
+          "pdfCopies": 0,
+          "outreach": 0,
+          "spend": 0
+        },
+        "opens": {
+          "value": 3,
+          "field": "actualPrimaryTextOpenAttempts"
+        },
+        "openCap": {
+          "value": 3,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 0,
+          "field": "queries"
+        },
+        "queryCap": {
+          "value": 1,
+          "field": "maxQueries"
+        },
+        "failedOpenResponses": {
+          "value": 2,
+          "field": "failedResponses"
+        },
+        "result": "pass_as_partial_held_research_with_access_variation_limits",
+        "clock": {
+          "start": "2026-12-17T21:01:46Z",
+          "end": "2026-12-17T21:02:28.388Z",
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 54,
+      "label": "STIR wingfoil",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 2,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-stir-wingfoil-54.json",
+        "sha256": "6216b8178a99200fb98cace1a1850fca181405ec9c9dfc5ba15c5ec0924b3af4",
+        "recordedAsOf": null,
+        "budget": {
+          "maxPrimaryTextOpens": 8,
+          "actualPrimaryTextOpens": 8,
+          "uniqueTextTargets": 6,
+          "repeatedTextOpens": 2,
+          "maxQueries": 2,
+          "actualQueries": 2,
+          "pdfOpens": 0,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "previews": 0,
+          "registrations": 0,
+          "outreach": 0,
+          "spend": 0,
+          "underlyingHttpRequests": null
+        },
+        "opens": {
+          "value": 8,
+          "field": "actualPrimaryTextOpens"
+        },
+        "openCap": {
+          "value": 8,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 2,
+          "field": "actualQueries"
+        },
+        "queryCap": {
+          "value": 2,
+          "field": "maxQueries"
+        },
+        "failedOpenResponses": null,
+        "result": "partial_class_window_NOR_eligibility_version_amendments_held",
+        "clock": {
+          "start": "2026-12-17T21:01:10Z",
+          "end": "2026-12-17T21:03:29.589Z",
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-stir-wingfoil-validation-54.json",
+        "sha256": "8b0f6b97f8d278c544c24a3d80a02eb266aba71d4df0f55586d15a5501aa8282",
+        "recordedAsOf": null,
+        "budget": {
+          "primaryTextOpens": 3,
+          "maxPrimaryTextOpens": 3,
+          "searchQueries": 0,
+          "maxQueries": 1,
+          "textFindOperations": 0,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "dbWrites": 0,
+          "jobChanges": 0,
+          "outreach": 0,
+          "spend": 0
+        },
+        "opens": {
+          "value": 3,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 3,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 0,
+          "field": "searchQueries"
+        },
+        "queryCap": {
+          "value": 1,
+          "field": "maxQueries"
+        },
+        "failedOpenResponses": null,
+        "result": "accept_as_bounded_partial_research_not_current_rules_or_import",
+        "clock": {
+          "start": "2026-12-17T21:04:59Z",
+          "end": "2026-12-17T21:05:44.457Z",
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 55,
+      "label": "Uril",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 2,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-uril-research-55.json",
+        "sha256": "4179d7da122b131a2b520dc8b8beb14fc79af44c5cdcd8ed8a03d98613332f35",
+        "recordedAsOf": null,
+        "budget": {
+          "primaryTextOpens": 7,
+          "maximumPrimaryOpens": 7,
+          "searchQueries": 3,
+          "maximumQueries": 3,
+          "textFindOperations": 4,
+          "mediaFetches": 0,
+          "binaryDownloads": 0,
+          "fullBooksFetched": 0,
+          "imagesPreviewed": 0,
+          "spend": 0,
+          "dbWrites": 0,
+          "jobChanges": 0
+        },
+        "opens": {
+          "value": 7,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 7,
+          "field": "maximumPrimaryOpens"
+        },
+        "queries": {
+          "value": 3,
+          "field": "searchQueries"
+        },
+        "queryCap": {
+          "value": 3,
+          "field": "maximumQueries"
+        },
+        "failedOpenResponses": null,
+        "result": "partial_ethnographic_context_and_modern_implementation_rules_school_rulebody_unresolved",
+        "clock": {
+          "start": "2026-12-17T21:01:53Z",
+          "end": "2026-12-17T21:03:53.504Z",
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-uril-validation-55.json",
+        "sha256": "1d2ca935ecc99fbb6959f343bf2ce600e9da8e171c1be44cf92475887ecf9cbd",
+        "recordedAsOf": "2026-12-17T21:09:03.637Z",
+        "budget": {},
+        "opens": {
+          "value": 2,
+          "field": "freshPrimaryOpens"
+        },
+        "openCap": null,
+        "queries": null,
+        "queryCap": null,
+        "failedOpenResponses": null,
+        "result": "accept_partial_stagedresearch_only_no_newpoints",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 56,
+      "label": "Public correction paths",
+      "recordType": "milestone",
+      "statusAsOf": "verified_scoped_milestone",
+      "plannedSizePoints": 2,
+      "earnedPoints": 2,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-public-corrections-56.json",
+        "sha256": "d9569e9356771a4d29d448154354bfcb572619bd112774cee591ee9d1ad40384",
+        "recordedAsOf": null,
+        "budget": {
+          "maxPrimaryTextOpens": 10,
+          "actualPrimaryTextOpenAttempts": 10,
+          "successfulResponses": 9,
+          "failedResponses": 1,
+          "maxQueries": 4,
+          "actualQueries": 2,
+          "media": 0,
+          "nativeFeedRequests": 0,
+          "accountActions": 0,
+          "formEntries": 0,
+          "submissions": 0,
+          "emails": 0,
+          "outreach": 0,
+          "spend": 0,
+          "transportBytes": null,
+          "underlyingHttpRequests": null
+        },
+        "opens": {
+          "value": 10,
+          "field": "actualPrimaryTextOpenAttempts"
+        },
+        "openCap": {
+          "value": 10,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 2,
+          "field": "actualQueries"
+        },
+        "queryCap": {
+          "value": 4,
+          "field": "maxQueries"
+        },
+        "failedOpenResponses": {
+          "value": 1,
+          "field": "failedResponses"
+        },
+        "result": null,
+        "clock": {
+          "start": "2026-12-17T21:03:46Z",
+          "end": "2026-12-17T21:05:32.299Z",
+          "qualifier": "Observed intake clock to artifact generation; not active labour measurement"
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-public-corrections-validation-56.json",
+        "sha256": "6807784f3368873d83b044c8277bffa9734cafb03d129be4a353046f36845b1d",
+        "recordedAsOf": null,
+        "budget": {
+          "primaryTextOpens": 4,
+          "maxPrimaryTextOpens": 4,
+          "searchQueries": 0,
+          "maxQueries": 0,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "outreach": 0,
+          "formEntries": 0,
+          "submissions": 0,
+          "dbWrites": 0,
+          "jobChanges": 0,
+          "spend": 0
+        },
+        "opens": {
+          "value": 4,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 4,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 0,
+          "field": "searchQueries"
+        },
+        "queryCap": {
+          "value": 0,
+          "field": "maxQueries"
+        },
+        "failedOpenResponses": null,
+        "result": "recommend_accept_six_publisher_S07_cohort_research_only_root_decides_programme_points",
+        "clock": {
+          "start": "2026-12-17T21:06:12Z",
+          "end": "2026-12-17T21:07:18.022Z",
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 58,
+      "label": "Cook Islands bowls",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 2,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-cook-bowls-58.json",
+        "sha256": "1c3962bd146c0d34a784a84bf7d941ee3d72238e7265dfe74931bb769cc5d1ee",
+        "recordedAsOf": null,
+        "budget": {
+          "maxPrimaryTextOpens": 8,
+          "actualPrimaryTextOpenAttempts": 8,
+          "readableTextResponses": 5,
+          "failedResponses": 3,
+          "maxQueries": 3,
+          "actualQueries": 2,
+          "textFindOperations": 2,
+          "media": 0,
+          "downloads": 0,
+          "screenshots": 0,
+          "nativeFeedRequests": 0,
+          "spend": 0,
+          "outreach": 0,
+          "underlyingHttpRequests": null
+        },
+        "opens": {
+          "value": 8,
+          "field": "actualPrimaryTextOpenAttempts"
+        },
+        "openCap": {
+          "value": 8,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 2,
+          "field": "actualQueries"
+        },
+        "queryCap": {
+          "value": 3,
+          "field": "maxQueries"
+        },
+        "failedOpenResponses": {
+          "value": 3,
+          "field": "failedResponses"
+        },
+        "result": "partial_authority_endpoint_corroborated_past_edition_observed_current_calendar_and_outer_islands_held",
+        "clock": {
+          "start": "2026-12-17T21:06:31Z",
+          "end": "2026-12-17T21:08:02.309Z",
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-cook-bowls-validation-58.json",
+        "sha256": "9a1233c316269f110ec37954e52331dc50557e3dc8127a2530ad0c6d0533b48f",
+        "recordedAsOf": null,
+        "budget": {
+          "maxPrimaryTextOpens": 3,
+          "actualPrimaryTextOpenAttempts": 3,
+          "readableTextResponses": 2,
+          "failedResponses": 1,
+          "maxQueries": 1,
+          "actualQueries": 0,
+          "media": 0,
+          "downloads": 0,
+          "outreach": 0,
+          "spend": 0
+        },
+        "opens": {
+          "value": 3,
+          "field": "actualPrimaryTextOpenAttempts"
+        },
+        "openCap": {
+          "value": 3,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 0,
+          "field": "actualQueries"
+        },
+        "queryCap": {
+          "value": 1,
+          "field": "maxQueries"
+        },
+        "failedOpenResponses": {
+          "value": 1,
+          "field": "failedResponses"
+        },
+        "result": "accept_partial_staged_research_only",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 59,
+      "label": "Maori authority/rules",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 4,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-maori-sport-59.json",
+        "sha256": "f14c1b687faad3079a2ce62983375b519c3a5c01e29a4e77eef07e05ff2a7d6c",
+        "recordedAsOf": null,
+        "budget": {
+          "primaryTextOpenCap": 12,
+          "primaryTextOpenAttempts": 11,
+          "successfulTextRetrievals": 10,
+          "uniqueRequestedUrls": 10,
+          "repeatTextOpens": 1,
+          "failedTextOpens": 1,
+          "queryCap": 5,
+          "queries": 2,
+          "mediaFetches": 0,
+          "spend": 0,
+          "billedTokens": null,
+          "activeLabourHours": null,
+          "elapsedWallSeconds": 194
+        },
+        "opens": {
+          "value": 11,
+          "field": "primaryTextOpenAttempts"
+        },
+        "openCap": {
+          "value": 12,
+          "field": "primaryTextOpenCap"
+        },
+        "queries": {
+          "value": 2,
+          "field": "queries"
+        },
+        "queryCap": {
+          "value": 5,
+          "field": "queryCap"
+        },
+        "failedOpenResponses": {
+          "value": 1,
+          "field": "failedTextOpens"
+        },
+        "result": "partial_capsule_pending_independent_qa",
+        "clock": {
+          "start": "2026-12-17T21:09:29Z",
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-maori-sport-validation-59.json",
+        "sha256": "0c188bba481105c1923c4b23208e1f03194cf2ed2fb8f031dce0a83a852bb87e",
+        "recordedAsOf": null,
+        "budget": {
+          "primaryTextOpens": 3,
+          "maxPrimaryTextOpens": 3,
+          "searchQueries": 0,
+          "maxSearchQueries": 1,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "spend": 0
+        },
+        "opens": {
+          "value": 3,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 3,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 0,
+          "field": "searchQueries"
+        },
+        "queryCap": {
+          "value": 1,
+          "field": "maxSearchQueries"
+        },
+        "failedOpenResponses": null,
+        "result": "accept_as_partial_research_only",
+        "clock": {
+          "start": "2026-12-17T21:13:27Z",
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 60,
+      "label": "Djibouti named games",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 4,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-djibouti-games-60.json",
+        "sha256": "d9ce8824d30ff79c5a6132c4f6a4642864211dbfa9264d4d684d8dab9cc6305f",
+        "recordedAsOf": null,
+        "budget": {
+          "maxPrimaryTextOpens": 12,
+          "primaryTextOpens": 7,
+          "searchQueries": 5,
+          "maxSearchQueries": 5,
+          "readableDestinations": 4,
+          "failedOrChallengedDestinations": 3,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "spend": 0
+        },
+        "opens": {
+          "value": 7,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 12,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 5,
+          "field": "searchQueries"
+        },
+        "queryCap": {
+          "value": 5,
+          "field": "maxSearchQueries"
+        },
+        "failedOpenResponses": null,
+        "result": null,
+        "clock": {
+          "start": "2026-12-17T21:09:40Z",
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-djibouti-games-validation-60.json",
+        "sha256": "6ea617ff0119b887338b2a84aaf9795c3a49f1737ad1744538c89a7e63852918",
+        "recordedAsOf": "2026-12-17T21:17:51.730Z",
+        "budget": {
+          "maxPrimaryTextOpens": 3,
+          "primaryTextOpens": 3,
+          "readableDestinations": 2,
+          "failedDestinations": 1,
+          "maxSearchQueries": 1,
+          "searchQueries": 1,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "manualAcquisitions": 0,
+          "unescoRequests": 0,
+          "challengeAttempts": 0,
+          "spend": 0,
+          "outreach": 0
+        },
+        "opens": {
+          "value": 3,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 3,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 1,
+          "field": "searchQueries"
+        },
+        "queryCap": {
+          "value": 1,
+          "field": "maxSearchQueries"
+        },
+        "failedOpenResponses": null,
+        "result": "Accept only a partial research capsule, leave NEXT36-03 open, award zero points, retain null canonical IDs and all gates closed. Seek readable authorized rule text and Somali/Afar community/language review; do not acquire manual or probe challenged hosts.",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 61,
+      "label": "Lima Lama identity",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-limalama-research-61.json",
+        "sha256": "62f5d9332e3f4cb91462bcd38a733ccac6d99c53cb3836366880968984442300",
+        "recordedAsOf": null,
+        "budget": {
+          "primaryTextOpenLimit": 10,
+          "primaryTextOpenNavigations": 9,
+          "readable": 7,
+          "failedNavigations": 2,
+          "followupFindRequests": 3,
+          "followupFindFailures": 3,
+          "searchQueries": 4,
+          "searchQueryLimit": 4,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "spend": 0
+        },
+        "opens": {
+          "value": 9,
+          "field": "primaryTextOpenNavigations"
+        },
+        "openCap": {
+          "value": 10,
+          "field": "primaryTextOpenLimit"
+        },
+        "queries": {
+          "value": 4,
+          "field": "searchQueries"
+        },
+        "queryCap": {
+          "value": 4,
+          "field": "searchQueryLimit"
+        },
+        "failedOpenResponses": {
+          "value": 2,
+          "field": "failedNavigations"
+        },
+        "result": "partial_ruleset_unresolved",
+        "clock": {
+          "start": "2026-12-17T21:12:16.7626376Z",
+          "end": null,
+          "qualifier": "First retained UTC clock follows initial local orientation. Earlier elapsed labour and billed tokens unavailable."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-limalama-validation-61.json",
+        "sha256": "07ef43adca1bdba5114aa13d197513ed06e3816da3a5431c508b634ee74f8816",
+        "recordedAsOf": "2026-12-17T21:17:38.589Z",
+        "budget": {
+          "primaryTextOpens": 3,
+          "primaryTextOpenLimit": 3,
+          "searchQueries": 1,
+          "searchQueryLimit": 1,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "spend": 0
+        },
+        "opens": {
+          "value": 3,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 3,
+          "field": "primaryTextOpenLimit"
+        },
+        "queries": {
+          "value": 1,
+          "field": "searchQueries"
+        },
+        "queryCap": {
+          "value": 1,
+          "field": "searchQueryLimit"
+        },
+        "failedOpenResponses": null,
+        "result": "partial_incomplete_zero_points",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 62,
+      "label": "Senegal watch markets",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 4,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-senegal-watch-62.json",
+        "sha256": "abada07888d2bab7a1f81e85ad0136a90fdaaeaef21b6618309e57e8e8ad2b5e",
+        "recordedAsOf": null,
+        "budget": {
+          "maxPrimaryTextOpens": 12,
+          "actualPrimaryTextOpenAttempts": 7,
+          "uniquePrimaryPagesOpened": 3,
+          "readableTextResponses": 7,
+          "failedResponses": 0,
+          "maxQueries": 5,
+          "actualQueries": 5,
+          "textFindOperations": 0,
+          "media": 0,
+          "downloads": 0,
+          "streamPlayback": 0,
+          "logins": 0,
+          "accounts": 0,
+          "purchases": 0,
+          "geoSimulation": 0,
+          "jobs": 0,
+          "databaseWrites": 0,
+          "outreach": 0,
+          "spend": 0,
+          "underlyingHttpRequests": null
+        },
+        "opens": {
+          "value": 7,
+          "field": "actualPrimaryTextOpenAttempts"
+        },
+        "openCap": {
+          "value": 12,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 5,
+          "field": "actualQueries"
+        },
+        "queryCap": {
+          "value": 5,
+          "field": "maxQueries"
+        },
+        "failedOpenResponses": {
+          "value": 0,
+          "field": "failedResponses"
+        },
+        "result": "partial_two_existing_future_event_announcements_corroborated_zero_market_entitlements",
+        "clock": {
+          "start": "2026-12-17T21:13:51Z",
+          "end": "2026-12-17T21:15:21.378Z",
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-senegal-watch-validation-62.json",
+        "sha256": "b996d8490013163a79230264fddcf681b33bee4a157adf4c7c2d8dea42817a6f",
+        "recordedAsOf": null,
+        "budget": {
+          "maxPrimaryTextOpens": 3,
+          "actualPrimaryTextOpenAttempts": 3,
+          "readableTextResponses": 3,
+          "failedResponses": 0,
+          "maxQueries": 1,
+          "actualQueries": 0,
+          "underlyingHttpRequests": null,
+          "playback": 0,
+          "accounts": 0,
+          "imports": 0,
+          "publication": 0,
+          "media": 0,
+          "downloads": 0,
+          "spend": 0,
+          "outreach": 0,
+          "ui": 0
+        },
+        "opens": {
+          "value": 3,
+          "field": "actualPrimaryTextOpenAttempts"
+        },
+        "openCap": {
+          "value": 3,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 0,
+          "field": "actualQueries"
+        },
+        "queryCap": {
+          "value": 1,
+          "field": "maxQueries"
+        },
+        "failedOpenResponses": {
+          "value": 0,
+          "field": "failedResponses"
+        },
+        "result": "accept_partial_staged_research_only",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 63,
+      "label": "Philippine Indigenous Games",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 4,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-philippine-games-63.json",
+        "sha256": "b02b0ae8da0501b4ba46d592ce0075c0577ef2623497752b07a2d3bac10a975b",
+        "recordedAsOf": null,
+        "budget": {
+          "primaryTextOpenLimit": 10,
+          "textOpenAttempts": 9,
+          "governmentTextOpenAttempts": 7,
+          "reporterTextOpenAttempts": 2,
+          "readableBodies": 3,
+          "failedNavigations": 5,
+          "pdfWithoutReadableLines": 1,
+          "queryLimit": 4,
+          "searchQueries": 4,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "outreach": 0,
+          "uiOperations": 0,
+          "imports": 0,
+          "productionMutations": 0,
+          "spend": 0,
+          "totalCost": null,
+          "costMeaning": "No paid acquisition initiated; model/tool billing unknown."
+        },
+        "opens": {
+          "value": 9,
+          "field": "textOpenAttempts"
+        },
+        "openCap": {
+          "value": 10,
+          "field": "primaryTextOpenLimit"
+        },
+        "queries": {
+          "value": 4,
+          "field": "searchQueries"
+        },
+        "queryCap": {
+          "value": 4,
+          "field": "queryLimit"
+        },
+        "failedOpenResponses": {
+          "value": 5,
+          "field": "failedNavigations"
+        },
+        "result": "partial_community_rules_authority_unresolved",
+        "clock": {
+          "start": "2026-12-17T21:19:31.9835302Z",
+          "end": null,
+          "qualifier": "Clock retained after orientation and initial research; full active duration and billed tokens unavailable."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-philippine-games-validation-63.json",
+        "sha256": "cd28ee08a17a122c75fe8d2df0b5fa56ba022b688ef3b689d594ad5f9e9b3f12",
+        "recordedAsOf": "2026-12-17T21:23:57.168Z",
+        "budget": {
+          "textOpenLimit": 3,
+          "textOpenAttempts": 3,
+          "failedDirectOpens": 3,
+          "readableDirectBodies": 0,
+          "queryLimit": 1,
+          "queries": 1,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "outreach": 0,
+          "accountActions": 0,
+          "uiOperations": 0,
+          "imports": 0,
+          "productionMutations": 0,
+          "spend": 0,
+          "totalModelToolCost": null,
+          "totalElapsedLabour": null
+        },
+        "opens": {
+          "value": 3,
+          "field": "textOpenAttempts"
+        },
+        "openCap": {
+          "value": 3,
+          "field": "textOpenLimit"
+        },
+        "queries": {
+          "value": 1,
+          "field": "queries"
+        },
+        "queryCap": {
+          "value": 1,
+          "field": "queryLimit"
+        },
+        "failedOpenResponses": {
+          "value": 3,
+          "field": "failedDirectOpens"
+        },
+        "result": "partial_retained_with_access_and_ordering_limits",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 64,
+      "label": "Bahrain heritage season",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_with_errata",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-bahrain-heritage-64.json",
+        "sha256": "b9781313c85e8d3101dc5318f45cdb680c01a935422362db57f6d9cb4a06cb34",
+        "recordedAsOf": null,
+        "budget": {
+          "maxPrimaryTextOpens": 10,
+          "actualPrimaryTextOpenAttempts": 10,
+          "readableResponses": 8,
+          "failedResponses": 2,
+          "uniqueDestinations": 6,
+          "maxQueries": 4,
+          "actualQueries": 4,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "outreach": 0,
+          "accounts": 0,
+          "spend": 0,
+          "productionWrites": 0,
+          "jobs": 0,
+          "underlyingHttpRequests": null
+        },
+        "opens": {
+          "value": 10,
+          "field": "actualPrimaryTextOpenAttempts"
+        },
+        "openCap": {
+          "value": 10,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 4,
+          "field": "actualQueries"
+        },
+        "queryCap": {
+          "value": 4,
+          "field": "maxQueries"
+        },
+        "failedOpenResponses": {
+          "value": 2,
+          "field": "failedResponses"
+        },
+        "result": "partial_one_dated_official_maritime_edition_report_desert_current_edition_unresolved",
+        "clock": {
+          "start": "2026-12-17T21:19:21Z",
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-bahrain-heritage-validation-64.json",
+        "sha256": "9d4c94b04d13648ff46c427ae724d4fb8654526dfa343be0e8212dd6bd4f72ea",
+        "recordedAsOf": null,
+        "budget": {
+          "maxPrimaryTextOpens": 3,
+          "actualPrimaryTextOpenAttempts": 3,
+          "readableResponses": 3,
+          "failedResponses": 0,
+          "maxQueries": 1,
+          "actualQueries": 0,
+          "uniqueDestinations": 3,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "accounts": 0,
+          "outreach": 0,
+          "spend": 0,
+          "productionWrites": 0,
+          "jobs": 0,
+          "underlyingHttpRequests": null
+        },
+        "opens": {
+          "value": 3,
+          "field": "actualPrimaryTextOpenAttempts"
+        },
+        "openCap": {
+          "value": 3,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 0,
+          "field": "actualQueries"
+        },
+        "queryCap": {
+          "value": 1,
+          "field": "maxQueries"
+        },
+        "failedOpenResponses": {
+          "value": 0,
+          "field": "failedResponses"
+        },
+        "result": "partial_evidence_supported_with_two_required_semantic_corrections",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 65,
+      "label": "Turkish GR/WW finals status",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 2,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-turkish-wrestling-65.json",
+        "sha256": "885c41fe2346041ae272164b7f9d1140132051c66b6ada06505a322aa6b5676b",
+        "recordedAsOf": "2026-12-17T21:21:01.316Z",
+        "budget": {
+          "maximumPrimaryTextOpens": 10,
+          "maximumQueries": 4,
+          "proposalSuggestedPrimaryOpens": 8,
+          "proposalSuggestedQueries": 2,
+          "actualPrimaryTextOpens": 2,
+          "successfulPrimaryTextOpens": 1,
+          "failedPrimaryTextOpens": 1,
+          "actualQueries": 0,
+          "mediaFetches": 0,
+          "downloadedFiles": 0,
+          "underlyingHttpRequests": null,
+          "spendAuthorized": 0,
+          "paidOperations": 0,
+          "cost": null,
+          "costStatus": "unknown_no_billing_telemetry",
+          "stopReason": "Official future status resolves bounded inquiry; post-event trigger not reached."
+        },
+        "opens": {
+          "value": 2,
+          "field": "actualPrimaryTextOpens"
+        },
+        "openCap": {
+          "value": 10,
+          "field": "maximumPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 0,
+          "field": "actualQueries"
+        },
+        "queryCap": {
+          "value": 4,
+          "field": "maximumQueries"
+        },
+        "failedOpenResponses": {
+          "value": 1,
+          "field": "failedPrimaryTextOpens"
+        },
+        "result": "partial_incomplete_waiting_for_future_result_trigger",
+        "clock": {
+          "start": "2026-12-17T21:19:07Z",
+          "end": null,
+          "qualifier": "First clock was after initial local reads; elapsed interval is not full-task measured effort or billable duration."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-turkish-wrestling-validation-65.json",
+        "sha256": "971528518ae8ae7dbf60047a78ce91a94fa52f35d93290d4d17e96ae85096bb0",
+        "recordedAsOf": null,
+        "budget": {
+          "maximumPrimaryTextOpens": 2,
+          "actualPrimaryTextOpens": 1,
+          "successfulPrimaryTextOpens": 1,
+          "failedPrimaryTextOpens": 0,
+          "actualQueries": 0,
+          "pdfRetries": 0,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "paidOperations": 0,
+          "spendAuthorized": 0,
+          "cost": null,
+          "costStatus": "unknown_no_billing_telemetry",
+          "underlyingHttpRequests": null
+        },
+        "opens": {
+          "value": 1,
+          "field": "actualPrimaryTextOpens"
+        },
+        "openCap": {
+          "value": 2,
+          "field": "maximumPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 0,
+          "field": "actualQueries"
+        },
+        "queryCap": null,
+        "failedOpenResponses": {
+          "value": 0,
+          "field": "failedPrimaryTextOpens"
+        },
+        "result": "accepted_bounded_receipt_with_snapshot_drift_and_existing_holds",
+        "clock": {
+          "start": "2026-12-17T21:21:41Z",
+          "end": null,
+          "qualifier": "First clock followed initial local reads; interval is not full-task effort or billing duration."
+        }
+      }
+    },
+    {
+      "batch": 66,
+      "label": "Fiji completed-manual trace",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 4,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-fiji-manual-66.json",
+        "sha256": "7fe6c37c913a529f070b25e99837bfd02d6e44501824235bcb77a9f66bf6caf4",
+        "recordedAsOf": null,
+        "budget": {
+          "maximumPrimaryTextOpens": 8,
+          "maximumQueries": 3,
+          "primaryTextOpens": 6,
+          "uniqueDestinations": 4,
+          "readableOpens": 4,
+          "failedOpens": 2,
+          "queries": 3,
+          "textFindCalls": 0,
+          "binaryDownloads": 0,
+          "mediaRequests": 0,
+          "outreach": 0,
+          "accounts": 0,
+          "spend": 0,
+          "cost": "unknown",
+          "underlyingHttpRequests": "unknown"
+        },
+        "opens": {
+          "value": 6,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 8,
+          "field": "maximumPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 3,
+          "field": "queries"
+        },
+        "queryCap": {
+          "value": 3,
+          "field": "maximumQueries"
+        },
+        "failedOpenResponses": {
+          "value": 2,
+          "field": "failedOpens"
+        },
+        "result": "partial_source_availability_unresolved",
+        "clock": {
+          "start": "2026-12-17T21:24:08.066Z",
+          "end": "2026-12-17T21:26:53.780Z",
+          "qualifier": "First retained shell clock was16:24:08.066-05:00. Earlier initial reading is excluded; task-start timestamp unavailable. End time and exact retained-clock interval appended during local validation; not active effort."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-fiji-manual-validation-66.json",
+        "sha256": "839e0be8f54054d4eee622c71dbf38b890415b04f0f75920b9497ce0a0c5eb79",
+        "recordedAsOf": null,
+        "budget": {
+          "maximumPrimaryTextOpens": 2,
+          "primaryTextOpens": 2,
+          "queries": 0,
+          "elibraryRetries": 0,
+          "binaryDownloads": 0,
+          "mediaRequests": 0,
+          "accounts": 0,
+          "spend": 0,
+          "imports": 0,
+          "outreach": 0,
+          "cost": "unknown",
+          "underlyingHttpRequests": "unknown"
+        },
+        "opens": {
+          "value": 2,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 2,
+          "field": "maximumPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 0,
+          "field": "queries"
+        },
+        "queryCap": null,
+        "failedOpenResponses": null,
+        "result": null,
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 67,
+      "label": "Shinty season revision authority",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-shinty-season-67.json",
+        "sha256": "4a784e13681095c21a10d4f81421bb33c90f2049a1c451dfff80cff11639cf87",
+        "recordedAsOf": "2026-12-17T21:26:42.331Z",
+        "budget": {
+          "maxPrimaryTextOpens": 8,
+          "actualPrimaryTextOpens": 8,
+          "failedPrimaryTextOpens": 1,
+          "maxQueries": 3,
+          "actualQueries": 3,
+          "queries": [
+            "site:shinty.com \"2026\" \"fixtures\" \"list\"",
+            "site:shinty.com \"2027\" \"fixtures\"",
+            "site:shinty.com \"2026 fixtures\" -site:matches.shinty.com"
+          ],
+          "stopReason": "Query and primary-open budgets exhausted; public revision comparison not possible.",
+          "binaryFetches": 0,
+          "mediaFetches": 0,
+          "scriptedNetworkFetches": 0,
+          "spend": 0,
+          "tokenCount": null,
+          "exactToolCost": null,
+          "billableDuration": null
+        },
+        "opens": {
+          "value": 8,
+          "field": "actualPrimaryTextOpens"
+        },
+        "openCap": {
+          "value": 8,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 3,
+          "field": "actualQueries"
+        },
+        "queryCap": {
+          "value": 3,
+          "field": "maxQueries"
+        },
+        "failedOpenResponses": {
+          "value": 1,
+          "field": "failedPrimaryTextOpens"
+        },
+        "result": "partial_public_revision_authority_unresolved",
+        "clock": {
+          "start": "2026-12-17T21:24:59Z",
+          "end": null,
+          "qualifier": "Clock starts after initial local intake; full-task wall-clock and billed duration unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-shinty-season-validation-67.json",
+        "sha256": "b5c0265f91fd57a7645d4a4e6f76fb585d948a6956660351a2ac2fdf8102d0c1",
+        "recordedAsOf": "2026-12-17T21:28:01.649Z",
+        "budget": {
+          "maxPrimaryTextOpens": 2,
+          "actualPrimaryTextOpens": 2,
+          "maxQueries": 1,
+          "actualQueries": 0,
+          "binaryFetches": 0,
+          "mediaFetches": 0,
+          "scriptedNetworkFetches": 0,
+          "spend": 0,
+          "tokenCount": null,
+          "exactToolCost": null
+        },
+        "opens": {
+          "value": 2,
+          "field": "actualPrimaryTextOpens"
+        },
+        "openCap": {
+          "value": 2,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 0,
+          "field": "actualQueries"
+        },
+        "queryCap": {
+          "value": 1,
+          "field": "maxQueries"
+        },
+        "failedOpenResponses": null,
+        "result": null,
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 68,
+      "label": "Hornussen category schedule",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-hornussen-schedule-68.json",
+        "sha256": "8ec56faab6bd04f8fc553a1ee20af4fc69bb81509f7d4499a658520ffeef5c10",
+        "recordedAsOf": "2026-12-17T21:25:34Z",
+        "budget": {
+          "maxPrimaryTextOpens": 8,
+          "actualPrimaryTextOpenAttempts": 7,
+          "readableResponses": 4,
+          "failedOrChallengeResponses": 2,
+          "thinOrganizerRootResponses": 1,
+          "maxQueries": 3,
+          "actualQueries": 2,
+          "mediaFetches": 0,
+          "binaryFetches": 0,
+          "downloads": 0,
+          "outreach": 0,
+          "accounts": 0,
+          "spend": 0,
+          "productionWrites": 0,
+          "jobs": 0,
+          "underlyingHttpRequests": null
+        },
+        "opens": {
+          "value": 7,
+          "field": "actualPrimaryTextOpenAttempts"
+        },
+        "openCap": {
+          "value": 8,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 2,
+          "field": "actualQueries"
+        },
+        "queryCap": {
+          "value": 3,
+          "field": "maxQueries"
+        },
+        "failedOpenResponses": {
+          "value": 2,
+          "field": "failedOrChallengeResponses"
+        },
+        "result": "partial_header_mapping_resolved_organizer_category_clock_and_revision_authority_unresolved",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-hornussen-schedule-validation-68.json",
+        "sha256": "9046e4aa7d5839a2a654ab98a91b258ae6849b348103b910467adf96b4487813",
+        "recordedAsOf": null,
+        "budget": {
+          "maxPrimaryTextOpens": 3,
+          "actualPrimaryTextOpenAttempts": 2,
+          "maxQueries": 1,
+          "actualQueries": 0,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "accounts": 0,
+          "spend": 0,
+          "imports": 0,
+          "outreach": 0,
+          "productionWrites": 0,
+          "underlyingHttpRequests": null
+        },
+        "opens": {
+          "value": 2,
+          "field": "actualPrimaryTextOpenAttempts"
+        },
+        "openCap": {
+          "value": 3,
+          "field": "maxPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 0,
+          "field": "actualQueries"
+        },
+        "queryCap": {
+          "value": 1,
+          "field": "maxQueries"
+        },
+        "failedOpenResponses": null,
+        "result": "accepted_bounded_partial_with_holds",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 69,
+      "label": "Derived manual follow-up registry",
+      "recordType": "methodology_extension",
+      "statusAsOf": "accepted_derived_registry_with_errata",
+      "plannedSizePoints": 2,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": true,
+      "producer": {
+        "path": "docs/atlas-refresh-followups-69.json",
+        "sha256": "952d8bab52138575564e7c84b8f5f50caaea3e38ec6f9c780e3793fc34ad9271",
+        "recordedAsOf": "2026-12-17T21:35:19.827Z",
+        "budget": {},
+        "opens": null,
+        "openCap": null,
+        "queries": null,
+        "queryCap": null,
+        "failedOpenResponses": null,
+        "result": "draft_requires_independent_QA",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-refresh-followups-validation-69.json",
+        "sha256": "ce296648c96384ba4bb9838c49c274ef7c28d96bedd09365758fceddfce188e2",
+        "recordedAsOf": null,
+        "budget": {
+          "networkRequestsMade": 0,
+          "mediaRequestsMade": 0,
+          "ui": 0,
+          "imports": 0,
+          "outreach": 0,
+          "spend": 0,
+          "databaseWrites": 0,
+          "timerChanges": 0,
+          "jobsCreated": 0
+        },
+        "opens": null,
+        "openCap": null,
+        "queries": null,
+        "queryCap": null,
+        "failedOpenResponses": null,
+        "result": "corrections_required_before_bounded_registry_acceptance",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 70,
+      "label": "IBM audience comparability",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-ibm-audience-70.json",
+        "sha256": "0f13b534cea8c7a3d2fb8ba2623abd57c2aa40ee0ab240c4b0b869472e2794b0",
+        "recordedAsOf": "2026-12-17T21:33:24.085Z",
+        "budget": {
+          "primaryTextOpens": 4,
+          "queries": 2,
+          "queryStrings": [
+            "site:newsroom.ibm.com \"Sports Intelligence Report\" \"2026\" pdf",
+            "\"IBM Sports Intelligence Report August 2026\" \"follow\""
+          ],
+          "limits": {
+            "primaryTextOpens": 8,
+            "queries": 2
+          },
+          "secondaryPagesOpened": 0,
+          "mediaFetches": 0,
+          "binaryFilesSaved": 0,
+          "spend": 0,
+          "accounts": 0,
+          "outreach": 0,
+          "uiChanges": 0,
+          "dbOperations": 0,
+          "imports": 0,
+          "publication": 0,
+          "jobs": 0
+        },
+        "opens": {
+          "value": 4,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 8,
+          "field": "primaryTextOpens"
+        },
+        "queries": {
+          "value": 2,
+          "field": "queries"
+        },
+        "queryCap": {
+          "value": 2,
+          "field": "queries"
+        },
+        "failedOpenResponses": null,
+        "result": "2026_method_partly_verified_no_following_rows_acquired",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-ibm-audience-validation-70.json",
+        "sha256": "aef720b16fcc5c06933f59ce1a5dfb7ce645449d6e5cde848c1d0054dad72ade",
+        "recordedAsOf": "2026-12-17T21:37:45.586Z",
+        "budget": {
+          "primaryTextOpens": 1,
+          "queries": 0,
+          "reportRetries": 0,
+          "mediaFetches": 0,
+          "binaryFilesSaved": 0,
+          "spend": 0,
+          "accounts": 0,
+          "outreach": 0,
+          "uiChanges": 0,
+          "dbOperations": 0,
+          "imports": 0,
+          "publication": 0,
+          "jobs": 0
+        },
+        "opens": {
+          "value": 1,
+          "field": "primaryTextOpens"
+        },
+        "openCap": null,
+        "queries": {
+          "value": 0,
+          "field": "queries"
+        },
+        "queryCap": null,
+        "failedOpenResponses": null,
+        "result": "accept_partial_method_evidence_and_source_access_hold_only",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 71,
+      "label": "Sark triathlon precision",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 1,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-sark-triathlon-71.json",
+        "sha256": "f61f45b2638993faca63ffc9c0cf15fa9a413a45112ee561155a59e3cd133ce9",
+        "recordedAsOf": null,
+        "budget": {
+          "primaryTextOpenAttempts": 7,
+          "uniqueTextUrls": 6,
+          "queries": 3,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "spend": 0,
+          "note": "One initial current-detail open failed; organiser calendar link subsequently returned readable text. No other network operations."
+        },
+        "opens": {
+          "value": 7,
+          "field": "primaryTextOpenAttempts"
+        },
+        "openCap": null,
+        "queries": {
+          "value": 3,
+          "field": "queries"
+        },
+        "queryCap": null,
+        "failedOpenResponses": null,
+        "result": "partial_reobservation_awaiting_independent_qa",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Receipt-generation timestamp; no instrumented start or elapsed-effort claim."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-sark-triathlon-validation-71.json",
+        "sha256": "968b5412d6110727db7f098ca9461a4402ac0d2c6c4fedc652caa8e30b337982",
+        "recordedAsOf": "2026-12-17T21:37:50.519Z",
+        "budget": {
+          "primaryTextOpenAttempts": 3,
+          "successfulTextOpens": 2,
+          "failedTextOpens": 1,
+          "queries": 0,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "spend": 0
+        },
+        "opens": {
+          "value": 3,
+          "field": "primaryTextOpenAttempts"
+        },
+        "openCap": null,
+        "queries": {
+          "value": 0,
+          "field": "queries"
+        },
+        "queryCap": null,
+        "failedOpenResponses": {
+          "value": 1,
+          "field": "failedTextOpens"
+        },
+        "result": null,
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 72,
+      "label": "FIM X-Trial event-market availability",
+      "recordType": "child_proposal",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-fim-viewing-72.json",
+        "sha256": "9c783b3fce592586c0b77fcae71b8dbf1aba266d9c6e2a10c8ef5beaf0ca8936",
+        "recordedAsOf": null,
+        "budget": {
+          "primaryTextOpenLimit": 5,
+          "primaryTextOpens": 5,
+          "queryLimit": 2,
+          "queries": 2,
+          "playback": 0,
+          "accounts": 0,
+          "cart": 0,
+          "purchases": 0,
+          "spend": 0,
+          "mediaFetches": 0,
+          "retries": 0,
+          "automatedJobs": 0
+        },
+        "opens": {
+          "value": 5,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 5,
+          "field": "primaryTextOpenLimit"
+        },
+        "queries": {
+          "value": 2,
+          "field": "queries"
+        },
+        "queryCap": {
+          "value": 2,
+          "field": "queryLimit"
+        },
+        "failedOpenResponses": null,
+        "result": "bounded_research_complete_question_open_pending_qa",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-fim-viewing-validation-72.json",
+        "sha256": "f888314c9e80f40a4bcfdb4277b3de07be9d032f51d0a58cf018fe38a16d2dfa",
+        "recordedAsOf": null,
+        "budget": {
+          "primaryTextOpenLimit": 3,
+          "primaryTextOpens": 3,
+          "successfulTextOpens": 2,
+          "queries": 0,
+          "retries": 0,
+          "accounts": 0,
+          "playback": 0,
+          "mediaFetches": 0,
+          "spend": 0,
+          "imports": 0,
+          "outreach": 0
+        },
+        "opens": {
+          "value": 3,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 3,
+          "field": "primaryTextOpenLimit"
+        },
+        "queries": {
+          "value": 0,
+          "field": "queries"
+        },
+        "queryCap": null,
+        "failedOpenResponses": null,
+        "result": "accepted_bounded_partial_research_question_open",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 73,
+      "label": "European institutional compilation",
+      "recordType": "scope_expansion",
+      "statusAsOf": "accepted_source_lead_no_entries",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-europe-compilation-73.json",
+        "sha256": "6c2902c60fc33ceeb7a36ec07fb5feb07f569d9c7e19ab23ba40b89521e28af7",
+        "recordedAsOf": "2026-12-17T21:40:07.906Z",
+        "budget": {
+          "maximumPrimaryTextOpens": 6,
+          "primaryTextOpens": 5,
+          "successfulPrimaryTextOpens": 2,
+          "failedPrimaryTextOpens": 3,
+          "maximumQueries": 2,
+          "queries": 1,
+          "textFindCalls": 6,
+          "failedTextFindCalls": 6,
+          "binaryDownloads": 0,
+          "mediaFetches": 0,
+          "screenshots": 0,
+          "outreach": 0,
+          "spend": 0,
+          "accounts": 0,
+          "productionMutations": 0
+        },
+        "opens": {
+          "value": 5,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 6,
+          "field": "maximumPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 1,
+          "field": "queries"
+        },
+        "queryCap": {
+          "value": 2,
+          "field": "maximumQueries"
+        },
+        "failedOpenResponses": {
+          "value": 3,
+          "field": "failedPrimaryTextOpens"
+        },
+        "result": "partial_readable_collection_entry_body_access_blocked",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-europe-compilation-validation-73.json",
+        "sha256": "2adf6b542251cc698acfb8db7ba011f1e7d5a30f02d03b130ec2266b95f9ff7b",
+        "recordedAsOf": "2026-12-17T21:41:45.130Z",
+        "budget": {
+          "maximumPrimaryTextOpens": 2,
+          "primaryTextOpens": 2,
+          "successfulPrimaryTextOpens": 1,
+          "failedPrimaryTextOpens": 1,
+          "maximumQueries": 0,
+          "queries": 0,
+          "textFindCalls": 0,
+          "retries": 0,
+          "bypassAttempts": 0,
+          "binaryDownloads": 0,
+          "mediaFetches": 0,
+          "screenshots": 0,
+          "spend": 0,
+          "accounts": 0,
+          "outreach": 0,
+          "imports": 0
+        },
+        "opens": {
+          "value": 2,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 2,
+          "field": "maximumPrimaryTextOpens"
+        },
+        "queries": {
+          "value": 0,
+          "field": "queries"
+        },
+        "queryCap": {
+          "value": 0,
+          "field": "maximumQueries"
+        },
+        "failedOpenResponses": {
+          "value": 1,
+          "field": "failedPrimaryTextOpens"
+        },
+        "result": "hold_validated_partial_primary_evidence",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 74,
+      "label": "Americas institutional compilation",
+      "recordType": "scope_expansion",
+      "statusAsOf": "accepted_bibliographic_labels_unverified_by_QA",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-americas-compilation-74.json",
+        "sha256": "a85baca541c0d759d9d9080d8afde8fe469fb71cb6d5f6be9673855c8f8435ae",
+        "recordedAsOf": null,
+        "budget": {
+          "primaryTextOpenLimit": 5,
+          "primaryTextOpens": 5,
+          "readable": 1,
+          "failed": 4,
+          "searchQueryLimit": 2,
+          "searchQueries": 1,
+          "textFinds": 0,
+          "mediaFetches": 0,
+          "screenshots": 0,
+          "downloads": 0,
+          "outreach": 0,
+          "accounts": 0,
+          "spend": 0,
+          "billedCost": null,
+          "costStatus": "unknown; no metered token/cost receipt available"
+        },
+        "opens": {
+          "value": 5,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 5,
+          "field": "primaryTextOpenLimit"
+        },
+        "queries": {
+          "value": 1,
+          "field": "searchQueries"
+        },
+        "queryCap": {
+          "value": 2,
+          "field": "searchQueryLimit"
+        },
+        "failedOpenResponses": {
+          "value": 4,
+          "field": "failed"
+        },
+        "result": "partial_bibliographic_metadata_only",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-americas-compilation-validation-74.json",
+        "sha256": "81a2fbb12cf4a5a009f8f91916107213b5ed38feac986694b255b350da98d82c",
+        "recordedAsOf": "2026-12-17T21:43:03.075Z",
+        "budget": {
+          "primaryTextOpenLimit": 1,
+          "primaryTextOpens": 1,
+          "readable": 0,
+          "failed": 1,
+          "searchQueries": 0,
+          "textFinds": 0,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "spend": 0,
+          "accounts": 0,
+          "outreach": 0,
+          "imports": 0
+        },
+        "opens": {
+          "value": 1,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 1,
+          "field": "primaryTextOpenLimit"
+        },
+        "queries": {
+          "value": 0,
+          "field": "searchQueries"
+        },
+        "queryCap": null,
+        "failedOpenResponses": {
+          "value": 1,
+          "field": "failed"
+        },
+        "result": "Retain as producer-attributed minimal bibliographic staging only. Local invariants pass; independent catalogue metadata verification remains unresolved. No canonical/import/publication or coverage credit.",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 75,
+      "label": "Athletics current-source contract reconciliation",
+      "recordType": "scope_extension",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-athletics-source-contract-75.json",
+        "sha256": "48561f30466b9cfbd9fa4f904cc48b9f452b98bffb4849db45cef6ed252705a6",
+        "recordedAsOf": "2026-12-17T21:43:04.692Z",
+        "budget": {
+          "officialReadOnlyAttempts": 2,
+          "webOpens": 1,
+          "inMemoryHttpGets": 1,
+          "queries": 0,
+          "redirectsFollowed": 0,
+          "payloadFiles": 0,
+          "mediaFetches": 0,
+          "productionCalls": 0,
+          "jobs": 0,
+          "spend": 0,
+          "outreach": 0,
+          "billedCost": null
+        },
+        "opens": null,
+        "openCap": null,
+        "queries": {
+          "value": 0,
+          "field": "queries"
+        },
+        "queryCap": null,
+        "failedOpenResponses": null,
+        "result": "partial_hold_no_current_payload",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-athletics-source-contract-validation-75.json",
+        "sha256": "a439de1cbe57df5a955708b86e550cc2ffff2476ee4f2d340324a517d5dd5d34",
+        "recordedAsOf": "2026-12-17T21:47:28.544Z",
+        "budget": {
+          "networkCalls": 0,
+          "serviceCalls": 0,
+          "sourcePayloadFetches": 0,
+          "testMutations": 0,
+          "testsExecuted": 0,
+          "mediaFetches": 0,
+          "spend": 0,
+          "accounts": 0,
+          "outreach": 0,
+          "imports": 0
+        },
+        "opens": null,
+        "openCap": null,
+        "queries": null,
+        "queryCap": null,
+        "failedOpenResponses": null,
+        "result": "offline_controls_pass_partial_hold_no_current_payload",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 76,
+      "label": "Single text-only photo-reference gap",
+      "recordType": "scope_extension",
+      "statusAsOf": "accepted_partial_research",
+      "plannedSizePoints": 2,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-photo-reference-76.json",
+        "sha256": "82b099e3706327f528fb568c08237bdf4c8110759d0116b9c7826f7f2417a6a4",
+        "recordedAsOf": "2026-12-17T21:44:11.856Z",
+        "budget": {
+          "primaryTextOpenCap": 3,
+          "primaryTextOpens": 1,
+          "queryCap": 2,
+          "queries": 2,
+          "mediaFetches": 0,
+          "downloads": 0,
+          "previews": 0,
+          "generatedImages": 0,
+          "spend": 0
+        },
+        "opens": {
+          "value": 1,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 3,
+          "field": "primaryTextOpenCap"
+        },
+        "queries": {
+          "value": 2,
+          "field": "queries"
+        },
+        "queryCap": {
+          "value": 2,
+          "field": "queryCap"
+        },
+        "failedOpenResponses": null,
+        "result": "one_metadata_reference_pending_independent_qa",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-photo-reference-validation-76.json",
+        "sha256": "13f069f7d15d4e6fdaacfe6da44f8a31365a740d041cdfd07ee6cd6c2475a407",
+        "recordedAsOf": "2026-12-17T21:47:32.095Z",
+        "budget": {
+          "primaryTextOpens": 1,
+          "primaryTextOpenCap": 1,
+          "queries": 0,
+          "queryCap": 0,
+          "mediaFetches": 0,
+          "mediaBytesFetched": 0,
+          "downloads": 0,
+          "previews": 0,
+          "generatedImages": 0,
+          "spend": 0
+        },
+        "opens": {
+          "value": 1,
+          "field": "primaryTextOpens"
+        },
+        "openCap": {
+          "value": 1,
+          "field": "primaryTextOpenCap"
+        },
+        "queries": {
+          "value": 0,
+          "field": "queries"
+        },
+        "queryCap": {
+          "value": 0,
+          "field": "queryCap"
+        },
+        "failedOpenResponses": null,
+        "result": "accepted_metadata_only_with_holds",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 77,
+      "label": "Brazil Peteca depth probe",
+      "recordType": "scope_expansion",
+      "statusAsOf": "accepted_partial_with_budget_exception",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-brazil-peteca-77.json",
+        "sha256": "70b4d6207a8f846039661fd953f476608ad42d92c95f8ef71cd88b9307b72486",
+        "recordedAsOf": "2026-12-17T21:50:15.795Z",
+        "budget": {
+          "primaryTextOpenCap": 6,
+          "primaryTextOpenOperations": 7,
+          "uniquePrimaryDestinations": 5,
+          "lineRangeReopens": 2,
+          "textFinds": 2,
+          "queryCap": 2,
+          "searchQueries": 0,
+          "overrun": 1,
+          "overrunExplanation": "Two line-range reopens after five initial operations exceeded cap. Network stopped; cap not changed.",
+          "mediaFetches": 0,
+          "binaryDownloads": 0,
+          "screenshots": 0,
+          "outreach": 0,
+          "accounts": 0,
+          "spend": 0,
+          "billedCost": null,
+          "costStatus": "unknown"
+        },
+        "opens": {
+          "value": 7,
+          "field": "primaryTextOpenOperations"
+        },
+        "openCap": {
+          "value": 6,
+          "field": "primaryTextOpenCap"
+        },
+        "queries": {
+          "value": 0,
+          "field": "searchQueries"
+        },
+        "queryCap": {
+          "value": 2,
+          "field": "queryCap"
+        },
+        "failedOpenResponses": null,
+        "result": "partial_pending_independent_qa_budget_overrun",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-brazil-peteca-validation-77.json",
+        "sha256": "4a7f69ede7761621a000383b0b1818a1db88a66fda3e55cc02872db50ae0c0dc",
+        "recordedAsOf": null,
+        "budget": {
+          "primaryTextOpenCap": 2,
+          "primaryTextOpenOperations": 2,
+          "uniquePrimaryDestinations": 2,
+          "textFinds": 0,
+          "searchQueries": 0,
+          "mediaFetches": 0,
+          "binaryDownloads": 0,
+          "screenshots": 0,
+          "spend": 0,
+          "accounts": 0,
+          "outreach": 0,
+          "imports": 0
+        },
+        "opens": {
+          "value": 2,
+          "field": "primaryTextOpenOperations"
+        },
+        "openCap": {
+          "value": 2,
+          "field": "primaryTextOpenCap"
+        },
+        "queries": {
+          "value": 0,
+          "field": "searchQueries"
+        },
+        "queryCap": null,
+        "failedOpenResponses": null,
+        "result": null,
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 78,
+      "label": "Fistball rules and calendar depth",
+      "recordType": "scope_expansion",
+      "statusAsOf": "independent_review_in_progress",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-fistball-78.json",
+        "sha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+        "recordedAsOf": "2026-12-17T21:53:10.631Z",
+        "budget": {
+          "primaryTextOpenAttempts": 6,
+          "readablePrimaryTextOpens": 4,
+          "inaccessibleTargets": 2,
+          "searchQueries": 2,
+          "stop": "Hard budget reached; broad calendar answer obtained"
+        },
+        "opens": {
+          "value": 6,
+          "field": "primaryTextOpenAttempts"
+        },
+        "openCap": null,
+        "queries": {
+          "value": 2,
+          "field": "searchQueries"
+        },
+        "queryCap": null,
+        "failedOpenResponses": null,
+        "result": "bounded_partial_research_pending_independent_QA",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-fistball-validation-78.json",
+        "sha256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d",
+        "recordedAsOf": "2026-12-17T21:57:19.029Z",
+        "budget": {
+          "primaryTextOpenAttempts": 3,
+          "readablePrimaryTextOpens": 3,
+          "searchQueries": 0,
+          "linkedMediaOpens": 0,
+          "binaryDownloads": 0
+        },
+        "opens": {
+          "value": 3,
+          "field": "primaryTextOpenAttempts"
+        },
+        "openCap": null,
+        "queries": {
+          "value": 0,
+          "field": "searchQueries"
+        },
+        "queryCap": null,
+        "failedOpenResponses": null,
+        "result": "independent_QA_pass_bounded_partial_only",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    },
+    {
+      "batch": 79,
+      "label": "Basque pelota specialties and calendar depth",
+      "recordType": "scope_expansion",
+      "statusAsOf": "independent_review_in_progress",
+      "plannedSizePoints": 3,
+      "earnedPoints": 0,
+      "wholeQuestionResolved": false,
+      "offline": false,
+      "producer": {
+        "path": "docs/atlas-pelota-79.json",
+        "sha256": "de01ae84307a9f9ee4b700c686e7099d2dab53c36d3399f943eab5889570c31d",
+        "recordedAsOf": "2026-12-17T21:52:44.887Z",
+        "budget": {
+          "primaryTextOpenCap": 6,
+          "primaryTextOpenOperations": 6,
+          "queryCap": 2,
+          "searchQueries": 2,
+          "textFinds": 2,
+          "lineRangeReopens": 0,
+          "overrun": false,
+          "mediaFetches": 0,
+          "binaryDownloads": 0,
+          "screenshots": 0,
+          "accounts": 0,
+          "spend": 0,
+          "outreach": 0,
+          "dbWrites": 0,
+          "imports": 0,
+          "jobs": 0,
+          "billedCost": null,
+          "costStatus": "unknown"
+        },
+        "opens": {
+          "value": 6,
+          "field": "primaryTextOpenOperations"
+        },
+        "openCap": {
+          "value": 6,
+          "field": "primaryTextOpenCap"
+        },
+        "queries": {
+          "value": 2,
+          "field": "searchQueries"
+        },
+        "queryCap": {
+          "value": 2,
+          "field": "queryCap"
+        },
+        "failedOpenResponses": null,
+        "result": "partial_pending_independent_qa",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      },
+      "qa": {
+        "path": "docs/atlas-pelota-validation-79.json",
+        "sha256": "05ecb933a587eb0f803ad9fa1a16bfcd5146ab8829c29d37635f2dc2233d8447",
+        "recordedAsOf": "2026-12-17T21:58:07.148Z",
+        "budget": {
+          "primaryTextOpenCap": 2,
+          "primaryTextOpenOperations": 2,
+          "queryCap": 0,
+          "searchQueries": 0,
+          "mediaFetches": 0,
+          "binaryDownloads": 0,
+          "screenshots": 0,
+          "accounts": 0,
+          "spend": 0,
+          "outreach": 0,
+          "dbWrites": 0,
+          "imports": 0,
+          "jobs": 0
+        },
+        "opens": {
+          "value": 2,
+          "field": "primaryTextOpenOperations"
+        },
+        "openCap": {
+          "value": 2,
+          "field": "primaryTextOpenCap"
+        },
+        "queries": {
+          "value": 0,
+          "field": "searchQueries"
+        },
+        "queryCap": {
+          "value": 0,
+          "field": "queryCap"
+        },
+        "failedOpenResponses": null,
+        "result": "partial_research_independently_reviewed_holds_preserved",
+        "clock": {
+          "start": null,
+          "end": null,
+          "qualifier": "Retained producer/reviewer clock coverage only; full active effort unknown."
+        }
+      }
+    }
+  ],
+  "limits": [
+    "28 receipts are not 28 closed programme objectives. Batch57 CI excluded. Batch69 offline derivation.",
+    "Unique URLs are staging identities, not feeds, providers, canonical entities or operations. HTTP traffic unknown.",
+    "Failure totals include only explicit operation/response counters; destination failure counts are excluded. Missing is unknown, not zero.",
+    "Open attempts include line-range reopens and failed/repeated requests; finds reported separately in budget receipts. Batch75 mixed web/HTTP inspection excluded from homogeneous primary-open totals.",
+    "Full active effort, billed tokens and cost unknown; shared weekly87 to92 percent cannot be attributed to this run.",
+    "QA receipt existence means bounded review coverage, not whole-question closure or verified publisher permission.",
+    "Snapshot inputs may grow after as-of; this benchmark itself requires independent QA and earns zero new points."
+  ],
+  "localValidation": {
+    "validatedAt": "2026-12-17T21:58:41.061Z",
+    "rowCount": 28,
+    "producerQaHashDrift": [],
+    "offlineCounterPilot": {
+      "attempts": 7,
+      "uniqueUrls": 5,
+      "lineRangeReopens": 2,
+      "failures": 1,
+      "cap": 6,
+      "overrun": 1,
+      "assertionsPassed": true
+    },
+    "scope": "Offline arithmetic and snapshot receipt integrity only; not independent QA, network replay or worker performance experiment."
+  }
+}

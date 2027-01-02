@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "batch": 210,
+  "producerBatch": 206,
+  "status": "pass_bounded_metadata_with_QA_direct_calendar_overlay",
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "productionEligible": false,
+  "inputs": [
+    {"path":"docs/atlas-underrepresented-discovery-206.json","sha256":"4d1bb0be310060039dbd054a6079ebd4fb27ce0040558525eefb6fb81ee4894b"},
+    {"path":"docs/atlas-underrepresented-discovery-206.md","sha256":"5e7dfe8a67fe6e2038ba478fa209ff60467aaa3fb2612c8f074d24b6515a28e9"}
+  ],
+  "checks": [
+    {"area":"calendar","result":"QA independently read official host announcement body. It confirms men's U19 championship tournament in Riga, Latvia, 17–21 February 2027. This upgrades QA evidence only; producer's search-level observation remains historical. Dates are inclusive date-only tournament bounds, not an individual championship match or fixture kickoff. Venue/native identity unverified."},
+    {"area":"rules","result":"Official landing page confirms rules effective 1 July 2026, separate 3v3 edition and older translations/exemptions. No rulebook body read or copied; competition-specific application remains unverified."},
+    {"area":"viewing","result":"Official guide concerns 2026 club competitions and U19 AOFC qualification. Registration and paid livestream access described there do not establish Riga final-edition rights. Desktop anchor visibly targets archive host. All nineteen G20 countries remain unknown, not unavailable; zero tested playback links."},
+    {"area":"photo","result":"Page caption credits Lukáš Sedlák and identifies UKS Bankowka Zielonka. Caption metadata only; no image retrieval, visual check or reuse clearance. Credit instruction alone is not a licence."},
+    {"area":"overlap","result":"Targeted local checks confirm earlier floorball directory/domestic/image/World Games references in the six declared overlap paths. Delta is narrow international youth edition/rules metadata, not a new sport/provider identity. No exhaustive dedup claim."},
+    {"area":"budget","result":"Producer declares three queries and six open attempts, including two failed body followups. Array arithmetic matches limits. QA made three official opens, all readable, zero searches; these are tool request counts, not HTTP/cost/token measures."},
+    {"area":"public_export","result":"Selected producer JSON/MD contain short factual paraphrases and source URLs, no full source bodies, raw images or explicitly private markers. Copyright remains reserved; no broad reuse clearance inferred. This is selected-file review, not repository-wide DLP."}
+  ],
+  "qaRequests": [
+    {"url":"https://floorball.sport/hosts-for-2027-u19-world-floorball-championships-announced/","result":"readable_body","relevantLines":"86–93"},
+    {"url":"https://inside.floorball.sport/governance/rules-of-the-game/","result":"readable_body","relevantLines":"65–76,103–129"},
+    {"url":"https://floorball.sport/your-guide-to-following-the-eurofloorball-cup-challenge-and-u19-aofc-qualifiers-simultaneously/","result":"readable_body","relevantLines":"84–100,126–128"}
+  ],
+  "qaOpenAttempts": 3,
+  "qaSearchQueries": 0,
+  "qaBudgetMaxOpens": 4,
+  "remainingHolds": ["Native event identity and venue", "Final-edition rights announcement and territorial exceptions", "Country-specific service/account/inventory/playback checks", "Rules adoption/exemptions", "Photo permission, visual and Design approval"],
+  "canonicalImports": 0,
+  "newCanonicalIdentities": 0,
+  "completeCountryBaselines": 0,
+  "verifiedConsumerWatchLinks": 0,
+  "mediaFetches": 0,
+  "wholeQuestionClosure": false
+}

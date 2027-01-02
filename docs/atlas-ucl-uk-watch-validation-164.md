@@ -1,0 +1,11 @@
+# GB UCL validation164
+
+**PASS for bounded factual research only; activation remains HOLD.** Zero credit and zero complete country baselines.
+
+One independent successful [Amazon UK official text open](https://www.aboutamazon.co.uk/news/entertainment/how-to-watch-the-champions-league-on-prime-video) confirms an explicit 2026/27 section, selected Tuesday match included with Prime, and separate add-on wording for other fixtures. Two dated examples do not establish full-season inventory. The article was updated 7 December 2026; its original 2024 publication date is not a legal rights start. No account, travel or add-on package entitlement was verified.
+
+The immutable104 SHA256 and all19 ordered market pointers match. Only GB at `/markets/17` is overlaid; the other18 remain unchanged references and were not researched here. GB-ENG means England subnational context, not another country. TNT current selection, direct service, packages and country eligibility remain unknown. BBC remains highlights-only, with no live or full-match replay grant. The future2027 renewal supplies no current-cycle evidence and was not reopened. UNKNOWN does not mean unavailable.
+
+The producer records2 search entries and5 total open attempts: one readable current-edition article, one failed discovery+ route, two shells (Prime help and nonauthoritative community forum), and one readable future-cycle article excluded from proof. This is not five readable official sources. Its `authoritativeReadableSources=2` includes the future article, so it must not be interpreted as two relevant current-edition proofs. Counts and failed outcomes are producer-attributed; QA did not reconstruct the network chronology. QA used1 of2 permitted successful official text opens,0 searches,0 failures/retries and0 UEFA guide, future-cycle, forum or failed-source opens.
+
+Public Git eligibility applies only to original narrow attributed metadata and URLs; product publication remains false. Exact inventory, service/account eligibility, legal windows, expiry, playback and the native contract remain held. All canonical IDs remain null and every activation gate false. Only this validation pair was written; no Git/index, code, UI, DB, import, deployment, media, spending, post or job action occurred. JSON records input hashes, pointers and the text receipt; no source body is stored.

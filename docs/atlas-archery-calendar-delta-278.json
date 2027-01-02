@@ -1,0 +1,74 @@
+{
+  "packetId": "atlas-archery-calendar-delta-278",
+  "status": "bounded_policy_hold_no_calendar_export",
+  "estimatedSize": 2,
+  "earnedPoints": 0,
+  "observedAt": "2026-12-20T21:43:21Z",
+  "observedAtMeaning": "Task clock before bounded network review; not a publisher update timestamp or playback check.",
+  "sourceUpdatedAt": null,
+  "scope": "One near-term Indoor World Series edition lead; no fixture generation.",
+  "overlap": {
+    "index": "docs/data/atlas-research-source-index.json",
+    "existingRootSourceId": "atlas-url-c997c7ed5d79a40ac5c2",
+    "existingRootUrl": "https://www.worldarchery.sport/",
+    "targetedEditionTextMatchInAtlasPackets": false,
+    "hold177": "Reviewed; no archery-specific mapped hold. This does not grant acquisition permission."
+  },
+  "sources": [
+    {
+      "url": "https://www.worldarchery.sport/events/indoor/calendar",
+      "result": "Opened representation was a JavaScript shell; search snippet is not successful calendar-body proof."
+    },
+    {
+      "url": "https://www.nimesarchery.com/en/",
+      "result": "Organizer homepage read before policy discovery; no payload retained and no fallback acquisition attempted."
+    },
+    {
+      "url": "https://www.worldarchery.sport/news/202574/2027-hyundai-indoor-world-series-calendar-released-new-rules-confirmed",
+      "sourceDocumentId": "202574",
+      "result": "Readable official article, but no calendar payload retained after applicable acquisition restriction was discovered. Source document ID is not an event native ID."
+    },
+    {
+      "url": "https://www.worldarchery.sport/terms-and-conditions",
+      "locator": "Section 2 Copyright; section 4 Access; section 6 Availability",
+      "policyLastUpdatedAsDisplayed": "2020-12-10",
+      "result": "Explicit restriction on retrieval to compile collections, databases or directories. Commercial content reuse also requires permission. Acquisition stopped; no alternate representation, account, retry or organizer workaround."
+    }
+  ],
+  "calendarDelta": [],
+  "fieldDisposition": {
+    "edition": "not_retained_policy_hold",
+    "type": "not_retained_policy_hold",
+    "datesAndPrecision": "not_retained_policy_hold",
+    "cityCountry": "not_retained_policy_hold",
+    "venue": "unestablished",
+    "nativeEventId": null,
+    "stableEventUrl": null,
+    "classOrDisciplineFixturesCreated": 0
+  },
+  "watchLead": null,
+  "viewing": {
+    "scope": "All 19 G20 countries",
+    "status": "unknown",
+    "exactEditionCountryBindingEstablished": false,
+    "playbackChecked": false,
+    "note": "No generic social/video link or previous-edition rights inherited; no live availability or 24-hour coverage inference."
+  },
+  "requests": {
+    "actualQueries": 1,
+    "actualOpensIncludingPolicyClick": 4,
+    "queryCap": 2,
+    "openCap": 4,
+    "networkStoppedAfterPolicyDiscovery": true
+  },
+  "resumeTrigger": "Express permission or qualified policy review resolving acquisition and reuse for the intended purpose, followed by separately authorized bounded exact-edition research. This receipt is not permission.",
+  "productionEligible": false,
+  "importEligible": false,
+  "consumerPromotionEligible": false,
+  "dbChanged": false,
+  "codeChanged": false,
+  "gitActions": false,
+  "outreach": false,
+  "spend": false,
+  "jobsChanged": false
+}

@@ -1,0 +1,89 @@
+{
+  "id": "atlas-polo-waterpolo-traits-318",
+  "version": "318.1",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "earnedPoints": 0,
+  "acceptedEdgeCount": 0,
+  "pilotAccepted": false,
+  "status": "preliminary_two_article_trait_evidence_manual_binding_held",
+  "recordedAtUtc": "2026-12-20T22:59:27Z",
+  "observedAtQualification": "Receipt clock after bounded source reads; not a source-fetch transaction timestamp. Cached rendering is not guaranteed live article state.",
+  "hardStopUtc": "2026-12-20T23:59:25Z",
+  "supportsPlannedTask": "REC310-06",
+  "taskSizeEstimate": 2,
+  "programmeMilestones": 133,
+  "programmePoints": 350,
+  "dependencies": {"REC310-01": "incomplete", "REC310-02": "incomplete", "REC310-03": "incomplete"},
+  "identities": [
+    {"label": "Horseback polo", "canonicalNodeId": null, "binding": "manual_binding_held", "scope": "Horseback sport described by the Polo article; field/arena and other variants not merged or ruleset-accepted."},
+    {"label": "Water polo", "canonicalNodeId": null, "binding": "manual_binding_held", "scope": "General Water_polo article description; competition ruleset and variants unresolved."}
+  ],
+  "identityQualification": "ROOT313's bounded public.sports polo substring lookup returned no rows. This does not prove absence of every alias or identity. No IDs created or inferred.",
+  "localOverlap": {
+    "read": ["AGENTS.md", "docs/BENCHMARKS.md", "docs/atlas-sport-affinity-plan-310.md", "docs/atlas-sport-affinity-validation-311.md", "docs/atlas-affinity-canonical-identity-313.json", "docs/atlas-taxonomy-review.md"],
+    "targetedSearch": ["src/content/sportGuides.ts", "src/pages/OtherSports.tsx", "src/domain", "src/data", "docs"],
+    "result": "No matched Polo/Water polo sport guide or reusable comparison trait capsule established. OtherSports has a water_polo provider-review label; taxonomy review calls it a proposal label without current route. Existing calendar/federation research is source context, not trait proof.",
+    "exhaustive": false,
+    "searchLimit": "Initial broad docs search was output-truncated; targeted guide/source searches followed. No claim of complete repository absence."
+  },
+  "sources": [
+    {
+      "id": "polo",
+      "title": "Polo — Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Polo",
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Polo&oldid=1390526252",
+      "revisionId": "1390526252",
+      "sourceEditedAt": "2026-12-09T19:28:00Z",
+      "editClockPrecision": "minute; seconds normalized to 00",
+      "nativeLocator": "Lead paragraphs 1–2, rendered lines 248–250; scope disambiguation line 221; footer lines 728 and 761–763",
+      "license": "CC BY-SA 4.0; additional terms may apply",
+      "licenseEvidence": "Article text footer line 763 explicitly names the licence; article revision retained for contributor attribution. No media reused.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "permissionStatus": "article_text_license_notice_observed_only_publication_gate_closed",
+      "confidence": "medium for general descriptive traits; article carries a more-citations notice; not primary current rules"
+    },
+    {
+      "id": "water_polo",
+      "title": "Water polo — Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Water_polo",
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Water_polo&oldid=1391079954",
+      "revisionId": "1391079954",
+      "sourceEditedAt": "2026-12-12T06:16:00Z",
+      "editClockPrecision": "minute; seconds normalized to 00",
+      "nativeLocator": "Lead paragraphs 1–3, rendered lines 241–243; footer lines 464 and 490–492",
+      "license": "CC BY-SA 4.0; additional terms may apply",
+      "licenseEvidence": "Article text footer line 492 explicitly names the licence; article revision retained for contributor attribution. No media reused.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "permissionStatus": "article_text_license_notice_observed_only_publication_gate_closed",
+      "confidence": "medium for general descriptive traits; article carries more-citations and technicality notices; not primary current rules"
+    }
+  ],
+  "sourceIndependence": "Two sport articles on the same secondary publisher; not two independent confirmations of either sport's current rules.",
+  "claims": [
+    {"id": "318-S1", "version": "1", "kind": "shared_trait", "dimension": "team_ball_structure", "paraphrase": "Both are team ball sports involving opposing teams.", "support": [{"sourceId": "polo", "locator": "Lead lines 248–250"}, {"sourceId": "water_polo", "locator": "Lead line 241"}], "sourceConfidence": "medium", "discriminativeValue": "low across sports", "reviewStatus": "preliminary_not_accepted"},
+    {"id": "318-S2", "version": "1", "kind": "shared_trait", "dimension": "goal_scoring_objective", "paraphrase": "Both award goals at the opponent's goal; the team with more goals wins.", "support": [{"sourceId": "polo", "locator": "Lead line 249"}, {"sourceId": "water_polo", "locator": "Lead line 241"}], "sourceConfidence": "medium", "discriminativeValue": "low across sports", "reviewStatus": "preliminary_not_accepted"},
+    {"id": "318-D1", "version": "1", "kind": "material_difference", "dimension": "movement_environment_ball_manipulation", "paraphrase": "Horseback polo uses riding and a mallet to strike the ball; water polo involves swimming and throwing the ball in water.", "support": [{"sourceId": "polo", "locator": "Scope line 221 and lead lines 248–249"}, {"sourceId": "water_polo", "locator": "Lead lines 241–243"}], "sourceConfidence": "medium", "reviewStatus": "preliminary_not_accepted"}
+  ],
+  "sourceParaphraseBudget": {"maximumWords": 100, "scope": "Three claims.paraphrase fields combined; no source extracts stored", "withinLimit": true},
+  "editorialHypothesis": {
+    "status": "unranked_research_candidate",
+    "usefulnessToTest": "Goal-oriented team structure could provide an introductory guide bridge; test whether this explanation is useful despite its low specificity. Movement and equipment contrast should be explicit in that test.",
+    "confidence": "unassessed; factual source confidence does not predict audience interest",
+    "nameOverlapWeight": null,
+    "affinityScore": null,
+    "predictedInterest": null,
+    "rationale": "Owner example remains worth testing; broad structural overlap is insufficient to establish fan fit. Lexical overlap and history provide no acceptance evidence here."
+  },
+  "directions": [
+    {"from": "Horseback polo", "to": "Water polo", "decision": "insufficient_evidence_for_acceptance", "accepted": false, "reviewer": null},
+    {"from": "Water polo", "to": "Horseback polo", "decision": "insufficient_evidence_for_acceptance", "accepted": false, "reviewer": null}
+  ],
+  "automaticReverseEdge": false,
+  "automaticTransitiveEdge": false,
+  "acceptanceBlockers": ["REC310-01 through REC310-03 incomplete", "Canonical IDs and variant/ruleset binding unresolved", "Secondary descriptions only; primary current rules not adopted", "Independent directional review and explanation-utility evaluation absent", "No accepted recommendation score or audience prediction"],
+  "networkBudgetUsed": {"searchQueries": 0, "textOpens": 2, "targetedFooterRevisionFinds": 2},
+  "boundaries": {"databaseRequests": 0, "databaseWrites": 0, "canonicalImports": 0, "gitOrIndexOperations": 0, "tests": 0, "uiChanges": 0, "spend": 0, "outreach": 0, "jobsCreated": 0, "fullBodyOrMediaArchives": 0},
+  "nextReviewTriggers": ["Canonical binding evidence", "Operational trait/provenance contract completion", "Source revision or licence change", "Primary ruleset evidence or contradiction", "Independent directional explanation review"]
+}

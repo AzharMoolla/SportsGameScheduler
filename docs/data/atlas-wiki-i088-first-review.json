@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I088",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:37:29.415Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "ar": "https://arworldseries.com/races",
+    "coast": "https://www.coasttocoast.co.nz/",
+    "tri": "https://triathlon.org/multisports",
+    "iron": "https://www.ironman.com/",
+    "ultra": "https://iutasport.com/",
+    "quad": "https://www.quadrathlon.com/races/",
+    "uipm": "https://www.uipmworld.org/sport/uipm-modern-pentathlon",
+    "olym": "https://www.olympics.com/ioc/ancient-olympic-games/the-sports-events",
+    "pony": "https://pcuk.org/tetrathlon/",
+    "cism": "https://www.milsport.one/sports/cism-disciplines-world-level-sport/aeronautical-pentathlon",
+    "swimrun": "https://otilloswimrun.com/races/otillo-swimrun-world-championship-sweden/race-details/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-76811497f5214e59",
+      "sourceLabel": "Adventure racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1975"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0332"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ar"
+      ],
+      "note": "The AR World Series lists dated international races and series regions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3f044e1b781b3e17",
+      "sourceLabel": "Coast to Coast",
+      "sourceOccurrences": [
+        "WIKI-OCC-1980"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "coast"
+      ],
+      "note": "The New Zealand organizer identifies a named annual competition. Generic uses of the phrase need separate context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9ca746588d84396e",
+      "sourceLabel": "Triathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1981"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "tri"
+      ],
+      "note": "World Triathlon supplies international multisport governance with named disciplines.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cc9513a26d5ca127",
+      "sourceLabel": "Cross triathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1982"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0336"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "tri"
+      ],
+      "note": "World Triathlon recognizes the off-road discipline. Verify each named championship and edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0af88878212bd059",
+      "sourceLabel": "Aquathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1983"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0339"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "tri"
+      ],
+      "note": "World Triathlon recognizes aquathlon as a distinct multisport format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1cf850d17cb45ef2",
+      "sourceLabel": "Aquacycling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1984"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Clarify the equipment activity versus a competitive multisport variant and find a named organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0e118a4eaea44300",
+      "sourceLabel": "Duathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1985"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0338"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "tri"
+      ],
+      "note": "World Triathlon recognizes separate duathlon formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-87e586054b461afb",
+      "sourceLabel": "Winter triathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1986"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0337"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "tri"
+      ],
+      "note": "World Triathlon recognizes winter triathlon independently of summer formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-060424cdbda2d7ab",
+      "sourceLabel": "Indoor triathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1987"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "tri"
+      ],
+      "note": "Formal event framework exists under triathlon. Confirm the exact operator and indoor ruleset for each edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-98e8cb423d244f71",
+      "sourceLabel": "Ironman Triathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1988"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "iron"
+      ],
+      "note": "The promoter and branded distance series require competition scope separate from the generic sport.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5a9022d862c211ee",
+      "sourceLabel": "Ultra-triathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1989"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ultra"
+      ],
+      "note": "IUTA supplies competition scope and standings.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7c93b84c5a33a46c",
+      "sourceLabel": "Quadrathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1990"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0349"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "quad"
+      ],
+      "note": "WQF provides a dedicated race calendar.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-244bc510a33e1144",
+      "sourceLabel": "Pentathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1991"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "uipm",
+        "olym"
+      ],
+      "note": "The event family has historically distinct forms across different organizers.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2f918d847f199999",
+      "sourceLabel": "Ancient Olympic pentathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1992"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "olym"
+      ],
+      "note": "Olympic historical context supplies the ancient program identity. Keep historical dates separate from current events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ee1498f5ac3136b9",
+      "sourceLabel": "Classic pentathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1996"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "uipm"
+      ],
+      "note": "Could reference an earlier modern pentathlon format or a track and field competition. Exact context remains open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7811ec7edd05017e",
+      "sourceLabel": "Tetrathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-2000"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0346"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "pony"
+      ],
+      "note": "The Pony Club documents a specific four-event competition. Other tetrathlon rulesets need separate identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-925fcab19a08e3e6",
+      "sourceLabel": "Military pentathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-2001"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "cism"
+      ],
+      "note": "CISM international discipline context distinguishes separate organized pentathlons. Verify the exact competition calendar.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-22749be79bd4d42c",
+      "sourceLabel": "Aeronautical pentathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-2002"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "cism"
+      ],
+      "note": "Official CISM discipline page identifies the organized sport.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0d46a9013317bf64",
+      "sourceLabel": "Naval pentathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-2003"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "cism"
+      ],
+      "note": "CISM is the governing organization lead. Direct dated naval competition evidence remains open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a64f29884f5dcc31",
+      "sourceLabel": "Swimrun",
+      "sourceOccurrences": [
+        "WIKI-OCC-2011"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0341"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "swimrun"
+      ],
+      "note": "ÖTILLÖ publishes a dedicated world championship event listing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-52070426e39cc4e5",
+      "sourceLabel": "Decamentathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-2012",
+        "WIKI-OCC-2013"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Exact name, governing source and competitive edition remain unresolved.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

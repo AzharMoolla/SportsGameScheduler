@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "batch": 295,
+  "producerBatch": 294,
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "observedAtUtc": "2026-12-20T22:26:33.646Z",
+  "status": "six_secondary_notes_supported_rendering_reconciliation_still_held",
+  "scope": "Independent factual/editorial and local receipt QA only; producer files unchanged.",
+  "inputs": [
+    {
+      "path": "docs/atlas-naginata-guide-facts-294.json",
+      "sha256": "47ca02fc6ec6246751c22e6a5a42532f1bc5426e160f66cb7435e24ab4cf5d5f"
+    },
+    {
+      "path": "docs/atlas-naginata-guide-facts-294.md",
+      "sha256": "16985d24d4a6730ae4318828180d9aff0c04cb01d4fb837d9181643221e7e758"
+    }
+  ],
+  "localAssertions": {
+    "factCount": 6,
+    "candidateWordCount": 57,
+    "method": "Whitespace-separated words in facts[].text only",
+    "producerGatesPreserved": true,
+    "attributionRevisionHistoryChangeNoticeAndShareAlikeFieldsPresent": true
+  },
+  "source": {
+    "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Naginatajutsu&oldid=1391797824",
+    "revision": "1391797824",
+    "lastEditedUtc": "2026-12-16T02:00:00Z",
+    "headerLine": 174,
+    "revisionFooterLine": 722,
+    "editClockFooterLine": 755,
+    "licenceFooterLine": 757,
+    "licence": "CC BY-SA 4.0",
+    "licenceScope": "Article text only; additional terms may apply. No media or linked-source clearance inferred.",
+    "attributionHistoryUrl": "https://en.wikipedia.org/w/index.php?title=Naginatajutsu&action=history",
+    "attribution": "Adapted from Naginatajutsu, Wikipedia contributors, revision 1391797824, CC BY-SA 4.0. Condensed and reworded by Silbo research on 20 December 2026.",
+    "changeNotice": "Six short original paraphrases condensed from selected sections; article body and media not retained.",
+    "adaptedNotesLicence": "CC BY-SA 4.0"
+  },
+  "factChecks": [
+    {
+      "id": "NG294-01",
+      "exactRevisionRenderedLines": [
+        183,
+        209,
+        249
+      ],
+      "verdict": "supported_secondary_background",
+      "editorialAssessment": "Modern sport name and historical weapon distinguished."
+    },
+    {
+      "id": "NG294-02",
+      "exactRevisionRenderedLines": [
+        257
+      ],
+      "verdict": "supported_secondary_background",
+      "editorialAssessment": "Historical federation establishment date supported; no current rule authority inferred."
+    },
+    {
+      "id": "NG294-03",
+      "exactRevisionRenderedLines": [
+        348
+      ],
+      "verdict": "supported_secondary_background",
+      "editorialAssessment": "Generic wood/bamboo construction supported; disputed technical labels excluded."
+    },
+    {
+      "id": "NG294-04",
+      "exactRevisionRenderedLines": [
+        350
+      ],
+      "verdict": "supported_secondary_background",
+      "editorialAssessment": "Protective sparring armour terminology supported."
+    },
+    {
+      "id": "NG294-05",
+      "exactRevisionRenderedLines": [
+        351
+      ],
+      "verdict": "supported_secondary_background",
+      "editorialAssessment": "Shin-guard terminology supported."
+    },
+    {
+      "id": "NG294-06",
+      "exactRevisionRenderedLines": [
+        328,
+        349
+      ],
+      "verdict": "supported_secondary_background",
+      "editorialAssessment": "Formal drills/forms and solid-wood equipment supported; practice forms do not establish competition categories."
+    }
+  ],
+  "renderingReconciliation": {
+    "status": "unresolved",
+    "observation": "Independent exact-revision rendering supports all six generic notes. Producer reported different redirect/exact-revision technical equipment labels under the same displayed oldid. This pass did not reopen the redirect, resolve the discrepancy or establish its cause.",
+    "technicalLabelsApproved": false,
+    "producerHistoryPreserved": true,
+    "locatorOverlay": "Independent footer lines 722 (oldid), 755 (edit clock), 757 (licence); producer historical locators retained unchanged. Fact section locators match this rendering."
+  },
+  "requestLedger": {
+    "searchCount": 0,
+    "openCount": 2,
+    "findCount": 0,
+    "maxSearchQueries": 0,
+    "maxOpens": 2,
+    "maxFooterFinds": 1,
+    "opens": [
+      {
+        "url": "https://en.wikipedia.org/w/index.php?title=Naginatajutsu&oldid=1391797824",
+        "line": 240,
+        "result": "Exact-revision header and six note sections readable"
+      },
+      {
+        "url": "https://en.wikipedia.org/w/index.php?title=Naginatajutsu&oldid=1391797824",
+        "line": 720,
+        "result": "Revision, edit clock and article-text licence readable"
+      }
+    ],
+    "meaning": "Declared tool calls, not underlying network requests."
+  },
+  "remainingHolds": [
+    "Reported redirect/revision rendering discrepancy unresolved; no cause inferred",
+    "Primary current-rule edition, effective dates and variants unverified",
+    "2027 adoption and competition categories unverified",
+    "Attribution, revision/history link, change notice and share-alike terms must accompany adapted notes",
+    "Media clearance and all viewing availability unknown"
+  ],
+  "independentFactualQaComplete": true,
+  "renderingReconciliationPending": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "verifiedCurrentRuleFacts": 0,
+  "canonicalImports": 0,
+  "databaseWrites": 0,
+  "mediaFetches": 0,
+  "pdfFetches": 0,
+  "jobsCreated": 0,
+  "spend": 0,
+  "viewingCountryCount": 19,
+  "viewingCountryStatus": "unknown_all_19",
+  "futureEvent": null,
+  "writesFrozenAfterReceipt": true
+}

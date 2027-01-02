@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I035",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:53:06.126Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "ihf": "https://www.ihf.info/regulations-documents/361?selected=Rules+of+the+Game",
+    "iHist": "https://www.ihf.info/media-center/news/dr-frantisek-taborsky-handball-has-no-limits",
+    "iBeach": "https://www.ihf.info/index.php/media-center/news/new-rules-beach-handball-and-wheelchair-handball-be-observed-1-april-and-1-july",
+    "wheel": "https://www.ihf.info/sites/default/files/2026-02/09D%20-%20Rules%20of%20the%20Game_Wheelchair%20Handball_4-a-side_E_0.pdf",
+    "roll": "https://rollball.org/documents.php",
+    "goal": "https://ibsasport.org/goalball/rules-and-downloads",
+    "tor": "https://ibsasport.org/sports/torball/rules-and-downloads/",
+    "water": "https://www.worldaquatics.com/water-polo/rules",
+    "tube": "https://athletics.uchicago.edu/sports/2023/6/12/intramurals-im-rules-inner-tube-water-polo.aspx",
+    "bando": "https://museum.wales/blog/?cat=3011&page=9",
+    "beik": "https://regional.chinadaily.com.cn/innermongolia/2017-06/23/c_79189.htm",
+    "man": "https://manipur.gov.in/indigenous-games-of-manipur/",
+    "map": "https://arquitectura.mop.gob.cl/Documents/Guia_diseno_arquitectonico_MAPUCHE.pdf#page=49",
+    "mex": "https://indigenas2021.conade.gob.mx/pelota_purepecha.html",
+    "fih": "https://www.fih.hockey/about-fih/official-documents/rules-of-hockey",
+    "beach": "https://www.fih.hockey/static-assets/pdf/beach-hockey-rules-2024.pdf#page=5",
+    "h5": "https://www.fih.hockey/growhockey/hockey5s",
+    "h9": "https://eha.sportplan.com/drills/Hockey/present/hockey9s/index.jsp",
+    "ah": "https://www.hockey.org.au/resources/rules-of-hockey"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-89cdb5818b1d417f",
+      "sourceLabel": "Field handball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0811"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "iHist"
+      ],
+      "note": "IHF recognizes historical outdoor forms. Preserve team size and programme history independently from indoor handball.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8f3fdc8081bc49b8",
+      "sourceLabel": "Indoor handball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0812",
+        "WIKI-OCC-2463"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0056"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ihf"
+      ],
+      "note": "IHF publishes governing indoor rules. Competition dates, teams and classifications need edition authority.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-76d7c28a2a81af6f",
+      "sourceLabel": "Beach handball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0813",
+        "WIKI-OCC-2201"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0057"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "iBeach"
+      ],
+      "note": "IHF publishes a separate sand rule set and update dates. Preserve scoring and match format by edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-33b0d6006c6dd795",
+      "sourceLabel": "Wheelchair handball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0814",
+        "WIKI-OCC-2291"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0058"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wheel",
+        "iBeach"
+      ],
+      "note": "IHF publishes wheelchair variants. Preserve four-a-side and other scopes, eligibility and rules year.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dce9352931b4e554",
+      "sourceLabel": "One goal 4x4",
+      "sourceOccurrences": [
+        "WIKI-OCC-0815"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "wheel"
+      ],
+      "note": "Four-a-side wheelchair rules alone do not identify an exact one-goal format. Require a precise organizer or rules source.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fd9a83b01c8d0935",
+      "sourceLabel": "Rollball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0816",
+        "WIKI-OCC-1784"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "roll"
+      ],
+      "note": "International federation publishes independent ball-game rules. Preserve competition status and distinct equipment.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9e85fe4d336aa59d",
+      "sourceLabel": "Visual impaired",
+      "sourceOccurrences": [
+        "WIKI-OCC-0817"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "goal",
+        "tor"
+      ],
+      "note": "Parent grouping for vision-adapted disciplines. Keep governing and sensory rules specific to each game.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c561ab3c6c7dad36",
+      "sourceLabel": "Goalball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0818",
+        "WIKI-OCC-2280"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0703"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "goal"
+      ],
+      "note": "IBSA publishes a separately governed court sport. Preserve classification and historical match data.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1094bf09d143eabf",
+      "sourceLabel": "Torball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0819",
+        "WIKI-OCC-2281"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "tor"
+      ],
+      "note": "IBSA publishes an independent set of rules and competition scope. Keep it separate from goalball.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0ad3b111d17d2a3e",
+      "sourceLabel": "Water polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0820",
+        "WIKI-OCC-1887"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0048"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "water"
+      ],
+      "note": "World Aquatics publishes sanctioned rules. Keep individual competition classes and adopted rules years explicit.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3cab78f124dd5235",
+      "sourceLabel": "Inner tube water polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0821",
+        "WIKI-OCC-1888"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "tube"
+      ],
+      "note": "University intramural programme publishes a named adaptation. Preserve local game rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-27cccb6185fa7c0f",
+      "sourceLabel": "Beach water polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0822"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "water"
+      ],
+      "note": "World Aquatics parent rules do not establish the exact beach code. Locate relevant organiser, rules and setting.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-002be966ca5e5999",
+      "sourceLabel": "Bando",
+      "sourceOccurrences": [
+        "WIKI-OCC-0823"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "bando"
+      ],
+      "note": "Museum Wales documents a historic Welsh game. Preserve artefact and regional context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-92a88c72a6783e32",
+      "sourceLabel": "Traditional/historic",
+      "sourceOccurrences": [
+        "WIKI-OCC-0824"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "bando",
+        "mex"
+      ],
+      "note": "Editorial grouping spanning multiple cultures and independent games. Link with documented specific terminology.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-aac02aefaf0eb906",
+      "sourceLabel": "Beikou",
+      "sourceOccurrences": [
+        "WIKI-OCC-0825"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "beik"
+      ],
+      "note": "Regional source describes traditional Daur stick play. Preserve naming, attribution and independently verified competition context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c3361b35f38b0731",
+      "sourceLabel": "Chueca",
+      "sourceOccurrences": [
+        "WIKI-OCC-0826"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "map"
+      ],
+      "note": "Source gives Mapuche context. Verify historically applied terminology and the relationship to palín before mapping across regions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6570831ebd8ff715",
+      "sourceLabel": "Khong kangjei",
+      "sourceOccurrences": [
+        "WIKI-OCC-0827"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "man"
+      ],
+      "note": "Government inventory establishes a named Manipuri heritage game. Use dated organizer evidence before adding events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f7f43a0e62efeda1",
+      "sourceLabel": "Palin",
+      "sourceOccurrences": [
+        "WIKI-OCC-0828"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "map"
+      ],
+      "note": "Government guide supplies Mapuche cultural context for palín. Preserve specific authority, locality and naming evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-40997f811c134330",
+      "sourceLabel": "Pelota purépecha",
+      "sourceOccurrences": [
+        "WIKI-OCC-0829"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "mex"
+      ],
+      "note": "Mexican sports authority identifies cultural scope and a named heritage programme. Keep variants and actual dates separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-247c8c6d233dbfa4",
+      "sourceLabel": "Field hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-0830"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0031"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "fih"
+      ],
+      "note": "FIH publishes a distinct code; keep its competition and variant scope separate from ice hockey.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5cfa4498460effd1",
+      "sourceLabel": "Beach hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-0831"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "beach"
+      ],
+      "note": "FIH publishes named sand rules. Preserve size and equipment independently from hockey outdoors on a field.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5b0510c881d6fa22",
+      "sourceLabel": "Hockey5s",
+      "sourceOccurrences": [
+        "WIKI-OCC-0832"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0033"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "h5"
+      ],
+      "note": "FIH publishes format and competition materials. Keep domestic reduced formats separately scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a9048e81264f3fe0",
+      "sourceLabel": "Hockey 9s",
+      "sourceOccurrences": [
+        "WIKI-OCC-0833"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "h9"
+      ],
+      "note": "National coaching source supplies a variant lead. Verify the original International Super Series rules and season separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-984044d866b8d1d1",
+      "sourceLabel": "Indoor hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-0834"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0032"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fih"
+      ],
+      "note": "FIH maintains an independent indoor rules document. Store surface and indoor event scope explicitly.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c7ae101c79050bf2",
+      "sourceLabel": "Minkey",
+      "sourceOccurrences": [
+        "WIKI-OCC-0835"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "ah"
+      ],
+      "note": "Locate the exact historical youth programme and rules before mapping it to present development offerings.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Beach hockey",
+      "pageUrl": "https://www.fih.hockey/static-assets/pdf/beach-hockey-rules-2024.pdf#page=5",
+      "creator": null,
+      "description": "FIH rule source identifies the competition format for a targeted event-image search. Confirm an authentic action shot and reuse rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

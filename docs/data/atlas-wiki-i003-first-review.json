@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I003",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-26T08:49:32.825Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "fai": "https://www.fai.org/wag-about",
+    "aerobatics": "https://www.fai.org/page/our-sport",
+    "rcFreestyle": "https://modellflugsport.ch/en/artikel/new-competition-category-for-3d-aerobatics-in-switzerland-24",
+    "airRace1": "https://formulaairracing.com/",
+    "droneWorlds": "https://www.fai.org/wdrc2026",
+    "droneCalendar": "https://www.fai.org/world-cups/drone-racing-2026",
+    "airspeeder": "https://airspeeder.com/race-series",
+    "airspeederResults": "https://airspeeder.com/news/airspeeder-team-australia-wins-airspeeder-international-race-1",
+    "formulaV": "https://www.eaa.org/eaa-museum/museum-collection/aircraft-collection-folder/1970-wittman-witts-v---n3259",
+    "redBullArchive": "https://www.fai.org/news/red-bull-air-race-come-end?id=131926&type=node",
+    "hotBalloon": "https://www.fai.org/page/hot-air-balloons",
+    "hotBalloonWorlds": "https://www.fai.org/news/WHABC-krosno-2026?id=24299&type=node",
+    "cluster": "https://www.smithsonianmag.com/air-space-magazine/the-drifters-1671911/",
+    "hopper": "https://www.caa.co.uk/media/vtomiuyi/f0007495-single-pilot-air-balloons_redacted.pdf#page=1",
+    "gliding": "https://www.fai.org/page/igc-about-us",
+    "hangGliding": "https://www.fai.org/news/congratulations-rigid-world-champions-2026",
+    "microlight": "https://www-2025.fai.org/node/200063",
+    "humanPowered": "https://bhpfc.co.uk/wp-content/uploads/2023/06/bhpfc-rules-of-competition-v1.1-1.pdf#page=2",
+    "kite": "https://www.sailing.org/2016/11/12/world-sailing-strengthens-kiteboarding-governance/",
+    "kiteCalendar": "https://www.gkakiteworldtour.com/events/?year=2027",
+    "models": "https://www.fai.org/page/f1-free-flight-overview",
+    "skydiving": "https://www.fai.org/news/ipc-rebrands-isc?id=24670&type=node",
+    "base": "https://worldbaserace.com/",
+    "canopy": "https://www.fai.org/page/parachuting-canopy-piloting",
+    "canopyWorlds": "https://www.fai.org/isc-eloy2026",
+    "skysurf": "https://www.fai.org/page/artistic-events",
+    "wingsuit": "https://www.fai.org/isc-elsinore2026",
+    "airplaneWing": "https://www.flyaerodyne.com/aircraft-wingsuit-formation-awf-at-baltic-wingsuit-meet-2024-20-08-2024.html",
+    "indoor": "https://www.fai.org/page/indoor-skydiving"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-789ce4b369139469",
+      "sourceLabel": "Aerobatics",
+      "sourceOccurrences": [
+        "WIKI-OCC-0037",
+        "WIKI-OCC-1501",
+        "WIKI-OCC-2497"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0592"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "aerobatics"
+      ],
+      "note": "Reuse SP-0592 and preserve all occurrences. The practice spans power, glider, model and exhibition contexts. Key competitions to the applicable aircraft and rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a8bfa1316f495100",
+      "sourceLabel": "3D Aerobatics",
+      "sourceOccurrences": [
+        "WIKI-OCC-0038"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "rcFreestyle"
+      ],
+      "note": "The Swiss model aviation organizer documents a competition under the RC 3D aerobatics label. Retain this specific model-aircraft interpretation and check before joining other uses.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-81f7a52f6c58a915",
+      "sourceLabel": "Competition aerobatics",
+      "sourceOccurrences": [
+        "WIKI-OCC-0039",
+        "WIKI-OCC-1502"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "aerobatics"
+      ],
+      "note": "FAI defines scored power and glider aerobatics classifications. Attach the competitive scope under the aerobatics family while preserving each code.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3775a85f88561aa4",
+      "sourceLabel": "Air racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0040",
+        "WIKI-OCC-1503",
+        "WIKI-OCC-2194",
+        "WIKI-OCC-2496"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0602"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "airRace1",
+        "fai"
+      ],
+      "note": "Reuse SP-0602 as the air-racing parent. Separate race classes, sanctioning organizations and course formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a160ee79847960e9",
+      "sourceLabel": "Drone racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0041",
+        "WIKI-OCC-2056"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0589"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "droneWorlds",
+        "droneCalendar"
+      ],
+      "note": "Reuse SP-0589 across both occurrences. FAI publishes a World Championship and separate World Cup editions. Do not merge drone soccer or full-size electric aircraft racing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-613cf27bb91178b7",
+      "sourceLabel": "Airspeeder",
+      "sourceOccurrences": [
+        "WIKI-OCC-0042"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "airspeeder",
+        "airspeederResults"
+      ],
+      "note": "Airspeeder is a named promoter and electric aircraft racing series. The organizer reports a November 2026 race at The Bend. Keep remote and crewed formats edition-specific.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bb27e7deb001da68",
+      "sourceLabel": "Formula One Air Racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0043",
+        "WIKI-OCC-1504"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "airRace1"
+      ],
+      "note": "Formula One is a regulated pylon-racing class under air racing. Separate the class identity from specific branded World Cup editions and from car racing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f14cfdbfd23d9a93",
+      "sourceLabel": "Formula V Air Racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0044",
+        "WIKI-OCC-1505"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "formulaV"
+      ],
+      "note": "EAA documents the historical aircraft class and prototype. Activity for the current season and a reliable calendar remain unverified.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8b34fe5f55093aa3",
+      "sourceLabel": "Red Bull Air Race World Championship",
+      "sourceOccurrences": [
+        "WIKI-OCC-0045"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "redBullArchive"
+      ],
+      "note": "FAI records the closure of this named series after the 2019 season. Preserve it as historical competition data and keep it out of any active event feed.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-71f56233b046f697",
+      "sourceLabel": "Hot air ballooning",
+      "sourceOccurrences": [
+        "WIKI-OCC-0046",
+        "WIKI-OCC-2197",
+        "WIKI-OCC-2504"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "hotBalloon",
+        "hotBalloonWorlds"
+      ],
+      "note": "FAI describes scored events and publishes the 2026 world championship. Distinguish competition from mass ascensions, rides and festivals.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1d53fda8665e5923",
+      "sourceLabel": "Cluster ballooning",
+      "sourceOccurrences": [
+        "WIKI-OCC-0047"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "cluster"
+      ],
+      "note": "The archive documents an experimental and recreational flight technique. Preserve it separately from the established hot-air balloon competition class. No current governed competition was verified.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-58b715476b8eef07",
+      "sourceLabel": "Hopper ballooning",
+      "sourceOccurrences": [
+        "WIKI-OCC-0048"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "hopper",
+        "hotBalloon"
+      ],
+      "note": "UK CAA material documents hopper as a single-seat hot-air balloon type. Preserve the equipment distinction. A scored standalone competitive class remains unverified.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8febec0ac7eab7a8",
+      "sourceLabel": "Gliding",
+      "sourceOccurrences": [
+        "WIKI-OCC-0049"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0593"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "gliding"
+      ],
+      "note": "Reuse SP-0593. The FAI Gliding Commission defines gliding and motor-glider scope, with hang gliding under another commission.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-14c25f3dab5ad9a3",
+      "sourceLabel": "Hang gliding",
+      "sourceOccurrences": [
+        "WIKI-OCC-0050",
+        "WIKI-OCC-1492"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0595"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "hangGliding",
+        "gliding"
+      ],
+      "note": "Reuse SP-0595 and both occurrences. The FAI Class 5 championship shows an equipment class within the sport.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d7df236fa17f6883",
+      "sourceLabel": "Powered hang glider",
+      "sourceOccurrences": [
+        "WIKI-OCC-0051",
+        "WIKI-OCC-1507"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "microlight"
+      ],
+      "note": "The federation distinguishes weight-shift microlights. The Wiki subject may refer to a different powered foot-launch configuration. Hold exact sporting-class equivalence until a rule source resolves it.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-865762e0c6cc185e",
+      "sourceLabel": "Human-powered aircraft",
+      "sourceOccurrences": [
+        "WIKI-OCC-0052"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "humanPowered",
+        "fai"
+      ],
+      "note": "BHPFC publishes Icarus Cup competition rules for human-powered flying. Preserve the aircraft construct and a separate competition identity. Current fixtures require a fresh organizer date source.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-303ef9db44ceca8d",
+      "sourceLabel": "Kiteboarding",
+      "sourceOccurrences": [
+        "WIKI-OCC-0053",
+        "WIKI-OCC-1157",
+        "WIKI-OCC-1497",
+        "WIKI-OCC-1959"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "kite",
+        "kiteCalendar"
+      ],
+      "note": "Water kiteboarding is governed as a sailing discipline. Keep Formula Kite class racing and GKA disciplines distinct. The four inventory occurrences must reuse one identity where the rules match.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7635dfa7321bc5b0",
+      "sourceLabel": "Model aircraft",
+      "sourceOccurrences": [
+        "WIKI-OCC-0054",
+        "WIKI-OCC-2053"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "fai",
+        "models"
+      ],
+      "note": "Model aircraft is an equipment umbrella. FAI aeromodelling identifies governed classes, and model competitions retain their distinct class IDs.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b6443229c9fa030a",
+      "sourceLabel": "Parachuting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0055",
+        "WIKI-OCC-2503"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "skydiving",
+        "canopyWorlds"
+      ],
+      "note": "Sport parachuting is commonly called skydiving. Preserve the umbrella and its distinct scored disciplines. Indoor bodyflight and fixed-object jumping require their own scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b5ab1c6073150c4d",
+      "sourceLabel": "BASE jumping",
+      "sourceOccurrences": [
+        "WIKI-OCC-0056"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "base"
+      ],
+      "note": "World Base Race publishes a future competition edition. Treat organizer-specific competitive evidence separately from recreational fixed-object jumping and aircraft-based skydiving.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fd02780143122c16",
+      "sourceLabel": "Canopy piloting",
+      "sourceOccurrences": [
+        "WIKI-OCC-0057"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0600"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "canopy",
+        "canopyWorlds"
+      ],
+      "note": "Reuse SP-0600. FAI World Championships distinguish standard and freestyle canopy piloting and preserve event categories.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cccda0c1ef8f2929",
+      "sourceLabel": "Skysurfing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0058",
+        "WIKI-OCC-1146"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "skysurf"
+      ],
+      "note": "FAI records past World Cup and World Championship editions. Keep the sport under artistic skydiving, with current competition and calendar availability unknown.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c505d2cb075acbb6",
+      "sourceLabel": "Wingsuit flying",
+      "sourceOccurrences": [
+        "WIKI-OCC-0059"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wingsuit"
+      ],
+      "note": "FAI has a dedicated championships source. Verify performance and acrobatic classifications separately from record attempts and BASE events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5d38bd4ac88877ac",
+      "sourceLabel": "Airplane wingsuit formation",
+      "sourceOccurrences": [
+        "WIKI-OCC-0060"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "airplaneWing",
+        "wingsuit"
+      ],
+      "note": "The 2024 meet sponsor documents a formation record attempt involving an aircraft. No official separate competition series or governing rulebook has been verified.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6382be86a0369f13",
+      "sourceLabel": "Bodyflight",
+      "sourceOccurrences": [
+        "WIKI-OCC-0061"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "indoor",
+        "skydiving"
+      ],
+      "note": "Scope this candidate to indoor wind-tunnel flight where the source matches. Use FAI Indoor Skydiving for governed competition without collapsing all colloquial bodyflight into it.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Hot air ballooning",
+      "pageUrl": "https://www.fai.org/news/WHABC-krosno-2026?id=24299&type=node",
+      "creator": null,
+      "description": "FAI event preview includes a photograph of competitive balloons at the 2025 Krosno pre-Worlds. Confirm photographer and reuse terms for the selected image.",
+      "reuse": "permission_unverified"
+    },
+    {
+      "sourceLabel": "Airspeeder",
+      "pageUrl": "https://airspeeder.com/news/airspeeder-team-australia-wins-airspeeder-international-race-1",
+      "creator": null,
+      "description": "The organizer report contains imagery associated with the opening race at The Bend. Review the individual image and rights before use.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

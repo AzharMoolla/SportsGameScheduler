@@ -1,0 +1,54 @@
+{
+  "schemaVersion":1,
+  "checkedOn":"2026-12-17",
+  "scope":"Five original rules-dependent aliases; primary source review; no production mutation",
+  "priorLedger":"data/atlas-taxonomy-review.json",
+  "productionWrites":0,
+  "reviews":[
+    {
+      "sourceLabel":"Rink hockey",
+      "candidateIds":["SP-0045"],
+      "decision":"discipline_context_required",
+      "automaticMerge":false,
+      "sources":["https://www.worldskate.org/rink-hockey/about/regulations.html","https://www.worldskate.org/inline-hockey/about/regulations.html","https://www.worldskate.org/rink-hockey/about/regulations.html?download=8268:clarifications-rink-hockey-rulebook"],
+      "evidencePointer":"Separate discipline catalogues; January 2026 clarification opening paragraph",
+      "unresolved":["2027 book retrieval inaccessible","exact adopted event rule edition","quad-only blanket identity assertion not accepted"]
+    },
+    {
+      "sourceLabel":"Touch football",
+      "candidateIds":["SP-0022"],
+      "decision":"conditional_same_sport_name_in_TFA_FIT_context",
+      "automaticMerge":false,
+      "sources":["https://touchfootball.com.au/about-touch-football/rules/","https://tfa-cms.nrl.digital/media/4424/tfa-8th-edition-rulebook-a5-v6.pdf","https://internationaltouch.org/what-is-touch/the-rules/rules-of-the-game/"],
+      "evidencePointer":"Current eighth-edition link; rulebook preamble and alternative-format qualification; FIT acknowledgement",
+      "unresolved":["generic source label may refer to American touch football","event-specific local adaptations","canonical target naming"]
+    },
+    {
+      "sourceLabel":"Brazilian jiu-jitsu",
+      "candidateIds":["SP-0167","SP-0168"],
+      "decision":"same_parent_distinct_gi_no_gi_formats",
+      "automaticMerge":false,
+      "sources":["https://ibjjf.com/uniform","https://ibjjf.com/news/official-ibjjf-rules-update"],
+      "evidencePointer":"Separate uniform sections; update published 2026-11-13 effective 2027-01-01",
+      "unresolved":["actual event division","age/belt/weight and sanctioning-specific restrictions"]
+    },
+    {
+      "sourceLabel":"Kabaddi (style unspecified)",
+      "candidateIds":["SP-0227","SP-0228","SP-0230"],
+      "decision":"parent_label_distinct_style_candidates",
+      "automaticMerge":false,
+      "sources":["https://ikfkabaddi.org/rules.html","https://ikfkabaddi.org/images/new-IKF_Rules.pdf?v=20261208"],
+      "evidencePointer":"Compilation contents, printed pages 2–66; distinct standard/indoor/beach/circle sections",
+      "unresolved":["explicit compilation effective date","actual event style and adopted rules","query parameter not rule edition"]
+    },
+    {
+      "sourceLabel":"Cricket",
+      "candidateIds":["SP-0124","SP-0125","SP-0126"],
+      "decision":"parent_sport_distinct_competition_formats",
+      "automaticMerge":false,
+      "sources":["https://www.icc-cricket.com/about/cricket/rules-and-regulations/playing-conditions?appview=true","https://images.icc-cricket.com/image/upload/prd/bsxcho7ufe2pjban0wjp.pdf"],
+      "evidencePointer":"Separate October 2026 format/category documents and edition-specific conditions",
+      "unresolved":["actual local competition format","gender/category-specific conditions","international versus domestic scope"]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "prototypeCompletedAtUtc": "2026-12-17T09:37:06Z",
+  "leadAcceptance": "pending; receive-byte total unmeasured and event classification unverified",
+  "scope": "exact selected unfolded source fields; filtered excerpt, not full unaltered feed",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "provenance": {
+    "requestedUrl": "https://iberianapex.com/calendario.ics",
+    "startedAtUtc": "2026-12-17T09:35:29.645Z",
+    "retrievedAtUtc": "2026-12-17T09:35:29.817Z",
+    "requestedRange": "bytes=0-65535",
+    "httpStatus": 200,
+    "responseHeaders": {
+      "date": "Thu, 17 Dec 2026 09:35:29 GMT",
+      "content-type": "text/calendar; charset=utf-8",
+      "last-modified": "Wed, 16 Dec 2026 23:21:17 GMT"
+    },
+    "nodeBodyBytesReceivedTotal": null,
+    "nodeBodyBytesObservedBeforeStop": 18962,
+    "byteAccountingCaveat": "The receive counter measured callbacks before intentional curl termination. Any post-stop discarded callbacks were not counted, so total Node receive bytes cannot be asserted. This is not a full-feed size.",
+    "retainedPrefixBytes": 18962,
+    "stopReason": "three_complete_events",
+    "prefixSha256": "dbcb914b1f3328b13c02d9e5f197348bd2f34cd68bc51c315e9e2ab0fbdf31eb",
+    "hashScope": "retained raw body byte prefix only; not whole feed hash; raw prefix discarded",
+    "creator": "Iberian Apex / Flaming Cherry, Unipessoal Lda.",
+    "sourceClass": "independent aggregator, not official federation",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "policyUrl": "https://iberianapex.com/en/terms/",
+    "attribution": "Iberian Apex (iberianapex.com), CC BY 4.0; filtered and unfolded three-event excerpt for offline parsing research",
+    "excludedFields": "DESCRIPTION, CONTACT, ATTENDEE, ORGANIZER, ATTACH, IMAGE, GEO and all unlisted properties; editorial text/design/logo excluded",
+    "factualAccuracy": "not primary-verified; no forced future-event/classification claim; first selected entry is a motoring exhibition, not established sporting competition",
+    "nativeCalendarPrefixObserved": true,
+    "robots": "Lead says inaccessible viewer; not a permission ban; no robots retry",
+    "attempts": [
+      {
+        "kind": "lead_supplied_prior_GET",
+        "httpStatus": 200,
+        "contentType": "text/calendar",
+        "reportedReceivedBytes": 133155,
+        "bodySaved": false,
+        "caveat": "includes discarded chunk; not retained/full size/hash; not independent payload evidence"
+      },
+      {
+        "kind": "agent_Node_fetch",
+        "result": "transport failure ETIMEDOUT/ENETUNREACH before HTTP response",
+        "httpStatus": null,
+        "bodyBytesReceived": 0
+      },
+      {
+        "kind": "authorized_replacement_curl",
+        "result": "native payload inspected and filtered",
+        "tlsVerification": true,
+        "proxyChanges": false
+      }
+    ]
+  },
+  "transformations": [
+    "Unfolded source continuation lines; selected allowed properties only from first 3 complete VEVENTs",
+    "No full raw feed or VCALENDAR wrapper retained; any test wrapper is explicitly synthetic"
+  ],
+  "events": [
+    {
+      "sourceLines": [
+        "UID:mude-sado-550-2026@iberianapex.com",
+        "DTSTAMP:20261216T232116Z",
+        "DTSTART;VALUE=DATE:20261203",
+        "DTEND;VALUE=DATE:20270208",
+        "SUMMARY:Exposição Sado 550 · MUDE",
+        "LOCATION:MUDE · Museu do Design\\, Lisboa\\, Portugal",
+        "URL:https://iberianapex.com/eventos/2026/mude-sado-550-2026/",
+        "STATUS:CONFIRMED"
+      ]
+    },
+    {
+      "sourceLines": [
+        "UID:tandas-coches-calafat-2026-12-18@iberianapex.com",
+        "DTSTAMP:20261216T232116Z",
+        "DTSTART;VALUE=DATE:20261218",
+        "DTEND;VALUE=DATE:20261219",
+        "SUMMARY:Tandas de coches · Circuit Calafat",
+        "LOCATION:Circuit Calafat\\, L'Ametlla de Mar\\, Espanha",
+        "URL:https://iberianapex.com/eventos/2026/tandas-coches-calafat-2026-12-18/",
+        "STATUS:CONFIRMED"
+      ]
+    },
+    {
+      "sourceLines": [
+        "UID:tandas-motos-calafat-2026-12-18@iberianapex.com",
+        "DTSTAMP:20261216T232116Z",
+        "DTSTART;VALUE=DATE:20261218",
+        "DTEND;VALUE=DATE:20261219",
+        "SUMMARY:Tandas de motos · Circuit Calafat",
+        "LOCATION:Circuit Calafat\\, L'Ametlla de Mar\\, Espanha",
+        "URL:https://iberianapex.com/eventos/2026/tandas-motos-calafat-2026-12-18/",
+        "STATUS:CONFIRMED"
+      ]
+    }
+  ]
+}

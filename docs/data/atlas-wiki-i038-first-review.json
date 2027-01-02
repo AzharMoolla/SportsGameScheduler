@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I038",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:56:05.436Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "ncaa": "https://www.ncaa.org/championships/playing-rules/mens-lacrosse-playing-rules/",
+    "polox": "https://internationalpolocrosse.org/wp-content/uploads/2026/06/Revised-IPC-Rule-book-22-June-2026.pdf",
+    "auto": "https://www.loc.gov/pictures/item/2014691200/",
+    "chov": "https://ich.unesco.org/en/lists?USL=00905",
+    "mani": "https://manipur.gov.in/indigenous-games-of-manipur/",
+    "arena": "https://www.uspolo.org/assets/docs/2019-Rulebook-for-website_190205_122821.pdf#page=128",
+    "horse": "https://www.fippolo.com/rules-procedures",
+    "bike": "https://www.polo-velo.net/english/rules/bpagbrules.pdf#page=26",
+    "hard": "https://www.nahardcourt.com/rules/",
+    "camel": "https://arabianspirit.com/en/activitydetails/camel-polo/",
+    "seg": "https://www.segpolo.org/the-sport-of-equals_01-not-in-menu/rules/",
+    "snow": "https://www.snowpolo-stmoritz.com/tournament-2025/rules/",
+    "cher": "https://www.cherokee.gov/about-the-nation/frequently-asked-questions/culture/",
+    "angle": "https://www.angleball.net/angleball-rules",
+    "ab": "https://www.youtube.com/watch?v=uWVKOnkTsp0",
+    "cycle": "https://www.uci.org/article/what-is-cycle-ball/545EYyXdrXMhOTvuyjR0u3",
+    "foo": "https://playfoobaskill.com/the-rules/",
+    "home": "https://www.home-ball.com/en/our-sports/",
+    "moto": "https://www.fim-europe.com/motoball/",
+    "pearl": "https://www.neac.gov.cn/seac/xwzx/202509/1182585.shtml"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-e506a2c22662f677",
+      "sourceLabel": "College lacrosse",
+      "sourceOccurrences": [
+        "WIKI-OCC-0886",
+        "WIKI-OCC-2523"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "ncaa"
+      ],
+      "note": "NCAA proves one competition tier and rules scope. Preserve sex, jurisdiction and discipline separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-07e415392e3e45f1",
+      "sourceLabel": "Polocrosse",
+      "sourceOccurrences": [
+        "WIKI-OCC-0887"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0629"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "polox"
+      ],
+      "note": "International council publishes updated rules. Identify individual seasons and national associations.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-92c086eb2af76914",
+      "sourceLabel": "Segway rugpolocrosse",
+      "sourceOccurrences": [
+        "WIKI-OCC-0888"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "polox",
+        "seg"
+      ],
+      "note": "The parent rulebooks document two related games. Verify organizer and rules for the exact hybrid.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b6548006e52181a7",
+      "sourceLabel": "Auto polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0889",
+        "WIKI-OCC-1537"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "auto"
+      ],
+      "note": "Library of Congress object records the historical motor-vehicle game. Do not infer present competitions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3f36d897bf855ccf",
+      "sourceLabel": "Chovgan",
+      "sourceOccurrences": [
+        "WIKI-OCC-0890"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "chov"
+      ],
+      "note": "UNESCO documents a specifically named Azerbaijani tradition. Preserve the spelling and exact relationships to other equestrian games.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bd7d673661a4331f",
+      "sourceLabel": "Sagol kāngjei",
+      "sourceOccurrences": [
+        "WIKI-OCC-0891"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "mani"
+      ],
+      "note": "Government heritage inventory records Manipuri polo tradition. Require event documentation for current fixtures.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e476a5c070953c6c",
+      "sourceLabel": "Arena polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0892"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0616"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "arena"
+      ],
+      "note": "USPA publishes arena rules. Preserve tournament code, size and country.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7fc6145a53cb1c6d",
+      "sourceLabel": "Beach polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0893"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "horse"
+      ],
+      "note": "Field polo rules are only parent context. Locate a named beach tournament and exact rules before closing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c9074cd1246b23f5",
+      "sourceLabel": "Bicycle polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0894",
+        "WIKI-OCC-1645"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "bike",
+        "hard"
+      ],
+      "note": "Grass and hardcourt variants have separate governing and equipment rules. Preserve both scopes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bdadc5d802804007",
+      "sourceLabel": "Hardcourt Bike Polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0895",
+        "WIKI-OCC-1646",
+        "WIKI-OCC-2464"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "hard"
+      ],
+      "note": "North American association publishes an exact format. Keep separate from grass variants and different tournament rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-55b466379ed6ec85",
+      "sourceLabel": "Camel polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0896"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0642"
+      ],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "camel"
+      ],
+      "note": "Relate to the earlier exactly labelled camel game record under a different wiki context, preserving both source IDs. Exhibitions require organizer evidence.",
+      "canonicalSportId": null,
+      "relatedWikiCandidateIds": [
+        "WIKI-54334bfe8a2f325c"
+      ]
+    },
+    {
+      "candidateId": "WIKI-533f15119771348d",
+      "sourceLabel": "Cowboy polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0897"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "horse"
+      ],
+      "note": "Need a national archive or organization for this exact historic or regional format before mapping.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7ddf68b7ce6688ad",
+      "sourceLabel": "Roda Polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0900"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find an exact organizer or published rules for the linked title.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3bcf02f951d6cfc4",
+      "sourceLabel": "Segway polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0901",
+        "WIKI-OCC-1618"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "seg"
+      ],
+      "note": "ISPA publishes specific equipment and playing rules. Event and eligibility standards are edition-scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-84fc1e380e2d55d9",
+      "sourceLabel": "Snow polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0902"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "snow"
+      ],
+      "note": "St Moritz provides snow-format rules and a named event. Freeze and scheduling information needs edition evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d0b1f48b7b07ef66",
+      "sourceLabel": "Unicycle polo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0903"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find a current or archived organizer rulebook that distinguishes this from unicycle hockey.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-80b26cf148d7fcef",
+      "sourceLabel": "Anejodi",
+      "sourceOccurrences": [
+        "WIKI-OCC-0905"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "cher"
+      ],
+      "note": "Cherokee Nation provides cultural context for the named tradition. Preserve attribution and document spelling with a language source.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a28e3d912e08fc98",
+      "sourceLabel": "Angleball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0906",
+        "WIKI-OCC-2417",
+        "WIKI-OCC-2452"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "angle"
+      ],
+      "note": "The sport’s publisher provides game rules. A dated league and competition remain separately verifiable.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e728de8bd2d2ed5e",
+      "sourceLabel": "Autoball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0907",
+        "WIKI-OCC-1536"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "ab"
+      ],
+      "note": "Historical programme evidence gives a named television event. Keep it independent from Auto polo and permanent sport coverage.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f9a4e0ba30cedd51",
+      "sourceLabel": "Cycleball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0908",
+        "WIKI-OCC-1644"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0432"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "cycle"
+      ],
+      "note": "UCI identifies a distinct indoor cycling sport. Keep it separate from bicycle polo.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dbcd57ec0744da55",
+      "sourceLabel": "Foobaskill",
+      "sourceOccurrences": [
+        "WIKI-OCC-0910"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "foo"
+      ],
+      "note": "The game’s organizer publishes separate scoring and equipment rules. Verify exact competition editions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-171af1dc1ebd9eb9",
+      "sourceLabel": "Home Ball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0911"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "home"
+      ],
+      "note": "Promoter defines several named variants. Preserve hand, foot and adaptive game rules separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1690a712f05a4805",
+      "sourceLabel": "Motoball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0912",
+        "WIKI-OCC-1590",
+        "WIKI-OCC-2473"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "moto"
+      ],
+      "note": "FIM Europe identifies a governed motorcycle ball sport. Store named editions and venue specifically.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-67e4f8f869517369",
+      "sourceLabel": "Nashball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0913"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "An exact dated ruleset and organizer remain open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f4fd6ddb7e581150",
+      "sourceLabel": "Pearl ball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0914"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "pearl"
+      ],
+      "note": "Chinese national commission documents a named minority-sport competition. Preserve local name, organizer and edition scope.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Snow polo",
+      "pageUrl": "https://www.snowpolo-stmoritz.com/tournament-2025/rules/",
+      "creator": null,
+      "description": "Tournament organizer provides a source to locate a real snow polo image. Confirm individual ownership and reuse.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

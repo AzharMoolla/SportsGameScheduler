@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1,
+  "batch": 202,
+  "title": "Formula 1 G20 compilation201 independent bounded validation",
+  "status": "pass_bounded_research_only_with_holds",
+  "asOfUtc": "2026-12-20T14:22:59.148Z",
+  "asOfMeaning": "Receipt assembly time; not exact HTTP completion, publication, revision, legal validity or playback clock.",
+  "researchOnly": true,
+  "validatedPacket": {
+    "file": "docs/atlas-f1-g20-watch-201.json",
+    "sha256": "4019f793b748830309408545561694025cc0a63a55efed206ed94ff9b63e655d"
+  },
+  "localValidation": {
+    "retainedBytes": true,
+    "meaning": "Each file read into one retained buffer in this validation pass; JSON pointer resolution and SHA256 use those same bytes. Snapshot checks only, not future state.",
+    "contextsChecked": 15,
+    "hashComparisonsPassed": 15,
+    "inputHashContexts": 9,
+    "pointerContexts": 6,
+    "pointersResolved": 6,
+    "distinctInputFiles": 9,
+    "mismatches": 0,
+    "sourceIndexCount": 2119,
+    "sourceIndexSha256": "a02289c16869adb0a45d7e92184fe866fe91588a87bb79604dfcbb6bb8c0c927",
+    "checks": [
+      {
+        "context": "input",
+        "file": "docs/atlas-watch-rollout-methodology-167.json",
+        "expectedSha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+        "actualSha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+        "pass": true
+      },
+      {
+        "context": "input",
+        "file": "docs/atlas-watch-refresh-plan-120.json",
+        "expectedSha256": "79bef5b6ddfcf54ce51c697d7cbacb6852ff54ad99950c49ddfdeb31202d1920",
+        "actualSha256": "79bef5b6ddfcf54ce51c697d7cbacb6852ff54ad99950c49ddfdeb31202d1920",
+        "pass": true
+      },
+      {
+        "context": "input",
+        "file": "docs/atlas-acquisition-holds-177.json",
+        "expectedSha256": "550ce9529ea422126cc4fd825ca3c71d571fed1238cb07ea50024ff7b44f4155",
+        "actualSha256": "550ce9529ea422126cc4fd825ca3c71d571fed1238cb07ea50024ff7b44f4155",
+        "pass": true
+      },
+      {
+        "context": "input",
+        "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+        "expectedSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+        "actualSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+        "pass": true
+      },
+      {
+        "context": "input",
+        "file": "docs/data/atlas-source-policy-overrides.json",
+        "expectedSha256": "baaa634cced701c57911b97f04c88d43d1c4b96ed57d61876b5bdbe216c93b8a",
+        "actualSha256": "baaa634cced701c57911b97f04c88d43d1c4b96ed57d61876b5bdbe216c93b8a",
+        "pass": true
+      },
+      {
+        "context": "input",
+        "file": "docs/data/atlas-research-source-index.json",
+        "expectedSha256": "a02289c16869adb0a45d7e92184fe866fe91588a87bb79604dfcbb6bb8c0c927",
+        "actualSha256": "a02289c16869adb0a45d7e92184fe866fe91588a87bb79604dfcbb6bb8c0c927",
+        "pass": true
+      },
+      {
+        "context": "input",
+        "file": "docs/data/atlas-market-inventory.json",
+        "expectedSha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a",
+        "actualSha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a",
+        "pass": true
+      },
+      {
+        "context": "input",
+        "file": "docs/atlas-audience-identity-join.json",
+        "expectedSha256": "00ecb2606ea129d7f63db69e5af5c00dabc92eaf6b5618ceb82a67d04b6ab9ac",
+        "actualSha256": "00ecb2606ea129d7f63db69e5af5c00dabc92eaf6b5618ceb82a67d04b6ab9ac",
+        "pass": true
+      },
+      {
+        "context": "input",
+        "file": "docs/data/atlas-taxonomy-review.json",
+        "expectedSha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+        "actualSha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+        "pass": true
+      },
+      {
+        "context": "sourceIndexPin",
+        "file": "docs/data/atlas-research-source-index.json",
+        "pointer": "/sources/292",
+        "expectedSha256": "a02289c16869adb0a45d7e92184fe866fe91588a87bb79604dfcbb6bb8c0c927",
+        "actualSha256": "a02289c16869adb0a45d7e92184fe866fe91588a87bb79604dfcbb6bb8c0c927",
+        "pointerResolved": true,
+        "pass": true
+      },
+      {
+        "context": "existingIdentityPin",
+        "file": "docs/atlas-audience-identity-join.json",
+        "pointer": "/entities/1",
+        "expectedSha256": "00ecb2606ea129d7f63db69e5af5c00dabc92eaf6b5618ceb82a67d04b6ab9ac",
+        "actualSha256": "00ecb2606ea129d7f63db69e5af5c00dabc92eaf6b5618ceb82a67d04b6ab9ac",
+        "pointerResolved": true,
+        "pass": true
+      },
+      {
+        "context": "existingDirectoryPin",
+        "file": "docs/data/atlas-market-inventory.json",
+        "pointer": "/providers/62",
+        "expectedSha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a",
+        "actualSha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a",
+        "pointerResolved": true,
+        "pass": true
+      },
+      {
+        "context": "existingRulePin",
+        "file": "docs/data/atlas-market-inventory.json",
+        "pointer": "/rules/139",
+        "expectedSha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a",
+        "actualSha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a",
+        "pointerResolved": true,
+        "pass": true
+      },
+      {
+        "context": "taxonomyPin",
+        "file": "docs/data/atlas-taxonomy-review.json",
+        "pointer": "/routes",
+        "expectedSha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+        "actualSha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+        "pointerResolved": true,
+        "pass": true
+      },
+      {
+        "context": "countryTargetSetRef",
+        "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+        "pointer": "/countryMarketBase",
+        "expectedSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+        "actualSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+        "pointerResolved": true,
+        "pass": true
+      }
+    ]
+  },
+  "identity": {
+    "researchId": "formula-1",
+    "existingSourceId": "atlas-url-5d0f3a41d3210c44f312",
+    "originalAliasReferencesRetained": true,
+    "sourceReference": "docs/data/atlas-research-source-index.json#/sources/292",
+    "identityReference": "docs/atlas-audience-identity-join.json#/entities/1",
+    "catalogCandidates": [
+      {
+        "catalogUuid": "a6d061b4-4500-4040-8988-97d883a7426e",
+        "providerKey": "thesportsdb",
+        "providerLeagueId": "4370",
+        "name": "Formula 1",
+        "country": "Worldwide"
+      },
+      {
+        "catalogUuid": "73ad74c7-a473-4d0b-921d-7e8771130b63",
+        "providerKey": "apisports_formula1",
+        "providerLeagueId": "f1",
+        "name": "Formula 1",
+        "country": null
+      }
+    ],
+    "productionJoinApproved": false,
+    "newCanonicalOrSourceIds": 0,
+    "scope": "Existing provider aliases remain candidates, not a canonical merge; season-review source remains audience evidence only. Discovery F1 TV markets/rule are not watch entitlements."
+  },
+  "partition": {
+    "countryTargetSetRef": {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "pointer": "/countryMarketBase"
+    },
+    "sharedTargetReferenceRetained": true,
+    "targetsChecked": 19,
+    "namedCountryLeadCount": 15,
+    "namedCountryLeadCodes": [
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "unknownCount": 4,
+    "unknownCountryCodes": [
+      "AR",
+      "ZA",
+      "SA",
+      "RU"
+    ],
+    "disjointCompletePartition": true,
+    "meaning": "15 lead contexts, not complete country baselines or verified consumer links; grouped UK and Republic of Ireland row explicitly names UK.",
+    "regionalNegativeCases": [
+      {
+        "country": "AR",
+        "result": "unknown; Latin America inclusions unenumerated"
+      },
+      {
+        "country": "SA",
+        "result": "unknown; MENA inclusions unenumerated"
+      },
+      {
+        "country": "ZA",
+        "result": "unknown; Africa inclusions unenumerated; no sub-Saharan membership inferred"
+      },
+      {
+        "country": "RU",
+        "result": "unknown; no Russia row; Eurasia inclusions unenumerated; absence is not unavailability"
+      }
+    ]
+  },
+  "officialProofReplay": [
+    {
+      "localRef": "guide",
+      "url": "https://www.formula1.com/en/information/f1-broadcast-information.45y3LNsT1D6VoK0ZmX8ciJ",
+      "attempt": 1,
+      "result": "readable official text",
+      "locators": [
+        "heading and local-listing caveat lines6-11",
+        "relevant territory rows lines16-79",
+        "F1 TV many-territories caveat line81"
+      ],
+      "countryProviderFactsMatch": true,
+      "sourceBodyStored": false
+    },
+    {
+      "localRef": "us-award",
+      "url": "https://www.formula1.com/en/latest/article/apple-becomes-broadcast-partner-for-formula-1-in-the-united-states.gtHt80hxS64ZMYxi36wAB.gtHt80hxS64ZMYxi36wAB",
+      "attempt": 2,
+      "result": "readable official text",
+      "locators": [
+        "publication line12",
+        "five-year US award from2026 line16",
+        "award-level session/free-subset scope line28",
+        "US Apple subscription relation line29",
+        "further product details pending line31"
+      ],
+      "announcementFactsMatch": true,
+      "sourceBodyStored": false
+    }
+  ],
+  "contentAndTimeLimits": {
+    "directoryEdition": "not stated",
+    "directoryLegalStart": null,
+    "directoryLegalEnd": null,
+    "no2027Rollforward": true,
+    "allPartnersSameLiveGrant": false,
+    "liveReplayHighlightsGrant": "unknown from directory for every retained lead, including UK Channel 4 and selected partners; names alone establish no identical inventory",
+    "usAward": "Separate explicit US five-year award beginning2026; no invented exact UTC legal boundaries or acceptance of a2027 event/package.",
+    "usF1TV": "Announcement-level US Apple subscription relationship only; no standalone US route, ESPN inheritance, global household access or current implementation accepted.",
+    "defaultsRetained": true,
+    "exactEventInventoryAccepted": false,
+    "playbackObserved": false
+  },
+  "attemptAccounting": {
+    "qaMaxOfficialTextOpenAttempts": 2,
+    "qaOfficialTextOpenAttemptsUsed": 2,
+    "qaReadableOfficialTexts": 2,
+    "qaFailedOrShellAttempts": 0,
+    "qaSearchEntriesUsed": 0,
+    "qaTermsOrAccountAttempts": 0,
+    "qaMediaOrPlayerAttempts": 0,
+    "qaExactSuccessfulRequestTimestampsInstrumented": false,
+    "qaObservationClock": "Both official text responses observed during this QA session before receipt assembly; individual HTTP completion clocks not instrumented. No timestamp/freshness approval inferred.",
+    "producerSearchEntriesUsed": 1,
+    "producerOfficialTextOpenAttemptsUsed": 3,
+    "producerReadableOfficialTexts": 2,
+    "producerFailedOrShellAttempts": 1,
+    "producerSuccessfulObservationWindowUtc": {
+      "from": "2026-12-20T14:18:23Z",
+      "through": "2026-12-20T14:19:15Z"
+    },
+    "producerClockLimit": "Bounded window, not exact per-request successful-observation freshness; shell failure does not refresh prior proof.",
+    "localToolFailures": [
+      {
+        "tool": "python",
+        "result": "Local interpreter unavailable; no files written by that attempt; equivalent retained-byte validation completed with Node."
+      }
+    ]
+  },
+  "holds": {
+    "policyReuse": "Unknown; producer Terms attempt yielded account shell. That failed source remains parked; no retry, alternate endpoint or permission inference.",
+    "permissionEstablished": false,
+    "publicRepresentation": "Minimal factual metadata and proof/hash pointers only; no full source table/body copied.",
+    "sourceFreshnessApproved": false,
+    "currentServiceCountryHouseholdAvailabilityApproved": false,
+    "exactInventoryApproved": false,
+    "playbackApproved": false,
+    "refresh": "Existing48h source/24h playback gates unchanged. Meaningful applicable permission or policy clarification plus scoped changed evidence is required; no polling scheduled."
+  },
+  "counters": {
+    "earnedPoints": 0,
+    "objectivesCompleted": 0,
+    "completeCountryBaselines": 0,
+    "verifiedConsumerLinks": 0,
+    "eventCredit": 0,
+    "sourceCredit": 0
+  },
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "operations": {
+    "writtenFiles": [
+      "docs/atlas-f1-g20-watch-validation-202.md",
+      "docs/atlas-f1-g20-watch-validation-202.json"
+    ],
+    "code": false,
+    "UI": false,
+    "git": false,
+    "database": false,
+    "import": false,
+    "deploy": false,
+    "jobs": false,
+    "posts": false,
+    "contact": false,
+    "login": false,
+    "spending": 0,
+    "media": false,
+    "player": false,
+    "download": false,
+    "privateArchiveDereferenced": false
+  }
+}

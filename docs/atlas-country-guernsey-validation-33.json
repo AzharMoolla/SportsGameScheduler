@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "batch": "atlas-country-guernsey-validation-33",
+  "reviewedAtUtc": "2026-12-17T11:48:35.148Z",
+  "decision": "accepted_as_bounded_incomplete_research_with_access_limit",
+  "scope": "Independent source identity, matrix, geography, gates and selected primary-claim review; not country-baseline or production acceptance",
+  "producerInputs": [
+    {
+      "path": "docs/atlas-country-guernsey-33.json",
+      "sha256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+    },
+    {
+      "path": "docs/atlas-country-guernsey-33.md",
+      "sha256": "077b229dfd2e2e5c994587550af367ffd020bdbc1a5c248bd0c2160a3e7bdd65"
+    }
+  ],
+  "producerInputHashReplay": {
+    "checked": 8,
+    "matched": 8,
+    "details": [
+      {
+        "file": "AGENTS.md",
+        "sha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+        "actualSha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3"
+      },
+      {
+        "file": "docs/atlas-global-expansion-method.md",
+        "sha256": "33ae37a073cc6d0514a8dfb4f2a313fba8e4db7366946abff0142bc0da6c1070",
+        "actualSha256": "33ae37a073cc6d0514a8dfb4f2a313fba8e4db7366946abff0142bc0da6c1070"
+      },
+      {
+        "file": "docs/atlas-country-bhutan-08c.md",
+        "sha256": "62779bdbe5446655bbcf9fc6541c9e09e23635baa155c397245574d7142b6b9a",
+        "actualSha256": "62779bdbe5446655bbcf9fc6541c9e09e23635baa155c397245574d7142b6b9a"
+      },
+      {
+        "file": "docs/atlas-country-bhutan-08c.json",
+        "sha256": "3cafc1566d107a89d8e3f7e521465c0c76f11d4fbc18b7659150b9f20aaf068e",
+        "actualSha256": "3cafc1566d107a89d8e3f7e521465c0c76f11d4fbc18b7659150b9f20aaf068e"
+      },
+      {
+        "file": "docs/atlas-global-expansion-21b.json",
+        "sha256": "82c1d39b909f49b49aeb6a6f7aca5f4a8ef45b1f1bf1aabe5414247caa891985",
+        "actualSha256": "82c1d39b909f49b49aeb6a6f7aca5f4a8ef45b1f1bf1aabe5414247caa891985"
+      },
+      {
+        "file": "docs/data/atlas-global-expansion-queue.json",
+        "sha256": "7a6f4d498e6c7c29406d8c764c17b7093578448834b63b97c3d19cdc92ff3321",
+        "actualSha256": "7a6f4d498e6c7c29406d8c764c17b7093578448834b63b97c3d19cdc92ff3321"
+      },
+      {
+        "file": "docs/data/atlas-global-geography-reference.json",
+        "sha256": "5180d5cd9ab44329321841030257b06e65467bdcfa970b9becdbdba59a26d63e",
+        "actualSha256": "5180d5cd9ab44329321841030257b06e65467bdcfa970b9becdbdba59a26d63e"
+      },
+      {
+        "file": "docs/data/atlas-research-source-index.json",
+        "sha256": "ad3495cb641cad71fdeb4ff3c3c772f97eeb34e632aca54d4ded1bbfc044a37e",
+        "actualSha256": "ad3495cb641cad71fdeb4ff3c3c772f97eeb34e632aca54d4ded1bbfc044a37e"
+      }
+    ]
+  },
+  "currentIndex": {
+    "path": "docs/data/atlas-research-source-index.json",
+    "rows": 1538,
+    "sha256": "ad3495cb641cad71fdeb4ff3c3c772f97eeb34e632aca54d4ded1bbfc044a37e",
+    "urlReuse": 2,
+    "notInCurrentIndex": 28,
+    "reusedLeadIds": [
+      "GG33-01",
+      "GG33-25"
+    ],
+    "providerNovelty": null
+  },
+  "counts": {
+    "primaryLeads": 30,
+    "uniqueNormalizedUrls": 30,
+    "urlIdsRecomputed": 30,
+    "urlIdErrors": 0,
+    "reuseErrors": 0,
+    "familyLenses": 21,
+    "categories": 8,
+    "matrixCells": 168,
+    "uniqueFamilyCategoryPairs": 168,
+    "matrixStatuses": {
+      "searched_no_reliable_result": 3,
+      "unsearched": 146,
+      "evidence_reviewed": 11,
+      "source_found": 8
+    },
+    "unresolvedSourcePointers": 0,
+    "invalidQueryPointers": 0,
+    "sourceAndEventGateErrors": 0,
+    "retainedEventObservations": 4,
+    "marathonKnownParentReobservations": 1,
+    "primaryOpenOperations": 6,
+    "readablePrimaryResponses": 5,
+    "failedPrimaryResponses": 1,
+    "searchQueries": 0,
+    "underlyingHttpRequests": null
+  },
+  "geography": {
+    "isoAlpha3": "GGY",
+    "m49": "831",
+    "referenceMatch": true,
+    "statisticalTargetIsNotFederationJurisdiction": true,
+    "findings": [
+      {
+        "lead": "GG33-02",
+        "claim": "Alderney and Sark separately governed within Bailiwick",
+        "status": "fresh_primary_supported",
+        "locator": "Government House lines30–34"
+      },
+      {
+        "lead": "GG33-03",
+        "claim": "Cricket publisher names Alderney, Guernsey, Herm and Sark in its own remit",
+        "status": "fresh_primary_supported",
+        "locator": "Cricket homepage lines94–100"
+      }
+    ],
+    "limits": [
+      "Political context and a single sport remit do not define every sporting jurisdiction",
+      "Herm sport competition depth and other-islet pathways remain unresolved",
+      "Jersey not merged into GGY"
+    ]
+  },
+  "claimChecks": [
+    {
+      "leads": [
+        "GG33-16"
+      ],
+      "status": "fresh_primary_supported",
+      "claim": "Grand Rocques21March2027 07:00–11:00; Sark10April2027 10:00–14:00; Rocquaine25April2027 07:00–11:00 are event card windows, not registration deadlines",
+      "locator": "Calendar lines21–55",
+      "limits": [
+        "Stale2026 heading does not override explicit2027 rows",
+        "Source-local windows have unknown timezone/UTC; no individual race kickoff claimed"
+      ]
+    },
+    {
+      "leads": [
+        "GG33-30"
+      ],
+      "status": "fresh_retrieval_failed_existing_claim_preserved",
+      "claim": "Sark detail URL inaccessible in review; calendar independently corroborates date/window/island",
+      "limits": [
+        "No fresh verification of ticket availability or detail-page wording",
+        "No contradiction or producer snapshot rewrite inferred from access failure"
+      ]
+    },
+    {
+      "leads": [
+        "GG33-10"
+      ],
+      "status": "fresh_primary_supported",
+      "claim": "Women social softball programme remains exploratory/interest assessment, not scheduled delivery",
+      "locator": "Women page lines90–99"
+    },
+    {
+      "leads": [
+        "GG33-09"
+      ],
+      "status": "fresh_primary_supported",
+      "claim": "Table cricket page describes format/development intent, not a dated delivered local league",
+      "locator": "Table cricket lines84–93"
+    },
+    {
+      "leads": [
+        "GG33-25"
+      ],
+      "status": "local_prior_receipt_correspondence_supported_not_freshly_opened",
+      "claim": "Marathon18April2027 already appears as EXP21B-017 and event observation in21b; reobserved, not new canonical event"
+    },
+    {
+      "leads": [
+        "GG33-05",
+        "GG33-07"
+      ],
+      "status": "scope_gate_supported_from_saved_receipt_not_fresh_primary",
+      "claim": "Participation listing and general parasport concepts remain distinct from local classified competition provision"
+    }
+  ],
+  "operations": [
+    {
+      "n": 1,
+      "url": "https://governmenthouse.gg/the-role-of-the-lieutenant-governor-in-the-bailiwick-of-guernsey/",
+      "result": "readable HTML; constitutional island distinctions"
+    },
+    {
+      "n": 2,
+      "url": "https://guernseycricket.com/",
+      "result": "readable HTML; cricket four-island remit"
+    },
+    {
+      "n": 3,
+      "url": "https://www.guernseytriathlon.com/events",
+      "result": "readable HTML; three future event windows"
+    },
+    {
+      "n": 4,
+      "url": "https://www.guernseytriathlon.com/events-1/sark-triathlon-4",
+      "result": "viewer inaccessible; no HTTP status supplied"
+    },
+    {
+      "n": 5,
+      "url": "https://guernseycricket.com/social-and-community-cricket/other-recreational-and-community-cricket-opportunities/womens-social-softball-cricket/",
+      "result": "readable HTML; proposed programme wording"
+    },
+    {
+      "n": 6,
+      "url": "https://guernseycricket.com/social-and-community-cricket/other-recreational-and-community-cricket-opportunities/table-cricket/",
+      "result": "readable HTML; development intent"
+    }
+  ],
+  "acceptanceLimits": [
+    "146 cells remain unsearched; 11 evidence-reviewed cells can represent intent, historical evidence or participation rather than delivered fixtures",
+    "Eight source-found cells are pathways, three no-reliable-result cells are bounded search results, not absence",
+    "30 URL observations are not30 providers or objectives",
+    "No country baseline complete, semantic canonical reconciliation, audience ranking, viewing entitlement or permission-cleared connector acceptance",
+    "No open license or automation/republication/media rights established; all promotion gates stay false",
+    "Source page line numbers reflect this inspection and may shift"
+  ],
+  "canonicalEntityIds": null,
+  "countryCoverageComplete": false,
+  "baselineSurveyed": false,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "pollingApproved": false
+}

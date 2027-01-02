@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "batch": 175,
+  "title": "Independent QA: curling calendar and viewing research",
+  "status": "accepted_bounded_research_only",
+  "observedAt": "2026-12-20T13:16:55Z",
+  "producer": {
+    "path": "docs/atlas-curling-calendar-watch-175.json",
+    "sha256": "510abe8b53ddb6ac833a3e1eee7d6d4aa767d0c014b93d63cbf03b7b99ee5f35",
+    "markdownPath": "docs/atlas-curling-calendar-watch-175.md"
+  },
+  "verdict": "PASS for minimal original research metadata only; no objective, country baseline, event identity, product or import acceptance.",
+  "inputAudit": {
+    "files": 6,
+    "resolvedPointers": 11,
+    "inputs": [
+      {
+        "path": "docs/data/atlas-taxonomy-review.json",
+        "expectedSha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+        "actualSha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+        "matches": true,
+        "pointers": [
+          {
+            "pointer": "/routes",
+            "resolves": true
+          },
+          {
+            "pointer": "/additions",
+            "resolves": true
+          }
+        ]
+      },
+      {
+        "path": "docs/data/atlas-research-source-index.json",
+        "expectedSha256": "2069c225d345fe7c820def4d6d9d343d549f873aa6480158de1f83bc4f870ca4",
+        "actualSha256": "2069c225d345fe7c820def4d6d9d343d549f873aa6480158de1f83bc4f870ca4",
+        "matches": true,
+        "pointers": [
+          {
+            "pointer": "/sources",
+            "resolves": true
+          }
+        ]
+      },
+      {
+        "path": "docs/data/bridge-provider-candidates.json",
+        "expectedSha256": "ee5cdd3cde9365811ebf712d4c5f566b4fc03d28db076612f6ad1865c8ecb95a",
+        "actualSha256": "ee5cdd3cde9365811ebf712d4c5f566b4fc03d28db076612f6ad1865c8ecb95a",
+        "matches": true,
+        "pointers": [
+          {
+            "pointer": "",
+            "resolves": true
+          }
+        ]
+      },
+      {
+        "path": "docs/data/schedule-sources.json",
+        "expectedSha256": "cca934a386dea3739dd63adbc9f03ebbfd701d49cbf804f0036a7e91b9c076ed",
+        "actualSha256": "cca934a386dea3739dd63adbc9f03ebbfd701d49cbf804f0036a7e91b9c076ed",
+        "matches": true,
+        "pointers": [
+          {
+            "pointer": "/supportedOrPlannedSports",
+            "resolves": true
+          },
+          {
+            "pointer": "/sources",
+            "resolves": true
+          }
+        ]
+      },
+      {
+        "path": "docs/atlas-watch-rollout-methodology-167.json",
+        "expectedSha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+        "actualSha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+        "matches": true,
+        "pointers": [
+          {
+            "pointer": "/countryTargets",
+            "resolves": true
+          },
+          {
+            "pointer": "/registryInvariant",
+            "resolves": true
+          },
+          {
+            "pointer": "/exportClasses",
+            "resolves": true
+          }
+        ]
+      },
+      {
+        "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+        "expectedSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+        "actualSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+        "matches": true,
+        "pointers": [
+          {
+            "pointer": "/countryMarketBase",
+            "resolves": true
+          },
+          {
+            "pointer": "/guards",
+            "resolves": true
+          }
+        ]
+      }
+    ]
+  },
+  "identityAudit": {
+    "exactProducerAuthorityOrDestinationSourceIndexMatches": 0,
+    "checkedSourceIndexSnapshot": "2069c225d345fe7c820def4d6d9d343d549f873aa6480158de1f83bc4f870ca4",
+    "noCanonicalOrProviderIdentityCreated": true,
+    "existingMentions": [
+      {
+        "path": "docs/atlas-global-expansion-04a.json",
+        "pointer": "/leads/1/currentness",
+        "scope": "Federation membership only"
+      },
+      {
+        "path": "docs/atlas-global-expansion-09a.json",
+        "pointer": "/leads/8/evidence",
+        "scope": "Local club/federation directory only"
+      },
+      {
+        "path": "docs/atlas-global-expansion-21a.json",
+        "pointer": "/leads/11/evidence",
+        "scope": "Historical informal station activity only"
+      }
+    ],
+    "rule": "These existing references do not identify this championship, grant rights or justify a new canonical event. The correction concerns the same 2027 women’s championship."
+  },
+  "network": {
+    "independent": {
+      "searchEntries": 0,
+      "officialTextOpenAttempts": 3,
+      "successfulOfficialTextOpens": 3,
+      "failedOfficialTextOpens": 0,
+      "players": 0,
+      "media": 0
+    },
+    "producerPreserved": {
+      "searchEntries": 2,
+      "officialTextOpenAttempts": 5,
+      "readableOfficialRepresentations": 4,
+      "failedOfficialOpenAttempts": 1,
+      "failedGuessedPrivacyPath": "https://worldcurling.org/privacy-policy/",
+      "failedPathRetriedByQA": false,
+      "actualFooterPolicyPreviouslyRead": "https://worldcurling.org/privacy/",
+      "privacyFreshlyReopenedByQA": false
+    },
+    "combined": {
+      "searchEntries": 2,
+      "officialTextOpenAttempts": 8,
+      "successfulOfficialTextOpens": 7,
+      "failedOfficialOpenAttempts": 1
+    },
+    "stoppedAtIndependentCap": true
+  },
+  "officialChecks": [
+    {
+      "url": "https://worldcurling.org/2026/12/wwcc2027-host-update/",
+      "published": "2026-12-18",
+      "locator": "lines43–51",
+      "result": "Later event-specific revision withdraws the original March slot after host-process withdrawal. Exact dates and venue remain unknown; late April/early May in North America is under discussion. Early-January information is expected, not a confirmed fixture or scheduled job.",
+      "accepted": true
+    },
+    {
+      "url": "https://worldcurling.org/2026/09/2026-2027-calendar/",
+      "published": "2026-09-30",
+      "locator": "lines43–53 and70",
+      "result": "Older date-only calendar names March13–21 for the same 2027 women’s championship with venue TBD. Later correction supersedes that entry. No old calendar or live-score date can restore it; no full calendar table or unrelated future schedule is certified.",
+      "accepted": true
+    },
+    {
+      "url": "https://worldcurling.org/curlingchannel/",
+      "locator": "lines37–52",
+      "result": "Announcement lists Women’s2027 in the USD99.99 live/on-demand season pass, advertises prior-season archives and October1–May31 validity. This proves a package listing only. Country products, exceptions, account terms, exact inventory, playback and rescheduling effect remain unknown.",
+      "accepted": true
+    }
+  ],
+  "falsePositiveChecks": {
+    "newFixtureFromProposedWindow": false,
+    "cancellationOfChampionshipOrAllFutureCompetitions": false,
+    "inheritedSeptemberOrLiveScoreDates": false,
+    "newCanonicalEvent": false,
+    "countryRightsFromPassListing": false,
+    "playbackFromAnnouncement": false,
+    "relatedCategoryRightsInherited": false,
+    "unknownTreatedAsUnavailable": false
+  },
+  "countryAudit": {
+    "policyRef": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase",
+    "methodologyRef": "docs/atlas-watch-rollout-methodology-167.json#/registryInvariant",
+    "obligation": "WATCH100-REQUIRED",
+    "targetCount": 19,
+    "distinctTargetCount": 19,
+    "methodologyMatchesPolicy": true,
+    "sourceProvenOverrides": 0,
+    "defaults": "All nineteen retain unknown live/replay/highlights/audio, service availability, package applicability and regional exceptions by shared reference.",
+    "completeCountryBaselines": 0
+  },
+  "export": {
+    "safeOriginalMetadataGit": true,
+    "productPublicationEligible": false,
+    "sourceBodiesStored": false,
+    "sourceTablesStored": false,
+    "mediaStored": false,
+    "restrictedCorpusDereferenced": false,
+    "remoteRawByteHashClaimed": false,
+    "policyConclusion": "Prior producer policy observation retained as limited reviewed-text evidence; not independently refreshed here. Public readability and copyright footer do not clear source body/table/media redistribution. Only original narrow factual metadata and proof locators are accepted."
+  },
+  "refreshTriggers": [
+    "New official January championship dates/venue revision: reassess affected entry and pass overlap only; do not manufacture annual dates.",
+    "Exact edition watch guide, explicit country/service policy or regional exceptions: re-evaluate affected shared scope.",
+    "Before a recommendation, separately verify exact inventory, legal/package validity and fresh permitted playback.",
+    "Applicable acquisition/reuse policy change or qualified permission review."
+  ],
+  "counters": {
+    "objectivesCompleted": 0,
+    "countryBaselinesCompleted": 0,
+    "imports": 0,
+    "newCanonicalIds": 0,
+    "earnedCredit": 0
+  },
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "operations": {
+    "writes": [
+      "docs/atlas-curling-calendar-watch-validation-175.md",
+      "docs/atlas-curling-calendar-watch-validation-175.json"
+    ],
+    "code": false,
+    "UI": false,
+    "database": false,
+    "Git": false,
+    "import": false,
+    "deploy": false,
+    "media": false,
+    "login": false,
+    "spending": false,
+    "posts": false,
+    "jobs": false
+  },
+  "localVerification": {
+    "method": "Node read/hash/JSON-pointer audit; no code or product tests necessary for scoped research receipts.",
+    "toolFailure": "Initial local Python invocation unavailable; no files changed. Node audit succeeded."
+  }
+}

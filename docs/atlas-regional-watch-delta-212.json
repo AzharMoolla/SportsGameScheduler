@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "batch": 212,
+  "title": "Indoor bowls 2027 organizer streaming announcement: shared intent, destination held",
+  "status": "producer_complete_independent_QA_required",
+  "observedAt": "2026-12-20T20:04:28Z",
+  "estimatedSizePoints": 3,
+  "earnedPoints": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "researchOnly": true,
+  "selection": {
+    "sportFamilyAlreadyStaged": "Bowls; earlier Cook Islands lawn bowls research127 remains separate",
+    "delta": "Current official host announcement of a forthcoming indoor championship's streaming transition; no exact event or identity inferred from the older lawn-bowls parent.",
+    "overlapChecks": [
+      "Read127 to preserve lawn/indoor/short-mat/bocce separation",
+      "Exact local index search for worldbowlstour, pottersresorts, shoppotters and bowlsTV domains/event title found no matching destination group",
+      "Targeted docs JSON search excluding byte archives and index found no exact Potters/World Indoor Bowls title match"
+    ],
+    "overlapLimit": "No all-repository semantic novelty or database identity claim; new exact subject needs normal identity review before any import.",
+    "priorRef": "docs/atlas-cook-bowls-depth-127.json"
+  },
+  "subject": {
+    "sport": "Indoor bowls",
+    "competition": "Ambassador Cruise Line World Indoor Bowls Championships",
+    "edition": "2027",
+    "announcedMonth": "2027-01",
+    "startDate": null,
+    "endDate": null,
+    "datePrecision": "month_only_for_tournament",
+    "host": "Potters Resorts Hopton-on-Sea, Norfolk",
+    "eventCountry": "GB",
+    "nativeEventId": null,
+    "canonicalIds": null,
+    "sourceReferences": ["S212-HOST", "S212-SHOP", "S212-UKOPEN"],
+    "identityHold": "New exact-edition source staging only. Four title categories are not four invented fixtures; final-weekend hospitality dates are not a full match schedule."
+  },
+  "sources": [
+    {
+      "id": "S212-HOST",
+      "url": "https://www.pottersresorts.com/world-bowls/new-era/",
+      "authority": "official host announcement",
+      "status": "readable_primary",
+      "locator": "lines4-16,25,270-285,307-320",
+      "facts": "Host says January2027 matches will stream free on YouTube and a new fan website, following BBC withdrawal. It makes broad worldwide-intent wording without enumerated country exceptions. A viewing guide is forthcoming. The page markets January8-20 breaks and a final weekend from January22; these are not accepted as full tournament boundaries.",
+      "sourceRevisionDate": null,
+      "retention": "Minimal paraphrase and locator only; no page body, form contacts, player data or image bytes retained"
+    },
+    {
+      "id": "S212-SHOP",
+      "url": "https://www.shoppotters.com/pages/world-indoor-bowls-championship",
+      "authority": "host's shop championship information",
+      "status": "readable_primary",
+      "locator": "lines155-174,184-193",
+      "facts": "Names January2027 event, host and four title categories. Announces free live YouTube coverage and an information sign-up. No exact2027 channel/player URL or country package is supplied in the inspected text.",
+      "sourceRevisionDate": null
+    },
+    {
+      "id": "S212-UKOPEN",
+      "url": "https://www.pottersresorts.com/uk-open/watch/",
+      "authority": "official host separate-event viewing page",
+      "status": "readable_primary_context_only",
+      "locator": "lines14-19,33,44-52",
+      "facts": "The Watch Replays link belongs to the2026 UK Open. A separate paragraph confirms January2027 indoor championship hosting. The old replay target must not become a2027 championship watch destination.",
+      "sourceRevisionDate": null
+    }
+  ],
+  "viewing": {
+    "contentKind": "future live match coverage announcement",
+    "announcement": "shared_organizer_worldwide_intent_not_country_entitlement",
+    "rightsAward": "No enumerated broadcaster-country award or legal rights interval inspected",
+    "live": "announced",
+    "replay": "unknown_for_2027_edition",
+    "highlights": "unknown_for_2027_edition",
+    "platformNames": ["YouTube", "forthcoming fan website"],
+    "exact2027DestinationUrl": null,
+    "countryListInSource": null,
+    "countryExceptions": "not supplied, not proven absent",
+    "package": "host announces free coverage; country-specific service and account conditions unverified",
+    "informationSignup": "marketing/information registration is not evidence of a playback account requirement; no form submitted",
+    "legalLicenceCaution": "Host's no-licence wording is marketing copy, not a jurisdiction-by-jurisdiction TV licensing conclusion",
+    "countryTargets": ["AR", "AU", "BR", "CA", "CN", "FR", "DE", "IN", "ID", "IT", "JP", "MX", "KR", "RU", "SA", "ZA", "TR", "GB", "US"],
+    "sharedCountryState": {
+      "applicability": "source expresses worldwide intent",
+      "serviceAvailability": "unknown",
+      "accountPackage": "unknown",
+      "exactEventInventory": "unknown",
+      "playback": "unverified",
+      "consumerRecommendationEligible": false
+    },
+    "countryMatrixMeaning": "One shared evidence object retained for all19 research targets, not19 separate rights awards or completed baselines. Host geography does not resolve GB entitlement. No country is marked unavailable."
+  },
+  "excludedSearchLeads": [
+    {"lead": "BOWLSTV.com named by an advertising archive", "reason": "Secondary ad archive was not opened; exact official destination binding absent. No inferred URL or recommendation retained."},
+    {"lead": "Outdoor World Bowls Championship2027 broadcaster PDF", "reason": "Different sport format/competition; not evidence for indoor championships"},
+    {"lead": "Third-party January8-24 tournament range", "reason": "Not promoted without exact official calendar proof"}
+  ],
+  "requestLedger": {
+    "searchQueries": [
+      "site.worldbowlstour.tv 2027 World Indoor Championships watch live broadcast BBC YouTube",
+      "site.worldbowlstour.tv 2027 streaming statement BBC",
+      "site.worldbowlstour.org 2027 broadcast YouTube",
+      "site.pottersresorts.com 2027 bowls streaming YouTube BBC"
+    ],
+    "openAttempts": [
+      {"url":"https://www.pottersresorts.com/world-bowls/new-era/","result":"readable_primary_initial"},
+      {"url":"https://www.shoppotters.com/pages/world-indoor-bowls-championship","result":"readable_primary"},
+      {"url":"https://www.pottersresorts.com/uk-open/watch/","result":"readable_primary_context_only"},
+      {"url":"https://www.pottersresorts.com/world-bowls/new-era/","result":"same_page_later_line_range_readable","line":228}
+    ],
+    "counts": {"queries":4,"openAttempts":4,"distinctOpenedUrls":3,"failedOpens":0,"findRequests":0,"mediaRequests":0},
+    "meaning": "Declared tool requests, not HTTP calls, token costs or efficiency. Fourth open reads another line range; not an access-barrier retry."
+  },
+  "followup": {
+    "trigger": "Official viewing guide/destination launch or exact2027 calendar publication",
+    "objective": "Bind official2027 channel/player to exact edition, verify actual territorial exceptions and service/account conditions; separately verify precise tournament dates/native identity",
+    "sizeEstimate": 2,
+    "stopRule": "Unchanged marketing announcement or old2026 UK Open replay is insufficient; no repeat broad sweep or source-policy bypass",
+    "newPollingJob": false
+  },
+  "canonicalImports": 0,
+  "newCanonicalIdentities": 0,
+  "completeCountryBaselines": 0,
+  "verifiedConsumerWatchLinks": 0,
+  "mediaFetches": 0,
+  "wholeQuestionClosure": false
+}

@@ -1,0 +1,452 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-17",
+  "scope": "New branch discovery beyond original Parts1–3; manual factual inspection only",
+  "operation_counts": {
+    "search_queries": 6,
+    "primary_page_operations": 15,
+    "downloads": 0,
+    "database_writes": 0
+  },
+  "shared_limits": [
+    "Unknown reuse/automation permission unless explicitly noted; no bulk extraction or polling authorized by these receipts.",
+    "No personal officer names, phones, media or copied article text retained.",
+    "Directory organization is not automatically a distinct sport or active calendar.",
+    "All production import eligibility remains false; proposed provider grouping requires semantic review."
+  ],
+  "countries": [
+    {
+      "country": "Kazakhstan",
+      "region": "Central Asia",
+      "result": "verified_new_NOC_branches",
+      "country_evidence": "NOC pages identify Republic of Kazakhstan",
+      "coverage_complete": false
+    },
+    {
+      "country": "Uzbekistan",
+      "region": "Central Asia",
+      "result": "verified_new_NOC_directory",
+      "country_evidence": "Directory identifies Uzbekistan sports federations",
+      "coverage_complete": false
+    },
+    {
+      "country": "Tajikistan",
+      "region": "Central Asia",
+      "result": "verified_NOC_and_federation_branches",
+      "country_evidence": "NOC labels national sports federations; destination pages identify Tajikistan",
+      "coverage_complete": false
+    },
+    {
+      "country": "Jordan",
+      "region": "Middle East",
+      "result": "verified_NOC_and_camel_profile",
+      "country_evidence": "Jordan Olympic Committee masthead and federation labels",
+      "coverage_complete": false
+    },
+    {
+      "country": "Armenia",
+      "region": "Caucasus",
+      "result": "researched_no_readable_result",
+      "attempted_urls": [
+        "https://armnoc.am/",
+        "https://www.armnoc.am/eng/"
+      ],
+      "reason": "Tool inaccessible; not evidence of no sporting activity",
+      "coverage_complete": false
+    },
+    {
+      "country": "Oman",
+      "region": "Middle East",
+      "result": "researched_no_readable_result",
+      "attempted_urls": [
+        "https://olympic.om/"
+      ],
+      "reason": "Tool inaccessible; candidate address not independently authenticated",
+      "coverage_complete": false
+    }
+  ],
+  "unsearched_in_this_batch": [
+    "Azerbaijan",
+    "Georgia",
+    "Kyrgyzstan",
+    "Turkmenistan",
+    "Iran",
+    "Iraq",
+    "Saudi Arabia",
+    "Qatar",
+    "Bahrain",
+    "Kuwait",
+    "United Arab Emirates",
+    "Lebanon",
+    "Syria",
+    "Yemen",
+    "Palestine",
+    "Israel",
+    "other regional countries/territories"
+  ],
+  "leads": [
+    {
+      "id": "GE04A-01",
+      "country": "Kazakhstan",
+      "organization": "National Olympic Committee of Kazakhstan",
+      "provider_group": "KAZ-NOC",
+      "language": "Russian; Kazakh/English navigation",
+      "url": "https://olympic.kz/ru/events",
+      "kind": "multisport_calendar_index",
+      "evidence_status": "rendered_primary",
+      "sport_families": [
+        "winter",
+        "combat",
+        "weightlifting"
+      ],
+      "currentness": "December2026 future and past rows mixed; inspect each detail separately",
+      "policy": "Unknown on index; related event pages show CC BY4.0 notice",
+      "future_event": null,
+      "existing_exact_url_ids": [],
+      "existing_same_host_ids": [],
+      "provider_classification": "new_provider_branch_candidate",
+      "production_import_eligible": false,
+      "provider_relation_within_batch": "first_endpoint_for_provider_candidate"
+    },
+    {
+      "id": "GE04A-02",
+      "country": "Kazakhstan",
+      "organization": "National Olympic Committee of Kazakhstan",
+      "provider_group": "KAZ-NOC",
+      "language": "Russian",
+      "url": "https://olympic.kz/ru/federations",
+      "kind": "federation_directory",
+      "evidence_status": "rendered_primary",
+      "sport_families": [
+        "racquet",
+        "team",
+        "combat",
+        "aquatic",
+        "equestrian",
+        "winter",
+        "climbing",
+        "precision"
+      ],
+      "currentness": "Membership freshness unknown; named sports include curling, modern pentathlon and sport climbing",
+      "policy": "Unknown directory reuse scope",
+      "future_event": null,
+      "existing_exact_url_ids": [],
+      "existing_same_host_ids": [],
+      "provider_classification": "new_provider_branch_candidate",
+      "production_import_eligible": false,
+      "provider_relation_within_batch": "same_provider_new_endpoint"
+    },
+    {
+      "id": "GE04A-03",
+      "country": "Kazakhstan",
+      "event_country": "Tajikistan",
+      "organization": "National Olympic Committee of Kazakhstan",
+      "provider_group": "KAZ-NOC",
+      "language": "Russian/English title",
+      "url": "https://olympic.kz/ru/event/world-judo-masters-2026",
+      "kind": "future_event_announcement",
+      "evidence_status": "rendered_primary",
+      "sport_families": [
+        "judo"
+      ],
+      "currentness": "Specific near-future date, secondary official NOC announcement rather than organizer verification",
+      "policy": "Page explicitly states Creative Commons Attribution4.0 International; attribution required; no polling/media clearance inferred",
+      "future_event": {
+        "name": "World Judo Masters 2026",
+        "source_date_text": "18-20 декабря",
+        "edition_year_from_title": 2026,
+        "start_date": "2026-12-18",
+        "end_date_inclusive": "2026-12-20",
+        "city": "Dushanbe",
+        "venue": null,
+        "time": null,
+        "timezone": null
+      },
+      "existing_exact_url_ids": [],
+      "existing_same_host_ids": [],
+      "provider_classification": "new_provider_branch_candidate",
+      "production_import_eligible": false,
+      "provider_relation_within_batch": "same_provider_new_endpoint"
+    },
+    {
+      "id": "GE04A-04",
+      "country": "Kazakhstan",
+      "organization": "National Olympic Committee of Kazakhstan",
+      "provider_group": "KAZ-NOC",
+      "language": "Russian",
+      "url": "https://olympic.kz/ru/event/kubok-mira-po-pryzhkam-na-lyzhakh-s-tramplina",
+      "kind": "calendar_detail_conflict_hold",
+      "evidence_status": "rendered_primary",
+      "sport_families": [
+        "ski jumping"
+      ],
+      "currentness": "Index reuses this URL on Dec11/18/28/31; detail says Dec11–13 Titisee-Neustadt Germany. Do not create future fixtures from repeated index rows.",
+      "policy": "CC BY4.0 notice displayed; factual conflict still held",
+      "future_event": null,
+      "existing_exact_url_ids": [],
+      "existing_same_host_ids": [],
+      "provider_classification": "new_provider_branch_candidate",
+      "production_import_eligible": false,
+      "provider_relation_within_batch": "same_provider_new_endpoint"
+    },
+    {
+      "id": "GE04A-05",
+      "country": "Uzbekistan",
+      "organization": "National Olympic Committee of Uzbekistan",
+      "provider_group": "UZB-NOC",
+      "language": "Russian; Uzbek/English navigation",
+      "url": "https://olympic.uz/ru/sports-federations",
+      "kind": "federation_directory",
+      "evidence_status": "rendered_primary",
+      "sport_families": [
+        "team",
+        "combat",
+        "racquet",
+        "aquatic",
+        "rowing/canoe",
+        "equestrian",
+        "precision"
+      ],
+      "currentness": "Names visible; update date and current membership completeness unknown. Personal contact fields excluded.",
+      "policy": "Unknown",
+      "future_event": null,
+      "existing_exact_url_ids": [],
+      "existing_same_host_ids": [],
+      "provider_classification": "new_provider_branch_candidate",
+      "production_import_eligible": false,
+      "provider_relation_within_batch": "first_endpoint_for_provider_candidate"
+    },
+    {
+      "id": "GE04A-06",
+      "country": "Tajikistan",
+      "organization": "National Olympic Committee of Tajikistan",
+      "provider_group": "TJK-NOC",
+      "language": "Tajik; English navigation",
+      "url": "https://olympic.tj/",
+      "kind": "NOC_federation_link_directory",
+      "evidence_status": "rendered_primary",
+      "sport_families": [
+        "aquatic",
+        "combat",
+        "athletics",
+        "cycling",
+        "team",
+        "precision"
+      ],
+      "currentness": "Latest visible news2025; upcoming section2022/2023 stale. Some federation labels link international bodies, not national sites.",
+      "policy": "Unknown",
+      "future_event": null,
+      "existing_exact_url_ids": [],
+      "existing_same_host_ids": [],
+      "provider_classification": "new_provider_branch_candidate",
+      "production_import_eligible": false,
+      "provider_relation_within_batch": "first_endpoint_for_provider_candidate"
+    },
+    {
+      "id": "GE04A-07",
+      "country": "Tajikistan",
+      "organization": "National Swimming Federation of Tajikistan",
+      "provider_group": "TJK-SWIM",
+      "language": "Tajik; Russian/English navigation",
+      "url": "https://www.swim.tj/tg/",
+      "discovered_from": "https://olympic.tj/",
+      "kind": "federation_home_news_learning_branch",
+      "evidence_status": "rendered_primary",
+      "sport_families": [
+        "swimming",
+        "aquatics"
+      ],
+      "currentness": "Historical2018/2019 labels visible; future calendar not established despite2026copyright",
+      "policy": "Unknown",
+      "future_event": null,
+      "existing_exact_url_ids": [],
+      "existing_same_host_ids": [],
+      "provider_classification": "new_provider_branch_candidate",
+      "production_import_eligible": false,
+      "provider_relation_within_batch": "first_endpoint_for_provider_candidate"
+    },
+    {
+      "id": "GE04A-08",
+      "country": "Tajikistan",
+      "organization": "Tajikistan Judo Federation",
+      "provider_group": "TJK-JUDO",
+      "language": "Tajik",
+      "url": "https://judo.tj/",
+      "discovered_from": "https://olympic.tj/",
+      "kind": "federation_home_calendar_followup_branch",
+      "evidence_status": "rendered_primary",
+      "sport_families": [
+        "judo"
+      ],
+      "currentness": "Federation identity readable; no dated future fixture accepted from this destination in bounded pass",
+      "policy": "Unknown",
+      "future_event": null,
+      "existing_exact_url_ids": [],
+      "existing_same_host_ids": [],
+      "provider_classification": "new_provider_branch_candidate",
+      "production_import_eligible": false,
+      "provider_relation_within_batch": "first_endpoint_for_provider_candidate"
+    },
+    {
+      "id": "GE04A-09",
+      "country": "Jordan",
+      "organization": "Jordan Olympic Committee",
+      "provider_group": "JOR-NOC",
+      "language": "English; Arabic navigation",
+      "url": "https://www.joc.jo/en",
+      "kind": "NOC_federation_directory_and_events_navigation",
+      "evidence_status": "rendered_primary",
+      "sport_families": [
+        "camel sport",
+        "bridge",
+        "kendo",
+        "marine",
+        "softball",
+        "wushu",
+        "esports",
+        "winter",
+        "team",
+        "combat"
+      ],
+      "currentness": "November/December2026 news visible; directory membership and calendar completeness unknown",
+      "policy": "Copyright reserved; no reuse grant located",
+      "future_event": null,
+      "existing_exact_url_ids": [],
+      "existing_same_host_ids": [],
+      "provider_classification": "new_provider_branch_candidate",
+      "production_import_eligible": false,
+      "provider_relation_within_batch": "first_endpoint_for_provider_candidate"
+    },
+    {
+      "id": "GE04A-10",
+      "country": "Jordan",
+      "organization": "Jordanian Committee for Camel Sport via JOC",
+      "provider_group": "JOR-NOC",
+      "language": "English",
+      "url": "https://www.joc.jo/en/federations/jordanian-committee-for-camel-sport/",
+      "kind": "NOC_member_profile",
+      "evidence_status": "rendered_primary",
+      "sport_families": [
+        "camel sport"
+      ],
+      "currentness": "Profile exists. Generic What's On includes showjumping/world-championship items without years; not camel-specific fixture evidence.",
+      "policy": "Copyright reserved; no reuse grant located",
+      "future_event": null,
+      "existing_exact_url_ids": [],
+      "existing_same_host_ids": [],
+      "provider_classification": "new_provider_branch_candidate",
+      "production_import_eligible": false,
+      "provider_relation_within_batch": "same_provider_new_endpoint"
+    },
+    {
+      "id": "GE04A-11",
+      "country": "Tajikistan",
+      "organization": "Tajikistan Athletics Federation candidate",
+      "provider_group": "TJK-ATHLETICS-CANDIDATE",
+      "language": "Unverified",
+      "url": "https://www.tjkathletics.tj/",
+      "discovered_from": "https://olympic.tj/",
+      "kind": "national_federation_destination_lead",
+      "evidence_status": "official_NOC_link_only_destination_unopened",
+      "sport_families": [
+        "athletics"
+      ],
+      "currentness": "Unknown; no future calendar accepted",
+      "policy": "Unreviewed",
+      "future_event": null,
+      "existing_exact_url_ids": [],
+      "existing_same_host_ids": [],
+      "provider_classification": "unverified_new_provider_candidate",
+      "production_import_eligible": false,
+      "provider_relation_within_batch": "first_endpoint_for_provider_candidate"
+    },
+    {
+      "id": "GE04A-12",
+      "country": "Tajikistan",
+      "organization": "Tajikistan Cycling Federation candidate",
+      "provider_group": "TJK-CYCLING-CANDIDATE",
+      "language": "Unverified",
+      "url": "https://www.tcf.tj/",
+      "discovered_from": "https://olympic.tj/",
+      "kind": "national_federation_destination_lead",
+      "evidence_status": "official_NOC_link_only_destination_unopened",
+      "sport_families": [
+        "cycling"
+      ],
+      "currentness": "Unknown; no future calendar accepted",
+      "policy": "Unreviewed",
+      "future_event": null,
+      "existing_exact_url_ids": [],
+      "existing_same_host_ids": [],
+      "provider_classification": "unverified_new_provider_candidate",
+      "production_import_eligible": false,
+      "provider_relation_within_batch": "first_endpoint_for_provider_candidate"
+    },
+    {
+      "id": "GE04A-13",
+      "country": "Tajikistan",
+      "organization": "Tajikistan Football Federation candidate",
+      "provider_group": "TJK-FOOTBALL-CANDIDATE",
+      "language": "Unverified",
+      "url": "https://fft.tj/",
+      "discovered_from": "https://olympic.tj/",
+      "kind": "national_federation_destination_lead",
+      "evidence_status": "official_NOC_link_only_destination_unopened",
+      "sport_families": [
+        "football"
+      ],
+      "currentness": "Unknown; no future calendar accepted",
+      "policy": "Unreviewed",
+      "future_event": null,
+      "existing_exact_url_ids": [],
+      "existing_same_host_ids": [],
+      "provider_classification": "unverified_new_provider_candidate",
+      "production_import_eligible": false,
+      "provider_relation_within_batch": "first_endpoint_for_provider_candidate"
+    },
+    {
+      "id": "GE04A-14",
+      "country": "Tajikistan",
+      "organization": "Tajikistan Handball Federation candidate",
+      "provider_group": "TJK-HANDBALL-CANDIDATE",
+      "language": "Unverified",
+      "url": "https://tajikistanhandball.com/",
+      "discovered_from": "https://olympic.tj/",
+      "kind": "national_federation_destination_lead",
+      "evidence_status": "official_NOC_link_only_destination_unopened",
+      "sport_families": [
+        "handball"
+      ],
+      "currentness": "Unknown; no future calendar accepted",
+      "policy": "Unreviewed",
+      "future_event": null,
+      "existing_exact_url_ids": [],
+      "existing_same_host_ids": [],
+      "provider_classification": "unverified_new_provider_candidate",
+      "production_import_eligible": false,
+      "provider_relation_within_batch": "first_endpoint_for_provider_candidate"
+    }
+  ],
+  "failed_destination_checks": [
+    {
+      "url": "https://www.olympic.jo/",
+      "result": "inaccessible candidate; successful JOC address separately found, do not treat as confirmed alias"
+    },
+    {
+      "url": "https://www.karate.tj/",
+      "country": "Tajikistan",
+      "result": "Official NOC link but tool inaccessible; not counted among useful14 leads"
+    }
+  ],
+  "production_import_eligible": false,
+  "dedup_summary": {
+    "registry_urls": 457,
+    "registry_observations": 491,
+    "retained_unique_urls": 14,
+    "exact_existing_matches": 0,
+    "rendered_primary_leads": 10,
+    "unopened_directory_target_leads": 4,
+    "verified_provider_branches": 6,
+    "provider_note": "New endpoint counts are not new provider counts. Domain grouping only; semantic organizational aliases still require review."
+  }
+}

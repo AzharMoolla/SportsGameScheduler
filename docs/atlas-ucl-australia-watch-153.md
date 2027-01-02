@@ -1,0 +1,9 @@
+# Australia UCL research153
+
+Research only, pending independent QA; zero earned credit and no complete country baseline. AU means Australia. [UEFA's2026/27 guide](https://www.uefa.com/uefachampionsleague/news/0253-0d82037aaedd-f371c464f919-1000--where-to-watch-the-uefa-champions-league-tv-broadcast-partners-streams/) retains Stan Sport for Australia. The readable [competition route](https://www.stan.com.au/watch/sport/football/uefa-champions-league) has a current season label and Australian live/on-demand announcement. It was a distinct route, not a retry of104's homepage shell.
+
+[Service FAQ](https://www.stan.com.au/watch/sport), [plans](https://help.stan.com.au/hc/en-us/articles/115005777028-Stan-subscription-plans) and [account help](https://help.stan.com.au/hc/en-us/articles/360002394355-How-do-I-sign-up-to-Stan-Sport) establish the paid base-plus-Sport/account conditions. Replay/highlight headings do not establish each current-season item or expiry. Legacy launch/rugby help wording is excluded from edition proof. Overseas and subnational restrictions, actual playback and exact legal windows remain unresolved.
+
+The JSON references104 by hash, IDs and locators with all19 country codes; only AU receives an overlay. Other18 remain unresearched here. No Kayo, Foxtel or rugby rights inheritance. Consumer availability remains UNKNOWN; unknown does not mean unavailable. Canonical IDs stay null and every activation gate stays false.
+
+Budget exhausted at2queries/5official text opens, plus7finds within opened documents. No failed opens, retries, media, player, login, downloads, contact or spend. Only narrow facts/URLs retained; no raw/policy corpus. Only this research pair written; no index, code, Git, UI, database or job mutations. Refresh conditions and as-of lineage are in JSON. Total token cost unknown.

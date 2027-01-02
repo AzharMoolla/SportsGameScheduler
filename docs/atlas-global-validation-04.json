@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-17",
+  "sourceIndexBaseline": {
+    "file": "docs/data/atlas-research-source-index.json",
+    "urlGroupsAtComparison": 667,
+    "originalUrlGroups": 457,
+    "reproduction": {
+      "inputFiles": [
+        {
+          "file": "docs/data/atlas-sources-reconciled.json",
+          "sha256": "f8c3dff626312884058e039e42b8462eafd95d1278adf04a3a0ae17d1e1e2011"
+        },
+        {
+          "file": "docs/atlas-korfball-research.json",
+          "sha256": "c03d5236530d039ee7e92164570cadeb4e23501b6212010f03007d609f2a27b2"
+        },
+        {
+          "file": "docs/atlas-image-research-01.json",
+          "sha256": "af71988f0754d47478caf74607ae8657288b3db3e5ef3a46c2cfde8e05be953d"
+        },
+        {
+          "file": "docs/atlas-image-research-02.json",
+          "sha256": "c51439cd62d39b2b62c49aa9bcb52a44d0f234735628b4a9f6a9b4e97c3b215b"
+        },
+        {
+          "file": "docs/atlas-event-research-01.json",
+          "sha256": "7067b69f5e325989b99beec6384450ea4be7e7a4587993265a2f0e7eec57e96b"
+        },
+        {
+          "file": "docs/atlas-event-research-02.json",
+          "sha256": "cd562656b6216ffc2fcf5e44fd361b92329afb7410e2fe6ccf7b26f9faac5c61"
+        },
+        {
+          "file": "docs/atlas-source-currentness-03.json",
+          "sha256": "e009e77fdc7272c3dcbc1ba28b3ae63a5c5b8cbe443ff6c13a07ca49255a736a"
+        },
+        {
+          "file": "docs/atlas-audience-identity-join.json",
+          "sha256": "00ecb2606ea129d7f63db69e5af5c00dabc92eaf6b5618ceb82a67d04b6ab9ac"
+        },
+        {
+          "file": "docs/data/atlas-popularity.json",
+          "sha256": "cc86c6a74c32c13a2ff1e0f561b3407c17bb3c7b676ee32cb897ed111bae360a"
+        },
+        {
+          "file": "docs/data/atlas-audience-review.json",
+          "sha256": "3811e45d8fbf18193a5994a06cfef24bf8b80d1afddddbfa81a3ae18c2aea954"
+        },
+        {
+          "file": "docs/data/atlas-audience-review-02.json",
+          "sha256": "9d651f0b125475dba41b95ec1129b30c7b45ff6194b5dbbade9ef0ff85d897a5"
+        },
+        {
+          "file": "docs/data/atlas-source-permissions-01.json",
+          "sha256": "d2ec8f88c1ff2de2e21d2f4943407356bc2295ec3f0e6e93d9435203a769378e"
+        },
+        {
+          "file": "docs/data/atlas-directory-yield-01.json",
+          "sha256": "b32a6a3b581812ebf1c0f610bb94633fc6ced2c078755012e1c174314d716875"
+        },
+        {
+          "file": "docs/data/atlas-venue-coordinates-01.json",
+          "sha256": "ab05cb5d1d19cb93f884c9cfbd44635f445f5fbdff9f874b0d33f09489bf2228"
+        },
+        {
+          "file": "docs/data/atlas-venue-validation-01.json",
+          "sha256": "dbaf5da7d4a6e66d085f9ebd5e3dea4a4f43f7b7f9d7de3e336f81011c9829cf"
+        },
+        {
+          "file": "docs/data/atlas-venue-footprint-01.json",
+          "sha256": "4975fe4a2ec1af37b7432c99c89c42de8806782dc16ff41b2f4eb73832428aa4"
+        },
+        {
+          "file": "docs/atlas-open-calendar-sources-01.json",
+          "sha256": "d4140b9f47ebb4e462b374fd3313154c5b1cad6612ea503825da05be6c4a4320"
+        },
+        {
+          "file": "docs/atlas-open-calendar-sources-02.json",
+          "sha256": "b7bf362d64568e36af00ea0d4c6986e9c496a519b88780b0c859ab94b9ceaac1"
+        },
+        {
+          "file": "docs/data/atlas-openfootball-fixture-01.json",
+          "sha256": "fa2c119be3de019741b4eb64b1bbe7091fc5972257d9ad99736e360bbb2481c2"
+        },
+        {
+          "file": "docs/atlas-taxonomy-rules-review-02.json",
+          "sha256": "b496377bcb0140864459b3d34aa01017e3024dc8806ce24316f26b3c14f21077"
+        },
+        {
+          "file": "docs/atlas-guide-research-02.json",
+          "sha256": "e7736a3ad503d7a16187a7e4324203bf92066e3719798966a397e23cd84a4dd2"
+        },
+        {
+          "file": "docs/atlas-viewing-research-01.json",
+          "sha256": "c83cdb338f969b9a16b9b65c3b6e10c0c9aec02e19422103a8e6595ba6c99cc2"
+        }
+      ],
+      "counts": {
+        "originalUrlGroups": 457,
+        "totalUrlGroups": 667,
+        "newResearchUrls": 210,
+        "referencedExistingUrls": 27
+      }
+    }
+  },
+  "urlReconciliation": {
+    "parts": [
+      "04a",
+      "04b",
+      "04c"
+    ],
+    "leadRows": 46,
+    "distinctNewLeadUrls": 45,
+    "reobservedExistingLeadUrls": 1,
+    "repeatedLeadUrlsAcrossParts": 0,
+    "normalizer": "scripts/atlas/reconcile-sources.mjs normalizeUrl; no relaxed host/protocol/fragment merging"
+  },
+  "geographyScope": {
+    "areaDiscoveryBranches": 16,
+    "confidentCountrySurveysAccepted": 0,
+    "countryOrAreaPlanningBaseline": 248
+  },
+  "eventCheck": {
+    "originalResearchRef": "docs/atlas-global-expansion-04a.json#GE04A-03",
+    "subject": "Dushanbe World Judo Masters 2026",
+    "sourceJurisdiction": "Kazakhstan",
+    "eventLocationCountry": "Tajikistan",
+    "eventCity": "Dushanbe",
+    "sourceUrls": [
+      "https://olympic.kz/ru/event/world-judo-masters-2026",
+      "https://ijf.org/events/masters_2026"
+    ],
+    "sourcePointers": [
+      "NOC title and date/location paragraph",
+      "IJF event heading and main date/location block"
+    ],
+    "startLocalDate": "2026-12-18",
+    "endLocalDateInclusive": "2026-12-20",
+    "precision": "parent_tournament_date_range",
+    "originalClockFacts": "Organizer shows draw on17December and competition clocks; not copied into parent start or match fixtures",
+    "timezone": null,
+    "startsAtUtc": null,
+    "venue": null,
+    "canonicalEventId": null,
+    "watchDirectoryUrl": "https://judotv.com",
+    "marketPlaybackVerified": false,
+    "productionEligible": false
+  },
+  "sourcePolicy": {
+    "nocPageNotice": "Creative Commons Attribution4.0 International for site materials",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "scopeAccepted": "bounded attributed textual offline fixture",
+    "ijfLicenseTransferred": false,
+    "mediaRightsAccepted": false,
+    "newPollingApproved": false,
+    "robotsUrl": "https://olympic.kz/robots.txt",
+    "robotsCheck": "tool_inaccessible_no_permission_or_prohibition_inferred"
+  },
+  "reviewCounts": {
+    "webToolCalls": 3,
+    "pageOpeningOperations": 5,
+    "searchQueries": 1,
+    "underlyingHttpRequests": null,
+    "billedTokens": null
+  },
+  "publicationEligible": false,
+  "productionImportEligible": false,
+  "followup05": {
+    "parts": [
+      "04a",
+      "04b",
+      "04c",
+      "05a",
+      "05b",
+      "05c"
+    ],
+    "leadRows": 86,
+    "distinctLeadUrls": 86,
+    "newVersus667": 85,
+    "alreadyKnown": 1,
+    "repeatedLeadUrls": []
+  }
+}

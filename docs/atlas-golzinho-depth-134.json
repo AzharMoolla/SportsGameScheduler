@@ -1,0 +1,618 @@
+{
+  "schemaVersion": 1,
+  "batch": 134,
+  "planningSize": 3,
+  "status": "partial_local_contexts_identity_and_rules_held",
+  "objectiveFullyResolved": false,
+  "independentQARequired": true,
+  "firstClockObservationUtc": "2026-12-20T11:34:29Z",
+  "clockNote": "Clock observation followed initial input reads and first search; no elapsed effort claim.",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "lineage": {
+    "communityKnowledgeId": "Q10290448",
+    "producer88": "docs/atlas-wikidata-seed-pilot-88.json#/rows/10",
+    "effectiveOverlay89": "docs/atlas-bulk-seed-reconciliation-89.json#/rows/10",
+    "labels92": "docs/atlas-native-labels-92.json#/rows/1",
+    "priorQa": "docs/atlas-native-labels-validation-92.json",
+    "priorLanguageLabels": [
+      {
+        "language": "pt",
+        "value": "futebol de 3"
+      },
+      {
+        "language": "pt-br",
+        "value": "golzinho"
+      }
+    ],
+    "meaning": "Community metadata clue only; no authority, canonical identity, English translation or native-language certification."
+  },
+  "inputHashes": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "file": "AGENT_PROJECT_PLAYBOOK.md",
+      "sha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae"
+    },
+    {
+      "file": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "307346f050be5f8de816ca1359709762d8dc4535bcb97826231133d1cc032e9b"
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "file": "docs/atlas-native-labels-92.md",
+      "sha256": "27e03a2f234459265a8cb3468e0cf69385b15b2d09e536525e0235c278df40db"
+    },
+    {
+      "file": "docs/atlas-native-labels-92.json",
+      "sha256": "1eb667f029e14570af78dc79b1bb5c794b6d8d6c8e38804cfb4937f5b2015932"
+    },
+    {
+      "file": "docs/atlas-native-labels-validation-92.json",
+      "sha256": "0f183f17e14a7635c0ea25e74a97355a6b556187e1ff20ea5d706187e3e57ae0"
+    },
+    {
+      "file": "docs/atlas-wikidata-seed-pilot-88.json",
+      "sha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e"
+    },
+    {
+      "file": "docs/atlas-bulk-seed-reconciliation-89.json",
+      "sha256": "faa01af0f81a89119758de318452d9bd6c6e98ced01927bba57dad307e4b849c"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a"
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35"
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc"
+    }
+  ],
+  "preflight": {
+    "prior92ExactComparison": "745 archive labels,26 alias rows/52 fields,20 routes,9 community proposals; both recorded exact methods zero for two Q10290448 labels. Reused bounded reviewed receipt; not rerun parser here.",
+    "currentTargetedLineScans": [
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+        "method": "case-insensitive literal substring scan of lines; no raw master export",
+        "variants": [
+          "golzinho",
+          "futebol de 3",
+          "futebol de três",
+          "futebol de tres",
+          "futebol de travinha",
+          "futebol 3v3",
+          "futebol 3 x 3"
+        ],
+        "hits": []
+      },
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+        "method": "case-insensitive literal substring scan of lines; no raw master export",
+        "variants": [
+          "golzinho",
+          "futebol de 3",
+          "futebol de três",
+          "futebol de tres",
+          "futebol de travinha",
+          "futebol 3v3",
+          "futebol 3 x 3"
+        ],
+        "hits": []
+      },
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+        "method": "case-insensitive literal substring scan of lines; no raw master export",
+        "variants": [
+          "golzinho",
+          "futebol de 3",
+          "futebol de três",
+          "futebol de tres",
+          "futebol de travinha",
+          "futebol 3v3",
+          "futebol 3 x 3"
+        ],
+        "hits": []
+      },
+      {
+        "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+        "method": "case-insensitive literal substring scan of lines; no raw master export",
+        "variants": [
+          "golzinho",
+          "futebol de 3",
+          "futebol de três",
+          "futebol de tres",
+          "futebol de travinha",
+          "futebol 3v3",
+          "futebol 3 x 3"
+        ],
+        "hits": []
+      },
+      {
+        "file": "src/domain/sports.ts",
+        "method": "case-insensitive literal substring scan of lines; no raw master export",
+        "variants": [
+          "golzinho",
+          "futebol de 3",
+          "futebol de três",
+          "futebol de tres",
+          "futebol de travinha",
+          "futebol 3v3",
+          "futebol 3 x 3"
+        ],
+        "hits": []
+      },
+      {
+        "file": "src/pages/OtherSports.tsx",
+        "method": "case-insensitive literal substring scan of lines; no raw master export",
+        "variants": [
+          "golzinho",
+          "futebol de 3",
+          "futebol de três",
+          "futebol de tres",
+          "futebol de travinha",
+          "futebol 3v3",
+          "futebol 3 x 3"
+        ],
+        "hits": []
+      }
+    ],
+    "currentIndexFileHash": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07",
+    "sourceIndexMutated": false,
+    "absenceDoesNotEstablishNovelty": true
+  },
+  "budget": {
+    "searchQueriesCap": 2,
+    "searchQueries": 2,
+    "queryStrings": [
+      "golzinho \"futebol\" site:gov.br regras",
+      "\"futebol de 3\" golzinho educação regras"
+    ],
+    "primaryTextOpensCap": 5,
+    "primaryTextOpens": 5,
+    "distinctPrimaryUrls": 4,
+    "failedOpens": 0,
+    "retries": 0,
+    "mediaRequests": 0,
+    "downloads": 0,
+    "contacts": 0,
+    "paidRequests": 0,
+    "actualUsageCost": "unknown"
+  },
+  "sources": [
+    {
+      "id": "GO134-S1",
+      "url": "https://portaleducacao.guarulhos.sp.gov.br/siseduc/portal/site/detalhar/conteudo/6977/",
+      "publisher": "Guarulhos Education Secretariat",
+      "authorityScope": "primary municipal reporting of its local programme/event only",
+      "publishedDate": "2025-10-03",
+      "observedDate": "2026-12-20",
+      "access": "opened_readable",
+      "toolReference": "turn975view0",
+      "locator": "web text lines 61-76",
+      "finding": "JEM2025 local school adaptation; municipality describes street play using slippers or stones as goal markers. Its described school match has three five-minute periods, with four boys, then four girls, then two boys and two girls active. Article also says each team has six players; the roster/rotation wording is unresolved.",
+      "findingSha256": "76134f0186f99666727b8330d735497dba186b4364e9c4f8afea5fc635298b75",
+      "bodySha256": null,
+      "bodyHashReason": "No raw HTTP body captured; digest is only of authored finding, not source bytes.",
+      "stagingSourceId": "atlas-url-0480315d452cde33b4dc",
+      "existingIndexReferences": [],
+      "reuseLicense": "unknown; narrow factual paraphrase and URL only, no media or full text exported"
+    },
+    {
+      "id": "GO134-S2",
+      "url": "https://novaiguacu.rj.gov.br/2015/11/24/feras-da-bola-coloca-nova-iguacu-na-grande-final-do-golzinho-de-rua/",
+      "publisher": "Nova Iguaçu municipality",
+      "authorityScope": "primary municipal reporting of its local programme/event only",
+      "publishedDate": "2015-11-24",
+      "observedDate": "2026-12-20",
+      "access": "opened_readable",
+      "toolReference": "turn975view1",
+      "locator": "web text lines 9-17",
+      "finding": "Historical sub-16 Golzinho de Rua tournament, reported as promoted by the state sport department with municipal support. The municipal report describes three players on field, reduced goal and no goalkeeper (source typo geleiro). This is one tournament description, not universal rules.",
+      "findingSha256": "1ceda0bc1bb9bc15196f93a480f0abb7f07ca2184642f1a140836b32a62cdafa",
+      "bodySha256": null,
+      "bodyHashReason": "No raw HTTP body captured; digest is only of authored finding, not source bytes.",
+      "stagingSourceId": "atlas-url-3029899e57ed770b2ba8",
+      "existingIndexReferences": [],
+      "reuseLicense": "unknown; narrow factual paraphrase and URL only, no media or full text exported"
+    },
+    {
+      "id": "GO134-S3",
+      "url": "https://pirapora.mg.gov.br/noticia/4692/campeonato-de-golzinho-foi-atracao-no-residencial-sao-francisco/",
+      "publisher": "Pirapora municipality",
+      "authorityScope": "primary municipal reporting of its local programme/event only",
+      "publishedDate": "2024-06-06",
+      "observedDate": "2026-12-20",
+      "access": "opened_readable",
+      "toolReference": "turn975view2; turn976view0",
+      "locator": "web text lines 262;285;305-306",
+      "finding": "Municipal report records a residents-association Campeonato de Golzinho, called street football, held 1June2024 in Residencial São Francisco with SEJUC partnership. It lists youth categories but supplies no playing rules. Futsal is a separate named competition in the same article, not an equivalence.",
+      "findingSha256": "54fb27e0632bb437c2c98ee4f003cbbee57793023b040b659ab145cf975c26d9",
+      "bodySha256": null,
+      "bodyHashReason": "No raw HTTP body captured; digest is only of authored finding, not source bytes.",
+      "stagingSourceId": "atlas-url-eb50dd6bdf92a4d20564",
+      "existingIndexReferences": [],
+      "reuseLicense": "unknown; narrow factual paraphrase and URL only, no media or full text exported"
+    },
+    {
+      "id": "GO134-S4",
+      "url": "https://noticias.itapevi.sp.gov.br/jogos-escolares-de-itapevi-promovem-competicao-golzinho-misto-callerejo/",
+      "publisher": "Itapevi municipal news agency",
+      "authorityScope": "primary municipal reporting of its local programme/event only",
+      "publishedDate": "2023-11-23",
+      "observedDate": "2026-12-20",
+      "access": "opened_readable",
+      "toolReference": "turn975view3",
+      "locator": "web text lines 29-41",
+      "finding": "Municipal education report records Golzinho Misto Callerejo under the school games and Aprendizagem pelo Movimento programme, beginning21November2023. Teams mix girls and boys. No team size, match scoring or goalkeeper rules are given.",
+      "findingSha256": "ad225cfb5063e07e01596b16237c7bb8c351efd956af4eb6b5342a09164b7051",
+      "bodySha256": null,
+      "bodyHashReason": "No raw HTTP body captured; digest is only of authored finding, not source bytes.",
+      "stagingSourceId": "atlas-url-5a0534ca77308507136d",
+      "existingIndexReferences": [],
+      "reuseLicense": "unknown; narrow factual paraphrase and URL only, no media or full text exported"
+    }
+  ],
+  "attributedCapsule": {
+    "description": "Brazilian municipal sources use Golzinho for street-football-associated play and locally adapted school or youth tournaments.",
+    "objective": null,
+    "objectiveReason": "No inspected primary passage explicitly states a general gameplay winning/scoring objective; no generic soccer rule is substituted.",
+    "scoring": null,
+    "generalRoles": null,
+    "localRoles": [
+      {
+        "source": "GO134-S2",
+        "fact": "2015 tournament report describes three on field and no goalkeeper; restricted to that historical competition."
+      },
+      {
+        "source": "GO134-S1",
+        "fact": "2025 school adaptation describes four active per period and gender rotation; roster wording unresolved."
+      }
+    ],
+    "history": "2015,2023,2024,2025 are documented local publication/event contexts, not origin dates or a continuous federation lineage.",
+    "rulesEdition": null,
+    "governingAuthority": null,
+    "universalRules": false
+  },
+  "identityHolds": [
+    "Do not merge Q10290448 with any of these local tournament names solely through label overlap.",
+    "No official federation rulebook or rules edition inspected.",
+    "No equivalence established to standardized3v3soccer, futsal, Portuguese futebol de3 or football3 methodology.",
+    "No source-supported automatic English translation.",
+    "Municipal sponsorship is not proof of national/international governing authority."
+  ],
+  "historicalParentContexts": [
+    {
+      "source": "GO134-S2",
+      "title": "Torneio Golzinho de Rua, sub-16,2015",
+      "canonicalEventId": null,
+      "scope": "source-specific historical context only; no fixture/import/current recurrence claim"
+    },
+    {
+      "source": "GO134-S3",
+      "title": "Campeonato de Golzinho, Residencial São Francisco,2024",
+      "canonicalEventId": null,
+      "scope": "source-specific historical context only; no fixture/import/current recurrence claim"
+    },
+    {
+      "source": "GO134-S4",
+      "title": "Golzinho Misto Callerejo, JEI2023",
+      "canonicalEventId": null,
+      "scope": "source-specific historical context only; no fixture/import/current recurrence claim"
+    }
+  ],
+  "watch": {
+    "policy": "docs/data/atlas-watch-coverage-policy-20261220.json",
+    "subject": "No exact current event or rules edition established",
+    "countryMarkets": [
+      {
+        "country": "AR",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "AU",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "BR",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "CA",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "CN",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "FR",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "DE",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "IN",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "ID",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "IT",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "JP",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "MX",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "KR",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "RU",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "SA",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "ZA",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "TR",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "GB",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      },
+      {
+        "country": "US",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "provider": null,
+        "destination": null,
+        "serviceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "validity": null,
+        "evidence": [],
+        "regionalExceptions": "unknown"
+      }
+    ],
+    "unknownDoesNotMeanUnavailable": true,
+    "completedConsumerRightsConclusions": 0
+  },
+  "photo": {
+    "status": "not_researched",
+    "mediaFetched": 0,
+    "license": null,
+    "publicationEligible": false
+  },
+  "refreshTriggers": [
+    "Qualified Brazilian Portuguese and ruleset review before assigning identity or alias relation.",
+    "Obtain edition-specific municipal regulation to resolve Guarulhos roster/rotation and goal/scoring rules.",
+    "Fresh official dated regulation or programme announcement before treating historical contexts as current events.",
+    "Exact event/edition and explicit country rights plus separate service/package evidence before any consumer viewing conclusion."
+  ],
+  "publicExport": {
+    "classification": "PUBLIC narrow factual paraphrases and URLs only",
+    "rawBodiesRetained": false,
+    "restrictedPayloadRetained": false,
+    "privateArchiveRequired": false,
+    "licenseTransferClaim": false
+  },
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "activationEligible": false,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "canonicalPromotionEligible": false,
+  "mergeEligible": false,
+  "fixtureEligible": false,
+  "rightsEligible": false,
+  "earnedPoints": 0,
+  "newSportsCredited": 0,
+  "newEntitiesCredited": 0,
+  "newEventsCredited": 0,
+  "imports": 0,
+  "selfCheck": "Local receipt integrity only; independent QA pending. Documentation-only, no application tests needed."
+}

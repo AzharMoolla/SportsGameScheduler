@@ -1,0 +1,11 @@
+# European institutional compilation — 73
+
+A new source lead is recorded in [the packet](atlas-europe-compilation-73.json), with **zero staged game entries**. [ENTI Games Report 1](https://entigames.eu/images/reports/Traditional_Games_Collection.pdf) initially exposed readable front matter and a contents page, but all six text finds and both PDF continuation opens failed. Work stopped at the access boundary; contents names alone were not treated as verified game bodies or distinct families.
+
+The [project site](https://entigames.eu/) lists AEJeST as a partner (Partners, lines 45–59) and identifies project 101134307 (lines 70–71). The report's title is at PDF index 0; its contents at index 2; Introduction at index 4; and Report 1 Outline at indices 9–10. These establish a partner-selected educational inclusion compilation, not leagues, live events, exhaustive national inventories or a single universal rules authority. The viewer reports 1,028 multilingual pages. No report date or revision was verified; the site's 2024 footer is not a report publication date.
+
+The packet hashes the immutable 717 + 11 + 17 archive labels, 26 alias rows, current 20 routes, nine proposals and the current URL index. With no retained entries there are zero entry comparisons; input availability does not imply identity acceptance. Shared URL normalization produced three staged URL identities, none already in the sampled index. No existing producer or QA references matched the institutional/project searches. Existing Yulunga45 producer and QA receipts were read as precedent and earn no new credit.
+
+Exact budget: one query of two allowed; five primary text opens of six allowed (two readable, three failed); six failed text finds. No binary, media, screenshot, account, outreach, job, import or spend. Billed cost and tokens are unknown. As-of and input SHA-256 hashes are in the packet; index snapshots may change independently.
+
+Rights, community review, version/currentness, identity and publication remain held. EU funding and public access provide no reuse permission. All canonical IDs are null; all promotion gates are false. Independent QA is pending. Zero earned points and zero new country baseline.

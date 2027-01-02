@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 1,
+  "batch": 160,
+  "title": "UEFA Champions League2026/27 South Africa country deepening",
+  "asOf": "2026-12-20T12:36:30Z",
+  "status": "bounded_research_complete_activation_held_pending_independent_qa",
+  "scope": "ZA only; exact2026/27; immutable104 baseline references; other18 markets unresearched and unchanged",
+  "taskSize": 3,
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "independentReviewRequired": true,
+  "independentReviewStatus": "pending",
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEditionId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "gates": {
+    "researchComplete": false,
+    "independentQaAccepted": false,
+    "rightsApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "socialActivationEligible": false
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "observedAt": "2026-12-20T12:36:30Z"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "observedAt": "2026-12-20T12:36:30Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "observedAt": "2026-12-20T12:36:30Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "sha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "observedAt": "2026-12-20T12:36:30Z"
+    },
+    {
+      "path": "docs/atlas-ucl-nigeria-watch-147.json",
+      "sha256": "3dbff7557dbfcae3ad85203c9725d835e16a92cb3ec921b90f7aca5d98c1ca35",
+      "observedAt": "2026-12-20T12:36:30Z"
+    }
+  ],
+  "subject": {
+    "researchRef": "UEFA-UCL-2026-27-104",
+    "sport": "association football",
+    "competition": "UEFA Champions League",
+    "edition": "2026/27",
+    "sourceRef": "S104-GUIDE",
+    "locator": "lines7-14",
+    "eventRef": null,
+    "eventStart": null,
+    "eventEnd": null,
+    "legalRightsStart": null,
+    "legalRightsEnd": null,
+    "noFutureRollForward": true
+  },
+  "lineage": {
+    "parentBatch": 104,
+    "parentPath": "docs/atlas-uefa-g20-watch-104.json",
+    "parentSha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+    "parentQa": "docs/atlas-uefa-g20-watch-validation-104.json",
+    "representation": "ZA patch plus19 immutable JSON-pointer baseline references; no copied/reinterpreted other-country conclusions",
+    "guideRef": "S104-GUIDE",
+    "guideReopened": false,
+    "guideReuseReason": "Fresh same-day producer and independent QA edition/country proof; no contradiction observed",
+    "providerRef": "P104-ZA-1",
+    "destinationRef": "D104-ZA-1",
+    "countryGuard": "ZA=South Africa; SA=Saudi Arabia",
+    "noNigeriaOrRegionalPackageInheritance": true,
+    "noSourceIndexEdits": true
+  },
+  "sources": [
+    {
+      "id": "S160-ZA-PACKAGES",
+      "url": "https://www.dstv.com/en-za/news/149042/complete-guide-to-new-dstv-packages/",
+      "publisher": "DStv South Africa",
+      "publishedAt": "2026-09-08",
+      "observedAt": "2026-12-20T12:36:30Z",
+      "locator": "lines19,26-39,46-56,73-104,136,166-190",
+      "toolReceipt": "turn1074view0; turn1075view2/3; turn1077view0/1",
+      "facts": [
+        "South Africa package migration starts17September2026. Sports promises every Champions League match; Premium includes other packages. Football Plus206 is named the competition home.",
+        "Published monthly Sports prices: decoder ZAR479; Stream ZAR399. Premium: decoder ZAR979, Stream ZAR799; ZAR799 decoder offer requires24months. These are advertised starting prices, not a checkout quote.",
+        "Compact Plus remains for existing customers; new subscriptions closed. Other countries require separate announcements. Package dates are not legal rights windows."
+      ],
+      "observationFormat": "public readable text; narrow facts and URL metadata only",
+      "rawPageSha256": null,
+      "provesPlayback": false
+    },
+    {
+      "id": "S160-ZA-SPORTS",
+      "url": "https://www.dstv.com/en-za/news/149607/sports-a-complete-guide/",
+      "publisher": "DStv South Africa",
+      "publishedAt": "2026-09-17",
+      "observedAt": "2026-12-20T12:36:30Z",
+      "locator": "lines19-45,49,68,80-83",
+      "toolReceipt": "turn1074view1; turn1075view4",
+      "facts": [
+        "Local Sports guide identifies Champions League live coverage and a2027final context. Sports decoder and Stream plans are separately offered; advertised decoder includes a decoder view and two anywhere streams; Stream includes two anywhere streams.",
+        "Article delegates current programming to TV Guide. Its channel-list introduction unexpectedly says Select; no exact channel mapping is taken from that list."
+      ],
+      "observationFormat": "public readable text; narrow facts and URL metadata only",
+      "rawPageSha256": null,
+      "provesPlayback": false
+    },
+    {
+      "id": "S160-ZA-COMPARE",
+      "url": "https://www.dstv.com/en-za/buy/compare-packages/",
+      "publisher": "DStv South Africa",
+      "publishedAt": null,
+      "observedAt": "2026-12-20T12:36:30Z",
+      "locator": "lines1-3,30-66,114",
+      "toolReceipt": "turn1074view2; turn1075view5",
+      "facts": [
+        "Extracted comparison lacks package labels and shows Decoder alongside amounts inconsistent with the newer article. Footer says information correct7July2025. Held from current package/price conclusions; not evidence that service is unavailable."
+      ],
+      "observationFormat": "public readable text; narrow facts and URL metadata only",
+      "rawPageSha256": null,
+      "provesPlayback": false
+    },
+    {
+      "id": "S160-ZA-KICKOFF",
+      "url": "https://www.dstv.com/en-za/news/148967/what-to-expect-on-supersport-kickoff/",
+      "publisher": "DStv South Africa",
+      "publishedAt": "2026-09-16",
+      "observedAt": "2026-12-20T12:36:30Z",
+      "locator": "lines19-39",
+      "toolReceipt": "turn1075view0",
+      "facts": [
+        "Starter and higher packages carry KICKOFF207. Channel describes selected live football, replay, highlights and magazines, with Champions League among competitions. It does not identify exact UCL matches or separate UCL live/replay/highlight entitlements."
+      ],
+      "observationFormat": "public readable text; narrow facts and URL metadata only",
+      "rawPageSha256": null,
+      "provesPlayback": false
+    },
+    {
+      "id": "S160-SS-INVENTORY",
+      "url": "https://supersport.com/football/tour/uefa-champions-league",
+      "publisher": "SuperSport",
+      "publishedAt": null,
+      "observedAt": "2026-12-20T12:36:30Z",
+      "locator": "lines83-87,118-140",
+      "toolReceipt": "turn1075view1",
+      "facts": [
+        "Public competition page lists match-highlight titles and short durations, including Lille-Bayern and Atletico-Viking. Cached text dates include25November2026 and relative ages; currentness uncertain. No ZA playback eligibility, full-match replay or live-event inventory is established."
+      ],
+      "observationFormat": "public readable text; narrow facts and URL metadata only",
+      "rawPageSha256": null,
+      "provesPlayback": false
+    }
+  ],
+  "markets": [
+    {
+      "country": "AR",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/0"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "AU",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/1"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "BR",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/2"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "CA",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/3"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "CN",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/4"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "FR",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/5"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "DE",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/6"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "IN",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/7"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "ID",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/8"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "IT",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/9"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "JP",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/10"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "MX",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/11"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "KR",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/12"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "RU",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/13"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "SA",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/14"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "ZA",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/15"
+      },
+      "researchStatus": "researched_this_batch_patch_below",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "TR",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/16"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "GB",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/17"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    },
+    {
+      "country": "US",
+      "baselineRef": {
+        "path": "docs/atlas-uefa-g20-watch-104.json",
+        "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+        "pointer": "/markets/18"
+      },
+      "researchStatus": "not_researched_this_batch_unchanged",
+      "availabilityState": "UNKNOWN",
+      "productionEligible": false
+    }
+  ],
+  "countryPatch": {
+    "country": "ZA",
+    "baselinePointer": "/markets/15",
+    "subjectRef": "UEFA-UCL-2026-27-104",
+    "providerRefs": [
+      "P104-ZA-1"
+    ],
+    "destinationRefs": [
+      "D104-ZA-1"
+    ],
+    "rightsAnnouncementState": "official_current_edition_explicit_country_partner_listing",
+    "allocation": {
+      "sourceRef": "S104-GUIDE",
+      "locator": "line72",
+      "country": "ZA",
+      "providerRef": "P104-ZA-1",
+      "scope": "UEFA Champions League2026/27 country partner listing; neither legal-window nor all-event playback proof"
+    },
+    "availabilityState": "UNKNOWN",
+    "service": {
+      "countryServiceEvidence": "local_DStv_decoder_and_Stream_subscription_offers_observed",
+      "sourceRefs": [
+        "S160-ZA-PACKAGES",
+        "S160-ZA-SPORTS"
+      ],
+      "accountRequired": "subscription_account_required_for_paid_service; precise_login_device_terms_not_verified",
+      "costModel": "paid_subscription",
+      "packages": [
+        {
+          "name": "DStv Sports",
+          "decoderAdvertisedMonthlyZAR": 479,
+          "streamAdvertisedMonthlyZAR": 399,
+          "coverageClaim": "all_Champions_League_matches_advertised",
+          "exactEventEntitlement": "UNKNOWN"
+        },
+        {
+          "name": "DStv Premium",
+          "decoderAdvertisedMonthlyZAR": 979,
+          "streamAdvertisedMonthlyZAR": 799,
+          "decoder24MonthOfferMonthlyZAR": 799,
+          "coverageClaim": "includes_other_packages_per_local_article",
+          "exactEventEntitlement": "UNKNOWN"
+        },
+        {
+          "name": "Compact Plus",
+          "status": "existing_customers_only_no_new_subscriptions",
+          "currentUclEntitlement": "UNKNOWN"
+        },
+        {
+          "name": "DStv Starter_and_higher",
+          "coverageClaim": "KICKOFF207_mixed_football_content",
+          "exactUclLiveReplayHighlights": "UNKNOWN"
+        }
+      ],
+      "priceCurrentness": "advertised articles observed20December; comparison conflict held; no checkout quote",
+      "approvedDestinationUrl": null
+    },
+    "live": {
+      "state": "UNKNOWN",
+      "evidenceState": "country_package_all_match_live_marketing_claim",
+      "sourceRefs": [
+        "S160-ZA-PACKAGES",
+        "S160-ZA-SPORTS"
+      ],
+      "exactMatchInventory": null,
+      "channelLead": "SuperSport Football Plus206; not exclusive or exact fixture mapping",
+      "playbackObservedAt": null
+    },
+    "replay": {
+      "state": "UNKNOWN",
+      "evidenceState": "KICKOFF_generic_selected_replay_offer_only",
+      "sourceRefs": [
+        "S160-ZA-KICKOFF"
+      ],
+      "fullUclMatchReplayInventory": null,
+      "catchUpVodEntitlement": "UNKNOWN",
+      "retentionWindow": null
+    },
+    "highlights": {
+      "state": "UNKNOWN",
+      "evidenceState": "public_match_highlight_catalogue_titles_observed_country_playability_unknown",
+      "sourceRefs": [
+        "S160-SS-INVENTORY",
+        "S160-ZA-KICKOFF"
+      ],
+      "countryPlaybackProven": false
+    },
+    "audio": "UNKNOWN",
+    "blackouts": "UNKNOWN",
+    "subnationalRestrictions": "UNKNOWN",
+    "legalRightsStart": null,
+    "legalRightsEnd": null,
+    "eventStart": null,
+    "eventEnd": null,
+    "coverageCompleteness": "not_established",
+    "productionEligible": false
+  },
+  "sourceHolds": [
+    {
+      "sourceRef": "S160-ZA-COMPARE",
+      "reason": "missing tile labels, stale2025footer, Decoder/price inconsistency; not current package authority"
+    },
+    {
+      "sourceRef": "S160-SS-INVENTORY",
+      "reason": "readable cached catalogue differs from search-index freshness; no player used and no current country entitlement inferred"
+    },
+    {
+      "sourceRef": "S160-ZA-KICKOFF",
+      "reason": "mixed football scope cannot allocate every content type to UCL"
+    },
+    {
+      "sourceRef": "S104-GUIDE",
+      "reason": "directory only; consumer playback and legal dates remain unknown"
+    }
+  ],
+  "budget": {
+    "maxSearchEntries": 2,
+    "searchEntriesUsed": 2,
+    "maxOfficialTextOpens": 5,
+    "officialTextOpensUsed": 5,
+    "cachedTextFindCalls": 6,
+    "guideOpens": 0,
+    "failedSourceOpens": 0,
+    "retries": 0,
+    "mediaDownloads": 0,
+    "rawByteCaptures": 0,
+    "accounts": 0,
+    "spendingActions": 0
+  },
+  "attempts": [
+    {
+      "kind": "search",
+      "query": "site.dstv.com/en-za Champions League 2026 SuperSport Premium Compact Plus streaming",
+      "receipt": "turn1071search0",
+      "selected": "official_DStv_results_only"
+    },
+    {
+      "kind": "search",
+      "query": "site.dstv.com/en-za Champions League December 2026 replay highlights SuperSport",
+      "receipt": "turn1074search0",
+      "selected": "official_DStv_SuperSport_results_only"
+    },
+    {
+      "kind": "official_text_open",
+      "ordinal": 1,
+      "url": "https://www.dstv.com/en-za/news/149042/complete-guide-to-new-dstv-packages/",
+      "sourceRef": "S160-ZA-PACKAGES",
+      "result": "readable_text",
+      "retried": false
+    },
+    {
+      "kind": "official_text_open",
+      "ordinal": 2,
+      "url": "https://www.dstv.com/en-za/news/149607/sports-a-complete-guide/",
+      "sourceRef": "S160-ZA-SPORTS",
+      "result": "readable_text",
+      "retried": false
+    },
+    {
+      "kind": "official_text_open",
+      "ordinal": 3,
+      "url": "https://www.dstv.com/en-za/buy/compare-packages/",
+      "sourceRef": "S160-ZA-COMPARE",
+      "result": "readable_text",
+      "retried": false
+    },
+    {
+      "kind": "official_text_open",
+      "ordinal": 4,
+      "url": "https://www.dstv.com/en-za/news/148967/what-to-expect-on-supersport-kickoff/",
+      "sourceRef": "S160-ZA-KICKOFF",
+      "result": "readable_text",
+      "retried": false
+    },
+    {
+      "kind": "official_text_open",
+      "ordinal": 5,
+      "url": "https://supersport.com/football/tour/uefa-champions-league",
+      "sourceRef": "S160-SS-INVENTORY",
+      "result": "readable_text",
+      "retried": false
+    }
+  ],
+  "permission": {
+    "informationRoleOnly": true,
+    "republicationLicense": "unknown",
+    "automatedCollectionPermission": "not_established",
+    "mediaUseApproved": false,
+    "privatePayloadRetained": false
+  },
+  "refreshTriggers": [
+    "Exact ZA TV Guide fixture/channel and authenticated-service terms need separate bounded public-text evidence; no account use authorized here",
+    "Resolve stale comparison metadata and Sports decoder/Stream price discrepancy before price publication",
+    "Recheck highlight catalogue freshness and exact ZA entitlement without treating public directory as playback",
+    "Establish exact UCL full-match replay/CatchUp windows independently; never inherit NG promotion or SSA terms",
+    "Recheck official guide on revision or edition change; no future roll forward"
+  ],
+  "validation": {
+    "targets": 19,
+    "uniqueTargets": 19,
+    "countriesResearchedThisBatch": 1,
+    "otherCountriesResearchedThisBatch": 0,
+    "unchangedOtherMarketRefs": 18,
+    "completedCountryBaselines": 0,
+    "verifiedPlaybackDestinations": 0,
+    "approvedDestinations": 0,
+    "allConsumerAvailabilityUnknown": true,
+    "allActivationFalse": true,
+    "fullSuiteOrProductionAcceptanceClaimed": false
+  },
+  "ownedPaths": [
+    "docs/atlas-ucl-south-africa-watch-160.md",
+    "docs/atlas-ucl-south-africa-watch-160.json"
+  ]
+}

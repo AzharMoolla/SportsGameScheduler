@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "batch": 142,
+  "asOf": "2026-12-20T11:51:55.7164770Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "status": "bounded_pass_activation_hold",
+  "independentQa": true,
+  "plannedSizePoints": 3,
+  "earnedPoints": 0,
+  "canonicalIds": null,
+  "newCanonicalIdentities": 0,
+  "producerInputs": [
+    {
+      "path": "docs/atlas-footgolf-depth-142.md",
+      "sha256": "01a2908d67950ee6477c98e18df29af1a3d9c8e1e4eb836c6cccb96cf5ea24c0"
+    },
+    {
+      "path": "docs/atlas-footgolf-depth-142.json",
+      "sha256": "1ae34119ed475e106d5fbca4178232cdc6c35b8332116ec513f3e41fddfebac5"
+    }
+  ],
+  "declaredInputChecks": [
+    {
+      "path": "AGENTS.md",
+      "expectedSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "matches": true
+    },
+    {
+      "path": "AGENT_PROJECT_PLAYBOOK.md",
+      "expectedSha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae",
+      "matches": true
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "expectedSha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "expectedSha256": "a543b77d3352fe8e57f955b2ba47c5b8da94702fd5301078d1f459027f277d48",
+      "matches": true
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "expectedSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "expectedSha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07",
+      "matches": true
+    },
+    {
+      "path": "docs/data/schedule-sources.json",
+      "expectedSha256": "cca934a386dea3739dd63adbc9f03ebbfd701d49cbf804f0036a7e91b9c076ed",
+      "matches": true
+    },
+    {
+      "path": "docs/data/atlas-taxonomy-review.json",
+      "expectedSha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-global-expansion-09a.json",
+      "expectedSha256": "9ef3dd6ef15e24d6f868f3c09ea18b139374895a417635b4ade867b5b9c914e3",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-global-expansion-13a.json",
+      "expectedSha256": "7528a018b2daafda52d268f6376761143a1d27ae961b56e9f4d110bcae14a969",
+      "matches": true
+    }
+  ],
+  "privateReceipt": {
+    "restrictedPayloadCopied": false,
+    "matches": true,
+    "representation": "Returned tool-text JSON; not HTTP-body bytes",
+    "sha256": "d6d62003939b7a328d9ce8f077d4bc628336508096ba377b25e435ce1b65f155"
+  },
+  "sourceIds": [
+    "FG142-S01",
+    "FG142-S02",
+    "FG142-S03",
+    "FG142-S04",
+    "FG142-S05"
+  ],
+  "sourceIdCount": 5,
+  "uniqueParentIds": [
+    "FG142-P01",
+    "FG142-P02",
+    "FG142-P03"
+  ],
+  "checks": [
+    {
+      "id": "season_revision",
+      "source": "FG142-S03",
+      "url": "https://www.footgolf.sport/wp-content/uploads/2026/12/FIFG-Competition-Rules-2026-FINAL-v2.pdf",
+      "result": "PASS",
+      "locator": "PDF page 1 footer / text line 29",
+      "finding": "Explicit World Tour 2026; version 1.0 dated 14 January 2026 with December 2026 Masters/Prize Credit revision. No future calendar inference."
+    },
+    {
+      "id": "hierarchy_dates",
+      "source": "FG142-S05",
+      "url": "https://www.footgolf.sport/acapulcoworldcup2026/",
+      "result": "PASS",
+      "locator": "67-69, 113-127, 256-258",
+      "finding": "One umbrella 2026-05-27 through 2026-06-07; individual 2026-05-27 through 2026-06-01; team 2026-06-02 through 2026-06-07. P02/P03 parent P01; date only, occurrence unknown."
+    },
+    {
+      "id": "gender_classes",
+      "source": "FG142-S05",
+      "eventCategoryLabels": [
+        "Men",
+        "Senior Men",
+        "Senior Men+",
+        "Women"
+      ],
+      "result": "PASS_WITH_SCOPE_LIMIT",
+      "locator": "108-121",
+      "finding": "No inferred Senior Men+ team class, youth championship class, age cutoff or blanket mixed-gender claim. General World Tour categories are distinct.",
+      "teamSummaryLabels": [
+        "Men",
+        "Senior Men",
+        "Women"
+      ]
+    },
+    {
+      "url": "https://fifg.bluegolf.com/bluegolf/fifg25/schedule/full.htm?type=5",
+      "source": "FG142-S02",
+      "id": "calendar",
+      "finding": "Archived failed route contains legacy fifg25. No QA retry, no calendar rows, no season proof or future-year path guessing.",
+      "result": "HOLD"
+    },
+    {
+      "source": "FG142-S05",
+      "locator": "FAQ 284-285",
+      "id": "watch",
+      "finding": "Historical social-stream/Televisa-highlights announcements only; no exact destination, territory, package or current replay proof.",
+      "result": "PASS_UNKNOWN"
+    },
+    {
+      "finding": "Seed unreconciled. Monaco GE09A-18 and Namibia recognition are prior context, not reconciled identities. Absence is not novelty; no merges.",
+      "id": "identity",
+      "result": "HOLD"
+    },
+    {
+      "finding": "Ten declared input hashes and private receipt hash match. Unique source/parent IDs and references resolve.",
+      "id": "lineage_integrity",
+      "result": "PASS"
+    },
+    {
+      "source": "FG142-S01",
+      "id": "objective",
+      "finding": "Short objective agrees with archived homepage; detailed playing rules not independently examined.",
+      "result": "PASS_BOUNDED"
+    }
+  ],
+  "parentCounting": {
+    "nativeIdsEstablished": 0,
+    "independentUmbrellaEvents": 1,
+    "occurrenceVerified": false,
+    "fixturesImported": 0,
+    "hierarchicalObservations": 3
+  },
+  "watchPassport": {
+    "countryMarketBase": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "unknownDoesNotMeanUnavailable": true,
+    "completedConsumerRightsConclusions": 0,
+    "consumerApproved": 0,
+    "uniqueMarkets": 19,
+    "hostCountryDoesNotEstablishEntitlement": true,
+    "allLiveReplayHighlightsUnknown": true,
+    "marketCount": 19
+  },
+  "counters": {
+    "qa": {
+      "logins": 0,
+      "officialTextOpenAttempts": 3,
+      "uniqueOfficialUrls": 2,
+      "downloads": 0,
+      "calendarRetries": 0,
+      "contacts": 0,
+      "spending": 0,
+      "imports": 0,
+      "mediaRequests": 0,
+      "rulesLocatorRevisits": 1,
+      "failedOpenAttempts": 0,
+      "searchQueries": 0,
+      "playersOpened": 0,
+      "successfulPageResolutions": 3
+    },
+    "producer": {
+      "basis": "Producer declarations; five-source footprint and failure corroborated by private archived tool representations; full search/no-action ledger not independently reconstructed",
+      "failedOpenAttempts": 1,
+      "successfulPageResolutions": 4,
+      "searchQueries": 2,
+      "officialTextOpenAttempts": 5,
+      "failedRetries": 0
+    }
+  },
+  "holds": [
+    "Readable season-specific global calendar and completeness",
+    "Reconciled seed and native IDs",
+    "Verified occurrence and exact start times/timezone",
+    "Detailed playing mechanics",
+    "Licensed media",
+    "Exact country-specific viewing destination, territory, service availability, package and playback validity"
+  ],
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "activationEligible": false,
+  "newPollingJobsApproved": false,
+  "deploymentApproved": false,
+  "spendApproved": false,
+  "producerModified": false,
+  "indexModified": false,
+  "codeModified": false,
+  "gitActions": 0,
+  "uiActions": 0,
+  "databaseActions": 0,
+  "jobActions": 0
+}

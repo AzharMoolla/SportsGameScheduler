@@ -1,0 +1,3138 @@
+{
+  "schemaVersion": 1,
+  "batch": 139,
+  "kind": "bounded_offline_announced_route_semantics_audit",
+  "createdAt": "2026-12-20T11:48:15.709Z",
+  "plannedSize": 2,
+  "earnedPoints": 0,
+  "status": "reproduced_route_loss_contract_shape_decision_required",
+  "independentQA": "pending",
+  "scope": "Only synthetic public example.org fixtures; exact resolver outputs; no actual provider or private research data",
+  "deadlineUtc": "2026-12-20T15:07:59Z",
+  "inputFiles": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 6257,
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "bytes": 18309,
+      "sha256": "a543b77d3352fe8e57f955b2ba47c5b8da94702fd5301078d1f459027f277d48"
+    },
+    {
+      "path": "scripts/atlas/watch-evidence.mjs",
+      "bytes": 13461,
+      "sha256": "531f855cfe516c2c74c85617e4b9e9f5f6bf8f18c895899baa354432a2576923"
+    },
+    {
+      "path": "scripts/atlas/watch-evidence.node-test.mjs",
+      "bytes": 26606,
+      "sha256": "d96535bbb37151271eb4527744c34326851052b0b289ccf3cbcb2fab300c29ef"
+    },
+    {
+      "path": "docs/atlas-viewing-contract.md",
+      "bytes": 8783,
+      "sha256": "b609a4b8dc5b28ba4d003baac849574142a1928d93f459165b4a64cb2542ab26"
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-94.md",
+      "bytes": 9392,
+      "sha256": "5da7c4d8348a66025d2f3b2342d85091a8ca591c6ca90a26cb9958e147bd79d6"
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-94.json",
+      "bytes": 34521,
+      "sha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c"
+    },
+    {
+      "path": "docs/atlas-watch-offer-scope-105.md",
+      "bytes": 7749,
+      "sha256": "40588be1cc570e49a0ecfeb0e2e76474fc1c99529d0691312937d4160e2c504b"
+    },
+    {
+      "path": "docs/atlas-watch-offer-scope-105.json",
+      "bytes": 53195,
+      "sha256": "de56ee03b120f3525479d15585b2d96a7bc3204ab8003269d2364a4298891aa4"
+    },
+    {
+      "path": "docs/atlas-watch-offer-scope-validation-105.md",
+      "bytes": 6158,
+      "sha256": "c5041a5b31963850cc345399b716f50b627474c2299831d2320949a1d08e4100"
+    },
+    {
+      "path": "docs/atlas-watch-offer-scope-validation-105.json",
+      "bytes": 266113,
+      "sha256": "c4c948a9fa26e6a147336d13ac16ef8669ea2d62531bfd9a83af666ae523c9db"
+    },
+    {
+      "path": "docs/atlas-watch-refresh-plan-120.md",
+      "bytes": 1964,
+      "sha256": "df514cc2f00feea36a6f7a775e7b7f1a4f5a607775876e4eee7d56a8e515af26"
+    },
+    {
+      "path": "docs/atlas-watch-refresh-plan-120.json",
+      "bytes": 9085,
+      "sha256": "79bef5b6ddfcf54ce51c697d7cbacb6852ff54ad99950c49ddfdeb31202d1920"
+    }
+  ],
+  "hashSerialization": "Input SHA256 over UTF-8 JSON.stringify(input), preserving stored property order; file hashes over exact bytes.",
+  "sourceProvenance": "All test source/service URLs are synthetic. Real prior provenance is only linked by path/hash; no external source was fetched or reverified. Returned sourceUrl remains the original safe official row source except intentionally private rows, whose short held output omits it.",
+  "findings": [
+    {
+      "id": "F139-01",
+      "classification": "functional_route_information_loss",
+      "scope": "current-date fully scoped official announcement, no recent playback",
+      "cause": "result.platforms is first set to country/service-scoped links, then overwritten with links(verified) before no-playback hold. Future announcement and directory return before this overwrite.",
+      "observed": "Current-date observation remains announcement with safe official sourceUrl but loses its sole announced service route. Future/directory retain it. All destinations stay empty; playbackVerified is false.",
+      "contractAssessment": "Existing tests and code explicitly permit country/service-scoped links on unverified future announcement/directory observations, and 105 applies effective exact-offer blackouts to them. This makes broad observation.platforms-as-playback-only interpretation inconsistent. No explicit current-date announcement route retention acceptance was found; exact intended output shape remains a contract decision, not a proven violation of a current-date must-retain clause."
+    }
+  ],
+  "proposal": {
+    "implemented": false,
+    "kind": "data_output_semantics_only_no_UI_or_production_change",
+    "recommended": "Preserve public route links on current official announcements after country/service/window/privacy gates, but expose them separately from destinations and playback-verified links. A narrowly named observation.announcement.platforms (or agreed announcedPlatforms field) gives consumers an explicit non-playback route.",
+    "minimalCompatibleAlternative": "If reviewers confirm observation.platforms already means scoped official route for announcement states, keep links(services) on official announcement when verified is empty. Keep ordinary unknown rows empty. Do not simply skip the verified filter for every row.",
+    "gates": [
+      "Only officially verified announcement; fresh public official row and separate fresh official country/service/package evidence with exact subject/content/destination identity.",
+      "Retain current legal/local/edition gates and required GB-ENG context; unknown/private/stale/foreign evidence cannot gain a route.",
+      "Run the same effective exact-offer blackout filter over every new route array, preserving internal identity until that filter finishes; retain safe sourceUrl even if all routes are removed.",
+      "Do not copy raw row.platforms or serviceEvidence/private identities to public output.",
+      "Keep destinations derived only from verified_destination observations, and keep playbackVerified false without recent successful scoped playback. No accessCost/login/entitlement promotion from announcement alone.",
+      "Preserve ordinary unknown-row withholding and marketWideUnavailable false.",
+      "Choose route policy for expired/held/unknown-restrictions separately; do not broaden via this narrow current-clear case."
+    ],
+    "requiredFollowup": "Contract/output shape agreement and independently tested implementation; this audit is not implementation or activation authority."
+  },
+  "tests": {
+    "focusedCommand": "node --test scripts/atlas/watch-evidence.node-test.mjs",
+    "focusedPassed": 26,
+    "focusedFailed": 0,
+    "syntheticExactCases": 24,
+    "syntheticDestinationsTotal": 0,
+    "syntheticPlaybackVerifiedTotal": 0,
+    "pinAssertionsPassed": 7
+  },
+  "counters": {
+    "networkRequests": 0,
+    "mediaDownloads": 0,
+    "dbWrites": 0,
+    "implementationEdits": 0,
+    "indexWrites": 0,
+    "gitWrites": 0,
+    "spend": 0,
+    "imports": 0,
+    "newCanonicalIds": 0,
+    "completeMarketBaselines": 0,
+    "earnedPoints": 0
+  },
+  "activation": {
+    "production": false,
+    "import": false,
+    "publication": false,
+    "promotion": false,
+    "social": false,
+    "rightsApproval": false,
+    "playbackVerification": false
+  },
+  "cases": [
+    {
+      "id": "current-announcement-no-playback",
+      "synthetic": true,
+      "inputSha256": "b78ea18db0933db5a357d7f92eab6cdeb979f96b7a19dae3a106d3cf362ec567",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "announcement",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "announcement",
+            "reason": "playback_not_recently_verified_for_content",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "future-announcement-no-playback",
+      "synthetic": true,
+      "inputSha256": "afcf8895d769925b52b4709d6c7a7eca7bf05663e0538a8295cbe0b8e0cb22f7",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-21",
+            "eventLocalEndDateInclusive": "2026-12-21",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "announcement",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "announcement_future",
+            "reason": "official_future_announcement",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live"
+              }
+            ]
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "directory-no-playback",
+      "synthetic": true,
+      "inputSha256": "3c05a94cce811afa55bcbd23d5a433a1f72a31e864bdef167ddcfea4b1934583",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "directory",
+              "researchRef": "synthetic-directory-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "directory",
+                    "researchRef": "synthetic-directory-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20",
+          "directoryRef": "synthetic-directory-139"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "directory",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "directory",
+            "reason": "official_destination_only",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live"
+              }
+            ]
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "current-announcement-stale-playback",
+      "synthetic": true,
+      "inputSha256": "b13bd2670da9002a87c031c8654e0017d6828beccb94e2cb2813ef3acf37692d",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                },
+                "playbackEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "successful_test",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z",
+                  "verifiedAt": "2026-12-19T11:59:59Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "announcement",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "announcement",
+            "reason": "playback_not_recently_verified_for_content",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "current-announcement-unknown-service",
+      "synthetic": true,
+      "inputSha256": "86d2090847faef58ca203aef903c97f507a07cf1197062850bb5a8c6f536d35e",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live"
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "unknown",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "unknown",
+            "reason": "service_availability_not_evidenced_for_context",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "current-announcement-private-row",
+      "synthetic": true,
+      "inputSha256": "f10b9bfdf5c60e123de363f1a3659be9275f0291e1cd183f246b4332bc996e89",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes",
+            "visibility": "private"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "unknown",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": null,
+            "state": "held",
+            "reason": "non_public_or_invalid"
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "current-announcement-private-service",
+      "synthetic": true,
+      "inputSha256": "bcf0733fcda09681c969c1fbecd41c1a9edf2ed2cecbefebf2ea25c8981f2f62",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z",
+                  "private": true
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "unknown",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "unknown",
+            "reason": "service_availability_not_evidenced_for_context",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "current-announcement-stale-row",
+      "synthetic": true,
+      "inputSha256": "8c2c582aada3a7bfb166b84b9d6c5167525ad7b9292e9113387012bd5f64f892",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-17T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "unknown",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "unknown",
+            "reason": "stale_or_invalid_source_observation",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "current-announcement-stale-service",
+      "synthetic": true,
+      "inputSha256": "f9d31b2f0d3b7be06fdf9c8f4b6fa5fafd7d2a1ad7c3726ac8289f238eecf97d",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-17T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "unknown",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "unknown",
+            "reason": "service_availability_not_evidenced_for_context",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "current-announcement-foreign-service",
+      "synthetic": true,
+      "inputSha256": "befbc71b9abf52a7c51ec789b41764b12f823949ca8c0b9e15f1dd5f35ec59da",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "excludedMarkets": [],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "unknown",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "unknown",
+            "reason": "service_availability_not_evidenced_for_context",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "current-announcement-missing-GB-ENG",
+      "synthetic": true,
+      "inputSha256": "bb7e5ab071b60426afed93985d815b55f8746a294fa938325bdc8c2400088d78",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "unknown",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "unknown",
+            "reason": "subnational_context_required",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "current-announcement-unverified-authority",
+      "synthetic": true,
+      "inputSha256": "267654868bd42804593ba2bf2ab7d1800fbbe34bf84384299f2f2819f7f961dd",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "community",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "unknown",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "held",
+            "reason": "unverified_authority",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "current-announcement-unknown-row-territory",
+      "synthetic": true,
+      "inputSha256": "49c0f43010a218559e87433783a3beb69b5238ad86d755a7d784564359b3aadc",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [],
+              "subnationalRestrictions": "none"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "unknown",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "unknown",
+            "reason": "territory_unknown_or_not_evidenced",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "ordinary-unknown-no-playback",
+      "synthetic": true,
+      "inputSha256": "99072e002479c4e873f583eaba89e5c57f84f1f066dd1b189c858b583f2f9ea4",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "unknown",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "unknown",
+            "reason": "playback_not_recently_verified_for_content",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "future-announcement-unknown-service",
+      "synthetic": true,
+      "inputSha256": "de3a96f7532ad93636fa6c12581cb93d8a2572b9f41e1adee7b14c9e7b4774f9",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-21",
+            "eventLocalEndDateInclusive": "2026-12-21",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live"
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "announcement",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "announcement_future",
+            "reason": "official_future_announcement",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "future-announcement-foreign-service",
+      "synthetic": true,
+      "inputSha256": "d209b16dbbefb32ec5b68ab7482b194626a02790fa1fe1d2d578773f4e74d60a",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-21",
+            "eventLocalEndDateInclusive": "2026-12-21",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "CA"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "announcement",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "announcement_future",
+            "reason": "official_future_announcement",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "future-announcement-missing-GB-ENG",
+      "synthetic": true,
+      "inputSha256": "7aae8d2117310559c4d48cfc9c23fdeab196f8ae348b31bdf50fe892682aa678",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-21",
+            "eventLocalEndDateInclusive": "2026-12-21",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "unknown",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "unknown",
+            "reason": "subnational_context_required",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "current-announcement-exact-offer-blackout",
+      "synthetic": true,
+      "inputSha256": "ac3baa0302fb0ef98f0270bc413186568c5b9c3e34c362d7d541dcd871fe50da",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          },
+          {
+            "observationId": "synthetic-exact-offer-blackout-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "accessCost": "subscription",
+            "loginRequired": "yes",
+            "blackoutContentKind": "live"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "announcement",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "announcement",
+            "reason": "playback_not_recently_verified_for_content",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          },
+          {
+            "observationId": "synthetic-exact-offer-blackout-139",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "current-announcement-exact-offer-blackout-reversed",
+      "synthetic": true,
+      "inputSha256": "2567adaa23fb8ab89a2d6243bf3bfeb4c9bb353301d1e2e432a93a4cccb9dfda",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-exact-offer-blackout-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "accessCost": "subscription",
+            "loginRequired": "yes",
+            "blackoutContentKind": "live"
+          },
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "announcement",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-exact-offer-blackout-139",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          },
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "announcement",
+            "reason": "playback_not_recently_verified_for_content",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "future-announcement-effective-exact-offer-blackout",
+      "synthetic": true,
+      "inputSha256": "0a62e62cf1a965dc555fbe8d1e1b0e292dde7fadfdf32ed6a717541363b8f1af",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-21",
+            "eventLocalEndDateInclusive": "2026-12-21",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          },
+          {
+            "observationId": "synthetic-exact-offer-blackout-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "accessCost": "subscription",
+            "loginRequired": "yes",
+            "blackoutContentKind": "live"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "announcement",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "announcement_future",
+            "reason": "official_future_announcement",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          },
+          {
+            "observationId": "synthetic-exact-offer-blackout-139",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "future-announcement-blackout-alternate-survives",
+      "synthetic": true,
+      "inputSha256": "af5a093e6aa47916694aa84b63f032a1a10d0e8eca07e9245bbbfc950fc7e626",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-21",
+            "eventLocalEndDateInclusive": "2026-12-21",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              },
+              {
+                "name": "Synthetic alternate",
+                "url": "https://example.org/synthetic-139/alternate",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/alternate",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-alternate-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          },
+          {
+            "observationId": "synthetic-exact-offer-blackout-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "accessCost": "subscription",
+            "loginRequired": "yes",
+            "blackoutContentKind": "live"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "announcement",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "announcement_future",
+            "reason": "official_future_announcement",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": [
+              {
+                "name": "Synthetic alternate",
+                "url": "https://example.org/synthetic-139/alternate"
+              }
+            ]
+          },
+          {
+            "observationId": "synthetic-exact-offer-blackout-139",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "directory-effective-exact-offer-blackout",
+      "synthetic": true,
+      "inputSha256": "0dee2aa8dff617f4d4476e148dbddfc9d5c500187548cbe024be9d6d6213379b",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "directory",
+              "researchRef": "synthetic-directory-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "directory",
+                    "researchRef": "synthetic-directory-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          },
+          {
+            "observationId": "synthetic-exact-offer-blackout-139",
+            "subject": {
+              "kind": "directory",
+              "researchRef": "synthetic-directory-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "directory",
+                    "researchRef": "synthetic-directory-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "blocked",
+            "accessCost": "subscription",
+            "loginRequired": "yes",
+            "blackoutContentKind": "live"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20",
+          "directoryRef": "synthetic-directory-139"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "directory",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "directory",
+            "reason": "official_destination_only",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          },
+          {
+            "observationId": "synthetic-exact-offer-blackout-139",
+            "state": "unavailable",
+            "reason": "verified_blackout",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": []
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "current-announcement-restrictions-unknown",
+      "synthetic": true,
+      "inputSha256": "2de79435c2785607e7c50f765df755c77a7fa314bd30c6972de2229a20c22780",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-20",
+            "eventLocalEndDateInclusive": "2026-12-20",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "unknown",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "announcement",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "announcement",
+            "reason": "local_restrictions_or_blackout_unverified",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live"
+              }
+            ]
+          }
+        ],
+        "productionImportEligible": false
+      }
+    },
+    {
+      "id": "current-announcement-expired-edition",
+      "synthetic": true,
+      "inputSha256": "250bf6850fb79c8124d28f96522bb4e05804bf398454a3e00c1b9027acb9fc09",
+      "input": {
+        "rows": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "subject": {
+              "kind": "event",
+              "researchRef": "synthetic-event-139"
+            },
+            "sourceType": "official_event",
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "observedAt": "2026-12-20T11:00:00Z",
+            "sourceCheckStatus": "success",
+            "announcementStatus": "official_announcement_verified",
+            "eventLocalStartDate": "2026-12-19",
+            "eventLocalEndDateInclusive": "2026-12-19",
+            "territory": {
+              "includedMarkets": [
+                "GB"
+              ],
+              "excludedMarkets": [],
+              "includedSubnationalRegions": [
+                "GB-ENG"
+              ],
+              "subnationalRestrictions": "reviewed"
+            },
+            "contentKinds": [
+              "live"
+            ],
+            "legalRightsStart": "2026-12-19T00:00:00Z",
+            "legalRightsEnd": "2026-12-22T00:00:00Z",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live",
+                "serviceEvidence": {
+                  "subject": {
+                    "kind": "event",
+                    "researchRef": "synthetic-event-139"
+                  },
+                  "contentKinds": [
+                    "live"
+                  ],
+                  "territory": {
+                    "includedMarkets": [
+                      "GB"
+                    ],
+                    "excludedMarkets": [],
+                    "includedSubnationalRegions": [
+                      "GB-ENG"
+                    ],
+                    "subnationalRestrictions": "reviewed"
+                  },
+                  "destinationUrl": "https://example.org/synthetic-139/live",
+                  "providerRef": "synthetic-provider-139",
+                  "serviceRef": "synthetic-service-139",
+                  "packageRef": "synthetic-package-139",
+                  "status": "reviewed_available",
+                  "sourceType": "official_broadcaster",
+                  "sourceUrl": "https://example.org/synthetic-139/service-package",
+                  "observedAt": "2026-12-20T11:00:00Z",
+                  "sourceCheckStatus": "success",
+                  "validFrom": "2026-12-19T00:00:00Z",
+                  "validUntil": "2026-12-22T00:00:00Z"
+                }
+              }
+            ],
+            "blackoutStatus": "clear",
+            "accessCost": "subscription",
+            "loginRequired": "yes"
+          }
+        ],
+        "query": {
+          "eventRef": "synthetic-event-139",
+          "market": "GB",
+          "subnationalRegion": "GB-ENG",
+          "contentKind": "live",
+          "asOfLocalDate": "2026-12-20"
+        },
+        "options": {
+          "now": 1797768000000,
+          "maxObservationAgeHours": 48
+        }
+      },
+      "output": {
+        "market": "GB",
+        "contentKind": "live",
+        "state": "unknown",
+        "availabilityScope": "reviewed_offers_only",
+        "marketWideUnavailable": false,
+        "destinations": [],
+        "observations": [
+          {
+            "observationId": "synthetic-announced-route-139",
+            "state": "expired",
+            "reason": "live_edition_ended",
+            "playbackVerified": false,
+            "productionImportEligible": false,
+            "sourceUrl": "https://example.org/synthetic-139/announcement",
+            "platforms": [
+              {
+                "name": "Synthetic official service",
+                "url": "https://example.org/synthetic-139/live"
+              }
+            ]
+          }
+        ],
+        "productionImportEligible": false
+      }
+    }
+  ]
+}

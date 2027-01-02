@@ -1,0 +1,13 @@
+# Guatemala calendar assessment52
+
+**Held:** CDAG's commercial-use restriction prevents treating its iCal button as permission for Silbo acquisition or reuse. No feed was requested. [Structured receipt](atlas-guatemala-calendar-52.json) records the unknown endpoint and native semantics honestly; NEXT36-17 remains partial, with no promotion or earned points.
+
+Two primary text opens, zero queries, observed research clocks20:57:47–20:58:15 UTC on17December2026. Transport bytes and underlying web-tool HTTP traffic are unavailable; native feed requests, received/retained prefixes and filtered native records are all zero. Context reading and artifact writing fall outside that clock interval.
+
+The [publisher agenda](https://www.cdag.com.gt/prensa/agenda/) now marks17 as today and displays eleven concluded December entries plus an iCal action. The earlier09b observation of today14 remains historical. Neither the page clock nor its upcoming-events heading makes those concluded records future fixtures. The text response exposes the action label and link95, but no exact href. Following it could retrieve a feed, so it was left unopened after the policy finding; no endpoint was guessed.
+
+The [publisher terms](https://cdag.com.gt/terminos-y-condiciones/) allow credited sports-culture promotion but require prior written authorization for commercial/profit use. This packet contains no such authorization. Displayed06December2026 and legacy June2019 revision dates remain distinct. Publisher export intent and public readability do not clear the paid service's use or automated acquisition.
+
+Offline comparison imported the exact project URL normalizer and SHA256 staging-ID method against the1630-group index, hash83a7bd2d582ef99d1754ac56292caea2107da382aa12cb578935db4919a8bf54. Agenda reuses atlas-url-f29436597838f5612df2; the terms reference is absent from that index and derives atlas-url-20bda70d9b067ed7ff46. The index was not edited. Neither identity is a canonical provider/competition/event ID; all canonical IDs remain null and eligibility flags false.
+
+UID, timezone, source-native date/time precision, recurrence, revision and cancellation behavior remain unknown. No raw payload, event import, personal/contact data, media or coordinates were retained. No parser, production, job, database, service, spending or outreach change occurred. Independent review is still required. The useful next trigger is applicable written permission or a material policy change, followed by metadata-first resolution of the exact publisher action before any separately justified bounded native inspection.

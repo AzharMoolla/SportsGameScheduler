@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I032",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:49:06.109Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "tag": "https://www.playrugbyleague.com/media/2710/league-tag-nrl-what-stage-a3.pdf#page=1",
+    "oz": "https://api.oztag.com.au/resources/rules/",
+    "tagU": "https://passport.world.rugby/laws-of-the-game/modified-forms-t1-xrugby-beach-touch-tag/tag-rugby/?overridelang=1",
+    "touchL": "https://www.rugby-league.com/uploads/docs/Playing%2520Rules%2520Touch%2520Rules.pdf#page=1",
+    "fit": "https://internationaltouch.org/what-is-touch/the-rules/rules-of-the-game/",
+    "nrl": "https://www.internationalrugbyleague.com/about/laws-of-the-game",
+    "nine": "https://www.nrl.com/news/2019/10/15/nines-an-audition-for-new-game-plans-and-new-talent/amp/",
+    "wl": "https://www.intrl.sport/article/691/amendments-to-international-wheelchair-laws-2026",
+    "wrl": "https://www.nrl.com/nrlw/world-cups/",
+    "union": "https://passport.world.rugby/laws-of-the-game/",
+    "mod": "https://www.world.rugby/the-game/beginners-guide/modified?lang=en",
+    "barette": "https://worldrugbymuseum.com/from-the-vaults/womens-rugby/barrette-medal-1928",
+    "beach": "https://www.rugbyeurope.eu/news/rugby-europe-7s-and-beach-calendar-released-for-2026",
+    "rice": "https://sites.google.com/view/tugrugby-kasama/tambo",
+    "x": "https://uar.com.ar/los-pumas-7s-parten-a-londres-para-el-rugby-x/",
+    "ten": "https://passport.world.rugby/laws-of-the-game/variations-7s-10s-u19-game-on/10s/",
+    "snow": "https://www.rugbyeurope.eu/sevens/snow-rugby",
+    "bucs": "https://www.bucs.org.uk/resources-page/bucs-rugby-union-regulations.html",
+    "women": "https://www.world.rugby/tournaments",
+    "water": "https://www.cmas.org/rugby/how-to-regulations.html",
+    "wheel": "https://worldwheelchair.rugby/wheelchair-rugby-rules/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-22ba34eae1c0d752",
+      "sourceLabel": "League tag",
+      "sourceOccurrences": [
+        "WIKI-OCC-0735"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "tag"
+      ],
+      "note": "Rugby League authority defines a junior tag variant. Preserve the league rather than union rules scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a3e9cf188b2e474c",
+      "sourceLabel": "OzTag",
+      "sourceOccurrences": [
+        "WIKI-OCC-0736"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0745"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "oz"
+      ],
+      "note": "National organizer publishes named rules. Distinguish licensing and broader international-tag codes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f72f6b1ccafdf358",
+      "sourceLabel": "Tag rugby",
+      "sourceOccurrences": [
+        "WIKI-OCC-0737",
+        "WIKI-OCC-0749",
+        "WIKI-OCC-1874"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0023",
+        "SP-0745"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "tagU",
+        "oz"
+      ],
+      "note": "World Rugby publishes a union variant while tag-based games have multiple organizers. Keep code scopes distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-60d725efab483f4b",
+      "sourceLabel": "Touch rugby league",
+      "sourceOccurrences": [
+        "WIKI-OCC-0738"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "touchL"
+      ],
+      "note": "RFL publishes a set of modified rules. Keep its rules distinct from the Federation of International Touch code.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8f77c18dc675a023",
+      "sourceLabel": "Reduced variants",
+      "sourceOccurrences": [
+        "WIKI-OCC-0739"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "nrl",
+        "nine"
+      ],
+      "note": "Group in the rugby-league branch. Code all team sizes and match conditions at child level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-eea60fecfe1536a7",
+      "sourceLabel": "Rugby league nines",
+      "sourceOccurrences": [
+        "WIKI-OCC-0740"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0021"
+      ],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "nine"
+      ],
+      "note": "NRL evidence establishes the named 2019 World Cup Nines. Current and local editions need separate documentation.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dd2d3ebf6156fc81",
+      "sourceLabel": "Rugby league sevens",
+      "sourceOccurrences": [
+        "WIKI-OCC-0741"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "nrl"
+      ],
+      "note": "Require the actual sevens organizer or archive before closing, with a strict boundary from union sevens.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0b8dd01c1a9d5ae5",
+      "sourceLabel": "Wheelchair rugby league",
+      "sourceOccurrences": [
+        "WIKI-OCC-0742",
+        "WIKI-OCC-2297"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0025"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wl"
+      ],
+      "note": "IRL issues a named code and rule amendments. Maintain separate identity from World Wheelchair Rugby.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-37dad2f64e77c21a",
+      "sourceLabel": "Women's rugby league",
+      "sourceOccurrences": [
+        "WIKI-OCC-0743"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "wrl"
+      ],
+      "note": "NRL documents participation and named competitions. Each competition’s scope and edition must remain separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-07aa74b318236cdb",
+      "sourceLabel": "Rugby union",
+      "sourceOccurrences": [
+        "WIKI-OCC-0744"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0017"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "union"
+      ],
+      "note": "World Rugby codifies laws. Union and league separate event and results scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-15d77eec95bcb0d9",
+      "sourceLabel": "Barette",
+      "sourceOccurrences": [
+        "WIKI-OCC-0745"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "barette"
+      ],
+      "note": "World Rugby Museum documents the historical French barrette game and medal. Preserve spelling and historical competition context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-141a73359c05a4f1",
+      "sourceLabel": "Beach rugby",
+      "sourceOccurrences": [
+        "WIKI-OCC-0746",
+        "WIKI-OCC-2204"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "beach"
+      ],
+      "note": "Rugby Europe publishes a named event calendar. Verify beach-specific team and scoring rules at edition level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ac98073019da8aa0",
+      "sourceLabel": "Mini rugby",
+      "sourceOccurrences": [
+        "WIKI-OCC-0747"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "mod"
+      ],
+      "note": "Development family. Age groups and contact allowed should be drawn from the actual organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-183736eda975d659",
+      "sourceLabel": "Non tackle variants",
+      "sourceOccurrences": [
+        "WIKI-OCC-0748"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "mod",
+        "tagU",
+        "fit"
+      ],
+      "note": "Editorial group for this union branch. Keep touch and tag rules traceable and identify the exact organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-06d2ac47d286c9d5",
+      "sourceLabel": "Tambo rugby",
+      "sourceOccurrences": [
+        "WIKI-OCC-0750"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "rice"
+      ],
+      "note": "Kasama organizer documents an explicitly named rice-field event. Check start date, weather and organizer conditions by edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e6fbbcf8dcec3825",
+      "sourceLabel": "Touch rugby",
+      "sourceOccurrences": [
+        "WIKI-OCC-0751"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0022"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "fit",
+        "mod"
+      ],
+      "note": "The list spans touch rugby formats. FIT Touch is a named governing code, and local modified rugby may use different rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8b58ab9e55c26bb8",
+      "sourceLabel": "Reduced variants",
+      "sourceOccurrences": [
+        "WIKI-OCC-0752"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "union",
+        "ten"
+      ],
+      "note": "Union branch. Keep Rugby Sevens, Tens and other programmes separate from Rugby League reductions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-619125542e79c032",
+      "sourceLabel": "Rugby sevens",
+      "sourceOccurrences": [
+        "WIKI-OCC-0753"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0018"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "union",
+        "beach"
+      ],
+      "note": "World Rugby recognizes 7s. Preserve tournament, class and qualifying structure.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-182e1f10acc61ad1",
+      "sourceLabel": "Rugby X",
+      "sourceOccurrences": [
+        "WIKI-OCC-0754"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "x"
+      ],
+      "note": "Argentine national union documents the 2019 named event. Current programme status remains open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b2f4880208290039",
+      "sourceLabel": "Rugby tens",
+      "sourceOccurrences": [
+        "WIKI-OCC-0755"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0019"
+      ],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "ten"
+      ],
+      "note": "World Rugby publishes a ten-player variation. Organiser and edition apply their own competition conditions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b41300bcfa7688d9",
+      "sourceLabel": "Snow rugby",
+      "sourceOccurrences": [
+        "WIKI-OCC-0756"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "snow"
+      ],
+      "note": "Rugby Europe documents actual competition scope. Preserve surface, team size and eligibility by edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fd07093b9503c1ca",
+      "sourceLabel": "Student rugby union",
+      "sourceOccurrences": [
+        "WIKI-OCC-0757",
+        "WIKI-OCC-2526"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "bucs"
+      ],
+      "note": "A participation grouping. BUCS rules cover one jurisdiction and organizer programme.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2f7c99864aa7916d",
+      "sourceLabel": "Women's rugby union",
+      "sourceOccurrences": [
+        "WIKI-OCC-0758"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "women"
+      ],
+      "note": "World Rugby publishes tournament programmes. Preserve team, organiser and competition identifiers.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-49bcc05bb654c5be",
+      "sourceLabel": "Underwater rugby",
+      "sourceOccurrences": [
+        "WIKI-OCC-0759",
+        "WIKI-OCC-1897"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0051"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "water"
+      ],
+      "note": "CMAS publishes an independently governed underwater code. Keep related land sports distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b8581d3ae5663fce",
+      "sourceLabel": "Wheelchair rugby",
+      "sourceOccurrences": [
+        "WIKI-OCC-0760",
+        "WIKI-OCC-2296"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0024"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "wheel"
+      ],
+      "note": "World Wheelchair Rugby has a dedicated code. Keep it independent of wheelchair rugby league and other court games.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Underwater rugby",
+      "pageUrl": "https://www.cmas.org/rugby/how-to-regulations.html",
+      "creator": null,
+      "description": "CMAS provides the starting point for identifying named real underwater rugby event photography. Verify asset and permission.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

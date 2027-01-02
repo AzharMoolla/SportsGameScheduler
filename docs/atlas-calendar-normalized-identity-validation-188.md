@@ -1,0 +1,11 @@
+# Indoor calendar normalized identity validation188
+
+Offline defensive parser repair for the synthetic limitation identified by [independent QA184](atlas-athletics-calendar-diagnostic-validation-184.md). The indoor adapter now requires string name and venue values, normalizes each once using the existing text helper, and rejects either normalized empty value before producing an event. [Machine receipt](atlas-calendar-normalized-identity-validation-188.json).
+
+The focused offline command `npx --no-install vitest run src/lib/__tests__/officialCalendars.test.ts src/lib/__tests__/icsFeed.test.ts` passed: two files, eight tests. The new two-format synthetic cases cover legacy and Flight payloads with whitespace/NBSP-only values, entity-only values, markup-only values, individual empty fields and truthy nonstrings. Valid accented and Unicode identities survive the existing markup/entity/whitespace cleanup, retain their native UID, and round-trip as all-day UTC dates with exclusive end dates and stable UIDs across different generation timestamps. These fixtures are invented test inputs, not saved official payloads.
+
+The change preserves both existing containers, season/count/native-ID/date guards and duplicate rejection. Shared normalization, other adapters, source selection, alias precision, refresh fairness, daily grace, budgets and jobs are unchanged. The previously implemented Flight fallback and daily ICS timing repair receive no duplicate credit here.
+
+Reviewed 20 December 2026 after the lead explicitly released checkpoint7 implementation hold. This is local validation only, with zero earned points and no whole-question closure. Independent QA189 and lead release checks remain required. No current official payload, acquisition/reuse clearance, deployed compatibility, freshness, live schedule, pagination/completeness or two consecutive scheduled four-feed receipts were verified. Source75 rights/acquisition holds remain in force.
+
+No network/source fetch, saved source body, Git command or mutation, UI, database, import, deployment, provider integration, new canonical ID, media, job, post or spending action occurred. All activation gates remain false. Owned files are the Worker parser, existing focused test file and these two188 documents only.

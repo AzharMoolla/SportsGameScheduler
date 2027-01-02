@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "researchDate": "2026-12-28",
+  "edition": {
+    "sport": "Roller hockey (rink hockey)",
+    "competition": "Campeonato Placard Hóquei em Patins 2026/27",
+    "division": "Senior men's national first division",
+    "phase": "Regular season, matchday 4",
+    "organizer": "Federação de Patinagem de Portugal",
+    "country": "PT",
+    "key": "rink-hockey:pt:campeonato-placard:2026-27:round-4:match-28"
+  },
+  "fixture": {
+    "home": "SC Tomar",
+    "homeOrganizerLabel": "SCT / UP TOMAR",
+    "away": "Sporting CP",
+    "venue": "Pavilhão Municipal Patrícia Sampaio",
+    "city": "Tomar",
+    "date": "2027-01-02",
+    "timeZone": "Europe/Lisbon",
+    "local": "2027-01-02T18:00:00+00:00",
+    "utc": "2027-01-02T18:00:00Z",
+    "role": "scheduled match start",
+    "fppFixtureNumber": "28",
+    "fppMatchCenterId": "18287",
+    "previousCalendarDate": "2026-11-28",
+    "scheduleStatus": "rescheduled",
+    "source": "https://fpp.assyssoftware.es/intranet/web/partido.asp?id=18287",
+    "fixtureUrl": "https://fpp.assyssoftware.es/intranet/web/partido.asp?id=18287",
+    "fppCompetitionId": "493"
+  },
+  "sources": {
+    "organizerMatch": "https://fpp.assyssoftware.es/intranet/web/partido.asp?id=18287",
+    "organizerAgenda": "https://hp.fpp.pt/agenda",
+    "broadcastProgramme": "https://tv.fpp.pt/live?l=9960895B07BD4723826AA36AD712C8E6023000",
+    "earlierFederationCalendar": "https://fpp.pt/wp-content/uploads/Placard.pdf#page=1",
+    "rescheduleReporting": "https://diadejogo.pt/noticias/hoquei-barcelos-lider-fc-porto-benfica-oliveirense-2026-11-28",
+    "venueAndMediaGuide": "https://www.hoqueipatins.pt/evento/110394/",
+    "rightsContext": "https://fpp.pt/wp-content/uploads/2025_RGHP.pdf#page=63",
+    "replayCatalog": "https://tv.fpp.pt/hp/placard?p=1",
+    "competitionCalendar": "https://hp.fpp.pt/Competicao/493",
+    "municipalVenue": "https://www.cm-tomar.pt/index.php/viver/desporto"
+  },
+  "watch": {
+    "accepted": [
+      {
+        "market": "PT",
+        "provider": "FPP TV",
+        "mode": "live stream",
+        "role": "scheduled programme start",
+        "local": "2027-01-02T17:55:00+00:00",
+        "utc": "2027-01-02T17:55:00Z",
+        "timeZone": "Europe/Lisbon",
+        "programmeId": "9960895B07BD4723826AA36AD712C8E6023000",
+        "source": "https://tv.fpp.pt/live?l=9960895B07BD4723826AA36AD712C8E6023000",
+        "evidence": "First-party dated FPP TV live listing links to the matching federation fixture. Portugal-facing official service. Exact geo policy and access conditions unverified.",
+        "accessStatus": "public programme listing"
+      }
+    ],
+    "secondaryLeads": [
+      {
+        "market": "PT",
+        "provider": "Cidade de Tomar TV",
+        "mode": "live video",
+        "status": "Local match guide names the outlet. Specific first-party announcement or programme link was not verified.",
+        "source": "https://www.hoqueipatins.pt/evento/110394/"
+      },
+      {
+        "market": "PT",
+        "provider": "Rádio Hertz",
+        "mode": "live audio commentary",
+        "status": "Local match guide lists commentary. Dated first-party audio listing and on-air time were not verified.",
+        "source": "https://www.hoqueipatins.pt/evento/110394/"
+      }
+    ],
+    "holds": [
+      {
+        "market": "PT",
+        "mode": "alternative live TV or streaming",
+        "providers": [
+          "Sporting TV",
+          "DAZN Portugal",
+          "RTP",
+          "A Bola TV"
+        ],
+        "reason": "No exact listing for this fixture verified."
+      },
+      {
+        "market": "ES/BR and other markets",
+        "mode": "live or replay",
+        "reason": "No territory-specific offer or FPP TV geo statement verified."
+      },
+      {
+        "market": "PT",
+        "mode": "replay",
+        "reason": "Other league matches are archived on FPP TV. No replay card or availability window was announced for this fixture.",
+        "source": "https://tv.fpp.pt/hp/placard?p=1"
+      }
+    ]
+  },
+  "dedup": "No exact fixture in Atlas docs or ignored evidence. Earlier raw WSE results contain some overlapping clubs in a different competition.",
+  "benchmark": {
+    "wallSeconds": 78,
+    "webSearchPhraseCount": 31
+  },
+  "researchOnly": true,
+  "publicationEligible": false,
+  "reviewedDate": "2026-12-29",
+  "followUp": "Watch the federation programme near kickoff for an official change, and consult the operator for geo and access terms. The January 16 WSE women’s fixtures belong to another edition."
+}

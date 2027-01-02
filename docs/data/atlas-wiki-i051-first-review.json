@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I051",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:11:15.288Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "catch": "https://www.snakepitwigan.com/rules/",
+    "uww": "https://uww.org/about-uww/sport",
+    "aly": "https://uww.org/traditional/articles/uww-updates-alysh-international-rules",
+    "scot": "https://www.wrestle.co.uk/fullrules.htm",
+    "barr": "https://www.focail.ie/en/fgb/barr%C3%B3g",
+    "mong": "https://ich.unesco.org/en/RL/naadam-the-mongolian-festival-of-the-three-manly-games-00395",
+    "boli": "https://www.beautifulbangladesh.gov.bd/district-destination/chattogram/events/154",
+    "phil": "https://fmapulse.com/fma-corner/fma-corner-various-forms-filipino-indigenous-wrestling/",
+    "can": "https://fedluchacanaria.com/normativa",
+    "ire": "https://historyireland.com/a-fist-fight-with-the-feet-irelands-forgotten-folk-wrestling-traditions/",
+    "corn": "https://www.cornishwrestling.co.uk/wp-content/uploads/2014/07/Cornish-Wrestling-Rule-Book.pdf#page=11",
+    "cumb": "https://www.cwwa.org.uk/association/rules/",
+    "dev": "https://www.devonshirewrestling.org/archives/badminton-library-fencing-boxing-and-wrestling-1890/",
+    "gatta": "https://cochincarnival.org/programs?event=gatta-gusthi",
+    "glim": "https://glima.is/glimusamband-islands/",
+    "gour": "https://www.fflutte.com/disciplines-associees/gouren/",
+    "huka": "https://www.gov.br/funai/pt-br/assuntos/noticias/2022/no-dia-do-esportista-19-02-conheca-a-huka-huka-a-luta-corporal-do-xingu",
+    "kara": "https://uww.org/traditional/articles/turkiye-hosts-karakucak-world-championships-ankara",
+    "kene": "https://necouncil.gov.in/sites/default/files/NEC%20Journal%20January-June%2C%202024.pdf#page=66",
+    "kur": "https://kurash-ika.org/2022/08/20/kurash-rules/",
+    "leon": "https://www.deportesautoctonoscyl.es/wp-content/uploads/2016/03/LIBRO-DEPORTES-AUTOCTONOS-CYL-web.pdf#page=143",
+    "lutte": "https://www.jeux.francophonie.org/sites/default/files/public/fichiers_attaches/reglementation_sportive_des_ixes_jeux31_0_0.pdf#page=23"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-f8af0e03cf902086",
+      "sourceLabel": "Catch wrestling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1223"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0170"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "catch"
+      ],
+      "note": "A named UK organizer publishes match rules. Preserve historical scope and different promoters.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cc535b7586754c3b",
+      "sourceLabel": "Folk wrestling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1224"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "uww"
+      ],
+      "note": "Umbrella for community and traditional codes. Do not merge local or UNESCO-recognized histories and rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e0146abb6d62ba50",
+      "sourceLabel": "Alysh",
+      "sourceOccurrences": [
+        "WIKI-OCC-1225"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "aly"
+      ],
+      "note": "United World Wrestling publishes updated official rules. Preserve regional belt-code variants independently.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0a7e34c5c000807c",
+      "sourceLabel": "Scottish backhold",
+      "sourceOccurrences": [
+        "WIKI-OCC-1226"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "scot"
+      ],
+      "note": "Scottish Wrestling Bond publishes exact rule scope. Preserve borders and tournament organizer variants.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-582575112b5b0684",
+      "sourceLabel": "Barróg",
+      "sourceOccurrences": [
+        "WIKI-OCC-1227"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "barr",
+        "ire"
+      ],
+      "note": "Language and history sources establish related Irish terms. Require exact match to a historical wrestling code or recognized revival.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2504b5803ade3157",
+      "sourceLabel": "Bokh",
+      "sourceOccurrences": [
+        "WIKI-OCC-1228"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "mong"
+      ],
+      "note": "UNESCO documents wrestling in Mongolian Naadam. Preserve the sporting term and relation to the Mongolian wrestling label without adding a separate identity.",
+      "canonicalSportId": null,
+      "relatedWikiCandidateIds": [
+        "WIKI-71261a018ff938a2"
+      ]
+    },
+    {
+      "candidateId": "WIKI-c7a9d965ae2ef14b",
+      "sourceLabel": "Boli Khela",
+      "sourceOccurrences": [
+        "WIKI-OCC-1229"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "boli"
+      ],
+      "note": "Bangladesh tourism identifies a named historic competition. Exact editions need official-date verification.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-417b43b8f742ec9a",
+      "sourceLabel": "Bultong",
+      "sourceOccurrences": [
+        "WIKI-OCC-1230"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "phil"
+      ],
+      "note": "Source describes an Ifugao wrestling tradition. Seek community or heritage institution source for exact attribution and programme.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a445c077d555a492",
+      "sourceLabel": "Buno",
+      "sourceOccurrences": [
+        "WIKI-OCC-1231"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "phil"
+      ],
+      "note": "Regional term needs a source fixing the local wrestling tradition and boundaries with related names.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cdce721fea1751bc",
+      "sourceLabel": "Canarian wrestling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1232"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "can"
+      ],
+      "note": "Federation publishes Canarian rules. Preserve organizer and tournament territory.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0da7be2b8ebcffd0",
+      "sourceLabel": "Collar-and-elbow",
+      "sourceOccurrences": [
+        "WIKI-OCC-1233"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "ire"
+      ],
+      "note": "Irish historical reporting documents a style. Revivals and archive competitions are separately identified.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fe58e55c65f506e9",
+      "sourceLabel": "Cornish wrestling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1234"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "corn"
+      ],
+      "note": "Cornish governing association publishes rulebook. Preserve independent programme and exact rule edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6437ab3144414b67",
+      "sourceLabel": "Cumberland and Westmorland wrestling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1235"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "cumb"
+      ],
+      "note": "Named association documents code and current rules. Keep precise competition schedule and venue separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a0f258f574e8dc10",
+      "sourceLabel": "Devon wrestling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1236"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "dev"
+      ],
+      "note": "Regional archive documents historical style and rules. Current event coverage requires dated organizer evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cdb45314f19d220f",
+      "sourceLabel": "Dumog",
+      "sourceOccurrences": [
+        "WIKI-OCC-1237"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "phil"
+      ],
+      "note": "General source discusses multiple Filipino forms. Find exact authority for the martial discipline and named variants.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e779798812239499",
+      "sourceLabel": "Gatta Gusthi",
+      "sourceOccurrences": [
+        "WIKI-OCC-1238"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "gatta"
+      ],
+      "note": "Cochin Carnival publishes a named event. Confirm national or local rules and event-day schedule.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a05b7626df92545b",
+      "sourceLabel": "Glima",
+      "sourceOccurrences": [
+        "WIKI-OCC-1239"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0205"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "glim"
+      ],
+      "note": "Icelandic association documents its role. Preserve specific styles and events independently.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6d371f20e7ef4889",
+      "sourceLabel": "Gouren",
+      "sourceOccurrences": [
+        "WIKI-OCC-1240"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0206"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "gour"
+      ],
+      "note": "French federation documents a defined Breton discipline. Keep competition classes and exact venues attached to edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-26d05d431fb5cc01",
+      "sourceLabel": "Huka-huka",
+      "sourceOccurrences": [
+        "WIKI-OCC-1241"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "huka"
+      ],
+      "note": "Brazil’s Indigenous agency attributes the practice to Xingu peoples. Respect localized names and ceremony scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-af1de40d1e06f325",
+      "sourceLabel": "Karakucak",
+      "sourceOccurrences": [
+        "WIKI-OCC-1242"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "kara"
+      ],
+      "note": "United World Wrestling documents a named championship. Preserve governing and event distinctions from oil wrestling.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e8c0f75786594574",
+      "sourceLabel": "Kene",
+      "sourceOccurrences": [
+        "WIKI-OCC-1243"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "kene"
+      ],
+      "note": "Government regional council describes Naga traditional wrestling. Confirm event and federation separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3de569023a082403",
+      "sourceLabel": "Kurash",
+      "sourceOccurrences": [
+        "WIKI-OCC-1244"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0195"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "kur"
+      ],
+      "note": "International association publishes formal rules. Distinguish similarly transliterated regional wrestling codes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8b2767ec5da4210b",
+      "sourceLabel": "Lancashire wrestling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1245"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "catch",
+        "dev"
+      ],
+      "note": "Modern catch organizer and historical British wrestling documentation provide context. Keep historical Lancashire style and present catch competitions distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b9d032e5c7753c12",
+      "sourceLabel": "Leonese wrestling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1246"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "leon"
+      ],
+      "note": "Regional traditional sports authority documents exact local code. Verify current event programme separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1d8f40e0aaa81d21",
+      "sourceLabel": "Lutte Traditionnelle",
+      "sourceOccurrences": [
+        "WIKI-OCC-1247"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "lutte"
+      ],
+      "note": "Games rules identify one organized African competition format. No universal match to every country’s traditional wrestling is implied.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Karakucak",
+      "pageUrl": "https://uww.org/traditional/articles/turkiye-hosts-karakucak-world-championships-ankara",
+      "creator": null,
+      "description": "UWW championship report is a lead for a genuine competition photo. Verify the selected image credit and reuse rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

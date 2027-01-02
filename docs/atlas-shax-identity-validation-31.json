@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-17T11:35:06.470Z",
+  "producer": {
+    "file": "docs/atlas-shax-identity-31.json",
+    "sha256": "81e5c7d63a5f80f7fb08862b654280f7d58691b0c8caa3f25bae76a830b40bdd",
+    "document": "docs/atlas-shax-identity-31.md",
+    "documentSha256": "e7442141c85bcb818238a28469d13613e94a72caf63016898f41f7f9891972cb"
+  },
+  "budget": {
+    "primaryTextOpens": 3,
+    "maximumPrimaryOpens": 3,
+    "searchQueries": 0,
+    "maximumQueries": 1,
+    "mediaRequests": 0,
+    "downloads": 0,
+    "previews": 0
+  },
+  "sourceChecks": [
+    {
+      "ref": "JAMA",
+      "url": "https://people.dm.unipi.it/jama/ethno/shax.html",
+      "status": "reconfirmed",
+      "locator": "lines2,14–16,45–50",
+      "finding": "1997 software release/author context is distinct from a sport origin date. Author explicitly compares related board games while preserving rule and piece-count differences."
+    },
+    {
+      "ref": "DAVIES",
+      "url": "https://mogadishuimages.wordpress.com/wp-content/uploads/2016/05/an-introduction-to-shax-a-somali-game2.pdf",
+      "status": "reconfirmed_primary_document_on_thirdparty_mirror",
+      "locator": "PDF indices0,2–3,7–9",
+      "finding": "Document separates December1988 preparation from 2013 formatting; describes placement, adjacent movement and line capture. Jar also names a three-piece child variant; eight-piece variation is recorded."
+    },
+    {
+      "ref": "BIT",
+      "url": "https://bitbirr.nl/shaxda-ciyaarta-soomaalida/",
+      "status": "reconfirmed_working_translation",
+      "locator": "lines10,14,19,29",
+      "finding": "Dated developer text states24points/twelve stones and cites Davies and Jama. It corroborates its implementation context, not independent nationwide rules."
+    },
+    {
+      "ref": "PSU",
+      "status": "not_reopened_budget_bound",
+      "locator": "producer /sources/0 and /findings/1",
+      "finding": "Producer preserves the mancala-like phrase as unresolved institutional wording, does not declare it false, and does not infer a verified sowing ruleset."
+    }
+  ],
+  "findingChecks": [
+    {
+      "pointer": "/findings/0",
+      "status": "supported_scoped_context",
+      "limitation": "Mechanics justify a related-game comparison; no universal Morris synonym or automatic Mancala/Morabaraba merge."
+    },
+    {
+      "pointer": "/findings/1",
+      "status": "appropriate_hold",
+      "limitation": "PSU wording is retained without adjudicating every regional use."
+    },
+    {
+      "pointer": "/findings/2",
+      "status": "producer_observed_not_independently_reopened",
+      "limitation": "No alias merge from adjacent games in a developer list."
+    },
+    {
+      "pointer": "/names",
+      "status": "supported_context_qualifications",
+      "limitation": "Names, inflections, tactical terms and game identities are distinct; Jar homonyms require mechanics evidence."
+    },
+    {
+      "pointer": "/regionalVariation",
+      "status": "supported_historical_context",
+      "limitation": "PDF printed/page numbering differs from zero-based indices; producer page8 corresponds to index7 for variants."
+    },
+    {
+      "pointer": "/translation",
+      "status": "properly_held",
+      "limitation": "No native-language review completed."
+    },
+    {
+      "pointer": "/rejectedInferences",
+      "status": "appropriate",
+      "limitation": "Historical male-only descriptions, ancient-origin assertions and broad popularity wording are not adopted as current facts."
+    }
+  ],
+  "rightsCheck": {
+    "status": "unknown_held",
+    "note": "Historical page software distribution permission is not a blanket license for source text, photographs or a modern public guide. No media or binaries fetched."
+  },
+  "offlineChecks": {
+    "priorEvidenceHashes": [
+      {
+        "file": "docs/atlas-new-sport-identity-24.md",
+        "expected": "6ec74b481855916dc899f9d1689117ea537ee85e01c9a7bfbd369ae878f57b49",
+        "actual": "6ec74b481855916dc899f9d1689117ea537ee85e01c9a7bfbd369ae878f57b49",
+        "pass": true
+      },
+      {
+        "file": "docs/atlas-global-expansion-20a.json",
+        "expected": "61301466ed7da45404eefa7213dc108c17ea7be0db3b918e6810db6859dd422a",
+        "actual": "61301466ed7da45404eefa7213dc108c17ea7be0db3b918e6810db6859dd422a",
+        "pass": true
+      }
+    ],
+    "reviewPointersResolve": true,
+    "sourceRefsResolve": true,
+    "canonicalIdsNull": true,
+    "producerGatesClosed": true,
+    "indexSnapshot": {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "41afe1e48f53df33a5420133d965dc2a31c0b7b130873ea01a3f35e16794fbee",
+      "rows": 1514
+    },
+    "sources": [
+      {
+        "ref": "PSU",
+        "normalizedUrl": "https://psu.edu.so/cultural-activities/",
+        "computedStagingSourceId": "atlas-url-b8ba8404e684a06a337a",
+        "exactIndexMatches": [
+          "atlas-url-b8ba8404e684a06a337a"
+        ],
+        "indexIdsPass": true,
+        "canonicalSourceId": null,
+        "note": "exact URL reuse only"
+      },
+      {
+        "ref": "LUDII",
+        "normalizedUrl": "https://ludii.games/data.php?gameId=671",
+        "computedStagingSourceId": "atlas-url-5490606ac807c2170df4",
+        "exactIndexMatches": [],
+        "indexIdsPass": true,
+        "canonicalSourceId": null,
+        "note": "not in snapshot; no canonical novelty inference"
+      },
+      {
+        "ref": "DEV",
+        "normalizedUrl": "https://somalishax.com/games",
+        "computedStagingSourceId": "atlas-url-43e8fa086dc85ce131fc",
+        "exactIndexMatches": [],
+        "indexIdsPass": true,
+        "canonicalSourceId": null,
+        "note": "not in snapshot; no canonical novelty inference"
+      },
+      {
+        "ref": "BIT",
+        "normalizedUrl": "https://bitbirr.nl/shaxda-ciyaarta-soomaalida/",
+        "computedStagingSourceId": "atlas-url-a6a7f01476c17115877b",
+        "exactIndexMatches": [],
+        "indexIdsPass": true,
+        "canonicalSourceId": null,
+        "note": "not in snapshot; no canonical novelty inference"
+      },
+      {
+        "ref": "REDSEA",
+        "normalizedUrl": "https://www.redsea-online.com/hibf/2012/DhaxalreebJune2012HIBF12.pdf",
+        "computedStagingSourceId": "atlas-url-a8830dbb9a1992a7c8d8",
+        "exactIndexMatches": [],
+        "indexIdsPass": true,
+        "canonicalSourceId": null,
+        "note": "not in snapshot; no canonical novelty inference"
+      },
+      {
+        "ref": "DAVIES",
+        "normalizedUrl": "https://mogadishuimages.wordpress.com/wp-content/uploads/2016/05/an-introduction-to-shax-a-somali-game2.pdf",
+        "computedStagingSourceId": "atlas-url-5b1f86043f7a904e4d81",
+        "exactIndexMatches": [],
+        "indexIdsPass": true,
+        "canonicalSourceId": null,
+        "note": "not in snapshot; no canonical novelty inference"
+      },
+      {
+        "ref": "JAMA",
+        "normalizedUrl": "https://people.dm.unipi.it/jama/ethno/shax.html",
+        "computedStagingSourceId": "atlas-url-2b4487b11e3a4f4aa15d",
+        "exactIndexMatches": [],
+        "indexIdsPass": true,
+        "canonicalSourceId": null,
+        "note": "not in snapshot; no canonical novelty inference"
+      },
+      {
+        "ref": "ROMA3",
+        "normalizedUrl": "https://arcadia.sba.uniroma3.it/handle/2307/2720",
+        "computedStagingSourceId": "atlas-url-b16b40727b771399bca9",
+        "exactIndexMatches": [],
+        "indexIdsPass": true,
+        "canonicalSourceId": null,
+        "note": "not in snapshot; no canonical novelty inference"
+      },
+      {
+        "ref": "LUDEME",
+        "normalizedUrl": "https://ludeme.eu/",
+        "computedStagingSourceId": "atlas-url-81907e30c90d4b35d2b6",
+        "exactIndexMatches": [],
+        "indexIdsPass": true,
+        "canonicalSourceId": null,
+        "note": "not in snapshot; no canonical novelty inference"
+      }
+    ]
+  },
+  "recommendation": "Accept bounded research classification and provenance only; no public guide, canonical creation/merge or production proposal approval.",
+  "gates": {
+    "canonicalCreationApproved": false,
+    "automaticMergeApproved": false,
+    "productionApproved": false,
+    "importApproved": false,
+    "publicationApproved": false,
+    "mediaApproved": false
+  },
+  "producerEdited": false
+}

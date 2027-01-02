@@ -1,0 +1,41 @@
+{
+  "schemaVersion":1,
+  "batch":259,
+  "producerBatch":258,
+  "status":"partial_QA_selected_packet_controls_pass_official_sources_unavailable",
+  "reviewedAtUtc":"2026-12-20T21:05:08Z",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "productionEligible":false,
+  "producerUnchanged":true,
+  "inputs":[
+    {"path":"docs/atlas-americas-calendar-delta-258.json","sha256":"dd8188cf35c2edd1c23abf4b41bf744c185737ff369e532b64ce3ff01c34e171"},
+    {"path":"docs/atlas-americas-calendar-delta-258.md","sha256":"34a297ab1166850a6f9bdfd43b53d3e5bfa31b5d1fe07615fe987e3762d98396"}
+  ],
+  "checks":[
+    {"area":"source_verification","result":"All three official opens were inaccessible. QA cannot independently confirm the84th edition,20December2026date,18Decemberpublication lead, or transfer from Palermo to Complejo Alfredo Lalor in Pilar. No source-body upgrade accepted; producer observations remain partial heading/homepage/search-level leads."},
+    {"area":"venue_precision","result":"Selected packet distinguishes named complex from localityPilar and older Palermo lead; geocode stays null. Neither exact venue identity nor municipal precision was independently verified. No old16:00time, timezone,UTC or coordinates are transferred to the revised venue."},
+    {"area":"temporal_grain","result":"Producer distinguishes observedAt from sourcePublishedDateLead and eventDateLead. Event state remains unknown; elapsed date does not imply live/completed. No2027rollforward or invented fixtures."},
+    {"area":"viewing","result":"All19G20viewing cases remain unknown, not unavailable; no provider/player/package/inventory/playback claim accepted."},
+    {"area":"retention_export","result":"Selected producer JSON/MD contain minimal original notes and locators, with reuse/publication holds; no source bodies, contacts, media bytes or explicit private payload markers found. This is selected-file review, not repository-wide DLP or legal clearance."},
+    {"area":"request_accounting","result":"Producer ledger arithmetic supports3searches/5opens/4FINDs and explicitly discloses failed followups; historical requests were not replayed. QA made3officialopens, all failed,0queries/0FINDs/0retries. Tool requests are not HTTP/token/cost measurements."}
+  ],
+  "qaRequests":[
+    {"url":"https://pato.org.ar/traslado-de-sede-final-84o-abierto-argentino-de-pato-se-jugara-en-el-complejo-alfredo-lalor-en-pilar/","result":"inaccessible_no_retry"},
+    {"url":"https://pato.org.ar/san-patricio-vs-el-parque-la-gran-final-84o-abierto-argentino-de-pato/","result":"inaccessible_no_retry"},
+    {"url":"https://pato.org.ar/","result":"inaccessible_no_retry"}
+  ],
+  "qaOpenAttempts":3,
+  "qaReadableOpens":0,
+  "qaFailedOpens":3,
+  "qaSearchQueries":0,
+  "qaOpenBudget":3,
+  "terminalDisposition":"Keep this venue-revision/date lead unverified and parked. No further retry or alternative acquisition queued; reopen only on separately supplied authoritative source evidence.",
+  "remainingHolds":["Independent official edition/date/publication confirmation","Exact revised venue and timing","Native identity and translation","Reuse/publication scope","Country-specific viewing"],
+  "canonicalImports":0,
+  "newCanonicalIdentities":0,
+  "completeCountryBaselines":0,
+  "verifiedConsumerWatchLinks":0,
+  "mediaFetches":0,
+  "wholeQuestionClosure":false
+}

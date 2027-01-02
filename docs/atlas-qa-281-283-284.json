@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "atlas-qa-281-283-284",
+  "observedAtUtc": "2026-12-20T22:08:34.307Z",
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "status": "bounded_QA_pass_with_283_editorial_qualification",
+  "overlayOnly": true,
+  "producerHistoryModified": false,
+  "inputs": [
+    {
+      "path": "docs/atlas-bbl-watch-delta-281.json",
+      "sha256": "c42d1c97ee5753924012d30605de3106154d2447a428e5edf9c612411be271da"
+    },
+    {
+      "path": "docs/atlas-bbl-watch-delta-281.md",
+      "sha256": "fd75cef38e8468319bb689c50ef75aebfd45cab13349d6cf334c9d045713f331"
+    },
+    {
+      "path": "docs/atlas-tugofwar-calendar-delta-282.json",
+      "sha256": "f01dd5535044e8f210a08abb29b7b07a56cada4d4dce1eb5fab960236409d9a0"
+    },
+    {
+      "path": "docs/atlas-tugofwar-calendar-delta-282.md",
+      "sha256": "577e5e9d9bfbd54eb85c42c8c6ff09a5e785cb94393cf1577cf2ee4a21dc81a2"
+    },
+    {
+      "path": "docs/atlas-sepaktakraw-guide-facts-283.json",
+      "sha256": "76745ff24094ebe95a24664223b88ad3445577f606047a18f6c1c3b40022659d"
+    },
+    {
+      "path": "docs/atlas-sepaktakraw-guide-facts-283.md",
+      "sha256": "946fb2d7e6776779b44915fcf4d3d3c65d368484c7a14e96264d0cd0c7de4a43"
+    }
+  ],
+  "budget": {
+    "queriesUsed": 0,
+    "maxQueries": 0,
+    "targetedTextOpensUsed": 4,
+    "maxTargetedTextOpens": 4,
+    "findsUsed": 2,
+    "maxFinds": 2,
+    "revision": "Lead expressly authorized two FIND requests on already opened exact revision after first excerpt omitted body/footer; no new opens or queries.",
+    "exhausted": true,
+    "furtherAcquisitionStopped": true
+  },
+  "externalChecks": [
+    {
+      "batch": 281,
+      "url": "https://web.cricket-australia.pulselive.com/terms-conditions",
+      "locator": "Section1 lines25-29",
+      "outcome": "specific_policy_stop_verified",
+      "note": "Prior written permission restrictions corroborate hold. Policy URL only opened; no guide payload, country/provider values or destinations accessed or extracted. Permission not established."
+    },
+    {
+      "batch": 282,
+      "url": "https://tugofwar-twif.org/events/",
+      "locator": "Calendar indoor line5 and outdoor line64",
+      "outcome": "two_parent_candidates_verified",
+      "note": "March2027 Morbegno Italy for indoor; September2027 Caorle Italy for outdoor. Indoor precision stays month."
+    },
+    {
+      "batch": 282,
+      "url": "https://tugofwar-twif.org/2026/09/12/2027-twif-world-outdoor-championships-caorle-italy/",
+      "locator": "Heading line6 and date/place row lines10-11",
+      "outcome": "outdoor_day_range_verified",
+      "note": "23-26September2027 Caorle Italy. Source update clock unestablished; no match/time/timezone inference."
+    },
+    {
+      "batch": 283,
+      "url": "https://en.wikipedia.org/w/index.php?title=Sepak_takraw&oldid=1390309741",
+      "locator": "Revision notice line180; Players373-374; Court343; Net352-355; Ball362; Faults409; footer616-618; old rules reference571",
+      "outcome": "revision_licence_and_secondary_description_verified_with_fact3_qualification",
+      "note": "Exact revision1390309741, edit8December2026 19:05UTC and article-text CC BY-SA4.0 corroborated. Attribution and change notice present locally; no media/linked-rulebook licence inherited. Descriptions remain secondary, not current or competition-adopted rules."
+    }
+  ],
+  "factChecks": [
+    {
+      "id": "ST283-1",
+      "status": "supported_as_secondary_description",
+      "locator": "Players373"
+    },
+    {
+      "id": "ST283-2",
+      "status": "supported_as_secondary_description",
+      "locator": "Court343 and Net352-355"
+    },
+    {
+      "id": "ST283-3",
+      "status": "editorial_qualification_required",
+      "locator": "Ball362",
+      "note": "Source describes synthetic fibre or one woven layer. It does not unambiguously combine both into woven synthetic material. Before editorial acceptance prefer: The article describes a ball made from synthetic fibre. Producer wording left unchanged."
+    },
+    {
+      "id": "ST283-4",
+      "status": "supported_as_secondary_description",
+      "locator": "Players374"
+    },
+    {
+      "id": "ST283-5",
+      "status": "supported_as_secondary_description",
+      "locator": "Faults409"
+    }
+  ],
+  "localChecks": {
+    "jsonParse": "pass",
+    "sixInputHashesRecorded": true,
+    "gates": "pass",
+    "bblRetainedValuesZero": "pass",
+    "twifCandidateCount": 2,
+    "twifPrecisionAndNullFields": "pass",
+    "viewingUnknownPerPacket": 19,
+    "factsCount": 5,
+    "factWordCounts": [
+      15,
+      13,
+      8,
+      9,
+      16
+    ],
+    "factWordCountTotal": 61,
+    "wordCountMethod": "Whitespace-separated facts[].text only",
+    "attributionFieldsPresent": true,
+    "articleTextOnlyLicenceBoundaryPresent": true,
+    "currentRulesNotClaimed": true
+  },
+  "decisions": {
+    "281": "retain_specific_source_policy_hold_zero_rights_credit",
+    "282": "minimal_parent_factual_candidates_pass_reuse_permission_unknown",
+    "283": "four_notes_supported_fact3_editorial_qualification_hold_no_current_rule_claim",
+    "completeResearchCreditAwarded": false
+  },
+  "limits": [
+    "Producer overlap checks were not independently rerun; no exhaustive novelty or canonical reconciliation claim.",
+    "No Cricket Australia guide payload reviewed.",
+    "Exact revision rendered line numbering shifted; semantic sections control locators.",
+    "No official current rules, variant exceptions, native terminology or2027 competition adoption established."
+  ],
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "consumerEligible": false,
+  "databaseWrites": 0,
+  "canonicalImports": 0,
+  "gitActions": 0,
+  "testsRun": 0,
+  "uiActions": 0,
+  "mediaFetches": 0,
+  "outreach": 0,
+  "spend": 0,
+  "viewingCountryStatuses": "19 unknown per packet; no unavailable inference or service/playback proof refresh",
+  "nextAcceptanceNeeds": [
+    "Fact3 editorial correction or more precise support before full five-note acceptance; producer history preserved.",
+    "Separate qualified reuse decision/canonical reconciliation before282 activation.",
+    "Documented permission or qualified clearance before separately authorized281 acquisition.",
+    "Public attribution/share-alike presentation, native terminology, variant/current-rule and competition-adoption reviews remain held."
+  ]
+}

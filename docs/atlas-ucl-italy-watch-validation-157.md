@@ -1,0 +1,13 @@
+# Italy UCL 2026/27 independent QA157
+
+PASS for the bounded announcement and route receipt only; consumer rights and activation HOLD. Zero points/source/event credit, zero complete country baselines, null canonical IDs and all activation gates false. [Structured QA](atlas-ucl-italy-watch-validation-157.json) records hashes, checks and attempts.
+
+Baseline104 hash verified: 00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731. All19 ordered country rows retained; sole IT patch points to /markets/9 and existing Sky/Amazon Prime provider/destination refs. Other18 have no patches and remain unresearched in157. Guide line39/links36/37 reused from fresh104/QA104; exact guide hrefs remain null.
+
+Three independent successful official text opens support the narrow findings: [Sky season page](https://programmi.sky.it/sport/coppe-europee/uefa-champions-league) lines58–64 confirms2026/27 Sky185of203 and future184; [Amazon announcement](https://www.aboutamazon.it/notizie/entertainment/prime-video-rinnova-laccordo-partita-mercoledi-uefa-champions-league-fino-2031) lines389–391 retains2026/27 in the existing cycle and starts Prime19 only2027/28; [Sky seasonal article](https://sport.sky.it/calcio/2026/08/10/serie-a-champions-league-premier-league-bundesliga-programmazione-sky-2026-2027) lines196–198 names NOW for the185-match route. Current Prime18 Wednesday scope is consistent with that cycle boundary and producer receipts. NOW creates no third104provider.
+
+Sky help subscription/device instructions, no-always-Sky-team FAQ and generic185through2031 wording remain producer-attributed, not independently reopened. Future Sky185vs184 discrepancy remains held; no future rollover. Announced allocations/inventory, country service terms, packages, exact selections, replay/highlights/audio and playback remain distinct. No exact entitlement or consumer availability accepted. Italian-language/domain/currency/domestic rights do not grant service access. Competent Italian contractual review remains pending.
+
+Three opens/zero queries/three within-document finds; one literal find had no match and no retry. No transport failures, guide repeats, media, players, login, downloads, contact, spoofing or spend. Python was unavailable for a read-only check; Node completed integrity checks without installation. The mutable run ledger and deepening queue changed during QA; current and producer hashes are both recorded as as-of drift. Other four producer inputs match.
+
+Only this QA pair written; no producer, index, Git, code, UI, database, import, deploy, posts, jobs or canonical identity changes. Public output contains narrow factual metadata only, no source bodies or restricted/private corpus.

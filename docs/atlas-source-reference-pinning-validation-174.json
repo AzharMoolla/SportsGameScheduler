@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "batch": 174,
+  "scope": "Independent offline functional QA of source-reference pinning helper only",
+  "asOf": "2026-12-20T13:15:24.656Z",
+  "result": "pass",
+  "baselineCheckpoint": "5bec37c",
+  "focusedSuite": {
+    "command": "node --test scripts/atlas/pin-source-references.node-test.mjs",
+    "tests": 6,
+    "passed": 6,
+    "failed": 0
+  },
+  "independentControls": [
+    {
+      "name": "reorder and earlier insert preserve ID lookup and request order",
+      "status": "pass"
+    },
+    {
+      "name": "duplicate and missing identities fail including unrequested duplicates",
+      "status": "pass"
+    },
+    {
+      "name": "same bytes hash and pointer identity; whitespace remains significant",
+      "status": "pass"
+    },
+    {
+      "name": "Buffer Uint8Array subview copying later mutation and snapshot divergence",
+      "status": "pass"
+    },
+    {
+      "name": "schema and every index identity validated",
+      "status": "pass"
+    },
+    {
+      "name": "UTF8 BOM malformed JSON and error no echo",
+      "status": "pass"
+    },
+    {
+      "name": "exact byte bound accepted and larger rejected before parsing",
+      "status": "pass"
+    },
+    {
+      "name": "request arrays nonempty valid unique exact and sparse rejected",
+      "status": "pass"
+    },
+    {
+      "name": "unsupported and shared input buffers rejected",
+      "status": "pass"
+    },
+    {
+      "name": "no URL provider original identity nested reference or former-position fallback",
+      "status": "pass"
+    },
+    {
+      "name": "public IDs resolve against exactly the hashed snapshot",
+      "status": "pass"
+    },
+    {
+      "name": "static dependency and capability review",
+      "status": "pass"
+    }
+  ],
+  "helperSha256": "36c23ec700cc686cc5e12f170e3f4ec724ef863dbfbb9460813c2d90dd1ee35e",
+  "publicSourceIndex": {
+    "file": "docs/data/atlas-research-source-index.json",
+    "asOfPolicy": "One locally read Buffer; parsed and independently hashed that same Buffer; no live freshness claim",
+    "byteLength": 2049620,
+    "schemaVersion": 1,
+    "sourceIndexSha256": "2069c225d345fe7c820def4d6d9d343d549f873aa6480158de1f83bc4f870ca4",
+    "references": [
+      {
+        "sourceId": "atlas-url-cad6f50e48de5e734c78",
+        "pointer": "/sources/1536"
+      },
+      {
+        "sourceId": "atlas-url-1178cabd92058e92c840",
+        "pointer": "/sources/589"
+      },
+      {
+        "sourceId": "atlas-url-2d58c0668c499d22e92a",
+        "pointer": "/sources/627"
+      }
+    ]
+  },
+  "privatePayloadRead": false,
+  "sourceCorpusPrinted": false,
+  "producerIntegration": false,
+  "sourceIndexMutation": false,
+  "canonicalPromotion": false,
+  "databaseAccess": false,
+  "networkAccess": false,
+  "jobsAdded": false,
+  "deployed": false,
+  "activation": false,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "publicGitPublicationEligible": true,
+  "baselineChanges": false,
+  "earnedPoints": 0,
+  "spend": 0,
+  "limitations": [
+    "Offline helper only; no producer integration or full repository release validation.",
+    "Identity projection only; source payload schema, rights, country coverage, freshness and canonical entity identity are not established.",
+    "Snapshot protection covers helper copying and later caller mutation; caller must retain its approved source snapshot."
+  ]
+}

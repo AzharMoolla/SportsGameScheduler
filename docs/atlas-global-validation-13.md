@@ -1,0 +1,15 @@
+# Independent global research review13a/13b
+
+All44 lead URLs and staging IDs recomputed with the imported conservative normalizer: zero ID/normalization mismatches. Current1118-group index comparison finds40 new endpoint references and four reused rows, two per part. Producer novelty claims agree. Exact reviewed input hashes and per-row matches are in the companion JSON. All14 ISO/M49 pairs match the saved planning reference; all inspected promotion/completeness flags remain false. No country baseline complete or canonical/provider novelty accepted.
+
+Eight primary opens and zero searches independently sampled:
+
+- [ADESP pelota compilation](https://calendario.adesp.es/federacion/pelota/):4–7February and19–21February2027 youth parent dates supported with unassigned venues and explicit change warning. The footer explicitly reserves database rights and prohibits mass extraction/reuse without authorization. **Additional bulk-acquisition/reuse permission hold** applies to EXP13B-011. Public readability is insufficient; no bulk feed or26 verified-event yield accepted. Individual observation does not approve publication or reuse.
+- [Bizkaia venue calendar](https://www.bizkaiafrontoia.eus/es/pelota/):18December2026 at19:00,19December at15:30,27December at17:15 and2January2027 at17:15 match collector claims. Preserve source-local clock strings without timezone inference. Multi-match festivals are not resolved participant fixtures; taekwondo programme/competition classification remains unverified.
+- [GAA2027 booklet](https://www.gaa.ie/api/images/image/upload/fl_attachment/prd/umdqsbqqaz0qjnnh48yo.pdf): title and21November2026 approval supported. [GAA About](https://www.gaa.ie/the-gaa/about-the-gaa) independently describes32counties and international branches, supporting jurisdiction separate from M49Ireland. No audience claim adopted and no extra fixture table extracted.
+- Namibia concept note: both original and equivalent unencoded-parentheses accesses failed. Approximately36games/7regions remain collector-attributed proposal targets, never completed documentation or cleared photo outputs. Access failure does not invalidate the earlier collector observation.
+- [Mozambique parliamentary PDF](https://www.parlamento.mz/wp-content/uploads/2022/02/Lei-de-Desporto.pdf):38pages with zero readable lines; no effective-current-law finding. [Ministry news](https://www.mec.gov.mz/noticias/?p=505) failed again; historical search-only Ntxuva lead remains held.
+
+The requested status-category directory is Malawi's MOC, not Mozambique. Its31entry/category claim was not independently reopened within the eight-open budget and remains producer-attributed. Loading shells/failed pages are never empty-roster findings. Unselected claims remain collector observations pending later review.
+
+Producer snapshots preserved; rights finding recorded as review overlay. No production/import/publication, market viewing rights, artwork, media, job or database change approved. [Machine receipt](atlas-global-validation-13.json) retains exact limits and evidence.

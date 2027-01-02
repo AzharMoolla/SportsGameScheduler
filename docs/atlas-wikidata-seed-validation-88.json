@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "batch": "88-QA",
+  "reviewer": "independent_bulk88qa20",
+  "reviewedAt": "2026-12-20T09:10:23.5953581Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "producerFile": "docs/atlas-wikidata-seed-pilot-88.json",
+  "producerSha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e",
+  "priorQaFile": "docs/atlas-wikidata-seed-pilot-validation-85.json",
+  "priorQaSha256": "aaf15d02372cbe96e56183c674c7226f51bbe50bc11109f1a4f51def167d24ee",
+  "recommendation": "accept_bounded_community_metadata_receipt_with_label_caveat_only",
+  "wholeQuestionResolved": false,
+  "budget": {
+    "primaryTextOpenCap": 2,
+    "primaryTextOpens": 2,
+    "cachedTextFinds": 1,
+    "searchQueries": 0,
+    "seedQueries": 0,
+    "apiRequests": 0,
+    "retries": 0,
+    "rowCap": 25,
+    "newPurchases": 0,
+    "actualTokenUsage": null,
+    "actualCost": null,
+    "costInterpretation": "Usage and monetary cost unavailable; no efficiency or zero-total-cost claim."
+  },
+  "independentSemantics": [
+    {
+      "url": "https://www.wikidata.org/wiki/Q31629",
+      "locators": ["heading line47", "description lines89,101", "applies-to-property lines136-138"],
+      "finding": "Q31629 is type of sport. Its description cautions against using it with subclass-of P279, and the item identifies P31 as its applicable property.",
+      "verified": true,
+      "originResponseBodyHash": null
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Property:P31",
+      "locators": ["heading line47", "description lines88,108"],
+      "finding": "P31 is instance of: membership of a subject in a type, distinguished explicitly from subclass-of P279.",
+      "verified": true,
+      "originResponseBodyHash": null
+    }
+  ],
+  "queryAudit": {
+    "recordedQuery": "SELECT ?item ?itemLabel WHERE { ?item wdt:P31 wd:Q31629 . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } ORDER BY ?item LIMIT 25",
+    "interpretation": "Direct truthy P31 membership in Q31629, not P279 inheritance or a transitive property path. English labels requested; label service output may fall back to entity IDs.",
+    "queryReexecuted": false,
+    "statementRevisionsRanksAndReferencesIndependentlyChecked": false,
+    "rowMembershipIndependentlyReproduced": false,
+    "httpStatusProducerReported": 200,
+    "httpStatusIndependentlyVerified": false,
+    "responseSha256ProducerReported": "701a70e5f67c40106a5accd9424040205af412890a95b177ded1e028dbd8f479",
+    "rawResponseRetained": false,
+    "responseHashRecomputed": false,
+    "limitation": "A response digest alone is not a raw archive. The original response bytes, binding types and language tags cannot be independently reconstructed or validated from this receipt."
+  },
+  "localRowAudit": {
+    "rows": 25,
+    "uniqueKnowledgeIds": 25,
+    "invalidQids": 0,
+    "entityUrlIdentityMismatches": 0,
+    "producerEnglishTaggedRows": 22,
+    "qidFallbackRows": 3,
+    "qidFallbackIds": ["Q10286812", "Q10290448", "Q10511221"],
+    "fallbackLabelsEqualKnowledgeIds": true,
+    "allFallbackLabelLanguagesNull": true,
+    "nonNullCanonicalSportIds": 0,
+    "rowGateViolations": 0,
+    "topLevelGatesAllFalse": true,
+    "externalIdInterpretation": "QIDs and entity URLs are external knowledge references, never canonical database UUIDs.",
+    "labelCaveat": "The field name englishLabel overstates three values: QID fallbacks are identifiers, not English labels. The 22 en tags are producer-reported metadata, not independent language verification."
+  },
+  "recommendedNonmutatingOverlay": {
+    "status": "recommendation_only_not_applied",
+    "sourcePreconditionSha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e",
+    "joinKey": "knowledgeId",
+    "ruleForEveryRow": "displayLabel = source.englishLabel; englishLabel = source.labelLanguage === 'en' && source.englishLabel !== source.knowledgeId ? source.englishLabel : null; labelStatus = englishLabel === null ? 'qid_fallback' : 'producer_reported_en'; source unchanged",
+    "exactFallbackOverlay": [
+      {"knowledgeId": "Q10286812", "displayLabel": "Q10286812", "englishLabel": null, "labelLanguage": null, "labelStatus": "qid_fallback"},
+      {"knowledgeId": "Q10290448", "displayLabel": "Q10290448", "englishLabel": null, "labelLanguage": null, "labelStatus": "qid_fallback"},
+      {"knowledgeId": "Q10511221", "displayLabel": "Q10511221", "englishLabel": null, "labelLanguage": null, "labelStatus": "qid_fallback"}
+    ],
+    "eligibilityEffect": "None; null canonicals, false gates and zero credit must be retained."
+  },
+  "licenseAssessment": {
+    "priorEvidence": "docs/atlas-wikidata-seed-pilot-validation-85.json",
+    "scope": "CC0 structured entity metadata only; prior license finding carried forward, not re-opened. Current Q31629 footer line297 also states the namespace distinction.",
+    "mediaRightsTransferred": false
+  },
+  "limitations": [
+    "These are community candidates; neither membership nor an entity label validates real-world sporting status or governing authority.",
+    "No fixture coverage, event validity, popularity, completeness, country or location inference.",
+    "No novelty comparison performed; unmatched or collected rows do not earn new-sport credit.",
+    "Producer timestamps describe the earlier collection, not current independently refreshed entity state."
+  ],
+  "canonicalSportId": null,
+  "canonicalEventId": null,
+  "canonicalCompetitionId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "canonicalPromotionEligible": false,
+  "sportValidated": false,
+  "authorityValidated": false,
+  "fixtureValidated": false,
+  "popularityValidated": false,
+  "rightsTransferEligible": false,
+  "newSportsCredited": 0,
+  "earnedPoints": 0,
+  "mutations": "Only the two assigned QA receipt documents; producer immutable. No index, status ledger, DB, UI, git, artwork, media, deployment, outreach or spending operations."
+}

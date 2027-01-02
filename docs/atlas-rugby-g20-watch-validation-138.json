@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "batch": 138,
+  "independentQA": true,
+  "checkedAt": "2026-12-20T11:46:33.325Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "status": "PASS_bounded_research_HOLD_consumer_publication",
+  "producerInputs": [
+    {
+      "file": "docs/atlas-rugby-g20-watch-138.md",
+      "sha256": "6fd4ee4db5a96bb7d3cac557679b3f306b04098854eb52a009dca3541789f5f3"
+    },
+    {
+      "file": "docs/atlas-rugby-g20-watch-138.json",
+      "sha256": "42bf6c2c61faade4c0c539177aa513b58cf6bff00cc2ba41f71dd5284b8389c0"
+    }
+  ],
+  "seedInputChecks": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "observedSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "aa2682a9ab63b86daede791c5b7f93ffb598c523e4f87226aac6b5828bb9583e",
+      "observedSha256": "4ec1e5fcdfee5d165a6f2bbcd5dc34877f604c10a76d0b9d72f92cd76b49a3e5",
+      "matches": false
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "observedSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07",
+      "observedSha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-research-source-index.md",
+      "sha256": "e8d23d34348876ae287396edab96da493660523e32dc91528c743ce618c8d3e3",
+      "observedSha256": "e8d23d34348876ae287396edab96da493660523e32dc91528c743ce618c8d3e3",
+      "matches": true
+    },
+    {
+      "file": "docs/where-to-watch-rights-truth.md",
+      "sha256": "9daa20362c3e288e48cea6437a999cf456e20286ca4854c7f2c22d0afe6cbb31",
+      "observedSha256": "9daa20362c3e288e48cea6437a999cf456e20286ca4854c7f2c22d0afe6cbb31",
+      "matches": true
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "observedSha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "matches": true
+    }
+  ],
+  "inputDriftNote": "All seven seed hashes matched at initial independent check 2026-12-20T11:45:06.135Z. Any final mismatch is mutable-ledger drift, preserved here without rewriting producer.",
+  "sourceIdentityChecks": [
+    {
+      "receipt": "prem-watch",
+      "url": "https://www.premiershiprugby.com/watch",
+      "sourceId": "atlas-url-f94dfd821206d2c140ae",
+      "indexMatches": 0,
+      "indexPointer": null,
+      "idMatches": true
+    },
+    {
+      "receipt": "prem-international-attempt",
+      "url": "https://www.premiershiprugby.com/international",
+      "sourceId": "atlas-url-0559f9b2c3a962dc457d",
+      "indexMatches": 0,
+      "indexPointer": null,
+      "idMatches": true
+    },
+    {
+      "receipt": "flo-season-us",
+      "url": "https://www.florugby.com/articles/16184402-when-does-the-gallagher-prem-rugby-2026-27-season-start",
+      "sourceId": "atlas-url-162a14cb9c57cb217362",
+      "indexMatches": 0,
+      "indexPointer": null,
+      "idMatches": true
+    },
+    {
+      "receipt": "stan-prem",
+      "url": "https://www.stan.com.au/watch/sport/rugby/prem-rugby",
+      "sourceId": "atlas-url-5495d763909155c886bc",
+      "indexMatches": 0,
+      "indexPointer": null,
+      "idMatches": true
+    },
+    {
+      "receipt": "prem-international-broadcasters",
+      "url": "https://www.premrugby.com/international-broadcasters",
+      "sourceId": "atlas-url-d77560717a5e44c26001",
+      "indexMatches": 0,
+      "indexPointer": null,
+      "idMatches": true
+    }
+  ],
+  "sourceIndexObservedCounts": {
+    "originalUrlGroups": 457,
+    "totalUrlGroups": 1913,
+    "newResearchUrls": 1456,
+    "referencedExistingUrls": 72
+  },
+  "checks": {
+    "countryTargets": 19,
+    "unknownConsumerConclusions": 19,
+    "explicitProviderAnnouncedCountryAllocations": 1,
+    "completeCountryBaselines": 0,
+    "verifiedConsumerConclusions": 0,
+    "legalWindowObjectsNull": 21,
+    "activationFalseFieldsChecked": 135,
+    "canonicalIdsNull": true,
+    "scope": "rugby_union_Gallagher_PREM_2026_27_only",
+    "legacyRightsNotCarriedForward": true
+  },
+  "independentTextReceipts": [
+    {
+      "id": "qa138-flo",
+      "url": "https://www.florugby.com/articles/16184402-when-does-the-gallagher-prem-rugby-2026-27-season-start",
+      "evidenceRef": "turn992view0",
+      "locator": "L30-34,L80-82,L91-105",
+      "finding": "Provider explicitly announces US subscriber live access to every regular-season, playoff and final match in 2026/27. General replay/highlight descriptions do not establish exact inventory or retention.",
+      "publishedDate": "2026-09-15",
+      "destinationRole": "information_article_not_direct_playback",
+      "playbackVerified": false
+    },
+    {
+      "id": "qa138-stan",
+      "url": "https://www.stan.com.au/watch/sport/rugby/prem-rugby",
+      "evidenceRef": "turn992view1",
+      "locator": "L9-26,L110-151",
+      "finding": "Generic PREM live/on-demand/package promotion and replay/highlight headings, without exact 2026/27 AU territorial allocation in opened body.",
+      "publishedDate": null,
+      "destinationRole": "competition_service_landing_page_not_verified_player",
+      "playbackVerified": false
+    }
+  ],
+  "bounds": [
+    "Only two provider pages independently reopened; historical producer PREM navigation/error receipts and search attempts not independently replayed.",
+    "Currentness bounded to checkedAt and these bodies. Fixture endpoints do not establish legal rights validity.",
+    "URL IDs are conservative candidates absent from observed index, not canonical identities or new-source credit.",
+    "No absence/unavailability or territorial rights inferred from domains/nationality. No league/sevens mixing or old rights roll-forward.",
+    "Package tier, country eligibility, exact per-match inventory, player, replay/highlight retention and legal windows unverified.",
+    "Public output contains narrow facts and URLs only, no restricted corpus."
+  ],
+  "refreshTriggers": [
+    "Official exact-season international directory becomes readable or broadcaster allocations change.",
+    "Source explicitly enumerates regional countries/exclusions.",
+    "Independent service country restrictions, subscription tier or exact event inventory evidence becomes available.",
+    "Before any consumer publication; recheck destination, live/replay/highlights inventory and entitlement separately.",
+    "New season requires separate evidence; no dates inferred from season fixture endpoints."
+  ],
+  "budget": {
+    "officialTextOpenLimit": 3,
+    "officialTextOpenAttempts": 2,
+    "readableResponses": 2,
+    "searchQueries": 0,
+    "retries": 0,
+    "knownInaccessiblePremRouteAttempts": 0,
+    "media": 0,
+    "players": 0,
+    "downloads": 0,
+    "logins": 0,
+    "contact": 0,
+    "purchases": 0
+  },
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "newCanonicalEntities": 0,
+  "newEventCredit": 0,
+  "newSourceCredit": 0,
+  "mutations": {
+    "producer": false,
+    "index": false,
+    "code": false,
+    "gitOperations": false,
+    "ui": false,
+    "database": false,
+    "jobs": false,
+    "spend": false
+  },
+  "outputsOnly": [
+    "docs/atlas-rugby-g20-watch-validation-138.md",
+    "docs/atlas-rugby-g20-watch-validation-138.json"
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "batch": 168,
+  "kind": "independent_bounded_qa",
+  "observedAt": "2026-12-20T12:54:54.281Z",
+  "verdict": "pass_research_only_with_explicit_holds",
+  "inputs": [
+    {
+      "file": "docs/atlas-table-tennis-watch-168.md",
+      "sha256": "d74a47a2ec27dda19fc33b3e426ecb260f879d6ea34449855e88067f677873ca"
+    },
+    {
+      "file": "docs/atlas-table-tennis-watch-168.json",
+      "sha256": "43d276b6d1597fe264310190fd42b5640eba74f3b8a0fa0595b5351af8ca05ea"
+    },
+    {
+      "file": "docs/data/atlas-market-inventory.json",
+      "sha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a"
+    },
+    {
+      "file": "docs/data/watch-destination-audit-2026-10-08.json",
+      "sha256": "1b70cc271a7cf962a80c4544aadafccaaf42c4c9b975a8654fcd24b8aaee8ef9"
+    },
+    {
+      "file": "docs/data/schedule-sources.json",
+      "sha256": "cca934a386dea3739dd63adbc9f03ebbfd701d49cbf804f0036a7e91b9c076ed"
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e"
+    }
+  ],
+  "attempts": [
+    {
+      "kind": "official_text_open",
+      "url": "https://www.dyn.sport/deinsender/world-table-tennis-bleibt-bei-dyn/",
+      "receipt": "turn1099view0",
+      "result": "readable",
+      "locator": "lines53-74"
+    },
+    {
+      "kind": "official_text_open",
+      "url": "https://www.tv-tokyo.co.jp/sports/smp/articles/2026/12/044424.html",
+      "receipt": "turn1099view1",
+      "result": "readable",
+      "locator": "lines126-175"
+    },
+    {
+      "kind": "offline_cli",
+      "result": "pass",
+      "method": "Node import of shared normalizeUrl; SHA256 UTF-8 normalized URL prefix; local JSON assertions",
+      "networkRequests": 0
+    }
+  ],
+  "qaBudget": {
+    "searchEntries": 0,
+    "textOpens": 2,
+    "maxTextOpens": 2,
+    "readable": 2,
+    "retries": 0,
+    "failedSourceOpens": 0,
+    "shellOpens": 0,
+    "mediaRequests": 0,
+    "billedTokens": null,
+    "billedCost": null
+  },
+  "checks": [
+    {
+      "id": "input_hashes",
+      "result": "pass",
+      "detail": "All four declared local input hashes match."
+    },
+    {
+      "id": "identity_reuse",
+      "result": "pass",
+      "detail": "Existing wtt_live /providers/48 and /rules/48; existing schedule sources src_397ead277b3e and src_7070e333f5a4 at /sources/34 and /sources/35; no new provider or canonical identity."
+    },
+    {
+      "id": "catalogue_not_rights",
+      "result": "pass",
+      "detail": "US,CA,GB,DE,FR,IT,ES are catalogue markets, not rights. Historical audit /results/107 HTTP200 is reachability only."
+    },
+    {
+      "id": "dyn_scope",
+      "result": "pass",
+      "detail": "Publisher announcement supports WTT top-event regional award through 2027, at least ten tournaments/year, table 1 and conditional table 2. German-speaking region remains unexpanded. No exact expiry or all-tables claim accepted."
+    },
+    {
+      "id": "tvtokyo_scope",
+      "result": "pass",
+      "detail": "Historical Finals advert distinguishes Japanese-player matches via U-NEXT from foreign-versus-foreign matches via broadcaster channel. No Japan viewer entitlement, present replay inventory or package inference accepted."
+    },
+    {
+      "id": "date_conflict",
+      "result": "pass_held",
+      "detail": "Headline/body describe December 9-13; event detail says December 8-13. Normalized start/end remain null. Venue and eventId 3255 are unvalidated publisher leads."
+    },
+    {
+      "id": "unreadable_and_shell",
+      "result": "pass_held",
+      "detail": "ITTF Brazil inaccessible/search-only lead not accepted; no Finals inheritance. WTT directory shell grants no inventory. Neither retried."
+    },
+    {
+      "id": "consumer_markets",
+      "result": "pass",
+      "detail": "All 19 policy countries present in order; every allocation/service/package/inventory/live/replay/highlights field unknown; playback not observed; legal windows null and zero complete baselines."
+    },
+    {
+      "id": "url_identity",
+      "result": "pass",
+      "detail": "All four source normalized URLs and staging URL IDs match the shared normalizeUrl implementation, independently executed by CLI."
+    },
+    {
+      "id": "public_export_boundary",
+      "result": "pass_metadata_only",
+      "detail": "Only original short research/QA metadata, source URLs, locators and hashes recorded; no source bodies, corpus or private-policy material copied. Public Git metadata eligibility does not imply product publication or licensing."
+    },
+    {
+      "id": "activation",
+      "result": "pass",
+      "detail": "Zero credit and complete baselines; canonical identities null; production/import/publication/playback/new-job/media flags false."
+    }
+  ],
+  "urlChecks": [
+    {
+      "sourceId": "S168-ITTF",
+      "normalizedUrl": "https://www.ittf.com/2025/09/17/ittf-and-wtt-sign-four-year-broadcast-deal-with-cazetv-in-brazil/",
+      "stagingUrlId": "atlas-url-024e324e79df039b8fb5",
+      "match": true
+    },
+    {
+      "sourceId": "S168-DYN",
+      "normalizedUrl": "https://www.dyn.sport/deinsender/world-table-tennis-bleibt-bei-dyn/",
+      "stagingUrlId": "atlas-url-65fef0596067ed21c111",
+      "match": true
+    },
+    {
+      "sourceId": "S168-TVTOKYO",
+      "normalizedUrl": "https://www.tv-tokyo.co.jp/sports/smp/articles/2026/12/044424.html",
+      "stagingUrlId": "atlas-url-6149f95f95f769d67c69",
+      "match": true
+    },
+    {
+      "sourceId": "S168-WTT-LIVE",
+      "normalizedUrl": "https://www.worldtabletennis.com/livevideo",
+      "stagingUrlId": "atlas-url-76afc789f70796249ed9",
+      "match": true
+    }
+  ],
+  "holds": [
+    "Qualified German/Japanese language and contract review remains pending; this QA does not supply it.",
+    "No enumerated viewer territories, service terms, exact current replay inventory or resolved event-date conflict."
+  ],
+  "sourceBodiesStored": false,
+  "privateMaterialStored": false,
+  "publicGitPublicationEligible": true,
+  "earnedPoints": 0,
+  "completeCountryBaselines": 0,
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "playbackEligible": false,
+  "newPollingJobsApproved": false,
+  "mediaApproved": false
+}

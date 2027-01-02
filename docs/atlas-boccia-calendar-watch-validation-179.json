@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "batch": 179,
+  "title": "Independent QA: Boccia 2027 calendar and viewing research",
+  "status": "accepted_bounded_research_only",
+  "observedAt": "2026-12-20T13:24:34.962Z",
+  "producer": {
+    "path": "docs/atlas-boccia-calendar-watch-179.json",
+    "sha256": "f7509d8f95ac87db137b2cd6be1931e2b14476b7ed59d1696cc0ce18e1056c0b",
+    "markdownPath": "docs/atlas-boccia-calendar-watch-179.md",
+    "markdownSha256": "5026d3efc51e436a3de8e5cf5e8966041fe082cedde6e1d33813995867954dc8",
+    "modifiedByQa": false
+  },
+  "verdict": "PASS for narrow original factual metadata and gap analysis only. Zero objective, baseline, novelty or canonical credit; all product/publication/import/production gates remain closed.",
+  "inputAudit": {
+    "snapshots": [
+      {
+        "path": "docs/atlas-guide-research-02.json",
+        "expectedSha256": "e7736a3ad503d7a16187a7e4324203bf92066e3719798966a397e23cd84a4dd2",
+        "actualSha256": "e7736a3ad503d7a16187a7e4324203bf92066e3719798966a397e23cd84a4dd2",
+        "matches": true
+      },
+      {
+        "path": "docs/data/atlas-taxonomy-review.json",
+        "expectedSha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+        "actualSha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-taxonomy-rules-review-02.json",
+        "expectedSha256": "b496377bcb0140864459b3d34aa01017e3024dc8806ce24316f26b3c14f21077",
+        "actualSha256": "b496377bcb0140864459b3d34aa01017e3024dc8806ce24316f26b3c14f21077",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-watch-rollout-methodology-167.json",
+        "expectedSha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+        "actualSha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+        "matches": true
+      },
+      {
+        "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+        "expectedSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+        "actualSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+        "matches": true
+      },
+      {
+        "path": "docs/data/atlas-coverage-2026-12-17.json",
+        "expectedSha256": "e569a140a2be4db87e2c0cfcc9cd00a537eb5da87e37bc3bbd55930b5a04ec3a",
+        "actualSha256": "e569a140a2be4db87e2c0cfcc9cd00a537eb5da87e37bc3bbd55930b5a04ec3a",
+        "matches": true
+      },
+      {
+        "path": "docs/data/atlas-media-watch-coverage-2026-12-17.json",
+        "expectedSha256": "21732c6d09694ab1bcdc6e8edbd632595e4682581c86f5e3ed020a9ec033d9b0",
+        "actualSha256": "21732c6d09694ab1bcdc6e8edbd632595e4682581c86f5e3ed020a9ec033d9b0",
+        "matches": true
+      }
+    ],
+    "allSevenSnapshotHashesMatch": true,
+    "sourceIndexPath": "docs/data/atlas-research-source-index.json",
+    "sameBufferHashAndPointers": true,
+    "pinningImplementation": "scripts/atlas/pin-source-references.mjs#pinSourceReferences",
+    "pinSelection": "Exact stable source IDs; array positions generated from the same bytes that were hashed",
+    "pins": {
+      "schemaVersion": 1,
+      "sourceIndexSha256": "2069c225d345fe7c820def4d6d9d343d549f873aa6480158de1f83bc4f870ca4",
+      "references": [
+        {
+          "sourceId": "atlas-url-352dacbf1f0a6bec7738",
+          "pointer": "/sources/2046"
+        },
+        {
+          "sourceId": "atlas-url-93c09347c40f8b493c2a",
+          "pointer": "/sources/2044"
+        },
+        {
+          "sourceId": "atlas-url-108835fa477d734cae44",
+          "pointer": "/sources/2045"
+        },
+        {
+          "sourceId": "atlas-url-5a8c48d8fc6004938a11",
+          "pointer": "/sources/2047"
+        }
+      ]
+    },
+    "producerPinsMatch": true,
+    "sourceReferences": [
+      {
+        "sourceId": "atlas-url-352dacbf1f0a6bec7738",
+        "pointer": "/sources/2046",
+        "resolvesToRequestedStableId": true,
+        "url": "https://www.worldboccia.com/events/list/?tribe-bar-date=2026-06-01",
+        "originalSourceIds": [
+          "P3-SRC-0185"
+        ]
+      },
+      {
+        "sourceId": "atlas-url-93c09347c40f8b493c2a",
+        "pointer": "/sources/2044",
+        "resolvesToRequestedStableId": true,
+        "url": "https://www.worldboccia.com/about-boccia/rules/",
+        "originalSourceIds": []
+      },
+      {
+        "sourceId": "atlas-url-108835fa477d734cae44",
+        "pointer": "/sources/2045",
+        "resolvesToRequestedStableId": true,
+        "url": "https://www.worldboccia.com/about-boccia/the-sport/",
+        "originalSourceIds": []
+      },
+      {
+        "sourceId": "atlas-url-5a8c48d8fc6004938a11",
+        "pointer": "/sources/2047",
+        "resolvesToRequestedStableId": true,
+        "url": "https://www.worldboccia.com/wp-content/uploads/2026/04/World-Boccia-Rules-2025-2028-v1.2.1.pdf",
+        "originalSourceIds": []
+      }
+    ]
+  },
+  "identityAudit": {
+    "guidePath": "docs/atlas-guide-research-02.json",
+    "guidePointer": "/entries/1",
+    "guideId": "GUIDE-02-02",
+    "retainedSportCandidate": "SP-0274",
+    "retainedOriginalSource": "P3-SRC-0185",
+    "existingSourceId": "atlas-url-352dacbf1f0a6bec7738",
+    "sourceFamilyOnly": true,
+    "inheritedQueryUsedForNewFixtures": false,
+    "guideCurrentProvider": null,
+    "guideRightsVerified": false,
+    "newObservationUrlLookups": [
+      {
+        "url": "https://www.worldboccia.com/events-list/",
+        "sourceIds": [],
+        "registrationPerformed": false
+      },
+      {
+        "url": "https://www.worldboccia.com/2026/10/26/zagreb-and-astana-confirmed-as-qualification-venues-for-la-2028-paralympics/",
+        "sourceIds": [],
+        "registrationPerformed": false
+      },
+      {
+        "url": "https://www.worldboccia.com/about-boccia/classes/",
+        "sourceIds": [],
+        "registrationPerformed": false
+      }
+    ],
+    "productionInventoryAudit": false,
+    "newIdentityOrProviderOrCanonicalEventCreated": false,
+    "noveltyCredit": 0
+  },
+  "network": {
+    "independent": {
+      "searchEntries": 0,
+      "maxOfficialTextOpenAttempts": 3,
+      "officialTextOpenAttempts": 3,
+      "successfulOfficialTextOpens": 3,
+      "failedOfficialTextOpens": 0,
+      "players": 0,
+      "media": 0
+    },
+    "producerPreserved": {
+      "searchEntries": 1,
+      "officialTextOpenAttempts": 5,
+      "successfulOfficialTextOpens": 4,
+      "failedOfficialTextOpens": 1,
+      "failedClassesUrl": "https://www.worldboccia.com/about-boccia/classes/",
+      "failedClassesRetried": false
+    },
+    "combined": {
+      "searchEntries": 1,
+      "officialTextOpenAttempts": 8,
+      "successfulOfficialTextOpens": 7,
+      "failedOfficialTextOpens": 1
+    },
+    "stoppedAtIndependentCap": true
+  },
+  "officialChecks": [
+    {
+      "attempt": 1,
+      "url": "https://www.worldboccia.com/2026/10/26/zagreb-and-astana-confirmed-as-qualification-venues-for-la-2028-paralympics/",
+      "locator": "date line79; regional window lines102–105; selected country/date corroboration line128",
+      "result": "Official announcement supports the Africa regional championship in Cape Town, South Africa, July 5–12 2027. One city-level date-only parent window; no venue, coordinates, sessions or event-specific eligibility accepted.",
+      "accepted": true,
+      "published": "2026-10-26"
+    },
+    {
+      "attempt": 2,
+      "url": "https://www.worldboccia.com/events-list/",
+      "locator": "lines77–112",
+      "result": "Retrieved events surface still lists three 2026 entries. Its missing 2027 entry does not cancel or contradict the dated 2027 announcement.",
+      "accepted": true
+    },
+    {
+      "attempt": 3,
+      "url": "https://www.worldboccia.com/about-boccia/rules/",
+      "locator": "lines81–93",
+      "result": "English index lists 2025–2028 v1.2.1, updated 23 April 2026; translated v1.1 is separate. Index check does not verify the PDF technical body, event adoption or classification rules.",
+      "accepted": true
+    }
+  ],
+  "calendarAudit": {
+    "sport": "Boccia",
+    "retainedCandidate": "SP-0274",
+    "startDate": "2027-07-05",
+    "endDate": "2027-07-12",
+    "datePrecision": "date_only_parent_window",
+    "hostCity": "Cape Town",
+    "hostCountry": "ZA",
+    "venue": null,
+    "coordinates": null,
+    "timeZone": null,
+    "sessionOrFixtureTimes": null,
+    "eventId": null,
+    "absenceFromStaleCalendarCancels2027": false,
+    "allLaterRevisionsReconciled": false
+  },
+  "classificationAudit": {
+    "rulesIndexOnly": true,
+    "indexedEnglishVersion": "2025–2028 v1.2.1",
+    "indexUpdated": "2026-04-23",
+    "technicalRuleBodyFetched": false,
+    "eventAdoptedRules": null,
+    "currentClassificationVersion": null,
+    "eventSpecificClassesOrGenderDivisions": null,
+    "bc1ToBc4": "Retained sport context from GUIDE-02-02; not a selected event entry list",
+    "bocceOrPetanqueMerged": false,
+    "universalDisabilityEligibilityInferred": false,
+    "beginnerMixedGenderConflict": "Existing guide caveat retained; beginner page not freshly reopened by QA"
+  },
+  "countryAudit": {
+    "obligation": "WATCH100-REQUIRED",
+    "policyRef": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase",
+    "targets": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "targetCount": 19,
+    "distinctTargetCount": 19,
+    "methodologyMatchesPolicy": true,
+    "sourceProvenOverrides": 0,
+    "sharedUnknownDefaults": true,
+    "defaults": "All 19 countries retain unknown live/replay/highlights/audio, destinations, provider/service/package/account, territorial exceptions, rights interval and inventory. Unknown is not unavailable.",
+    "countryCopiesCreated": 0,
+    "completeCountryBaselines": 0,
+    "sourceRightsPlaybackAcceptanceSeparate": true,
+    "videosMenuGlobalPlatformOrHostLocationEstablishRights": false
+  },
+  "export": {
+    "safeOriginalMetadataGit": true,
+    "productPublicationEligible": false,
+    "sourceBodiesStored": false,
+    "sourceTablesStored": false,
+    "mediaStored": false,
+    "remoteRawByteHashClaimed": false,
+    "restrictionEncounteredInThreeRetrievedTexts": false,
+    "policyConclusion": "Only minimal original factual metadata and analysis are accepted. Readability and all-rights-reserved footer do not clear body/table/media redistribution. No broader reuse licence or policy clearance is inferred; if a restriction arises stop and preserve sanitized gaps with opaque private hashes outside Git.",
+    "publicExportGuardStillRequiredBeforePush": true
+  },
+  "holds": [
+    "Exact event/info guide, venue, sessions, hours, event-specific divisions and classification availability remain unknown.",
+    "Current classification authority and event-adopted technical rulebook remain unverified; failed classes URL parked without retry.",
+    "Every country retains unknown access until exact edition, territory, legal interval, service/package/account and content inventory evidence exists.",
+    "Source 48-hour and permitted playback 24-hour checks remain separate; no playback occurred.",
+    "Only original narrow metadata can enter public Git review; no product, import or production promotion."
+  ],
+  "refreshTriggers": [
+    "Official 2027 event calendar or dated revision replacing the 2026-only listing.",
+    "Exact Cape Town event page/info guide confirming date window, venue, programme and classification.",
+    "Accessible official classification authority with identifiable current version; no automatic retry of unchanged failed URL.",
+    "Exact event broadcast guide or rights award defining content, territory, legal interval, package and account terms.",
+    "Exact event live/replay/highlights inventory or a documented service-policy/country exception change."
+  ],
+  "counters": {
+    "earnedCredit": 0,
+    "objectivesCompleted": 0,
+    "countryBaselinesCompleted": 0,
+    "newCanonicalIds": 0
+  },
+  "canonicalIds": null,
+  "publicationEligible": false,
+  "productEligible": false,
+  "importEligible": false,
+  "productionEligible": false,
+  "newPollingJobsApproved": false,
+  "operations": {
+    "writes": [
+      "docs/atlas-boccia-calendar-watch-validation-179.md",
+      "docs/atlas-boccia-calendar-watch-validation-179.json"
+    ],
+    "code": false,
+    "UI": false,
+    "Git": false,
+    "database": false,
+    "import": false,
+    "deploy": false,
+    "spending": false,
+    "media": false,
+    "login": false,
+    "posts": false,
+    "jobs": false
+  },
+  "localVerification": {
+    "method": "Node JSON parse, exact-byte SHA-256, stable-ID same-buffer pinning, retained guide identity and shared-country-default audit; receipt-only task needs no product test.",
+    "incidentalLocalReadFailures": [
+      "One nonexistent guessed local validation filename; no file changed.",
+      "One Windows rg wildcard path rejected; corrected bounded search succeeded."
+    ]
+  }
+}

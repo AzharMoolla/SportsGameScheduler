@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "packetId": "atlas-athletics-source-contract-validation-75",
+  "reviewedAt": "2026-12-17T21:47:28.544Z",
+  "status": "offline_controls_pass_partial_hold_no_current_payload",
+  "scope": "QA75 offline only; static local evidence, no source acquisition or service execution",
+  "producer": {
+    "file": "docs/atlas-athletics-source-contract-75.json",
+    "sha256": "48561f30466b9cfbd9fa4f904cc48b9f452b98bffb4849db45cef6ed252705a6",
+    "document": "docs/atlas-athletics-source-contract-75.md",
+    "documentSha256": "1424daa9aa2286e452c329b5cb53b25c3be5387c4944bf6717744cbe19c13e01",
+    "edited": false,
+    "asOf": "2026-12-17T21:43:04.692Z"
+  },
+  "inputHashAudit": [
+    {
+      "path": "AGENTS.md",
+      "recorded": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+      "current": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+      "match": true
+    },
+    {
+      "path": "AGENT_PROJECT_PLAYBOOK.md",
+      "recorded": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae",
+      "current": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae",
+      "match": true
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "recorded": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+      "current": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+      "match": true
+    },
+    {
+      "path": "supabase/functions/provider-hydrate-world-athletics/index.ts",
+      "recorded": "9dbf6d9713ca881f4d5b0b5f622166f4485a871bb4d614faa508a0a13cc03ad6",
+      "current": "9dbf6d9713ca881f4d5b0b5f622166f4485a871bb4d614faa508a0a13cc03ad6",
+      "match": true
+    },
+    {
+      "path": "worker/official-calendars.ts",
+      "recorded": "1d07eba0c790d7e574f3fdcdccd0c2038c992f6112b5639118490cca2250e1e3",
+      "current": "1d07eba0c790d7e574f3fdcdccd0c2038c992f6112b5639118490cca2250e1e3",
+      "match": true
+    },
+    {
+      "path": "supabase/functions/ics-feed-ingest/index.ts",
+      "recorded": "5c8470c715b980a6e04babc26230b3e05677c8f985b02880f98d4d1b6959f300",
+      "current": "5c8470c715b980a6e04babc26230b3e05677c8f985b02880f98d4d1b6959f300",
+      "match": true
+    },
+    {
+      "path": "src/lib/__tests__/officialCalendars.test.ts",
+      "recorded": "17eb8a496876eaefadaed2f9a7242e5cd1bb2bff505f215eeb750a831fa46f91",
+      "current": "17eb8a496876eaefadaed2f9a7242e5cd1bb2bff505f215eeb750a831fa46f91",
+      "match": true
+    },
+    {
+      "path": "docs/releases/2026-12-16-discord-and-operations-review.md",
+      "recorded": "4b61e81387be150b29313da247f9e1409f62208102d8bf3ec854356977b8a415",
+      "current": "4b61e81387be150b29313da247f9e1409f62208102d8bf3ec854356977b8a415",
+      "match": true
+    },
+    {
+      "path": "scripts/atlas/reconcile-sources.mjs",
+      "recorded": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "current": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "match": true
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "recorded": "db459fa5a751f10f85ba98bae0845f28b9f973c16421826bab0423dc8a4e7ece",
+      "current": "db459fa5a751f10f85ba98bae0845f28b9f973c16421826bab0423dc8a4e7ece",
+      "match": true
+    }
+  ],
+  "inputHashMatchCount": 10,
+  "inputHashCount": 10,
+  "sourceIdentityChecks": [
+    {
+      "url": "https://worldathletics.org/competition/calendar-results",
+      "normalizedUrl": "https://worldathletics.org/competition/calendar-results",
+      "normalizationMatches": true,
+      "computedStagingSourceId": "atlas-url-396ea5912523ff7ac618",
+      "stagingSourceIdMatches": true,
+      "indexSourceIds": [],
+      "indexSourceIdsMatch": true,
+      "canonicalSourceId": null,
+      "allGatesClosed": true
+    },
+    {
+      "url": "https://worldathletics.org/competitions/world-athletics-indoor-tour",
+      "normalizedUrl": "https://worldathletics.org/competitions/world-athletics-indoor-tour",
+      "normalizationMatches": true,
+      "computedStagingSourceId": "atlas-url-a4e570d79280218bbe2d",
+      "stagingSourceIdMatches": true,
+      "indexSourceIds": [],
+      "indexSourceIdsMatch": true,
+      "canonicalSourceId": null,
+      "allGatesClosed": true
+    },
+    {
+      "url": "https://worldathletics.org/competitions/world-athletics-indoor-tour/calendar-results/index",
+      "normalizedUrl": "https://worldathletics.org/competitions/world-athletics-indoor-tour/calendar-results/index",
+      "normalizationMatches": true,
+      "computedStagingSourceId": "atlas-url-dc43ab27ff650794b85e",
+      "stagingSourceIdMatches": true,
+      "indexSourceIds": [],
+      "indexSourceIdsMatch": true,
+      "canonicalSourceId": null,
+      "allGatesClosed": true
+    }
+  ],
+  "localContractChecks": {
+    "providerLegacyNextData": true,
+    "providerRowsPath": "props.pageProps.initialEvents.results",
+    "providerCountPath": "props.pageProps.initialEvents.hits",
+    "noonUtc": "Existing date-only start conversion in toIsoDate; not a recommendation or event-time evidence",
+    "providerDryRun": "Metadata only: handler writes provider_event_sources via upsertProviderEventSource, provider_targets and provider_sync_runs. Not invoked.",
+    "providerFallbackIdentity": "Native id else name:startDate:venue; stability unverified",
+    "workerLegacyAndFlightAlreadyExist": true,
+    "workerContract": "Legacy calendarEvents.parameters/results; Flight initialData.requestParameters/items; season 2026/27, group 3677, 70–150 rows, unique safe-integer IDs and strict date-only meeting ranges",
+    "icsDailyGraceAlreadyExists": true,
+    "icsGrace": "2 minutes for cadence_minutes >= 1440; no new fix or acceptance claimed",
+    "existingCommit": "76b28d4cee59156528ebd117b1755e091c1572f4",
+    "syntheticTestsInspected": true,
+    "testsExecuted": false,
+    "liveDeploymentVerified": false
+  },
+  "acquisitionReview": {
+    "producerAttempts": 2,
+    "producerBodiesAvailable": 0,
+    "independentlyReproduced": false,
+    "conclusion": "Two reported acquisition failures supply no current body, root, row keys, dates, IDs or hash; current payload and parser root cause remain unknown. Historical 16 December failure is not current acceptance evidence."
+  },
+  "controls": {
+    "canonicalProviderIdNull": true,
+    "canonicalSportIdNull": true,
+    "canonicalEventIdsNull": true,
+    "topLevelGatesClosed": true,
+    "sourceGatesClosed": true,
+    "rightsRemainHeld": true,
+    "sourceCurrentnessVerified": false
+  },
+  "budget": {
+    "networkCalls": 0,
+    "serviceCalls": 0,
+    "sourcePayloadFetches": 0,
+    "testMutations": 0,
+    "testsExecuted": 0,
+    "mediaFetches": 0,
+    "spend": 0,
+    "accounts": 0,
+    "outreach": 0,
+    "imports": 0
+  },
+  "wholeQuestionClosed": false,
+  "completed": false,
+  "earnedPoints": 0,
+  "limitations": [
+    "Static review certifies local contract descriptions and safeguards only.",
+    "Producer acquisition receipts were reviewed as attributed reports, not independently replayed.",
+    "No rights, live source compatibility, deployment, scheduled fairness or timing acceptance certified.",
+    "Producer files remain immutable; pending producer QA field is superseded only by this separate receipt."
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "1.0.0",
+  "task": "311",
+  "validationVersion": "311.1",
+  "preparedAt": "2026-12-20T22:54:08.621Z",
+  "outcome": "PASS_PLANNING_WITH_FUTURE_EXECUTION_GATES",
+  "producerPlanVersion": "310.1",
+  "inputs": [
+    {
+      "path": "docs/atlas-sport-affinity-plan-310.json",
+      "sha256": "fb7499e88c68863dcdf713ce7d489705f74d618019c34b7db5e357eebee03e87"
+    },
+    {
+      "path": "docs/atlas-sport-affinity-plan-310.md",
+      "sha256": "5e7282603946d7eaa4b3c47267c99fcb4fa870dc071650132b100d9d12a490c0"
+    }
+  ],
+  "counts": {
+    "subbatches": 12,
+    "uniqueIds": 12,
+    "dependencyReferences": 28,
+    "sizeEstimateTotal": 36,
+    "ownerHypotheses": 3,
+    "acceptedFactualTraits": 0,
+    "acceptedAffinityEdges": 0,
+    "earnedPoints": 0
+  },
+  "checks": [
+    {
+      "id": "QA311-01",
+      "area": "structure",
+      "status": "PASS_PLANNING",
+      "evidence": "12 unique ordered IDs; all sizes, effort, dependencies, acceptance and refresh populated. Dependency DAG resolves to earlier rows."
+    },
+    {
+      "id": "QA311-02",
+      "area": "nonredundancy",
+      "status": "PASS_PLANNING",
+      "evidence": "Distinct identity, provenance, trait, three example pilots, long-tail, score, event/rights, benchmark, corrections and handoff deliverables. Repeated safeguards intentionally shared."
+    },
+    {
+      "id": "QA311-03",
+      "area": "provenance",
+      "status": "PASS_PLANNING",
+      "evidence": "Every trait/edge claim requires native source pointer, URL, revision/effective version, licensing/evidence, observedAt, confidence, claim version and review status. Missing required evidence blocks acceptance."
+    },
+    {
+      "id": "QA311-04",
+      "area": "confidence_versioning",
+      "status": "PASS_PLANNING",
+      "evidence": "Confidence rationale, contradiction and reviewer required in prose. Source observation, source revision and local version separated; immutable supersession/retirement audit and dependent edge suspension explicit."
+    },
+    {
+      "id": "QA311-05",
+      "area": "direction",
+      "status": "PASS_PLANNING",
+      "evidence": "Independent directional review with no automatic reverse/transitive edge; asymmetric acceptance/abstention possible."
+    },
+    {
+      "id": "QA311-06",
+      "area": "scope_differences",
+      "status": "PASS_PLANNING",
+      "evidence": "Format/ruleset/code scope, material differences and union/league separation explicit; family/route/league containers cannot silently stand in for fine identity."
+    },
+    {
+      "id": "QA311-07",
+      "area": "hypotheses",
+      "status": "PASS_PLANNING",
+      "evidence": "All three examples unverified; polo lexical overlap is an explicit negative-control risk. No factual trait/edge accepted."
+    },
+    {
+      "id": "QA311-08",
+      "area": "unknowns",
+      "status": "PASS_PLANNING",
+      "evidence": "Null plus reason/coverage; never zero; no hidden renormalization or incompatible-coverage ranking; abstain/unranked if insufficient."
+    },
+    {
+      "id": "QA311-09",
+      "area": "privacy",
+      "status": "PASS_PLANNING",
+      "evidence": "Explicit supplied likes/follows/preferences only; no covert observation, private event export, autofollow, new persistence or telemetry. Offline inputs synthetic/voluntary, no account data."
+    },
+    {
+      "id": "QA311-10",
+      "area": "separation",
+      "status": "PASS_PLANNING",
+      "evidence": "Affinity, evidence confidence, popularity/audience, event eligibility and current market-specific watch rights separate; no default popularity tiebreak."
+    },
+    {
+      "id": "QA311-11",
+      "area": "random",
+      "status": "PASS_PLANNING",
+      "evidence": "Separate recommendation route leaves true_random pool/probabilities unchanged; sport_balanced_surprise weighting remains disclosed. Matches targeted local random contract."
+    },
+    {
+      "id": "QA311-12",
+      "area": "diversity",
+      "status": "PASS_PLANNING",
+      "evidence": "Bound family repetition; supported long-tail opportunities; raw affinity and slate adjustments separate; no unsupported quota filling."
+    },
+    {
+      "id": "QA311-13",
+      "area": "runtime",
+      "status": "PASS_PLANNING",
+      "evidence": "No runtime LLM, embedding, paid dependency or model required. No jobs, acquisition, spend or automatic activation authorized."
+    },
+    {
+      "id": "QA311-14",
+      "area": "gates",
+      "status": "PASS_PLANNING",
+      "evidence": "Production/import/publication false; zero earned/new programme points; 133/350 unchanged; hard stop unextended; no UI implementation."
+    },
+    {
+      "id": "QA311-15",
+      "area": "benchmark",
+      "status": "PASS_PLANNING",
+      "evidence": "Future blind independent review/adjudication, negative controls, replay and factual zero-tolerance gates. Numeric sample/split/thresholds deferred until pilot, before experiments; no achieved metric."
+    },
+    {
+      "id": "QA311-16",
+      "area": "refresh",
+      "status": "PASS_PLANNING",
+      "evidence": "Identity/rules/source/contradiction/licence/retirement/wrong-reason triggers explicit; event and rights freshness independent; creates no jobs."
+    }
+  ],
+  "nonblockingExecutionNotes": [
+    "REC310-04 permits up to two cricket formats within two directed candidates. Before execution, choose one format pair with both directions or disclose omitted format-specific comparisons; do not imply four directed comparisons were covered.",
+    "REC310-10 must predeclare sample size, split, baseline and numeric relevance/diversity thresholds after pilot evidence and before experiments. Current plan is not an executed benchmark."
+  ],
+  "localContractsRead": [
+    "AGENTS.md",
+    "docs/BENCHMARKS.md",
+    "docs/atlas-random-discovery.md",
+    "docs/atlas-taxonomy-review.md"
+  ],
+  "selfChecks": {
+    "jsonParsed": true,
+    "idsUniqueComplete": true,
+    "dependencyDag": true,
+    "requiredFields": true,
+    "markdownAcceptanceRefreshParity": true,
+    "activationGatesFalse": true,
+    "programmeCountsUnchanged": true,
+    "producerHashesRecorded": true,
+    "runtimeTestsRun": false
+  },
+  "controls": {
+    "production": false,
+    "import": false,
+    "publication": false,
+    "earnedPoints": 0,
+    "newProgrammePoints": 0,
+    "programmeMilestonesUnchanged": 133,
+    "programmePointsUnchanged": 350,
+    "hardStop": "2026-12-20T23:59:25Z",
+    "extendsHardStop": false
+  },
+  "limitations": [
+    "Offline plan consistency only; rules, licences, future provenance, recommendation quality and runtime remain unverified.",
+    "No network, DB, Git/index, runtime tests, UI/media, jobs, spend, outreach or producer edits. Overlay only; producer history preserved."
+  ]
+}

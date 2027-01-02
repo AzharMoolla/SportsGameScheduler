@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "batch": 169,
+  "validationType": "independent_offline_sanitized_gap_receipt_review",
+  "status": "accepted_sanitized_gap_receipt_only_parked_policy_hold",
+  "asOf": "2026-12-20T13:02:14.075Z",
+  "asOfMeaning": "Local file-integrity and receipt-consistency review only; no new external observation or freshness",
+  "reviewedReceipt": {
+    "file": "docs/atlas-underwater-hockey-watch-169.json",
+    "sha256": "d58a4c2993f65ee864168658912b5ea8d83bb3a999d25204dfff26f6cb46f249",
+    "markdownFile": "docs/atlas-underwater-hockey-watch-169.md",
+    "markdownSha256": "0d01f243ca3211ba82850cf2d8472d40cb31ec7b209d77ccafafea605c63935b"
+  },
+  "inputs": [
+    {
+      "file": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "sha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+      "pointers": [
+        "/observations/4"
+      ],
+      "hashMatches": true,
+      "pointersResolve": true
+    },
+    {
+      "file": "docs/atlas-reviewed-event-capsules-validation-84.json",
+      "sha256": "78d01483a50f34b2bf5deffa487b9c9fa113d63c4dec944ba686982dce49d90f",
+      "pointers": [
+        "/acceptedParents/cmas82Elite",
+        "/checks"
+      ],
+      "hashMatches": true,
+      "pointersResolve": true
+    },
+    {
+      "file": "docs/atlas-underwater-hockey-82.json",
+      "sha256": "37a5fcd08b0317a08a8733a8ccaf942b06eb135e17a0aa24bac749eb5157a026",
+      "pointers": [
+        "/parentWindows/0",
+        "/sources/3",
+        "/preflight/masterSport"
+      ],
+      "hashMatches": true,
+      "pointersResolve": true
+    },
+    {
+      "file": "docs/atlas-underwater-hockey-validation-82.json",
+      "sha256": "1d383e1e77f098b57e25d9f2575e5e741e72cc357f74cbca530e4e4759bf3ce5",
+      "pointers": [
+        "/primaryChecks/0",
+        "/excludedMasters"
+      ],
+      "hashMatches": true,
+      "pointersResolve": true
+    },
+    {
+      "file": "docs/atlas-watch-passport-registration-100.json",
+      "sha256": "d8aaec7b8be02b1b43a5e0fa478b82135d9abd8df1a6e6f67cd1f049eb0c1b76",
+      "pointers": [
+        "/parents/4"
+      ],
+      "hashMatches": true,
+      "pointersResolve": true
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "pointers": [
+        "/countryMarketBase"
+      ],
+      "hashMatches": true,
+      "pointersResolve": true
+    },
+    {
+      "file": "docs/atlas-watch-rollout-methodology-167.md",
+      "sha256": "51b458bcdb30e9bbadb2f081e7bc2a26361d79cf51f1c9938e73cce55543a0db",
+      "pointers": [],
+      "hashMatches": true,
+      "pointersResolve": true
+    },
+    {
+      "file": "docs/atlas-watch-rollout-methodology-167.json",
+      "sha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+      "pointers": [
+        "/queue/2"
+      ],
+      "hashMatches": true,
+      "pointersResolve": true
+    },
+    {
+      "file": "docs/data/atlas-source-policy-overrides.json",
+      "sha256": "baaa634cced701c57911b97f04c88d43d1c4b96ed57d61876b5bdbe216c93b8a",
+      "pointers": [],
+      "hashMatches": true,
+      "pointersResolve": true
+    }
+  ],
+  "acceptedScope": "Sanitized original gap/opaque-attempt metadata and existing lineage only. No source-content, rights/access, inventory, country entitlement or playback acceptance.",
+  "subject": {
+    "existingParentRef": "docs/data/atlas-reviewed-event-capsules-84.json#/observations/4",
+    "registrationRef": "docs/atlas-watch-passport-registration-100.json#/parents/4",
+    "originalSourceIdentityRef": "docs/atlas-underwater-hockey-82.json#/sources/3",
+    "datesRef": "docs/data/atlas-reviewed-event-capsules-84.json#/observations/4",
+    "observationIdentity": "research82-cmas-elite-2027",
+    "sourceIdentity": "atlas-url-0017c049a90cef2f802d",
+    "priorIdentityAndDatePrecisionUnchanged": true,
+    "newCanonicalCreated": false,
+    "organizationProvenanceIsNotAlias": true
+  },
+  "checks": {
+    "allNineInputHashesMatch": true,
+    "allDeclaredPointersResolve": true,
+    "existingParentAndRegistrationMatch": true,
+    "priorDatesAndDatePrecisionMatch": true,
+    "exactNineteenSovereignMarketSet": true,
+    "marketTargetPointersMatch": true,
+    "allMarketAccessAndContentFieldsUnknown": true,
+    "allMarketWindowsNull": true,
+    "allPlaybackNotObserved": true,
+    "approvedDestinationAbsent": true,
+    "canonicalIdsAbsent": true,
+    "allProductActivationGatesFalse": true,
+    "zeroCreditAndCompleteBaselines": true,
+    "attemptMetadataOpaque": true,
+    "privateArchiveBytesHashMatches": true,
+    "restrictedAcquisitionRemainsStopped": true
+  },
+  "producerDeclaredAttemptsNotReplayed": {
+    "searchEntries": 2,
+    "officialTextOpens": 3,
+    "readableIncludingPolicy": 2,
+    "textShell": 1,
+    "policyHold": 1,
+    "retries": 0,
+    "attempts": [
+      {
+        "id": "A169-01",
+        "urlSha256": "0017c049a90cef2f802d895931eca895cd471344ca8ad2bfffe644039bbb8d55",
+        "receipt": "turn1100view0",
+        "outcome": "readable",
+        "bodyStored": false
+      },
+      {
+        "id": "A169-02",
+        "urlSha256": "e274e248d3c2cdcb345db6b8db6f315ad2187f932387a5fb5f8808734cd486ff",
+        "receipt": "turn1101view0",
+        "outcome": "text_shell",
+        "bodyStored": false
+      },
+      {
+        "id": "A169-03",
+        "urlSha256": "994aa205880c27f0ac046d20d583c1ed7fc16c5d88ff847133bfeb1883617ff5",
+        "receipt": "turn1101view1",
+        "outcome": "policy_hold",
+        "bodyStored": false
+      }
+    ],
+    "queryAttempts": [
+      {
+        "id": "Q169-01",
+        "querySha256": "a022610eae149423649f411a8cb98c7d3dc1fc98780919a7bd497cb18c3c5c7c",
+        "resultReceipt": "turn1100search0"
+      },
+      {
+        "id": "Q169-02",
+        "querySha256": "2c0d2223d71e15ce2a17945e9aa4b945313b2e5109e759653361548630d75eff",
+        "resultReceipt": "turn1100search1-5"
+      }
+    ],
+    "verificationLimit": "Counts, outcomes, no-source-body declaration and historical receipt locators are producer-declared, not independently replayed. Local structure and consistency only."
+  },
+  "privateArchive": {
+    "path": "C:/Users/azhar/.codex/private-research/silbo-20261220/underwater169/restricted-observations.json",
+    "sha256": "21b54e473b8bc31d3e2cc2e90fc83019e092e2de648f2c3e0b88a5d426371113",
+    "exists": true,
+    "hashMatches": true,
+    "verification": "File bytes hashed only; no payload parsing, printing, redistribution or new private facts exported.",
+    "sourceBodiesStoredProducerDeclaration": false,
+    "sourceBodyAbsenceIndependentlyVerified": false,
+    "hashMeaning": "Private note bytes, not a source-body hash"
+  },
+  "negativeCasesReviewed": [
+    "Generic destination, global branding, host location or institutional provenance cannot establish country entitlement.",
+    "Other editions, years, classes or sports cannot establish this exact parent inventory or rights.",
+    "A readable page, policy response, directory or shell does not prove playback, cancellation or unavailability.",
+    "Unknown remains unresolved, not unavailable; null windows do not grant unrestricted or perpetual rights.",
+    "Dates and date-only parent ranges do not create match clocks, canonical identity or watch rights.",
+    "Unused acquisition allowance and elapsed time do not justify retrying a policy hold."
+  ],
+  "park": {
+    "state": "parked_no_blind_retry",
+    "reopeningRequiresAll": [
+      "Applicable permission or qualified policy review permitting the affected acquisition/export.",
+      "Meaningful exact-edition inventory/guide or country service-policy change."
+    ],
+    "laterRecommendationRequires": "Separately authorized independent legal-window, exact-event/content inventory and playback checks.",
+    "freshness": "Existing 48-hour source and 24-hour playback rules unchanged; failed/shell/policy attempts do not refresh successful inventory proof."
+  },
+  "publicGitPublicationEligible": true,
+  "publicGitEligibilityScope": "This sanitized original validation receipt only; no source republication clearance or product activation.",
+  "canonicalIds": null,
+  "earnedPoints": 0,
+  "newEventsCredited": 0,
+  "completedObjectivesAdded": 0,
+  "completeCountryBaselines": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialEligible": false,
+  "rightsApproved": false,
+  "viewingApproved": false,
+  "playbackEligible": false,
+  "mediaApproved": false,
+  "newPollingJobsApproved": false,
+  "operations": {
+    "networkRequests": 0,
+    "sourceOrPolicyPageOpens": 0,
+    "mediaViews": 0,
+    "privatePayloadParses": 0,
+    "gitActions": 0,
+    "codeChanges": 0,
+    "uiChanges": 0,
+    "databaseReads": 0,
+    "databaseWrites": 0,
+    "imports": 0,
+    "deployments": 0,
+    "spend": 0,
+    "posts": 0,
+    "jobs": 0,
+    "contacts": 0,
+    "writtenFiles": [
+      "docs/atlas-underwater-hockey-watch-validation-169.md",
+      "docs/atlas-underwater-hockey-watch-validation-169.json"
+    ]
+  },
+  "guardLimits": "Only the sanitized pair was authored. No Git staging/push or staged-index guard was performed; any later push requires the existing public-export guard against the actual index. Hash integrity is not source reuse permission or independent source-proof replay."
+}

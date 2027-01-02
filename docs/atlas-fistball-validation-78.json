@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "batch": "atlas-fistball-validation-78",
+  "asOfUtc": "2026-12-17T21:57:19.029Z",
+  "producerAsOfUtc": "2026-12-17T21:53:10.631Z",
+  "status": "independent_QA_pass_bounded_partial_only",
+  "completed": false,
+  "earnedPoints": 0,
+  "newDiscoveryCredit": 0,
+  "producerUnchanged": true,
+  "producerSnapshots": [
+    {"path":"docs/atlas-fistball-78.md","sha256":"b454a9bd42be49fde48e7ab99d0829effbc0b7c7592c44d8fe80ab1d07af5acf"},
+    {"path":"docs/atlas-fistball-78.json","sha256":"23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"}
+  ],
+  "budget": {"primaryTextOpenAttempts":3,"readablePrimaryTextOpens":3,"searchQueries":0,"linkedMediaOpens":0,"binaryDownloads":0},
+  "openedSources": [
+    {"url":"https://ifa.fistball.sport/events/","sourceId":"atlas-url-4084c9a72428f633c4fa","originalSourceIds":["EUR-SRC-017"],"use":"independent acceptance evidence for four date-only rows"},
+    {"url":"https://ifa.fistball.sport/end-of-world-tour/","sourceId":"atlas-url-2671ee12743ce4234cf2","use":"independent decision scope/date and planning limits"},
+    {"url":"https://ifa.fistball.sport/","sourceId":"atlas-url-ba8be87c431a52a94486","use":"opened; homepage claims retained producer-attributed, not required for acceptance"}
+  ],
+  "calendarChecks": [
+    {"observationId":"FISTBALL78-01","result":"pass","locator":"Events lines54–64","startDate":"2027-03-05","endDate":"2027-03-06","locality":"Oberentfelden","countryCode":"SUI","class":"men and women","variant":"indoor"},
+    {"observationId":"FISTBALL78-02","result":"pass","locator":"Events lines66–74; year explicit in title","startDate":"2027-07-22","endDate":"2027-07-25","locality":"Vöcklabruck","countryCode":"AUT","class":"men and women","variant":null},
+    {"observationId":"FISTBALL78-03","result":"pass","locator":"Events lines138–147","startDate":"2027-10-12","endDate":"2027-10-17","locality":"Novo Hamburgo","countryCode":"BRA","class":"men","variant":null},
+    {"observationId":"FISTBALL78-04","result":"pass","locator":"Events lines149–159","startDate":"2027-10-21","endDate":"2027-10-24","locality":"Novo Hamburgo","countryCode":"BRA","class":"men and women; age thresholds unresolved","variant":null}
+  ],
+  "calendarPrecision":"selected date-only parent editions; no fixtures or comprehensive coverage",
+  "decisionCheck": {"result":"pass","publishedDate":"2026-12-11","seriesEndsAfter2026":true,"finals2027ExplicitlyPreserved":true,"julyDatesSource":"Events, not decision","clubWorldCup2028Status":"concept commissioned; proposal due 2027; no accepted edition"},
+  "historicalHostReconciliation": {"priorReferences":["docs/atlas-global-expansion-12b.json","docs/atlas-global-validation-12.json"],"result":"retain historical German withdrawal; current IFA Events establishes Brazilian host and date window; no cancellation inferred"},
+  "integrity": {"producerInputHashesChecked":11,"allMatch":true,"indexCountsAtRead":{"originalUrlGroups":457,"totalUrlGroups":1741,"newResearchUrls":1284,"referencedExistingUrls":58},"normalizedSourceIdsChecked":7,"allIdsMatch":true,"existingIndexSources":3,"absentAtSnapshotSources":4,"absenceImpliesNovelty":false,"gateViolations":0,"allCanonicalIdsNull":true},
+  "producerAttributedUnreopened": ["Downloads page and failed playing-rules SharePoint target","Failed international-schedule SharePoint target","German rulebook effective 2025-04-01 and adopted 2024-12-14 search metadata only","Homepage men's corroboration and women's card discrepancy","Prior guide basic outdoor facts, IMG-004 and Fistball.TV transition"],
+  "holds": ["Latest English rules and competition adoption unresolved; no metadata upgrade","Historical withdrawal remains historical evidence","No event novelty, new canonical identity or added event rows","Rulebook reuse, image/personality/crop and territory/playback permissions unresolved","Producer remains partial, pending-status text unchanged and zero points","Recheck calendar near season start/event use and rules before editorial use"],
+  "canonicalSportId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "editorialApproved": false,
+  "rightsApproved": false,
+  "mediaApproved": false,
+  "viewingApproved": false,
+  "canonicalApproved": false,
+  "sideEffects": {"ui":false,"accounts":false,"spend":false,"outreach":false,"imports":false,"database":false,"jobs":false,"mediaDownloads":false}
+}

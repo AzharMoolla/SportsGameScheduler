@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "batch": 271,
+  "status": "same_head_failed_job_rerun_success",
+  "earnedPoints": 0,
+  "runId": 50681579216,
+  "head": "55ef187c87d59c331c5a75a589a905326fe9a9c8",
+  "firstAttempt": {
+    "passed": 127,
+    "skipped": 1,
+    "failed": 1,
+    "step": "desktop E2E with three workers",
+    "test": "tests/e2e/loaded-contrast.spec.ts:7:5 soccer/program",
+    "error": "browser.newContext: Target page, context or browser has been closed",
+    "evidence": "Chromium GPU mailbox errors followed by signal11 SEGV_MAPERR before contrast assertion"
+  },
+  "conclusionScope": "Browser process failure supported; product/network cause and repeatability not established",
+  "readCalls": 6,
+  "rerunRequestedAtUtc": "2026-12-20T21:30:59Z",
+  "rerunScope": "failed jobs only, same head, no test or product code changes",
+  "attempt2ObservedStatus": "success",
+  "productFixes": 0,
+  "productionEligible": false,
+  "attempt2ObservedAtUtc": "2026-12-20T21:36:48Z",
+  "firstFailureRetained": true
+}

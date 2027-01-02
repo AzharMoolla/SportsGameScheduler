@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I013",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:27:41.728Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "rules": "https://www.worldathletics.org/en/organisation/documents/book-of-rules",
+    "nfhs": "https://nfhs.org/sports/track-field/rules",
+    "m1000": "https://worldathletics.org/records/all-time-toplists/middlelong/1000-metres/outdoor/men/senior",
+    "m2000": "https://worldathletics.org/news/report/hanzekovic-memorial-zagreb-niyonsaba-world-2000m-record",
+    "two": "https://worldathletics.org/records/all-time-toplists/middlelong/two-miles/all/men/senior",
+    "road": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races",
+    "cert": "https://www.worldathletics.org/en/stats/records/certified-roadevents",
+    "mara": "https://www.worldathletics.org/en/disciplines/road-running/marathon",
+    "half": "https://www.worldathletics.org/en/disciplines/road-running/half-marathon",
+    "ultra": "https://iau-ultramarathon.org/iau-championships/",
+    "fifteen": "https://zevenheuvelenloop.nl/nn-zevenheuvelenloop",
+    "paris": "https://harmonie-mutuelle.20kmparis.com/wp-content/uploads/2025/10/reglement-20km-de-paris-2026.pdf#page=1",
+    "berlin": "https://olympiastadion.berlin/en/news/s25-berlin-2026-engl/",
+    "tenmi": "https://www.broadstreetrun.com/Run/",
+    "hour": "https://www.worldathletics.org/news/news/gebrselassies-legend-grows-with-one-hour-run",
+    "xc": "https://www.worldathletics.org/en/disciplines/cross-country/senior-race"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-1a2ad807e046b1be",
+      "sourceLabel": "800 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0267"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "Recognized middle-distance athletics event. Retain indoor and outdoor scope for results and records.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ddccb2fe9d850a6e",
+      "sourceLabel": "1000 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0268"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "m1000"
+      ],
+      "note": "Exact World Athletics senior track toplist supports the distance without implying standard championships.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-12bd4251427c81a6",
+      "sourceLabel": "1500 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0269"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "Recognized championships distance. Keep it distinct from a mile and 1600 metres.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d89ac8bace49bb46",
+      "sourceLabel": "1600 meters",
+      "sourceOccurrences": [
+        "WIKI-OCC-0270"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "nfhs"
+      ],
+      "note": "High-school athletics rules are a regional scope lead. Keep the measured distance separate from mile records.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bac594e11fc634b1",
+      "sourceLabel": "Mile run",
+      "sourceOccurrences": [
+        "WIKI-OCC-0271"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "Preserve exact mile distance. Distinguish track and road course measurement and eligibility.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f5b7babf87b2bbdd",
+      "sourceLabel": "2000 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0272"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "m2000"
+      ],
+      "note": "Federation results support the exact event. Preserve short-track versus outdoor tracks where relevant.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f888108e1c608d45",
+      "sourceLabel": "3000 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0273"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "This occurrence is flat running. Keep it separate from race walks and steeplechase.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5c4153ed8b4bd80e",
+      "sourceLabel": "3200 meters",
+      "sourceOccurrences": [
+        "WIKI-OCC-0274"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "nfhs"
+      ],
+      "note": "High-school athletics rules are a regional scope lead. Distinguish exact 3200 metres and two miles.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e8e97a6fc1dc057d",
+      "sourceLabel": "Two miles",
+      "sourceOccurrences": [
+        "WIKI-OCC-0275"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "two"
+      ],
+      "note": "Federation toplists support the precise imperial distance. Do not substitute a 3200-metre time as an identical event result.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b51967c6c5e0d5f5",
+      "sourceLabel": "Long-distance",
+      "sourceOccurrences": [
+        "WIKI-OCC-0276",
+        "WIKI-OCC-2230"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "rules",
+        "road"
+      ],
+      "note": "Parent grouping spans track, road and other competition formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8571cf5b8d8efa15",
+      "sourceLabel": "5000 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0277"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "Preserve track event identity separate from 5K road races and race walks.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cb9ebacfde61866f",
+      "sourceLabel": "10,000 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0278"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "Preserve track event identity separate from 10K road races and race walks.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a2a3117f65da4078",
+      "sourceLabel": "20,000 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0279"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "hour"
+      ],
+      "note": "Federation historical records report exact track timing over 20,000m. Separate from a 20K road event and from one-hour scoring.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c288fb5cd8f09ee8",
+      "sourceLabel": "Road running",
+      "sourceOccurrences": [
+        "WIKI-OCC-0280"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0317"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "road",
+        "cert"
+      ],
+      "note": "Federation label series and certified courses can be used to identify exact distances and organizers. Neither implies that all races are listed.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c922fc991009c52e",
+      "sourceLabel": "Marathon",
+      "sourceOccurrences": [
+        "WIKI-OCC-0281",
+        "WIKI-OCC-1674"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0318"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "mara",
+        "road"
+      ],
+      "note": "World Athletics event specification and label series are reusable sources. Keep road, race walk and discipline-specific marathon formats separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6e7e229cac49186a",
+      "sourceLabel": "Half marathon",
+      "sourceOccurrences": [
+        "WIKI-OCC-0282"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "half",
+        "road"
+      ],
+      "note": "World Athletics identifies the road distance and its own standards. Keep race walk and other course types separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ebbc72c32ff48dc3",
+      "sourceLabel": "Ultramarathon",
+      "sourceOccurrences": [
+        "WIKI-OCC-0283"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0319"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "ultra"
+      ],
+      "note": "The IAU governs multiple fixed-distance and fixed-time formats. Preserve each format, surface and time-limit scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-85c60f6973b623ee",
+      "sourceLabel": "5K run",
+      "sourceOccurrences": [
+        "WIKI-OCC-0284"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "cert"
+      ],
+      "note": "Certified road course evidence applies to this road branch. Distinguish 5000-metre track results.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fd8f5eae425a2f9d",
+      "sourceLabel": "10K run",
+      "sourceOccurrences": [
+        "WIKI-OCC-0285"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "cert"
+      ],
+      "note": "Certified road course evidence applies to this road branch. Distinguish 10,000-metre track results.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f2a40e7e558da8f2",
+      "sourceLabel": "15K run",
+      "sourceOccurrences": [
+        "WIKI-OCC-0286"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "fifteen"
+      ],
+      "note": "Zevenheuvelenloop supplies an organizer lead for a named 15-kilometre road race.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b7e8abc0c17a070b",
+      "sourceLabel": "20K run",
+      "sourceOccurrences": [
+        "WIKI-OCC-0287"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "paris"
+      ],
+      "note": "Paris edition rules supply an exact road distance and organizer. Preserve edition and measurement.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-411da8de799f4c33",
+      "sourceLabel": "25K run",
+      "sourceOccurrences": [
+        "WIKI-OCC-0288"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "berlin"
+      ],
+      "note": "The Berlin stadium confirms a named race programme. The 25K route remains separate from shorter races run at the same event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-88329af87f1c9e0f",
+      "sourceLabel": "10-mile run",
+      "sourceOccurrences": [
+        "WIKI-OCC-0289"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "tenmi"
+      ],
+      "note": "The Broad Street Run supplies a named organizer and official road distance.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e11e3fb7b7014b4b",
+      "sourceLabel": "One hour run",
+      "sourceOccurrences": [
+        "WIKI-OCC-0290"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "hour"
+      ],
+      "note": "Federation reports fixed-time scoring. Keep it separate from a 20,000-metre split recorded in the same event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2d793dc46680a4aa",
+      "sourceLabel": "Cross country running",
+      "sourceOccurrences": [
+        "WIKI-OCC-0291"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "xc"
+      ],
+      "note": "World Athletics supports the sport and its programme structure. Verify distance and team scoring for each edition.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "10-mile run",
+      "pageUrl": "https://www.broadstreetrun.com/Run/",
+      "creator": null,
+      "description": "Organizer source for the Broad Street Run and its event imagery. Confirm image provenance and reuse.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

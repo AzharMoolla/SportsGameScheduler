@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-17T07:33:15.050Z",
+  "snapshot": {
+    "path": "docs/data/atlas-audience-league-candidates.json",
+    "observedAt": "2026-12-17T07:32:28.193Z",
+    "sha256": "70df8a4d1cf4a3188614f530d17de7c3b3438ea01cab70fceca43ee3c3f88fac",
+    "scope": "read-only public competition catalog name candidates, not approved semantic joins"
+  },
+  "method": "Exact case-sensitive sport and name predicate over supplied public candidate snapshot; never substring-only and never inferred UUID",
+  "entities": [
+    {
+      "researchId": "premier-league",
+      "sport": "soccer",
+      "kind": "league",
+      "predicate": {
+        "sportEquals": "soccer",
+        "nameEqualsAny": [
+          "English Premier League"
+        ]
+      },
+      "matchStatus": "exact_catalog_label_candidates",
+      "catalogCandidates": [
+        {
+          "catalogUuid": "5d12cedd-ba28-4883-8e60-516c2bcc01ce",
+          "providerKey": "thesportsdb",
+          "providerLeagueId": "4328",
+          "name": "English Premier League",
+          "country": "England"
+        }
+      ],
+      "canonicalCompetitionUuid": null,
+      "productionJoinApproved": false,
+      "reason": "Logical research entity may reference multiple provider aliases; no database rows merged or audience summed",
+      "clientCanonicalCandidate": "5d12cedd-ba28-4883-8e60-516c2bcc01ce",
+      "hostedCanonicalFunctionVerified": false,
+      "clientAliasMatch": "single_exact_label_or_unresolved"
+    },
+    {
+      "researchId": "formula-1",
+      "sport": "motorsport",
+      "kind": "series",
+      "predicate": {
+        "sportEquals": "motorsport",
+        "nameEqualsAny": [
+          "Formula 1"
+        ]
+      },
+      "matchStatus": "exact_catalog_label_candidates",
+      "catalogCandidates": [
+        {
+          "catalogUuid": "a6d061b4-4500-4040-8988-97d883a7426e",
+          "providerKey": "thesportsdb",
+          "providerLeagueId": "4370",
+          "name": "Formula 1",
+          "country": "Worldwide"
+        },
+        {
+          "catalogUuid": "73ad74c7-a473-4d0b-921d-7e8771130b63",
+          "providerKey": "apisports_formula1",
+          "providerLeagueId": "f1",
+          "name": "Formula 1",
+          "country": null
+        }
+      ],
+      "canonicalCompetitionUuid": null,
+      "productionJoinApproved": false,
+      "reason": "Logical research entity may reference multiple provider aliases; no database rows merged or audience summed",
+      "clientCanonicalCandidate": "a6d061b4-4500-4040-8988-97d883a7426e",
+      "hostedCanonicalFunctionVerified": false,
+      "clientAliasMatch": "reviewed_helper_pair"
+    },
+    {
+      "researchId": "nfl",
+      "sport": "american_football",
+      "kind": "league",
+      "predicate": {
+        "sportEquals": "american_football",
+        "nameEqualsAny": [
+          "NFL"
+        ]
+      },
+      "matchStatus": "exact_catalog_label_candidates",
+      "catalogCandidates": [
+        {
+          "catalogUuid": "56532587-f612-4f12-9912-126af4ea38a7",
+          "providerKey": "apisports",
+          "providerLeagueId": "nfl:1",
+          "name": "NFL",
+          "country": "USA"
+        },
+        {
+          "catalogUuid": "b17488a4-3f70-42d3-a39a-89475287af54",
+          "providerKey": "thesportsdb",
+          "providerLeagueId": "4391",
+          "name": "NFL",
+          "country": "United States"
+        }
+      ],
+      "canonicalCompetitionUuid": null,
+      "productionJoinApproved": false,
+      "reason": "Logical research entity may reference multiple provider aliases; no database rows merged or audience summed",
+      "clientCanonicalCandidate": "b17488a4-3f70-42d3-a39a-89475287af54",
+      "hostedCanonicalFunctionVerified": false,
+      "clientAliasMatch": "reviewed_helper_pair"
+    },
+    {
+      "researchId": "nba",
+      "sport": "basketball",
+      "kind": "league",
+      "predicate": {
+        "sportEquals": "basketball",
+        "nameEqualsAny": [
+          "NBA"
+        ]
+      },
+      "matchStatus": "exact_catalog_label_candidates",
+      "catalogCandidates": [
+        {
+          "catalogUuid": "7fd390bc-3565-44df-accc-d0709044f842",
+          "providerKey": "apisports",
+          "providerLeagueId": "basketball:12",
+          "name": "NBA",
+          "country": "USA"
+        },
+        {
+          "catalogUuid": "38fc07a2-08ea-4fc9-ab02-f72ee1daf464",
+          "providerKey": "thesportsdb",
+          "providerLeagueId": "4387",
+          "name": "NBA",
+          "country": "United States"
+        }
+      ],
+      "canonicalCompetitionUuid": null,
+      "productionJoinApproved": false,
+      "reason": "Logical research entity may reference multiple provider aliases; no database rows merged or audience summed",
+      "clientCanonicalCandidate": "38fc07a2-08ea-4fc9-ab02-f72ee1daf464",
+      "hostedCanonicalFunctionVerified": false,
+      "clientAliasMatch": "reviewed_helper_pair"
+    },
+    {
+      "researchId": "icc-mens-cricket-world-cup",
+      "sport": "cricket",
+      "kind": "tournament",
+      "predicate": {
+        "sportEquals": "cricket",
+        "nameEqualsAny": []
+      },
+      "matchStatus": "unresolved_not_in_name_candidate_snapshot",
+      "catalogCandidates": [],
+      "canonicalCompetitionUuid": null,
+      "productionJoinApproved": false,
+      "reason": "No matching candidate returned; this is not proof of complete database absence",
+      "clientCanonicalCandidate": null,
+      "hostedCanonicalFunctionVerified": false,
+      "clientAliasMatch": "single_exact_label_or_unresolved"
+    },
+    {
+      "researchId": "cfl",
+      "sport": "american_football",
+      "kind": "league",
+      "predicate": {
+        "sportEquals": "american_football",
+        "nameEqualsAny": [
+          "CFL"
+        ]
+      },
+      "matchStatus": "exact_catalog_label_candidates",
+      "catalogCandidates": [
+        {
+          "catalogUuid": "ab43b85b-3709-4f49-b754-45cb242a86a2",
+          "providerKey": "thesportsdb",
+          "providerLeagueId": "4405",
+          "name": "CFL",
+          "country": "Canada"
+        }
+      ],
+      "canonicalCompetitionUuid": null,
+      "productionJoinApproved": false,
+      "reason": "Logical research entity may reference multiple provider aliases; no database rows merged or audience summed",
+      "clientCanonicalCandidate": "ab43b85b-3709-4f49-b754-45cb242a86a2",
+      "hostedCanonicalFunctionVerified": false,
+      "clientAliasMatch": "single_exact_label_or_unresolved"
+    },
+    {
+      "researchId": "nhl",
+      "sport": "hockey",
+      "kind": "league",
+      "predicate": {
+        "sportEquals": "hockey",
+        "nameEqualsAny": [
+          "NHL"
+        ]
+      },
+      "matchStatus": "exact_catalog_label_candidates",
+      "catalogCandidates": [
+        {
+          "catalogUuid": "dd9ba800-4869-4d79-aa9b-e1adb1f37772",
+          "providerKey": "apisports",
+          "providerLeagueId": "hockey:57",
+          "name": "NHL",
+          "country": "USA"
+        },
+        {
+          "catalogUuid": "04bc99e4-9123-4319-b576-c09e6a2b9a20",
+          "providerKey": "thesportsdb",
+          "providerLeagueId": "4380",
+          "name": "NHL",
+          "country": "International"
+        }
+      ],
+      "canonicalCompetitionUuid": null,
+      "productionJoinApproved": false,
+      "reason": "Logical research entity may reference multiple provider aliases; no database rows merged or audience summed",
+      "clientCanonicalCandidate": "04bc99e4-9123-4319-b576-c09e6a2b9a20",
+      "hostedCanonicalFunctionVerified": false,
+      "clientAliasMatch": "reviewed_helper_pair"
+    },
+    {
+      "researchId": "mlb",
+      "sport": "baseball",
+      "kind": "league",
+      "predicate": {
+        "sportEquals": "baseball",
+        "nameEqualsAny": [
+          "MLB"
+        ]
+      },
+      "matchStatus": "exact_catalog_label_candidates",
+      "catalogCandidates": [
+        {
+          "catalogUuid": "79831874-7e55-4cc0-89a0-3007df257d8b",
+          "providerKey": "apisports",
+          "providerLeagueId": "baseball:1",
+          "name": "MLB",
+          "country": "USA"
+        },
+        {
+          "catalogUuid": "e7d30a9d-6cdc-4586-8800-eefd14270142",
+          "providerKey": "thesportsdb",
+          "providerLeagueId": "4424",
+          "name": "MLB",
+          "country": "United States"
+        }
+      ],
+      "canonicalCompetitionUuid": null,
+      "productionJoinApproved": false,
+      "reason": "Logical research entity may reference multiple provider aliases; no database rows merged or audience summed",
+      "clientCanonicalCandidate": "e7d30a9d-6cdc-4586-8800-eefd14270142",
+      "hostedCanonicalFunctionVerified": false,
+      "clientAliasMatch": "reviewed_helper_pair"
+    },
+    {
+      "researchId": "mls",
+      "sport": "soccer",
+      "kind": "league",
+      "predicate": {
+        "sportEquals": "soccer",
+        "nameEqualsAny": [
+          "American Major League Soccer"
+        ]
+      },
+      "matchStatus": "exact_catalog_label_candidates",
+      "catalogCandidates": [
+        {
+          "catalogUuid": "f0729237-65f7-4b81-a895-f4e49a180beb",
+          "providerKey": "thesportsdb",
+          "providerLeagueId": "4346",
+          "name": "American Major League Soccer",
+          "country": "United States"
+        }
+      ],
+      "canonicalCompetitionUuid": null,
+      "productionJoinApproved": false,
+      "reason": "Logical research entity may reference multiple provider aliases; no database rows merged or audience summed",
+      "clientCanonicalCandidate": "f0729237-65f7-4b81-a895-f4e49a180beb",
+      "hostedCanonicalFunctionVerified": false,
+      "clientAliasMatch": "single_exact_label_or_unresolved"
+    }
+  ],
+  "manualExclusions": [
+    "MLB Spring Training is not MLB regular-season audience scope",
+    "NBA - G League, NBA Cup, NBA W and WNBA are not the seed NBA season cohort",
+    "Scottish Premier League and basketball/rugby Premier League names are not English Premier League",
+    "Formula E is not Formula 1",
+    "Indian Premier League and Rugby/FIFA/basketball/Esports World Cup are not ICC Men's Cricket World Cup"
+  ],
+  "cohortWarnings": [
+    "Combined NBA/NCAA men's basketball survey cannot join exclusively to NBA",
+    "Combined women's basketball survey cannot join exclusively to WNBA",
+    "Golf tours combined cannot join exclusively to one tour",
+    "Recalled whole-game viewing is not per-game audience"
+  ],
+  "productionActivation": false,
+  "clientAliasEvidence": {
+    "path": "supabase/functions/_shared/league-identity.ts",
+    "sha256": "16dc8c59d5f9655c40d0b741b3163e635dc62f2fe7ad5d0423b4ce9b28471259",
+    "pairCount": 5
+  },
+  "hostedState": {
+    "evidence": "Lead read-only hosted inspection reported 2026-12-17; no direct query by this agent",
+    "canonicalLeagueFunction": "absent",
+    "relatedCanonicalTriggerCount": 0,
+    "migrationFile": "supabase/migrations/20261212210001_canonical_league_identity.sql",
+    "migrationAppliedVerified": false,
+    "providerRowsRemainPublic": true,
+    "duplicateProbe": "Lead exact-start/ordered-normalized-participants probe over five alias pairs returned zero next30d groups; bounded result, not universal uniqueness proof"
+  }
+}

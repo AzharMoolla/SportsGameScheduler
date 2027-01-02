@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "batch": "BULK-SEED-85",
+  "asOfUtc": "2026-12-17T22:21:27.695Z",
+  "scope": "Bounded public community knowledge metadata seed feasibility; no production changes",
+  "earnedPoints": 0,
+  "independentQARequired": true,
+  "status": "blocked_semantics_unverified_zero_rows",
+  "budget": {
+    "publicReadOnlyRequestsCap": 3,
+    "attempted": 2,
+    "remainingUnused": 1,
+    "searchQueries": 0,
+    "seedQueryCap": 1,
+    "seedQueriesExecuted": 0,
+    "rowCap": 25,
+    "retries": 0,
+    "stopReason": "Cannot verify Q349/Q31629/P31/P279 meaning; seed eligibility gate remains closed. No retry after inaccessible API request."
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Copyright",
+      "normalizedUrl": "https://www.wikidata.org/wiki/Wikidata:Copyright",
+      "sourceId": "atlas-url-947cab80b60d4805457c",
+      "status": "verified_cc0_structured_data",
+      "evidence": "Official page lines 235 and 244: structured data in main/Property/Lexeme/EntitySchema namespaces under CC0; other namespace text CC BY-SA."
+    },
+    {
+      "method": "GET",
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q349%7CQ31629%7CP31%7CP279&props=labels%7Cdescriptions&languages=en&format=json",
+      "normalizedUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q349%7CQ31629%7CP31%7CP279&props=labels%7Cdescriptions&languages=en&format=json",
+      "sourceId": "atlas-url-6b2d671a6237a55d54d5",
+      "status": "inaccessible_via_web_tool",
+      "evidence": "Tool returned Internal Error: URL not accessible via this tool. Not evidence of origin HTTP status or no matching entities."
+    }
+  ],
+  "semantics": {
+    "Q349": {
+      "verified": false,
+      "label": null
+    },
+    "Q31629": {
+      "verified": false,
+      "label": null
+    },
+    "P31": {
+      "verified": false,
+      "label": null
+    },
+    "P279": {
+      "verified": false,
+      "label": null
+    },
+    "warning": "No type identifier meaning assumed; no inheritance or real-world validity inference."
+  },
+  "query": {
+    "executed": false,
+    "text": null,
+    "url": null,
+    "reason": "No eligible seed query constructed after failed semantics gate"
+  },
+  "localComparison": {
+    "normalizerId": "atlas-taxonomy-review-nfkd-ascii-v1",
+    "normalizerSource": "scripts/atlas/taxonomy-review.mjs",
+    "normalizerExpression": "s=>s.normalize('NFKD').replace(/\\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()",
+    "matchRule": "Exact normalized labels only; master label or alias source_label/existing_label or current label. Archive SP IDs are research references only; absence does not establish novelty.",
+    "masterRows": 745,
+    "aliasRows": 26,
+    "currentRouteLabels": 20,
+    "currentCommunityLabels": 9,
+    "masterNormalizedLabelCount": 745,
+    "comparisonsExecuted": 0,
+    "inputReceipts": [
+      {
+        "path": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+        "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+        "columns": [
+          "id",
+          "label",
+          "status"
+        ]
+      },
+      {
+        "path": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+        "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+        "columns": [
+          "id",
+          "label",
+          "type",
+          "source",
+          "evidence"
+        ]
+      },
+      {
+        "path": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+        "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+        "columns": [
+          "id",
+          "label",
+          "type",
+          "source",
+          "evidence",
+          "status"
+        ]
+      },
+      {
+        "path": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+        "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+        "columns": [
+          "source_label",
+          "candidate_existing_id",
+          "existing_label",
+          "decision_required"
+        ]
+      },
+      {
+        "path": "src/domain/sports.ts",
+        "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35"
+      },
+      {
+        "path": "src/pages/OtherSports.tsx",
+        "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc"
+      },
+      {
+        "path": "docs/data/atlas-research-source-index.json",
+        "sha256": "085593918963bf55ec38478559b3fdfdc74be82af644b451795a42476a50526d"
+      }
+    ]
+  },
+  "sourcePolicy": {
+    "publicStructuredData": "CC0 verified; limited to structured data, not media licensing",
+    "sourceClass": "Community knowledge candidates; not official governing facts",
+    "mediaRights": false,
+    "imagesFetched": 0,
+    "limitations": [
+      "Entity existence does not validate a sport, authority, fixtures, popularity or completeness.",
+      "No country, event, location, inheritance or real-world validity inferred.",
+      "No rules copied. No accounts, spending, outreach, UI, database or job actions.",
+      "QIDs are external knowledge IDs, never database canonical IDs."
+    ]
+  },
+  "gates": {
+    "productionEligible": false,
+    "canonicalPromotionEligible": false,
+    "sportValidated": false,
+    "authorityValidated": false,
+    "fixtureValidated": false,
+    "popularityValidated": false,
+    "rightsTransferEligible": false
+  },
+  "canonicalSportId": null,
+  "canonicalEventId": null,
+  "canonicalCompetitionId": null,
+  "rows": [],
+  "counts": {
+    "returnedRows": 0,
+    "exactMasterMatches": 0,
+    "exactAliasMatches": 0,
+    "exactCurrentLabelMatches": 0,
+    "unmatchedCandidates": 0,
+    "canonicalPromotions": 0
+  },
+  "yieldComparison": {
+    "bulkCollectionYield": 0,
+    "priorComparableMeasuredYield": null,
+    "interpretation": "Zero seed rows collected in two attempted public requests; access failure prevented type verification. No comparison with targeted research throughput and no token/cost efficiency claim."
+  },
+  "reproduction": "Read the exact local inputs and schemas listed above; apply the recorded normalizer only to eligible returned labels. Two exact requested URLs are recorded. Semantics request failed; no seed query, response file, retry or inference. Live future responses may differ."
+}

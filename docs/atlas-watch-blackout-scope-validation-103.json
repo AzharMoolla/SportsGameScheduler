@@ -1,0 +1,1045 @@
+{
+  "schemaVersion": 1,
+  "batch": 103,
+  "reviewer": "independent_offline_checker_not_producer103",
+  "asOf": "2026-12-20T10:22:41.990Z",
+  "status": "PASS_for_reproduction_receipt_ONLY; scoped_blackout_contract_and_activation_HOLD",
+  "earnedPoints": 0,
+  "newProgrammeCredit": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEditionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "gates": {
+    "researchComplete": false,
+    "independentQaAccepted": false,
+    "rightsApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "designAccepted": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "socialActivationEligible": false
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+      "pointer": "whole file",
+      "observedAt": "2026-12-20T10:22:41.990Z"
+    },
+    {
+      "path": "AGENT_PROJECT_PLAYBOOK.md",
+      "sha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae",
+      "pointer": "whole file",
+      "observedAt": "2026-12-20T10:22:41.990Z"
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+      "pointer": "whole file",
+      "observedAt": "2026-12-20T10:22:41.990Z"
+    },
+    {
+      "path": "docs/atlas-watch-blackout-scope-103.md",
+      "sha256": "646ceee51217f9433335c8305f2ddb1cef217358cd8f9fea29e6116f5018bd83",
+      "pointer": "whole file",
+      "observedAt": "2026-12-20T10:22:41.990Z"
+    },
+    {
+      "path": "docs/atlas-watch-blackout-scope-103.json",
+      "sha256": "242592fbd69ba1b4daa699a59cc494f7f0bf26dbf4a1a1aaf3235ffd3a76004a",
+      "pointer": "whole file",
+      "observedAt": "2026-12-20T10:22:41.990Z"
+    },
+    {
+      "path": "scripts/atlas/watch-evidence.mjs",
+      "sha256": "febf1e6f0d250425e8bd16ef0eb12f48fb49cd2f6911f18747ad214649457112",
+      "pointer": "whole file",
+      "observedAt": "2026-12-20T10:22:41.990Z"
+    },
+    {
+      "path": "scripts/atlas/watch-evidence.node-test.mjs",
+      "sha256": "4b0de8b67440ca82e5851db22e543a86ef55e9defc1641dbc9351dba5173a238",
+      "pointer": "whole file",
+      "observedAt": "2026-12-20T10:22:41.990Z"
+    },
+    {
+      "path": "docs/atlas-watch-service-evidence-validation-96.md",
+      "sha256": "b4b5fa5936c0be8d88f6f1366e268c39a663e522de3da4bac34006ca4c277597",
+      "pointer": "whole file",
+      "observedAt": "2026-12-20T10:22:41.990Z"
+    },
+    {
+      "path": "docs/atlas-watch-service-evidence-validation-96.json",
+      "sha256": "57c82e568f5336b7224d3413b1cfbaeb730679bacc3f6b1712a6c69a58e116d9",
+      "pointer": "whole file",
+      "observedAt": "2026-12-20T10:22:41.990Z"
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-94.json",
+      "sha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c",
+      "pointer": "whole file",
+      "observedAt": "2026-12-20T10:22:41.990Z"
+    }
+  ],
+  "producerHashChecks": {
+    "codeAndPriorReceiptsMatched": 4,
+    "total": 4
+  },
+  "reproduction": {
+    "runtime": "v22.19.0",
+    "command": "PowerShell here-string containing the recorded module piped to node --input-type=module -; repository workdir",
+    "script": "import fs from 'node:fs';\nimport assert from 'node:assert/strict';\nimport {resolveWatchEvidence} from './scripts/atlas/watch-evidence.mjs';\nconst p=JSON.parse(fs.readFileSync('docs/atlas-watch-blackout-scope-103.json','utf8'));\nfor(const c of p.cases) assert.deepEqual(resolveWatchEvidence(c.input.rows,c.input.query,c.input.options),c.output,c.id);\nconsole.log('17/17 exact outputs match');",
+    "producerFixedClock": 1797508800000,
+    "producerClockMeaning": "2026-12-17T12:00:00.000Z synthetic evaluation; not20Decemberexternal freshness",
+    "executedCases": 17,
+    "exactMatches": 17,
+    "preservationControls": 11,
+    "preservationPassed": 11,
+    "results": [
+      {
+        "id": "equal-name-distinct-offer",
+        "inputPointer": "/cases/0/input",
+        "producerOutputPointer": "/cases/0/output",
+        "classification": "counterexample",
+        "exactOutputMatches": true,
+        "preservationAssertionPassed": null,
+        "actual": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "unavailable",
+          "destinations": [],
+          "observations": [
+            {
+              "observationId": "blocked-a",
+              "state": "unavailable",
+              "reason": "verified_blackout",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "clear-b",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-b.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "renamed-same-offer",
+        "inputPointer": "/cases/1/input",
+        "producerOutputPointer": "/cases/1/output",
+        "classification": "counterexample",
+        "exactOutputMatches": true,
+        "preservationAssertionPassed": null,
+        "actual": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "verified_destination",
+          "destinations": [
+            {
+              "observationId": "renamed-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Renamed display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "observations": [
+            {
+              "observationId": "blocked-a",
+              "state": "unavailable",
+              "reason": "verified_blackout",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "renamed-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Renamed display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "mixed-country-blocked-row",
+        "inputPointer": "/cases/2/input",
+        "producerOutputPointer": "/cases/2/output",
+        "classification": "scope_ambiguity_reproduced_not_proven_foreign_leak",
+        "exactOutputMatches": true,
+        "preservationAssertionPassed": null,
+        "actual": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "unavailable",
+          "destinations": [],
+          "observations": [
+            {
+              "observationId": "mixed-blackout",
+              "state": "unavailable",
+              "reason": "verified_blackout",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "ca-clear",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "CA independent",
+                  "url": "https://offer-ca.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "one-blackout-plus-unknown",
+        "inputPointer": "/cases/3/input",
+        "producerOutputPointer": "/cases/3/output",
+        "classification": "counterexample",
+        "exactOutputMatches": true,
+        "preservationAssertionPassed": null,
+        "actual": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "unavailable",
+          "destinations": [],
+          "observations": [
+            {
+              "observationId": "blocked-a",
+              "state": "unavailable",
+              "reason": "verified_blackout",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "unknown-b",
+              "state": "unknown",
+              "reason": "service_availability_not_evidenced_for_context",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "one-exclusion-plus-unknown",
+        "inputPointer": "/cases/4/input",
+        "producerOutputPointer": "/cases/4/output",
+        "classification": "counterexample",
+        "exactOutputMatches": true,
+        "preservationAssertionPassed": null,
+        "actual": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "unavailable",
+          "destinations": [],
+          "observations": [
+            {
+              "observationId": "excluded-a",
+              "state": "unavailable",
+              "reason": "service_availability_not_evidenced_for_context",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "unknown-b",
+              "state": "unknown",
+              "reason": "service_availability_not_evidenced_for_context",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "missing-identity-blackout",
+        "inputPointer": "/cases/5/input",
+        "producerOutputPointer": "/cases/5/output",
+        "classification": "counterexample",
+        "exactOutputMatches": true,
+        "preservationAssertionPassed": null,
+        "actual": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "unavailable",
+          "destinations": [],
+          "observations": [
+            {
+              "observationId": "ambiguous-blackout",
+              "state": "unavailable",
+              "reason": "verified_blackout",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "clear-b",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-b.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "exact-offer-block",
+        "inputPointer": "/cases/6/input",
+        "producerOutputPointer": "/cases/6/output",
+        "classification": "preservation_control",
+        "exactOutputMatches": true,
+        "preservationAssertionPassed": true,
+        "actual": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "unavailable",
+          "destinations": [],
+          "observations": [
+            {
+              "observationId": "blocked-a",
+              "state": "unavailable",
+              "reason": "verified_blackout",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "clear-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "distinct-display-alternative",
+        "inputPointer": "/cases/7/input",
+        "producerOutputPointer": "/cases/7/output",
+        "classification": "preservation_control",
+        "exactOutputMatches": true,
+        "preservationAssertionPassed": true,
+        "actual": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "verified_destination",
+          "destinations": [
+            {
+              "observationId": "other",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Other broadcaster",
+                  "url": "https://offer-c.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "observations": [
+            {
+              "observationId": "blocked-a",
+              "state": "unavailable",
+              "reason": "verified_blackout",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "other",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Other broadcaster",
+                  "url": "https://offer-c.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "stale-blackout",
+        "inputPointer": "/cases/8/input",
+        "producerOutputPointer": "/cases/8/output",
+        "classification": "preservation_control",
+        "exactOutputMatches": true,
+        "preservationAssertionPassed": true,
+        "actual": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "verified_destination",
+          "destinations": [
+            {
+              "observationId": "clear-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "observations": [
+            {
+              "observationId": "blocked-a",
+              "state": "unknown",
+              "reason": "stale_or_invalid_source_observation",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "clear-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "expired-blackout",
+        "inputPointer": "/cases/9/input",
+        "producerOutputPointer": "/cases/9/output",
+        "classification": "preservation_control",
+        "exactOutputMatches": true,
+        "preservationAssertionPassed": true,
+        "actual": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "verified_destination",
+          "destinations": [
+            {
+              "observationId": "clear-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "observations": [
+            {
+              "observationId": "blocked-a",
+              "state": "expired",
+              "reason": "rights_expired",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "clear-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "live-blackout-not-replay",
+        "inputPointer": "/cases/10/input",
+        "producerOutputPointer": "/cases/10/output",
+        "classification": "preservation_control",
+        "exactOutputMatches": true,
+        "preservationAssertionPassed": true,
+        "actual": {
+          "market": "CA",
+          "contentKind": "replay",
+          "state": "verified_destination",
+          "destinations": [
+            {
+              "observationId": "replay-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "observations": [
+            {
+              "observationId": "blocked-a",
+              "state": "unknown",
+              "reason": "content_kind_not_evidenced",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "replay-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "GB-ENG-no-context",
+        "inputPointer": "/cases/11/input",
+        "producerOutputPointer": "/cases/11/output",
+        "classification": "preservation_control",
+        "exactOutputMatches": true,
+        "preservationAssertionPassed": true,
+        "actual": {
+          "market": "GB",
+          "contentKind": "live",
+          "state": "verified_destination",
+          "destinations": [
+            {
+              "observationId": "gb-clear",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "observations": [
+            {
+              "observationId": "england-blackout",
+              "state": "unknown",
+              "reason": "subnational_context_required",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "gb-clear",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "GB-ENG-matching-context",
+        "inputPointer": "/cases/12/input",
+        "producerOutputPointer": "/cases/12/output",
+        "classification": "preservation_control",
+        "exactOutputMatches": true,
+        "preservationAssertionPassed": true,
+        "actual": {
+          "market": "GB",
+          "contentKind": "live",
+          "state": "unavailable",
+          "destinations": [],
+          "observations": [
+            {
+              "observationId": "england-blackout",
+              "state": "unavailable",
+              "reason": "verified_blackout",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "gb-clear",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "GB-ENG-other-context",
+        "inputPointer": "/cases/13/input",
+        "producerOutputPointer": "/cases/13/output",
+        "classification": "preservation_control",
+        "exactOutputMatches": true,
+        "preservationAssertionPassed": true,
+        "actual": {
+          "market": "GB",
+          "contentKind": "live",
+          "state": "verified_destination",
+          "destinations": [
+            {
+              "observationId": "gb-clear",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "observations": [
+            {
+              "observationId": "england-blackout",
+              "state": "unknown",
+              "reason": "subnational_not_evidenced",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "gb-clear",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "failed-source-blackout",
+        "inputPointer": "/cases/14/input",
+        "producerOutputPointer": "/cases/14/output",
+        "classification": "preservation_control",
+        "exactOutputMatches": true,
+        "preservationAssertionPassed": true,
+        "actual": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "verified_destination",
+          "destinations": [
+            {
+              "observationId": "clear-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "observations": [
+            {
+              "observationId": "blocked-a",
+              "state": "unknown",
+              "reason": "source_check_failed",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "clear-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "private-blackout",
+        "inputPointer": "/cases/15/input",
+        "producerOutputPointer": "/cases/15/output",
+        "classification": "preservation_control",
+        "exactOutputMatches": true,
+        "preservationAssertionPassed": true,
+        "actual": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "verified_destination",
+          "destinations": [
+            {
+              "observationId": "clear-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "observations": [
+            {
+              "observationId": null,
+              "state": "held",
+              "reason": "non_public_or_invalid"
+            },
+            {
+              "observationId": "clear-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      },
+      {
+        "id": "foreign-country-row-blackout",
+        "inputPointer": "/cases/16/input",
+        "producerOutputPointer": "/cases/16/output",
+        "classification": "preservation_control",
+        "exactOutputMatches": true,
+        "preservationAssertionPassed": true,
+        "actual": {
+          "market": "CA",
+          "contentKind": "live",
+          "state": "verified_destination",
+          "destinations": [
+            {
+              "observationId": "clear-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "observations": [
+            {
+              "observationId": "blocked-a",
+              "state": "unknown",
+              "reason": "territory_unknown_or_not_evidenced",
+              "playbackVerified": false,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": []
+            },
+            {
+              "observationId": "clear-a",
+              "state": "verified_destination",
+              "reason": "reviewed_evidence_not_an_entitlement_guarantee",
+              "playbackVerified": true,
+              "productionImportEligible": false,
+              "sourceUrl": "https://event.example/watch",
+              "platforms": [
+                {
+                  "name": "Shared display",
+                  "url": "https://offer-a.example/live"
+                }
+              ],
+              "accessCost": "unknown",
+              "loginRequired": "unknown"
+            }
+          ],
+          "productionImportEligible": false
+        }
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "identity",
+      "status": "reproduced_and_substantive",
+      "cases": [
+        "equal-name-distinct-offer",
+        "renamed-same-offer",
+        "missing-identity-blackout"
+      ],
+      "codePointer": "scripts/atlas/watch-evidence.mjs:80-85,110",
+      "assessment": "Safe platform display names become blackout keys without binding provider/service/package/destination. A distinct scoped offer is suppressed by equal name, a renamed same offer escapes, and a blackout with missing nested identity suppresses a separately scoped known offer."
+    },
+    {
+      "id": "aggregation",
+      "status": "reproduced_output_semantic_contract_needs_explicit_definition",
+      "cases": [
+        "one-blackout-plus-unknown",
+        "one-exclusion-plus-unknown"
+      ],
+      "codePointer": "scripts/atlas/watch-evidence.mjs:111",
+      "assessment": "Both return unavailable with zero destinations while an alternative remains unknown. This cannot support comprehensive market-wide unavailability. Current implementation does not declare that top-level unavailable is exhaustive; a truthful future contract must specify reviewed-offer unavailable versus unknown/partial aggregate. These are concrete unsafe market-wide interpretations, not a claim that an already-defined exhaustive API contract was violated."
+    },
+    {
+      "id": "mixed-country",
+      "status": "scope_ambiguity_NOT_proven_foreign_market_leak",
+      "cases": [
+        "mixed-country-blocked-row"
+      ],
+      "codePointer": "scripts/atlas/watch-evidence.mjs:80-85",
+      "assessment": "The row explicitly includes bothGBandCA and marks the whole row blocked. Every safe name is collected before per-service scope filtering. No supported offer-specific selector exists. A reviewed row-wide blackout could legitimately suppressCA; a GB-only offer notice should not. Hold unresolved scope; the input cannot prove the intended legal scope."
+    },
+    {
+      "id": "observations",
+      "status": "verified_output_distinction",
+      "assessment": "Raw observations can retain verified_destination after final destinations remove that offer. Consumers require an effective decision layer and must not treat a raw row observation as final permission."
+    }
+  ],
+  "preservationAssessment": "11/11 expected states and destination counts independently asserted: same-offer and matchingGB-ENG block; distinct-label alternative survives; stale/failed/private/expired/foreign-country source blocks rejected; live/replay separated; missing/other regional context does not overblock. These bound future changes, not external rights.",
+  "proposalAssessment": "Stable reviewed offer scope plus per-offer effective results and explicit aggregation is supported as a proposal. Alias equivalence, sameURL/differentpackage, multipleURLs/samepackage, market-completeness, announcement/directory post-blackout behavior need specified semantics and additional tests. No implementation/adapter accepted.",
+  "limitations": [
+    "No network, real playback, source freshness, external rights or consumer entitlement tested.",
+    "Existing full suites not rerun; only exact17case replay and11independent preservation assertions executed.",
+    "Suggested additional regressions are not executed evidence.",
+    "Input byte identity proves snapshot consistency only.",
+    "All producer103 files remain unchanged; gating acceptance is withheld despite reproduction PASS."
+  ],
+  "operations": {
+    "networkRequests": 0,
+    "onlyWrittenPaths": [
+      "docs/atlas-watch-blackout-scope-validation-103.md",
+      "docs/atlas-watch-blackout-scope-validation-103.json"
+    ],
+    "implementationEdits": false,
+    "testEdits": false,
+    "indexWrites": false,
+    "git": false,
+    "ui": false,
+    "database": false,
+    "jobs": false,
+    "accounts": false,
+    "playback": false,
+    "downloads": false,
+    "media": false,
+    "spend": 0
+  }
+}

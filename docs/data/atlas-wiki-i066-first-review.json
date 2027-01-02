@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I066",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:23:44.768Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "prod": "https://www.scca.com/motorsports/road-racing/",
+    "roc": "https://www.raceofchampions.com/this-is-roc/concept/race-of-champions",
+    "raid": "https://www.fia.com/events/fia-world-rally-raid-championship/season-2026/2026-fia-world-rally-raid-championship-w2rc",
+    "cross": "https://www.fia.com/events/european-rallycross-championship/season-2026/fia-european-rallycross-championship",
+    "rally": "https://www.wrc.com/en/misc/about-wrc",
+    "regular": "https://api.fia.com/news/thrr-introduction-fia-historic-regularity-rally",
+    "sport": "https://www.imsa.com/imsa-101",
+    "sprint": "https://www.usacracing.com/rule-book",
+    "stock": "https://www.nascar.com/",
+    "time": "https://globaltimeattack.com/rules/",
+    "pull": "https://ntpapull.com/ntpa-rulebook/",
+    "tour": "https://www.fiatcrworldtour.com/",
+    "truck": "https://www.goodyearfiaetrc.com/",
+    "old": "https://www.fia.com/sites/default/files/appendix_k_2025_online_v20241031_0.pdf",
+    "auto": "https://autorace.jp/internationalguide/en/index.html",
+    "fimRaid": "https://www.fim-moto.com/fileadmin/user_upload/Documents/2026/2026_FIM_W2RC_Sporting_Regulations_260303.pdf",
+    "fim": "https://www.fim-moto.com/en/fim/history-heritage",
+    "end": "https://www.fim-moto.com/en/fim/commissions/enduro",
+    "free": "https://www.fim-moto.com/en/news/news-detail/article/fim-announces-historic-new-fim-freestyle-gp-world-championship",
+    "gp": "https://www.motogp.com/en"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-b4da83c46a86b2f0",
+      "sourceLabel": "Production car racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1560"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "prod"
+      ],
+      "note": "SCCA lists example road-racing classes. Preserve exact homologation, engine and organizer for each championship.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a5ef78353a61228d",
+      "sourceLabel": "Race of Champions",
+      "sourceOccurrences": [
+        "WIKI-OCC-1561"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "roc"
+      ],
+      "note": "Promoter documents an exact event series. Maintain teams, event year and format independently from governing race categories.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dfeecb9f5e5dfbe2",
+      "sourceLabel": "Rally raid",
+      "sourceOccurrences": [
+        "WIKI-OCC-1562",
+        "WIKI-OCC-1597"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0548"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "raid",
+        "fimRaid"
+      ],
+      "note": "FIA and FIM govern distinct vehicle scopes within related race events. Preserve one event identity with independent classifications.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bd194bbce0383d3f",
+      "sourceLabel": "Rallycross",
+      "sourceOccurrences": [
+        "WIKI-OCC-1563"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0550"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "cross"
+      ],
+      "note": "FIA publishes an exact championship programme. Preserve individual regional programs, classes and series names.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d115795a28fbed36",
+      "sourceLabel": "Rallying",
+      "sourceOccurrences": [
+        "WIKI-OCC-1564"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "rally"
+      ],
+      "note": "WRC provides official descriptions and scope. Keep other rally formats and championship IDs distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e5847fc3bea45c14",
+      "sourceLabel": "Regularity rally",
+      "sourceOccurrences": [
+        "WIKI-OCC-1565"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "regular"
+      ],
+      "note": "FIA historic source defines a timed consistency competition. Preserve calendar and classification separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-efa04fd9dcc2eb22",
+      "sourceLabel": "Road racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1566",
+        "WIKI-OCC-1598"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "prod"
+      ],
+      "note": "Course-type umbrella across disciplines and geography. Interpret each organizer and class individually.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f811f6e33b16fc51",
+      "sourceLabel": "Short track motor racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1567"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "stock",
+        "sprint"
+      ],
+      "note": "Track family across open-wheel and stock car programmes. Keep course characteristics and code explicit.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ee31671c6e3847be",
+      "sourceLabel": "Sports car racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1568"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "sport"
+      ],
+      "note": "IMSA documentation covers sanctioned car classes. Preserve governing code and class per event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-90606cfb9cedde59",
+      "sourceLabel": "Sprint car racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1569"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0558"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "sprint"
+      ],
+      "note": "USAC provides named competition rules. Preserve wing, track and series separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fc92e51fc6d940e8",
+      "sourceLabel": "Street racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1570"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Separate sanctioned closed-course competitions from informal term usage. Require exact organizer and event status before listing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e2f9188732930019",
+      "sourceLabel": "Stock car racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1571"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0546"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "stock"
+      ],
+      "note": "NASCAR provides organized series scope. Other jurisdictions and vehicle classes are separately governed.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dcd77b2c0b696533",
+      "sourceLabel": "Time attack",
+      "sourceOccurrences": [
+        "WIKI-OCC-1572"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0553"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "time"
+      ],
+      "note": "Branded series publishes a competition ruleset based on timed laps. Preserve variant, class and edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-72004147f7334622",
+      "sourceLabel": "Tractor pulling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1573"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0564"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "pull"
+      ],
+      "note": "NTPA publishes governing rules. Preserve equipment class and separately scored events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-64bb7231d99af9a9",
+      "sourceLabel": "Tractor race",
+      "sourceOccurrences": [
+        "WIKI-OCC-1574"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "pull"
+      ],
+      "note": "Pulling is a separate discipline. Locate an authoritative organized tractor-race format before linking.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1ef3f1c7be5b07db",
+      "sourceLabel": "Touring car racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1575"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0544"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "tour"
+      ],
+      "note": "TCR World Tour is one governing championship. Maintain historic and national rule scopes independently.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d905fd5745c432c6",
+      "sourceLabel": "Truck racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1576"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0563"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "truck"
+      ],
+      "note": "FIA European organizer documents a named commercial truck championship. Keep pickup and other truck programmes separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5e6c8e3540b36b0d",
+      "sourceLabel": "Vintage racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1577"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "old"
+      ],
+      "note": "FIA Appendix K concerns historic competition scope. Preserve construction era, governing and race rules for each organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8d095a6653166ce0",
+      "sourceLabel": "Wheelstand competition",
+      "sourceOccurrences": [
+        "WIKI-OCC-1578"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Need a dated promoter and exact rules for a named driving exhibition or competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-eccc583cb04e781a",
+      "sourceLabel": "Auto Race",
+      "sourceOccurrences": [
+        "WIKI-OCC-1579"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "auto"
+      ],
+      "note": "Japanese organizer documents the motorcycle sport of Auto Race. Keep separate from general car racing labels.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-13bd0aea63489f9e",
+      "sourceLabel": "Cross-country rally",
+      "sourceOccurrences": [
+        "WIKI-OCC-1581"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fimRaid",
+        "raid"
+      ],
+      "note": "FIA and FIM govern rally-raid class contexts. Preserve links to the precise event and avoid a second entry by alias.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-39bb1636c6dff865",
+      "sourceLabel": "Enduro",
+      "sourceOccurrences": [
+        "WIKI-OCC-1583"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0576"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "end"
+      ],
+      "note": "FIM recognizes a competition discipline. Preserve outdoor, indoor and variant scopes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2822c5a09aff4d9a",
+      "sourceLabel": "Freestyle motocross",
+      "sourceOccurrences": [
+        "WIKI-OCC-1584",
+        "WIKI-OCC-1608"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "free"
+      ],
+      "note": "FIM announces a named governed competition. Store judging and actual events by organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2e553d8a1b114ba0",
+      "sourceLabel": "Grand Prix motorcycle racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1585"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "gp"
+      ],
+      "note": "MotoGP organizer publishes distinct class calendars. Maintain shared weekend and class session scope separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3c1e182c62718fe3",
+      "sourceLabel": "Grasstrack",
+      "sourceOccurrences": [
+        "WIKI-OCC-1586"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "fim"
+      ],
+      "note": "FIM history supplies related sport context. Verify an exact rules and fixtures source for this grass-track discipline.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Truck racing",
+      "pageUrl": "https://www.goodyearfiaetrc.com/",
+      "creator": null,
+      "description": "FIA championship site identifies real race imagery leads. Verify credited photographer and permitted reuse.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

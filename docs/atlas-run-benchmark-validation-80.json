@@ -1,0 +1,2607 @@
+{
+  "schemaVersion": 1,
+  "batch": "atlas-run-benchmark-validation-80",
+  "reviewedAtUtc": "2026-12-17T22:04:01.998Z",
+  "result": "accept_counter_arithmetic_requires_clock_metadata_corrections",
+  "earnedPoints": 0,
+  "wholeObjectivesClosed": 0,
+  "scope": "Independent offline receipt arithmetic, full field mapping and integrity audit; no external source replay or billing verification.",
+  "producer": {
+    "path": "docs/atlas-run-benchmark-80.json",
+    "sha256": "b8a3d30d914be49b35902735aefe90ea87124b420d11390de293fac7d1ca1703",
+    "asOfUtc": "2026-12-17T21:58:22.624Z",
+    "modified": false
+  },
+  "rows": {
+    "count": 28,
+    "expected": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79
+    ],
+    "actual": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79
+    ],
+    "qaReceipts": 28,
+    "wholeChildQuestionClosures": 0
+  },
+  "counterTotals": {
+    "producerOpens": {
+      "sum": 176,
+      "coverage": 26,
+      "denominator": 28,
+      "missingBatches": [
+        69,
+        75
+      ],
+      "matches": true
+    },
+    "producerQueries": {
+      "sum": 62,
+      "coverage": 27,
+      "denominator": 28,
+      "missingBatches": [
+        69
+      ],
+      "matches": true
+    },
+    "qaOpens": {
+      "sum": 63,
+      "coverage": 26,
+      "denominator": 28,
+      "missingBatches": [
+        69,
+        75
+      ],
+      "matches": true
+    },
+    "qaQueries": {
+      "sum": 3,
+      "coverage": 25,
+      "denominator": 28,
+      "missingBatches": [
+        55,
+        69,
+        75
+      ],
+      "matches": true
+    },
+    "producerExplicitFailedOpenResponses": {
+      "sum": 27,
+      "coverage": 13,
+      "denominator": 28,
+      "missingBatches": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        60,
+        69,
+        70,
+        71,
+        72,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "matches": true
+    },
+    "qaExplicitFailedOpenResponses": {
+      "sum": 10,
+      "coverage": 10,
+      "denominator": 28,
+      "missingBatches": [
+        52,
+        54,
+        55,
+        56,
+        59,
+        60,
+        61,
+        66,
+        67,
+        68,
+        69,
+        70,
+        72,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "matches": true
+    }
+  },
+  "fullNumericMappingAudit": [
+    {
+      "batch": 51,
+      "role": "producer",
+      "field": "opens",
+      "value": 9,
+      "pointer": "/budget/primaryTextOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 51,
+      "role": "producer",
+      "field": "openCap",
+      "value": 10,
+      "pointer": "/budget/maximumPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 51,
+      "role": "producer",
+      "field": "queries",
+      "value": 4,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 51,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 4,
+      "pointer": "/budget/maximumQueries",
+      "matches": true
+    },
+    {
+      "batch": 51,
+      "role": "qa",
+      "field": "opens",
+      "value": 3,
+      "pointer": "/budget/actualPrimaryTextOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 51,
+      "role": "qa",
+      "field": "openCap",
+      "value": 3,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 51,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/actualQueries",
+      "matches": true
+    },
+    {
+      "batch": 51,
+      "role": "qa",
+      "field": "queryCap",
+      "value": 1,
+      "pointer": "/budget/maxQueries",
+      "matches": true
+    },
+    {
+      "batch": 51,
+      "role": "qa",
+      "field": "failedOpenResponses",
+      "value": 1,
+      "pointer": "/budget/failedPrimaryTextResponses",
+      "matches": true
+    },
+    {
+      "batch": 52,
+      "role": "producer",
+      "field": "opens",
+      "value": 2,
+      "pointer": "/budget/actualPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 52,
+      "role": "producer",
+      "field": "openCap",
+      "value": 8,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 52,
+      "role": "producer",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/actualQueries",
+      "matches": true
+    },
+    {
+      "batch": 52,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 3,
+      "pointer": "/budget/maxQueries",
+      "matches": true
+    },
+    {
+      "batch": 52,
+      "role": "qa",
+      "field": "opens",
+      "value": 2,
+      "pointer": "/budget/actualPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 52,
+      "role": "qa",
+      "field": "openCap",
+      "value": 2,
+      "pointer": "/budget/maximumPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 52,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/actualQueries",
+      "matches": true
+    },
+    {
+      "batch": 52,
+      "role": "qa",
+      "field": "queryCap",
+      "value": 0,
+      "pointer": "/budget/maximumQueries",
+      "matches": true
+    },
+    {
+      "batch": 53,
+      "role": "producer",
+      "field": "opens",
+      "value": 10,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 53,
+      "role": "producer",
+      "field": "openCap",
+      "value": 10,
+      "pointer": "/budget/maximumPrimaryOpens",
+      "matches": true
+    },
+    {
+      "batch": 53,
+      "role": "producer",
+      "field": "queries",
+      "value": 2,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 53,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 3,
+      "pointer": "/budget/maximumQueries",
+      "matches": true
+    },
+    {
+      "batch": 53,
+      "role": "qa",
+      "field": "opens",
+      "value": 3,
+      "pointer": "/budget/actualPrimaryTextOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 53,
+      "role": "qa",
+      "field": "openCap",
+      "value": 3,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 53,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/queries",
+      "matches": true
+    },
+    {
+      "batch": 53,
+      "role": "qa",
+      "field": "queryCap",
+      "value": 1,
+      "pointer": "/budget/maxQueries",
+      "matches": true
+    },
+    {
+      "batch": 53,
+      "role": "qa",
+      "field": "failedOpenResponses",
+      "value": 2,
+      "pointer": "/budget/failedResponses",
+      "matches": true
+    },
+    {
+      "batch": 54,
+      "role": "producer",
+      "field": "opens",
+      "value": 8,
+      "pointer": "/budget/actualPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 54,
+      "role": "producer",
+      "field": "openCap",
+      "value": 8,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 54,
+      "role": "producer",
+      "field": "queries",
+      "value": 2,
+      "pointer": "/budget/actualQueries",
+      "matches": true
+    },
+    {
+      "batch": 54,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 2,
+      "pointer": "/budget/maxQueries",
+      "matches": true
+    },
+    {
+      "batch": 54,
+      "role": "qa",
+      "field": "opens",
+      "value": 3,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 54,
+      "role": "qa",
+      "field": "openCap",
+      "value": 3,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 54,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 54,
+      "role": "qa",
+      "field": "queryCap",
+      "value": 1,
+      "pointer": "/budget/maxQueries",
+      "matches": true
+    },
+    {
+      "batch": 55,
+      "role": "producer",
+      "field": "opens",
+      "value": 7,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 55,
+      "role": "producer",
+      "field": "openCap",
+      "value": 7,
+      "pointer": "/budget/maximumPrimaryOpens",
+      "matches": true
+    },
+    {
+      "batch": 55,
+      "role": "producer",
+      "field": "queries",
+      "value": 3,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 55,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 3,
+      "pointer": "/budget/maximumQueries",
+      "matches": true
+    },
+    {
+      "batch": 55,
+      "role": "qa",
+      "field": "opens",
+      "value": 2,
+      "pointer": "/freshPrimaryOpens",
+      "matches": true
+    },
+    {
+      "batch": 56,
+      "role": "producer",
+      "field": "opens",
+      "value": 10,
+      "pointer": "/budget/actualPrimaryTextOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 56,
+      "role": "producer",
+      "field": "openCap",
+      "value": 10,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 56,
+      "role": "producer",
+      "field": "queries",
+      "value": 2,
+      "pointer": "/budget/actualQueries",
+      "matches": true
+    },
+    {
+      "batch": 56,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 4,
+      "pointer": "/budget/maxQueries",
+      "matches": true
+    },
+    {
+      "batch": 56,
+      "role": "producer",
+      "field": "failedOpenResponses",
+      "value": 1,
+      "pointer": "/budget/failedResponses",
+      "matches": true
+    },
+    {
+      "batch": 56,
+      "role": "qa",
+      "field": "opens",
+      "value": 4,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 56,
+      "role": "qa",
+      "field": "openCap",
+      "value": 4,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 56,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 56,
+      "role": "qa",
+      "field": "queryCap",
+      "value": 0,
+      "pointer": "/budget/maxQueries",
+      "matches": true
+    },
+    {
+      "batch": 58,
+      "role": "producer",
+      "field": "opens",
+      "value": 8,
+      "pointer": "/budget/actualPrimaryTextOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 58,
+      "role": "producer",
+      "field": "openCap",
+      "value": 8,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 58,
+      "role": "producer",
+      "field": "queries",
+      "value": 2,
+      "pointer": "/budget/actualQueries",
+      "matches": true
+    },
+    {
+      "batch": 58,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 3,
+      "pointer": "/budget/maxQueries",
+      "matches": true
+    },
+    {
+      "batch": 58,
+      "role": "producer",
+      "field": "failedOpenResponses",
+      "value": 3,
+      "pointer": "/budget/failedResponses",
+      "matches": true
+    },
+    {
+      "batch": 58,
+      "role": "qa",
+      "field": "opens",
+      "value": 3,
+      "pointer": "/budget/actualPrimaryTextOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 58,
+      "role": "qa",
+      "field": "openCap",
+      "value": 3,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 58,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/actualQueries",
+      "matches": true
+    },
+    {
+      "batch": 58,
+      "role": "qa",
+      "field": "queryCap",
+      "value": 1,
+      "pointer": "/budget/maxQueries",
+      "matches": true
+    },
+    {
+      "batch": 58,
+      "role": "qa",
+      "field": "failedOpenResponses",
+      "value": 1,
+      "pointer": "/budget/failedResponses",
+      "matches": true
+    },
+    {
+      "batch": 59,
+      "role": "producer",
+      "field": "opens",
+      "value": 11,
+      "pointer": "/budget/primaryTextOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 59,
+      "role": "producer",
+      "field": "openCap",
+      "value": 12,
+      "pointer": "/budget/primaryTextOpenCap",
+      "matches": true
+    },
+    {
+      "batch": 59,
+      "role": "producer",
+      "field": "queries",
+      "value": 2,
+      "pointer": "/budget/queries",
+      "matches": true
+    },
+    {
+      "batch": 59,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 5,
+      "pointer": "/budget/queryCap",
+      "matches": true
+    },
+    {
+      "batch": 59,
+      "role": "producer",
+      "field": "failedOpenResponses",
+      "value": 1,
+      "pointer": "/budget/failedTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 59,
+      "role": "qa",
+      "field": "opens",
+      "value": 3,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 59,
+      "role": "qa",
+      "field": "openCap",
+      "value": 3,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 59,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 59,
+      "role": "qa",
+      "field": "queryCap",
+      "value": 1,
+      "pointer": "/budget/maxSearchQueries",
+      "matches": true
+    },
+    {
+      "batch": 60,
+      "role": "producer",
+      "field": "opens",
+      "value": 7,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 60,
+      "role": "producer",
+      "field": "openCap",
+      "value": 12,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 60,
+      "role": "producer",
+      "field": "queries",
+      "value": 5,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 60,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 5,
+      "pointer": "/budget/maxSearchQueries",
+      "matches": true
+    },
+    {
+      "batch": 60,
+      "role": "qa",
+      "field": "opens",
+      "value": 3,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 60,
+      "role": "qa",
+      "field": "openCap",
+      "value": 3,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 60,
+      "role": "qa",
+      "field": "queries",
+      "value": 1,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 60,
+      "role": "qa",
+      "field": "queryCap",
+      "value": 1,
+      "pointer": "/budget/maxSearchQueries",
+      "matches": true
+    },
+    {
+      "batch": 61,
+      "role": "producer",
+      "field": "opens",
+      "value": 9,
+      "pointer": "/budget/primaryTextOpenNavigations",
+      "matches": true
+    },
+    {
+      "batch": 61,
+      "role": "producer",
+      "field": "openCap",
+      "value": 10,
+      "pointer": "/budget/primaryTextOpenLimit",
+      "matches": true
+    },
+    {
+      "batch": 61,
+      "role": "producer",
+      "field": "queries",
+      "value": 4,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 61,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 4,
+      "pointer": "/budget/searchQueryLimit",
+      "matches": true
+    },
+    {
+      "batch": 61,
+      "role": "producer",
+      "field": "failedOpenResponses",
+      "value": 2,
+      "pointer": "/budget/failedNavigations",
+      "matches": true
+    },
+    {
+      "batch": 61,
+      "role": "qa",
+      "field": "opens",
+      "value": 3,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 61,
+      "role": "qa",
+      "field": "openCap",
+      "value": 3,
+      "pointer": "/budget/primaryTextOpenLimit",
+      "matches": true
+    },
+    {
+      "batch": 61,
+      "role": "qa",
+      "field": "queries",
+      "value": 1,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 61,
+      "role": "qa",
+      "field": "queryCap",
+      "value": 1,
+      "pointer": "/budget/searchQueryLimit",
+      "matches": true
+    },
+    {
+      "batch": 62,
+      "role": "producer",
+      "field": "opens",
+      "value": 7,
+      "pointer": "/budget/actualPrimaryTextOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 62,
+      "role": "producer",
+      "field": "openCap",
+      "value": 12,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 62,
+      "role": "producer",
+      "field": "queries",
+      "value": 5,
+      "pointer": "/budget/actualQueries",
+      "matches": true
+    },
+    {
+      "batch": 62,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 5,
+      "pointer": "/budget/maxQueries",
+      "matches": true
+    },
+    {
+      "batch": 62,
+      "role": "producer",
+      "field": "failedOpenResponses",
+      "value": 0,
+      "pointer": "/budget/failedResponses",
+      "matches": true
+    },
+    {
+      "batch": 62,
+      "role": "qa",
+      "field": "opens",
+      "value": 3,
+      "pointer": "/budget/actualPrimaryTextOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 62,
+      "role": "qa",
+      "field": "openCap",
+      "value": 3,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 62,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/actualQueries",
+      "matches": true
+    },
+    {
+      "batch": 62,
+      "role": "qa",
+      "field": "queryCap",
+      "value": 1,
+      "pointer": "/budget/maxQueries",
+      "matches": true
+    },
+    {
+      "batch": 62,
+      "role": "qa",
+      "field": "failedOpenResponses",
+      "value": 0,
+      "pointer": "/budget/failedResponses",
+      "matches": true
+    },
+    {
+      "batch": 63,
+      "role": "producer",
+      "field": "opens",
+      "value": 9,
+      "pointer": "/budget/textOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 63,
+      "role": "producer",
+      "field": "openCap",
+      "value": 10,
+      "pointer": "/budget/primaryTextOpenLimit",
+      "matches": true
+    },
+    {
+      "batch": 63,
+      "role": "producer",
+      "field": "queries",
+      "value": 4,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 63,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 4,
+      "pointer": "/budget/queryLimit",
+      "matches": true
+    },
+    {
+      "batch": 63,
+      "role": "producer",
+      "field": "failedOpenResponses",
+      "value": 5,
+      "pointer": "/budget/failedNavigations",
+      "matches": true
+    },
+    {
+      "batch": 63,
+      "role": "qa",
+      "field": "opens",
+      "value": 3,
+      "pointer": "/budget/textOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 63,
+      "role": "qa",
+      "field": "openCap",
+      "value": 3,
+      "pointer": "/budget/textOpenLimit",
+      "matches": true
+    },
+    {
+      "batch": 63,
+      "role": "qa",
+      "field": "queries",
+      "value": 1,
+      "pointer": "/budget/queries",
+      "matches": true
+    },
+    {
+      "batch": 63,
+      "role": "qa",
+      "field": "queryCap",
+      "value": 1,
+      "pointer": "/budget/queryLimit",
+      "matches": true
+    },
+    {
+      "batch": 63,
+      "role": "qa",
+      "field": "failedOpenResponses",
+      "value": 3,
+      "pointer": "/budget/failedDirectOpens",
+      "matches": true
+    },
+    {
+      "batch": 64,
+      "role": "producer",
+      "field": "opens",
+      "value": 10,
+      "pointer": "/budget/actualPrimaryTextOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 64,
+      "role": "producer",
+      "field": "openCap",
+      "value": 10,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 64,
+      "role": "producer",
+      "field": "queries",
+      "value": 4,
+      "pointer": "/budget/actualQueries",
+      "matches": true
+    },
+    {
+      "batch": 64,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 4,
+      "pointer": "/budget/maxQueries",
+      "matches": true
+    },
+    {
+      "batch": 64,
+      "role": "producer",
+      "field": "failedOpenResponses",
+      "value": 2,
+      "pointer": "/budget/failedResponses",
+      "matches": true
+    },
+    {
+      "batch": 64,
+      "role": "qa",
+      "field": "opens",
+      "value": 3,
+      "pointer": "/budget/actualPrimaryTextOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 64,
+      "role": "qa",
+      "field": "openCap",
+      "value": 3,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 64,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/actualQueries",
+      "matches": true
+    },
+    {
+      "batch": 64,
+      "role": "qa",
+      "field": "queryCap",
+      "value": 1,
+      "pointer": "/budget/maxQueries",
+      "matches": true
+    },
+    {
+      "batch": 64,
+      "role": "qa",
+      "field": "failedOpenResponses",
+      "value": 0,
+      "pointer": "/budget/failedResponses",
+      "matches": true
+    },
+    {
+      "batch": 65,
+      "role": "producer",
+      "field": "opens",
+      "value": 2,
+      "pointer": "/budget/actualPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 65,
+      "role": "producer",
+      "field": "openCap",
+      "value": 10,
+      "pointer": "/budget/maximumPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 65,
+      "role": "producer",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/actualQueries",
+      "matches": true
+    },
+    {
+      "batch": 65,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 4,
+      "pointer": "/budget/maximumQueries",
+      "matches": true
+    },
+    {
+      "batch": 65,
+      "role": "producer",
+      "field": "failedOpenResponses",
+      "value": 1,
+      "pointer": "/budget/failedPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 65,
+      "role": "qa",
+      "field": "opens",
+      "value": 1,
+      "pointer": "/budget/actualPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 65,
+      "role": "qa",
+      "field": "openCap",
+      "value": 2,
+      "pointer": "/budget/maximumPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 65,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/actualQueries",
+      "matches": true
+    },
+    {
+      "batch": 65,
+      "role": "qa",
+      "field": "failedOpenResponses",
+      "value": 0,
+      "pointer": "/budget/failedPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 66,
+      "role": "producer",
+      "field": "opens",
+      "value": 6,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 66,
+      "role": "producer",
+      "field": "openCap",
+      "value": 8,
+      "pointer": "/budget/maximumPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 66,
+      "role": "producer",
+      "field": "queries",
+      "value": 3,
+      "pointer": "/budget/queries",
+      "matches": true
+    },
+    {
+      "batch": 66,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 3,
+      "pointer": "/budget/maximumQueries",
+      "matches": true
+    },
+    {
+      "batch": 66,
+      "role": "producer",
+      "field": "failedOpenResponses",
+      "value": 2,
+      "pointer": "/budget/failedOpens",
+      "matches": true
+    },
+    {
+      "batch": 66,
+      "role": "qa",
+      "field": "opens",
+      "value": 2,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 66,
+      "role": "qa",
+      "field": "openCap",
+      "value": 2,
+      "pointer": "/budget/maximumPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 66,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/queries",
+      "matches": true
+    },
+    {
+      "batch": 67,
+      "role": "producer",
+      "field": "opens",
+      "value": 8,
+      "pointer": "/budget/actualPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 67,
+      "role": "producer",
+      "field": "openCap",
+      "value": 8,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 67,
+      "role": "producer",
+      "field": "queries",
+      "value": 3,
+      "pointer": "/budget/actualQueries",
+      "matches": true
+    },
+    {
+      "batch": 67,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 3,
+      "pointer": "/budget/maxQueries",
+      "matches": true
+    },
+    {
+      "batch": 67,
+      "role": "producer",
+      "field": "failedOpenResponses",
+      "value": 1,
+      "pointer": "/budget/failedPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 67,
+      "role": "qa",
+      "field": "opens",
+      "value": 2,
+      "pointer": "/budget/actualPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 67,
+      "role": "qa",
+      "field": "openCap",
+      "value": 2,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 67,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/actualQueries",
+      "matches": true
+    },
+    {
+      "batch": 67,
+      "role": "qa",
+      "field": "queryCap",
+      "value": 1,
+      "pointer": "/budget/maxQueries",
+      "matches": true
+    },
+    {
+      "batch": 68,
+      "role": "producer",
+      "field": "opens",
+      "value": 7,
+      "pointer": "/budget/actualPrimaryTextOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 68,
+      "role": "producer",
+      "field": "openCap",
+      "value": 8,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 68,
+      "role": "producer",
+      "field": "queries",
+      "value": 2,
+      "pointer": "/budget/actualQueries",
+      "matches": true
+    },
+    {
+      "batch": 68,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 3,
+      "pointer": "/budget/maxQueries",
+      "matches": true
+    },
+    {
+      "batch": 68,
+      "role": "producer",
+      "field": "failedOpenResponses",
+      "value": 2,
+      "pointer": "/budget/failedOrChallengeResponses",
+      "matches": true
+    },
+    {
+      "batch": 68,
+      "role": "qa",
+      "field": "opens",
+      "value": 2,
+      "pointer": "/budget/actualPrimaryTextOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 68,
+      "role": "qa",
+      "field": "openCap",
+      "value": 3,
+      "pointer": "/budget/maxPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 68,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/actualQueries",
+      "matches": true
+    },
+    {
+      "batch": 68,
+      "role": "qa",
+      "field": "queryCap",
+      "value": 1,
+      "pointer": "/budget/maxQueries",
+      "matches": true
+    },
+    {
+      "batch": 70,
+      "role": "producer",
+      "field": "opens",
+      "value": 4,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 70,
+      "role": "producer",
+      "field": "openCap",
+      "value": 8,
+      "pointer": "/budget/limits/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 70,
+      "role": "producer",
+      "field": "queries",
+      "value": 2,
+      "pointer": "/budget/queries",
+      "matches": true
+    },
+    {
+      "batch": 70,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 2,
+      "pointer": "/budget/limits/queries",
+      "matches": true
+    },
+    {
+      "batch": 70,
+      "role": "qa",
+      "field": "opens",
+      "value": 1,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 70,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/queries",
+      "matches": true
+    },
+    {
+      "batch": 71,
+      "role": "producer",
+      "field": "opens",
+      "value": 7,
+      "pointer": "/budget/primaryTextOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 71,
+      "role": "producer",
+      "field": "queries",
+      "value": 3,
+      "pointer": "/budget/queries",
+      "matches": true
+    },
+    {
+      "batch": 71,
+      "role": "qa",
+      "field": "opens",
+      "value": 3,
+      "pointer": "/budget/primaryTextOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 71,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/queries",
+      "matches": true
+    },
+    {
+      "batch": 71,
+      "role": "qa",
+      "field": "failedOpenResponses",
+      "value": 1,
+      "pointer": "/budget/failedTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 72,
+      "role": "producer",
+      "field": "opens",
+      "value": 5,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 72,
+      "role": "producer",
+      "field": "openCap",
+      "value": 5,
+      "pointer": "/budget/primaryTextOpenLimit",
+      "matches": true
+    },
+    {
+      "batch": 72,
+      "role": "producer",
+      "field": "queries",
+      "value": 2,
+      "pointer": "/budget/queries",
+      "matches": true
+    },
+    {
+      "batch": 72,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 2,
+      "pointer": "/budget/queryLimit",
+      "matches": true
+    },
+    {
+      "batch": 72,
+      "role": "qa",
+      "field": "opens",
+      "value": 3,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 72,
+      "role": "qa",
+      "field": "openCap",
+      "value": 3,
+      "pointer": "/budget/primaryTextOpenLimit",
+      "matches": true
+    },
+    {
+      "batch": 72,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/queries",
+      "matches": true
+    },
+    {
+      "batch": 73,
+      "role": "producer",
+      "field": "opens",
+      "value": 5,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 73,
+      "role": "producer",
+      "field": "openCap",
+      "value": 6,
+      "pointer": "/budget/maximumPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 73,
+      "role": "producer",
+      "field": "queries",
+      "value": 1,
+      "pointer": "/budget/queries",
+      "matches": true
+    },
+    {
+      "batch": 73,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 2,
+      "pointer": "/budget/maximumQueries",
+      "matches": true
+    },
+    {
+      "batch": 73,
+      "role": "producer",
+      "field": "failedOpenResponses",
+      "value": 3,
+      "pointer": "/budget/failedPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 73,
+      "role": "qa",
+      "field": "opens",
+      "value": 2,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 73,
+      "role": "qa",
+      "field": "openCap",
+      "value": 2,
+      "pointer": "/budget/maximumPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 73,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/queries",
+      "matches": true
+    },
+    {
+      "batch": 73,
+      "role": "qa",
+      "field": "queryCap",
+      "value": 0,
+      "pointer": "/budget/maximumQueries",
+      "matches": true
+    },
+    {
+      "batch": 73,
+      "role": "qa",
+      "field": "failedOpenResponses",
+      "value": 1,
+      "pointer": "/budget/failedPrimaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 74,
+      "role": "producer",
+      "field": "opens",
+      "value": 5,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 74,
+      "role": "producer",
+      "field": "openCap",
+      "value": 5,
+      "pointer": "/budget/primaryTextOpenLimit",
+      "matches": true
+    },
+    {
+      "batch": 74,
+      "role": "producer",
+      "field": "queries",
+      "value": 1,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 74,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 2,
+      "pointer": "/budget/searchQueryLimit",
+      "matches": true
+    },
+    {
+      "batch": 74,
+      "role": "producer",
+      "field": "failedOpenResponses",
+      "value": 4,
+      "pointer": "/budget/failed",
+      "matches": true
+    },
+    {
+      "batch": 74,
+      "role": "qa",
+      "field": "opens",
+      "value": 1,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 74,
+      "role": "qa",
+      "field": "openCap",
+      "value": 1,
+      "pointer": "/budget/primaryTextOpenLimit",
+      "matches": true
+    },
+    {
+      "batch": 74,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 74,
+      "role": "qa",
+      "field": "failedOpenResponses",
+      "value": 1,
+      "pointer": "/budget/failed",
+      "matches": true
+    },
+    {
+      "batch": 75,
+      "role": "producer",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/queries",
+      "matches": true
+    },
+    {
+      "batch": 76,
+      "role": "producer",
+      "field": "opens",
+      "value": 1,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 76,
+      "role": "producer",
+      "field": "openCap",
+      "value": 3,
+      "pointer": "/budget/primaryTextOpenCap",
+      "matches": true
+    },
+    {
+      "batch": 76,
+      "role": "producer",
+      "field": "queries",
+      "value": 2,
+      "pointer": "/budget/queries",
+      "matches": true
+    },
+    {
+      "batch": 76,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 2,
+      "pointer": "/budget/queryCap",
+      "matches": true
+    },
+    {
+      "batch": 76,
+      "role": "qa",
+      "field": "opens",
+      "value": 1,
+      "pointer": "/budget/primaryTextOpens",
+      "matches": true
+    },
+    {
+      "batch": 76,
+      "role": "qa",
+      "field": "openCap",
+      "value": 1,
+      "pointer": "/budget/primaryTextOpenCap",
+      "matches": true
+    },
+    {
+      "batch": 76,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/queries",
+      "matches": true
+    },
+    {
+      "batch": 76,
+      "role": "qa",
+      "field": "queryCap",
+      "value": 0,
+      "pointer": "/budget/queryCap",
+      "matches": true
+    },
+    {
+      "batch": 77,
+      "role": "producer",
+      "field": "opens",
+      "value": 7,
+      "pointer": "/budget/primaryTextOpenOperations",
+      "matches": true
+    },
+    {
+      "batch": 77,
+      "role": "producer",
+      "field": "openCap",
+      "value": 6,
+      "pointer": "/budget/primaryTextOpenCap",
+      "matches": true
+    },
+    {
+      "batch": 77,
+      "role": "producer",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 77,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 2,
+      "pointer": "/budget/queryCap",
+      "matches": true
+    },
+    {
+      "batch": 77,
+      "role": "qa",
+      "field": "opens",
+      "value": 2,
+      "pointer": "/budget/qa/primaryTextOpenOperations",
+      "matches": true
+    },
+    {
+      "batch": 77,
+      "role": "qa",
+      "field": "openCap",
+      "value": 2,
+      "pointer": "/budget/qa/primaryTextOpenCap",
+      "matches": true
+    },
+    {
+      "batch": 77,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/qa/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 78,
+      "role": "producer",
+      "field": "opens",
+      "value": 6,
+      "pointer": "/budget/primaryTextOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 78,
+      "role": "producer",
+      "field": "queries",
+      "value": 2,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 78,
+      "role": "qa",
+      "field": "opens",
+      "value": 3,
+      "pointer": "/budget/primaryTextOpenAttempts",
+      "matches": true
+    },
+    {
+      "batch": 78,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 79,
+      "role": "producer",
+      "field": "opens",
+      "value": 6,
+      "pointer": "/budget/primaryTextOpenOperations",
+      "matches": true
+    },
+    {
+      "batch": 79,
+      "role": "producer",
+      "field": "openCap",
+      "value": 6,
+      "pointer": "/budget/primaryTextOpenCap",
+      "matches": true
+    },
+    {
+      "batch": 79,
+      "role": "producer",
+      "field": "queries",
+      "value": 2,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 79,
+      "role": "producer",
+      "field": "queryCap",
+      "value": 2,
+      "pointer": "/budget/queryCap",
+      "matches": true
+    },
+    {
+      "batch": 79,
+      "role": "qa",
+      "field": "opens",
+      "value": 2,
+      "pointer": "/budget/primaryTextOpenOperations",
+      "matches": true
+    },
+    {
+      "batch": 79,
+      "role": "qa",
+      "field": "openCap",
+      "value": 2,
+      "pointer": "/budget/primaryTextOpenCap",
+      "matches": true
+    },
+    {
+      "batch": 79,
+      "role": "qa",
+      "field": "queries",
+      "value": 0,
+      "pointer": "/budget/searchQueries",
+      "matches": true
+    },
+    {
+      "batch": 79,
+      "role": "qa",
+      "field": "queryCap",
+      "value": 0,
+      "pointer": "/budget/queryCap",
+      "matches": true
+    }
+  ],
+  "receiptHashAudit": [
+    {
+      "batch": 51,
+      "role": "producer",
+      "path": "docs/atlas-andada-research-51.json",
+      "expected": "375a9d84fd7dbca7406ab608e16913707c55c588b5901c6b2bb08464e38a3d28",
+      "actual": "375a9d84fd7dbca7406ab608e16913707c55c588b5901c6b2bb08464e38a3d28",
+      "matches": true
+    },
+    {
+      "batch": 51,
+      "role": "qa",
+      "path": "docs/atlas-andada-validation-51.json",
+      "expected": "5b9ba8d5d5052f0c7d22a9bbf192633ce9b6222dcf4e652353d904040ca2b286",
+      "actual": "5b9ba8d5d5052f0c7d22a9bbf192633ce9b6222dcf4e652353d904040ca2b286",
+      "matches": true
+    },
+    {
+      "batch": 52,
+      "role": "producer",
+      "path": "docs/atlas-guatemala-calendar-52.json",
+      "expected": "ff61d916f9a07a3563b755029260e3a7f1878168bc11c0b25976710a854a9ee3",
+      "actual": "ff61d916f9a07a3563b755029260e3a7f1878168bc11c0b25976710a854a9ee3",
+      "matches": true
+    },
+    {
+      "batch": 52,
+      "role": "qa",
+      "path": "docs/atlas-guatemala-calendar-validation-52.json",
+      "expected": "5368cd6d35fbfe87db1152126cee33b3033f3e53fceef71c8d71fa0b248142d0",
+      "actual": "5368cd6d35fbfe87db1152126cee33b3033f3e53fceef71c8d71fa0b248142d0",
+      "matches": true
+    },
+    {
+      "batch": 53,
+      "role": "producer",
+      "path": "docs/atlas-yoles-research-53.json",
+      "expected": "f9d85c5c64d734dea643b275121c99618f49bd157e39ce75b5275c538947ce23",
+      "actual": "f9d85c5c64d734dea643b275121c99618f49bd157e39ce75b5275c538947ce23",
+      "matches": true
+    },
+    {
+      "batch": 53,
+      "role": "qa",
+      "path": "docs/atlas-yoles-validation-53.json",
+      "expected": "c76ea8aa0518e35da3931df9dca439ecca91640114b06e6455168f6a575f8c69",
+      "actual": "c76ea8aa0518e35da3931df9dca439ecca91640114b06e6455168f6a575f8c69",
+      "matches": true
+    },
+    {
+      "batch": 54,
+      "role": "producer",
+      "path": "docs/atlas-stir-wingfoil-54.json",
+      "expected": "6216b8178a99200fb98cace1a1850fca181405ec9c9dfc5ba15c5ec0924b3af4",
+      "actual": "6216b8178a99200fb98cace1a1850fca181405ec9c9dfc5ba15c5ec0924b3af4",
+      "matches": true
+    },
+    {
+      "batch": 54,
+      "role": "qa",
+      "path": "docs/atlas-stir-wingfoil-validation-54.json",
+      "expected": "8b0f6b97f8d278c544c24a3d80a02eb266aba71d4df0f55586d15a5501aa8282",
+      "actual": "8b0f6b97f8d278c544c24a3d80a02eb266aba71d4df0f55586d15a5501aa8282",
+      "matches": true
+    },
+    {
+      "batch": 55,
+      "role": "producer",
+      "path": "docs/atlas-uril-research-55.json",
+      "expected": "4179d7da122b131a2b520dc8b8beb14fc79af44c5cdcd8ed8a03d98613332f35",
+      "actual": "4179d7da122b131a2b520dc8b8beb14fc79af44c5cdcd8ed8a03d98613332f35",
+      "matches": true
+    },
+    {
+      "batch": 55,
+      "role": "qa",
+      "path": "docs/atlas-uril-validation-55.json",
+      "expected": "1d2ca935ecc99fbb6959f343bf2ce600e9da8e171c1be44cf92475887ecf9cbd",
+      "actual": "1d2ca935ecc99fbb6959f343bf2ce600e9da8e171c1be44cf92475887ecf9cbd",
+      "matches": true
+    },
+    {
+      "batch": 56,
+      "role": "producer",
+      "path": "docs/atlas-public-corrections-56.json",
+      "expected": "d9569e9356771a4d29d448154354bfcb572619bd112774cee591ee9d1ad40384",
+      "actual": "d9569e9356771a4d29d448154354bfcb572619bd112774cee591ee9d1ad40384",
+      "matches": true
+    },
+    {
+      "batch": 56,
+      "role": "qa",
+      "path": "docs/atlas-public-corrections-validation-56.json",
+      "expected": "6807784f3368873d83b044c8277bffa9734cafb03d129be4a353046f36845b1d",
+      "actual": "6807784f3368873d83b044c8277bffa9734cafb03d129be4a353046f36845b1d",
+      "matches": true
+    },
+    {
+      "batch": 58,
+      "role": "producer",
+      "path": "docs/atlas-cook-bowls-58.json",
+      "expected": "1c3962bd146c0d34a784a84bf7d941ee3d72238e7265dfe74931bb769cc5d1ee",
+      "actual": "1c3962bd146c0d34a784a84bf7d941ee3d72238e7265dfe74931bb769cc5d1ee",
+      "matches": true
+    },
+    {
+      "batch": 58,
+      "role": "qa",
+      "path": "docs/atlas-cook-bowls-validation-58.json",
+      "expected": "9a1233c316269f110ec37954e52331dc50557e3dc8127a2530ad0c6d0533b48f",
+      "actual": "9a1233c316269f110ec37954e52331dc50557e3dc8127a2530ad0c6d0533b48f",
+      "matches": true
+    },
+    {
+      "batch": 59,
+      "role": "producer",
+      "path": "docs/atlas-maori-sport-59.json",
+      "expected": "f14c1b687faad3079a2ce62983375b519c3a5c01e29a4e77eef07e05ff2a7d6c",
+      "actual": "f14c1b687faad3079a2ce62983375b519c3a5c01e29a4e77eef07e05ff2a7d6c",
+      "matches": true
+    },
+    {
+      "batch": 59,
+      "role": "qa",
+      "path": "docs/atlas-maori-sport-validation-59.json",
+      "expected": "0c188bba481105c1923c4b23208e1f03194cf2ed2fb8f031dce0a83a852bb87e",
+      "actual": "0c188bba481105c1923c4b23208e1f03194cf2ed2fb8f031dce0a83a852bb87e",
+      "matches": true
+    },
+    {
+      "batch": 60,
+      "role": "producer",
+      "path": "docs/atlas-djibouti-games-60.json",
+      "expected": "d9ce8824d30ff79c5a6132c4f6a4642864211dbfa9264d4d684d8dab9cc6305f",
+      "actual": "d9ce8824d30ff79c5a6132c4f6a4642864211dbfa9264d4d684d8dab9cc6305f",
+      "matches": true
+    },
+    {
+      "batch": 60,
+      "role": "qa",
+      "path": "docs/atlas-djibouti-games-validation-60.json",
+      "expected": "6ea617ff0119b887338b2a84aaf9795c3a49f1737ad1744538c89a7e63852918",
+      "actual": "6ea617ff0119b887338b2a84aaf9795c3a49f1737ad1744538c89a7e63852918",
+      "matches": true
+    },
+    {
+      "batch": 61,
+      "role": "producer",
+      "path": "docs/atlas-limalama-research-61.json",
+      "expected": "62f5d9332e3f4cb91462bcd38a733ccac6d99c53cb3836366880968984442300",
+      "actual": "62f5d9332e3f4cb91462bcd38a733ccac6d99c53cb3836366880968984442300",
+      "matches": true
+    },
+    {
+      "batch": 61,
+      "role": "qa",
+      "path": "docs/atlas-limalama-validation-61.json",
+      "expected": "07ef43adca1bdba5114aa13d197513ed06e3816da3a5431c508b634ee74f8816",
+      "actual": "07ef43adca1bdba5114aa13d197513ed06e3816da3a5431c508b634ee74f8816",
+      "matches": true
+    },
+    {
+      "batch": 62,
+      "role": "producer",
+      "path": "docs/atlas-senegal-watch-62.json",
+      "expected": "abada07888d2bab7a1f81e85ad0136a90fdaaeaef21b6618309e57e8e8ad2b5e",
+      "actual": "abada07888d2bab7a1f81e85ad0136a90fdaaeaef21b6618309e57e8e8ad2b5e",
+      "matches": true
+    },
+    {
+      "batch": 62,
+      "role": "qa",
+      "path": "docs/atlas-senegal-watch-validation-62.json",
+      "expected": "b996d8490013163a79230264fddcf681b33bee4a157adf4c7c2d8dea42817a6f",
+      "actual": "b996d8490013163a79230264fddcf681b33bee4a157adf4c7c2d8dea42817a6f",
+      "matches": true
+    },
+    {
+      "batch": 63,
+      "role": "producer",
+      "path": "docs/atlas-philippine-games-63.json",
+      "expected": "b02b0ae8da0501b4ba46d592ce0075c0577ef2623497752b07a2d3bac10a975b",
+      "actual": "b02b0ae8da0501b4ba46d592ce0075c0577ef2623497752b07a2d3bac10a975b",
+      "matches": true
+    },
+    {
+      "batch": 63,
+      "role": "qa",
+      "path": "docs/atlas-philippine-games-validation-63.json",
+      "expected": "cd28ee08a17a122c75fe8d2df0b5fa56ba022b688ef3b689d594ad5f9e9b3f12",
+      "actual": "cd28ee08a17a122c75fe8d2df0b5fa56ba022b688ef3b689d594ad5f9e9b3f12",
+      "matches": true
+    },
+    {
+      "batch": 64,
+      "role": "producer",
+      "path": "docs/atlas-bahrain-heritage-64.json",
+      "expected": "b9781313c85e8d3101dc5318f45cdb680c01a935422362db57f6d9cb4a06cb34",
+      "actual": "b9781313c85e8d3101dc5318f45cdb680c01a935422362db57f6d9cb4a06cb34",
+      "matches": true
+    },
+    {
+      "batch": 64,
+      "role": "qa",
+      "path": "docs/atlas-bahrain-heritage-validation-64.json",
+      "expected": "9d4c94b04d13648ff46c427ae724d4fb8654526dfa343be0e8212dd6bd4f72ea",
+      "actual": "9d4c94b04d13648ff46c427ae724d4fb8654526dfa343be0e8212dd6bd4f72ea",
+      "matches": true
+    },
+    {
+      "batch": 65,
+      "role": "producer",
+      "path": "docs/atlas-turkish-wrestling-65.json",
+      "expected": "885c41fe2346041ae272164b7f9d1140132051c66b6ada06505a322aa6b5676b",
+      "actual": "885c41fe2346041ae272164b7f9d1140132051c66b6ada06505a322aa6b5676b",
+      "matches": true
+    },
+    {
+      "batch": 65,
+      "role": "qa",
+      "path": "docs/atlas-turkish-wrestling-validation-65.json",
+      "expected": "971528518ae8ae7dbf60047a78ce91a94fa52f35d93290d4d17e96ae85096bb0",
+      "actual": "971528518ae8ae7dbf60047a78ce91a94fa52f35d93290d4d17e96ae85096bb0",
+      "matches": true
+    },
+    {
+      "batch": 66,
+      "role": "producer",
+      "path": "docs/atlas-fiji-manual-66.json",
+      "expected": "7fe6c37c913a529f070b25e99837bfd02d6e44501824235bcb77a9f66bf6caf4",
+      "actual": "7fe6c37c913a529f070b25e99837bfd02d6e44501824235bcb77a9f66bf6caf4",
+      "matches": true
+    },
+    {
+      "batch": 66,
+      "role": "qa",
+      "path": "docs/atlas-fiji-manual-validation-66.json",
+      "expected": "839e0be8f54054d4eee622c71dbf38b890415b04f0f75920b9497ce0a0c5eb79",
+      "actual": "839e0be8f54054d4eee622c71dbf38b890415b04f0f75920b9497ce0a0c5eb79",
+      "matches": true
+    },
+    {
+      "batch": 67,
+      "role": "producer",
+      "path": "docs/atlas-shinty-season-67.json",
+      "expected": "4a784e13681095c21a10d4f81421bb33c90f2049a1c451dfff80cff11639cf87",
+      "actual": "4a784e13681095c21a10d4f81421bb33c90f2049a1c451dfff80cff11639cf87",
+      "matches": true
+    },
+    {
+      "batch": 67,
+      "role": "qa",
+      "path": "docs/atlas-shinty-season-validation-67.json",
+      "expected": "b5c0265f91fd57a7645d4a4e6f76fb585d948a6956660351a2ac2fdf8102d0c1",
+      "actual": "b5c0265f91fd57a7645d4a4e6f76fb585d948a6956660351a2ac2fdf8102d0c1",
+      "matches": true
+    },
+    {
+      "batch": 68,
+      "role": "producer",
+      "path": "docs/atlas-hornussen-schedule-68.json",
+      "expected": "8ec56faab6bd04f8fc553a1ee20af4fc69bb81509f7d4499a658520ffeef5c10",
+      "actual": "8ec56faab6bd04f8fc553a1ee20af4fc69bb81509f7d4499a658520ffeef5c10",
+      "matches": true
+    },
+    {
+      "batch": 68,
+      "role": "qa",
+      "path": "docs/atlas-hornussen-schedule-validation-68.json",
+      "expected": "9046e4aa7d5839a2a654ab98a91b258ae6849b348103b910467adf96b4487813",
+      "actual": "9046e4aa7d5839a2a654ab98a91b258ae6849b348103b910467adf96b4487813",
+      "matches": true
+    },
+    {
+      "batch": 69,
+      "role": "producer",
+      "path": "docs/atlas-refresh-followups-69.json",
+      "expected": "952d8bab52138575564e7c84b8f5f50caaea3e38ec6f9c780e3793fc34ad9271",
+      "actual": "952d8bab52138575564e7c84b8f5f50caaea3e38ec6f9c780e3793fc34ad9271",
+      "matches": true
+    },
+    {
+      "batch": 69,
+      "role": "qa",
+      "path": "docs/atlas-refresh-followups-validation-69.json",
+      "expected": "ce296648c96384ba4bb9838c49c274ef7c28d96bedd09365758fceddfce188e2",
+      "actual": "ce296648c96384ba4bb9838c49c274ef7c28d96bedd09365758fceddfce188e2",
+      "matches": true
+    },
+    {
+      "batch": 70,
+      "role": "producer",
+      "path": "docs/atlas-ibm-audience-70.json",
+      "expected": "0f13b534cea8c7a3d2fb8ba2623abd57c2aa40ee0ab240c4b0b869472e2794b0",
+      "actual": "0f13b534cea8c7a3d2fb8ba2623abd57c2aa40ee0ab240c4b0b869472e2794b0",
+      "matches": true
+    },
+    {
+      "batch": 70,
+      "role": "qa",
+      "path": "docs/atlas-ibm-audience-validation-70.json",
+      "expected": "aef720b16fcc5c06933f59ce1a5dfb7ce645449d6e5cde848c1d0054dad72ade",
+      "actual": "aef720b16fcc5c06933f59ce1a5dfb7ce645449d6e5cde848c1d0054dad72ade",
+      "matches": true
+    },
+    {
+      "batch": 71,
+      "role": "producer",
+      "path": "docs/atlas-sark-triathlon-71.json",
+      "expected": "f61f45b2638993faca63ffc9c0cf15fa9a413a45112ee561155a59e3cd133ce9",
+      "actual": "f61f45b2638993faca63ffc9c0cf15fa9a413a45112ee561155a59e3cd133ce9",
+      "matches": true
+    },
+    {
+      "batch": 71,
+      "role": "qa",
+      "path": "docs/atlas-sark-triathlon-validation-71.json",
+      "expected": "968b5412d6110727db7f098ca9461a4402ac0d2c6c4fedc652caa8e30b337982",
+      "actual": "968b5412d6110727db7f098ca9461a4402ac0d2c6c4fedc652caa8e30b337982",
+      "matches": true
+    },
+    {
+      "batch": 72,
+      "role": "producer",
+      "path": "docs/atlas-fim-viewing-72.json",
+      "expected": "9c783b3fce592586c0b77fcae71b8dbf1aba266d9c6e2a10c8ef5beaf0ca8936",
+      "actual": "9c783b3fce592586c0b77fcae71b8dbf1aba266d9c6e2a10c8ef5beaf0ca8936",
+      "matches": true
+    },
+    {
+      "batch": 72,
+      "role": "qa",
+      "path": "docs/atlas-fim-viewing-validation-72.json",
+      "expected": "f888314c9e80f40a4bcfdb4277b3de07be9d032f51d0a58cf018fe38a16d2dfa",
+      "actual": "f888314c9e80f40a4bcfdb4277b3de07be9d032f51d0a58cf018fe38a16d2dfa",
+      "matches": true
+    },
+    {
+      "batch": 73,
+      "role": "producer",
+      "path": "docs/atlas-europe-compilation-73.json",
+      "expected": "6c2902c60fc33ceeb7a36ec07fb5feb07f569d9c7e19ab23ba40b89521e28af7",
+      "actual": "6c2902c60fc33ceeb7a36ec07fb5feb07f569d9c7e19ab23ba40b89521e28af7",
+      "matches": true
+    },
+    {
+      "batch": 73,
+      "role": "qa",
+      "path": "docs/atlas-europe-compilation-validation-73.json",
+      "expected": "2adf6b542251cc698acfb8db7ba011f1e7d5a30f02d03b130ec2266b95f9ff7b",
+      "actual": "2adf6b542251cc698acfb8db7ba011f1e7d5a30f02d03b130ec2266b95f9ff7b",
+      "matches": true
+    },
+    {
+      "batch": 74,
+      "role": "producer",
+      "path": "docs/atlas-americas-compilation-74.json",
+      "expected": "a85baca541c0d759d9d9080d8afde8fe469fb71cb6d5f6be9673855c8f8435ae",
+      "actual": "a85baca541c0d759d9d9080d8afde8fe469fb71cb6d5f6be9673855c8f8435ae",
+      "matches": true
+    },
+    {
+      "batch": 74,
+      "role": "qa",
+      "path": "docs/atlas-americas-compilation-validation-74.json",
+      "expected": "81a2fbb12cf4a5a009f8f91916107213b5ed38feac986694b255b350da98d82c",
+      "actual": "81a2fbb12cf4a5a009f8f91916107213b5ed38feac986694b255b350da98d82c",
+      "matches": true
+    },
+    {
+      "batch": 75,
+      "role": "producer",
+      "path": "docs/atlas-athletics-source-contract-75.json",
+      "expected": "48561f30466b9cfbd9fa4f904cc48b9f452b98bffb4849db45cef6ed252705a6",
+      "actual": "48561f30466b9cfbd9fa4f904cc48b9f452b98bffb4849db45cef6ed252705a6",
+      "matches": true
+    },
+    {
+      "batch": 75,
+      "role": "qa",
+      "path": "docs/atlas-athletics-source-contract-validation-75.json",
+      "expected": "a439de1cbe57df5a955708b86e550cc2ffff2476ee4f2d340324a517d5dd5d34",
+      "actual": "a439de1cbe57df5a955708b86e550cc2ffff2476ee4f2d340324a517d5dd5d34",
+      "matches": true
+    },
+    {
+      "batch": 76,
+      "role": "producer",
+      "path": "docs/atlas-photo-reference-76.json",
+      "expected": "82b099e3706327f528fb568c08237bdf4c8110759d0116b9c7826f7f2417a6a4",
+      "actual": "82b099e3706327f528fb568c08237bdf4c8110759d0116b9c7826f7f2417a6a4",
+      "matches": true
+    },
+    {
+      "batch": 76,
+      "role": "qa",
+      "path": "docs/atlas-photo-reference-validation-76.json",
+      "expected": "13f069f7d15d4e6fdaacfe6da44f8a31365a740d041cdfd07ee6cd6c2475a407",
+      "actual": "13f069f7d15d4e6fdaacfe6da44f8a31365a740d041cdfd07ee6cd6c2475a407",
+      "matches": true
+    },
+    {
+      "batch": 77,
+      "role": "producer",
+      "path": "docs/atlas-brazil-peteca-77.json",
+      "expected": "70b4d6207a8f846039661fd953f476608ad42d92c95f8ef71cd88b9307b72486",
+      "actual": "70b4d6207a8f846039661fd953f476608ad42d92c95f8ef71cd88b9307b72486",
+      "matches": true
+    },
+    {
+      "batch": 77,
+      "role": "qa",
+      "path": "docs/atlas-brazil-peteca-validation-77.json",
+      "expected": "4a7f69ede7761621a000383b0b1818a1db88a66fda3e55cc02872db50ae0c0dc",
+      "actual": "4a7f69ede7761621a000383b0b1818a1db88a66fda3e55cc02872db50ae0c0dc",
+      "matches": true
+    },
+    {
+      "batch": 78,
+      "role": "producer",
+      "path": "docs/atlas-fistball-78.json",
+      "expected": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+      "actual": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e",
+      "matches": true
+    },
+    {
+      "batch": 78,
+      "role": "qa",
+      "path": "docs/atlas-fistball-validation-78.json",
+      "expected": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d",
+      "actual": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d",
+      "matches": true
+    },
+    {
+      "batch": 79,
+      "role": "producer",
+      "path": "docs/atlas-pelota-79.json",
+      "expected": "de01ae84307a9f9ee4b700c686e7099d2dab53c36d3399f943eab5889570c31d",
+      "actual": "de01ae84307a9f9ee4b700c686e7099d2dab53c36d3399f943eab5889570c31d",
+      "matches": true
+    },
+    {
+      "batch": 79,
+      "role": "qa",
+      "path": "docs/atlas-pelota-validation-79.json",
+      "expected": "05ecb933a587eb0f803ad9fa1a16bfcd5146ab8829c29d37635f2dc2233d8447",
+      "actual": "05ecb933a587eb0f803ad9fa1a16bfcd5146ab8829c29d37635f2dc2233d8447",
+      "matches": true
+    }
+  ],
+  "inputHashAudit": [
+    {
+      "path": "docs/atlas-four-hour-status.json",
+      "sha256": "9c3a79d70e840dc07614b1c6e7d66d0159ddb3be8dfa082de84c071f469f7cc5",
+      "updatedAt": "2026-12-17T21:58:00.046Z",
+      "actualSha256": "9c3a79d70e840dc07614b1c6e7d66d0159ddb3be8dfa082de84c071f469f7cc5",
+      "matches": true
+    },
+    {
+      "path": "docs/atlas-frozen-benchmark-49.json",
+      "sha256": "34d83754b0ca7771f32a13ff090bb2c6c9c1d998c90ebb607d8ada777ae2ccb6",
+      "asOf": "2026-12-17T12:34:07.650Z",
+      "actualSha256": "34d83754b0ca7771f32a13ff090bb2c6c9c1d998c90ebb607d8ada777ae2ccb6",
+      "matches": true
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "55d8023507d180171b6db5b29e19b754ff801899a4300ff54cb1bcc3e35c9a74",
+      "actualSha256": "fd11b64323728a43c49c23539b8b75ea17a39f56f633eef181dad813ffdc17a9",
+      "matches": false
+    }
+  ],
+  "currentComparison": {
+    "acceptedObjectives": 39,
+    "acceptedPoints": 98,
+    "frozenObjectives": 38,
+    "frozenPoints": 96,
+    "frozenNormalizedUrlGroups": 1630,
+    "currentUrlGroups": 1753,
+    "snapshotBenchmarkUrlGroups": 1741,
+    "note": "Current mutable index grew after benchmark snapshot; hash drift is expected. Frozen49 96 points is global accepted baseline, not six-hour throughput."
+  },
+  "capAnnotations": [
+    {
+      "batch": 56,
+      "producerDeclaredQueryCap": 4,
+      "leadReportedProposedQueryBudget": 2,
+      "actualQueries": 2,
+      "decision": "Actual complies with both; authorization provenance uncertain. Proposal2 reported by lead, not independently located in retained packet. Do not assert overrun."
+    },
+    {
+      "batch": 65,
+      "producerCap": {
+        "opens": 10,
+        "queries": 4
+      },
+      "proposal": {
+        "opens": 8,
+        "queries": 2
+      },
+      "actual": {
+        "opens": 2,
+        "queries": 0
+      },
+      "decision": "Distinguish hard/delegated cap from proposal; actual within both."
+    },
+    {
+      "batch": 68,
+      "producerCap": {
+        "opens": 8,
+        "queries": 3
+      },
+      "proposal": {
+        "opens": 8,
+        "queries": 2
+      },
+      "actual": {
+        "opens": 7,
+        "queries": 2
+      },
+      "decision": "Lead attests delegated8/3; actual within both."
+    },
+    {
+      "batch": 71,
+      "benchmarkCap": null,
+      "proposal": {
+        "opens": 5,
+        "queries": 2
+      },
+      "actual": {
+        "opens": 7,
+        "queries": 3
+      },
+      "leadAttestedDelegation": {
+        "opens": 8,
+        "queries": 3
+      },
+      "decision": "Actual complies with lead-attested delegated cap; record attestation separately from independently retrieved proposal/producer metadata. Original benchmark question marks are missing producer cap fields, not proof no cap exists."
+    },
+    {
+      "batch": 77,
+      "cap": 6,
+      "actualOperations": 7,
+      "uniqueDestinations": 5,
+      "lineRangeReopens": 2,
+      "overrun": 1,
+      "decision": "Confirmed +1 operation overrun; unique destinations cannot replace operations."
+    }
+  ],
+  "leadAttestation": {
+    "source": "Parent /root collaboration message to reviewer80 during this QA",
+    "independentlyRetrievedToolReceipt": false,
+    "claims": [
+      "71 freshsark71 brief authorized <=8 primary opens /3 queries",
+      "68 delegated8/3",
+      "65 delegated10/4",
+      "56 producer4 vs proposed2 uncertainty; actual2 complies both",
+      "77 explicit root6 cap"
+    ]
+  },
+  "clockCoverage": [
+    {
+      "role": "producer",
+      "startRecorded": 16,
+      "endRecorded": 9,
+      "bothRecorded": 9,
+      "denominator": 28,
+      "validActiveEffortDenominator": false
+    },
+    {
+      "role": "qa",
+      "startRecorded": 7,
+      "endRecorded": 5,
+      "bothRecorded": 5,
+      "denominator": 28,
+      "validActiveEffortDenominator": false
+    }
+  ],
+  "preservedQualifications": [
+    "63 discovery-before-exact-index reconciliation sequencing exception remains visible.",
+    "79 discovery-before-full-master-alias-neighbor scan sequencing exception remains visible.",
+    "69 offline derivation remains included; absent homogeneous counters remain unknown.",
+    "75 mixed official web/HTTP attempts excluded from homogeneous primary-open sum; producer query0 retained.",
+    "QA55 query count absent, not zero.",
+    "All 28 QA receipts exist; presence means bounded review, not whole-question closure.",
+    "Only S07 scoped milestone earns existing+2; benchmark/QA earns0; 28 receipts are not28 objectives.",
+    "Unique URL groups count staging identities, not providers, feeds or operations.",
+    "Shared weekly87→92% usage cannot be attributed to this run; billed tokens/cost and active effort remain unknown.",
+    "Frozen49 supports ledger delta and exact URL grouping comparison only; no controlled speed/cost ranking or parallelism claim."
+  ],
+  "sideEffects": {
+    "networkRequests": 0,
+    "serviceCalls": 0,
+    "mediaRequests": 0,
+    "imports": 0,
+    "uiActions": 0,
+    "spend": 0,
+    "writtenFiles": [
+      "docs/atlas-run-benchmark-validation-80.md",
+      "docs/atlas-run-benchmark-validation-80.json"
+    ]
+  },
+  "requiredCorrections": [
+    {
+      "batch": 59,
+      "role": "producer",
+      "field": "clock.end",
+      "value": "2026-12-17T21:12:43Z",
+      "sourcePointer": "/completedAt",
+      "reason": "Retained timestamp omitted from benchmark mapping.",
+      "sourceFile": "docs/atlas-maori-sport-59.json",
+      "benchmarkPointer": "/rows/7/producer/clock/end"
+    },
+    {
+      "batch": 59,
+      "role": "qa",
+      "field": "clock.end",
+      "value": "2026-12-17T21:14:09.004Z",
+      "sourcePointer": "/completedAt",
+      "reason": "Retained timestamp omitted from benchmark mapping.",
+      "sourceFile": "docs/atlas-maori-sport-validation-59.json",
+      "benchmarkPointer": "/rows/7/qa/clock/end"
+    },
+    {
+      "batch": 60,
+      "role": "producer",
+      "field": "clock.end",
+      "value": "2026-12-17T21:12:06.308Z",
+      "sourcePointer": "/finishedAt",
+      "reason": "Retained timestamp omitted from benchmark mapping.",
+      "sourceFile": "docs/atlas-djibouti-games-60.json",
+      "benchmarkPointer": "/rows/8/producer/clock/end"
+    },
+    {
+      "batch": 61,
+      "role": "producer",
+      "field": "clock.end",
+      "value": "2026-12-17T21:13:56.070Z",
+      "sourcePointer": "/finishedAt",
+      "reason": "Retained timestamp omitted from benchmark mapping.",
+      "sourceFile": "docs/atlas-limalama-research-61.json",
+      "benchmarkPointer": "/rows/9/producer/clock/end"
+    },
+    {
+      "batch": 62,
+      "role": "producer",
+      "field": "clock.qualifier",
+      "value": "first measured UTC clock; preliminary local instruction reads precede this measurement",
+      "sourcePointer": "/startedAtMeaning",
+      "reason": "Specific start coverage caveat must accompany generic clock caution.",
+      "sourceFile": "docs/atlas-senegal-watch-62.json",
+      "benchmarkPointer": "/rows/10/producer/clock/qualifier"
+    },
+    {
+      "batch": 63,
+      "role": "producer",
+      "field": "clock.end",
+      "value": "2026-12-17T21:21:29.495Z",
+      "sourcePointer": "/finishedAt",
+      "reason": "Retained timestamp omitted from benchmark mapping.",
+      "sourceFile": "docs/atlas-philippine-games-63.json",
+      "benchmarkPointer": "/rows/11/producer/clock/end"
+    },
+    {
+      "batch": 64,
+      "role": "producer",
+      "field": "clock.end",
+      "value": "2026-12-17T21:20:59.273Z",
+      "sourcePointer": "/finishedAtUtc",
+      "reason": "Retained timestamp omitted from benchmark mapping.",
+      "sourceFile": "docs/atlas-bahrain-heritage-64.json",
+      "benchmarkPointer": "/rows/12/producer/clock/end"
+    },
+    {
+      "batch": 64,
+      "role": "producer",
+      "field": "clock.qualifier",
+      "value": "first measured UTC clock after local reads; not total task start",
+      "sourcePointer": "/startedAtMeaning",
+      "reason": "Specific start coverage caveat must accompany generic clock caution.",
+      "sourceFile": "docs/atlas-bahrain-heritage-64.json",
+      "benchmarkPointer": "/rows/12/producer/clock/qualifier"
+    },
+    {
+      "batch": 65,
+      "role": "producer",
+      "field": "clock.end",
+      "value": "2026-12-17T21:21:01.316Z",
+      "sourcePointer": "/completedAtUtc",
+      "reason": "Retained timestamp omitted from benchmark mapping.",
+      "sourceFile": "docs/atlas-turkish-wrestling-65.json",
+      "benchmarkPointer": "/rows/13/producer/clock/end"
+    },
+    {
+      "batch": 74,
+      "role": "producer",
+      "field": "clock.end",
+      "value": "2026-12-17T21:40:56.234Z",
+      "sourcePointer": "/finishedAt",
+      "reason": "Retained timestamp omitted from benchmark mapping.",
+      "sourceFile": "docs/atlas-americas-compilation-74.json",
+      "benchmarkPointer": "/rows/22/producer/clock/end"
+    }
+  ],
+  "correctedClockCoverage": [
+    {
+      "role": "producer",
+      "startRecorded": 16,
+      "endRecorded": 16,
+      "bothRecorded": 15,
+      "denominator": 28,
+      "validActiveEffortDenominator": false
+    },
+    {
+      "role": "qa",
+      "startRecorded": 7,
+      "endRecorded": 6,
+      "bothRecorded": 6,
+      "denominator": 28,
+      "validActiveEffortDenominator": false
+    }
+  ]
+}

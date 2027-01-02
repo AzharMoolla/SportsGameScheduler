@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "batch": 104,
+  "asOf": "2026-12-20T10:26:05.846Z",
+  "status": "PASS_bounded_partner_compilation_ONLY; rights_activation_HOLD",
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEditionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "gates": {
+    "researchComplete": false,
+    "independentQaAccepted": false,
+    "rightsApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "socialActivationEligible": false
+  },
+  "inputs": [
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.md",
+      "sha256": "4feed793c49d72b12c88c064438d95f59a968f84d09d74cbe367f1640e6b6eac",
+      "observedAt": "2026-12-20T10:26:05.846Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "observedAt": "2026-12-20T10:26:05.846Z"
+    },
+    {
+      "path": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "observedAt": "2026-12-20T10:26:05.846Z"
+    }
+  ],
+  "producerInputComparisons": [
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "producerSha256": "35fa6d4ee6b35ade50fc54b7a29bef867744b93e4e242eb29c60fef67f336f5e",
+      "currentSha256": "35fa6d4ee6b35ade50fc54b7a29bef867744b93e4e242eb29c60fef67f336f5e",
+      "matches": true,
+      "observedAt": "2026-12-20T10:26:05.846Z",
+      "mutableLedger": true
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "producerSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "currentSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true,
+      "observedAt": "2026-12-20T10:26:05.846Z",
+      "mutableLedger": false
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "producerSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "currentSha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb",
+      "matches": true,
+      "observedAt": "2026-12-20T10:26:05.846Z",
+      "mutableLedger": false
+    },
+    {
+      "path": "docs/atlas-europe-olympic-rights-98.json",
+      "producerSha256": "2086996d9941ee799d60dfeaeaa3e50ed1ac4668dbcaad44f7f43b760bc0bb53",
+      "currentSha256": "2086996d9941ee799d60dfeaeaa3e50ed1ac4668dbcaad44f7f43b760bc0bb53",
+      "matches": true,
+      "observedAt": "2026-12-20T10:26:05.846Z",
+      "mutableLedger": false
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "producerSha256": "deb6b5b2160c59e3e5c0fb1661de2f6bb1a6b8308bfcfe107e219df46a209b9b",
+      "currentSha256": "deb6b5b2160c59e3e5c0fb1661de2f6bb1a6b8308bfcfe107e219df46a209b9b",
+      "matches": true,
+      "observedAt": "2026-12-20T10:26:05.846Z",
+      "mutableLedger": false
+    }
+  ],
+  "sourceReconciliation": [
+    {
+      "producerPointer": "/sources/0",
+      "url": "https://www.uefa.com/uefachampionsleague/news/0253-0d82037aaedd-f371c464f919-1000--where-to-watch-the-uefa-champions-league-tv-broadcast-partners-streams/",
+      "normalizedUrl": "https://www.uefa.com/uefachampionsleague/news/0253-0d82037aaedd-f371c464f919-1000--where-to-watch-the-uefa-champions-league-tv-broadcast-partners-streams/",
+      "normalizedUrlSha256": "9df80d9e8b9c2f266cd9560a36efd938faa777776411258a3ffd2daf433cf5eb",
+      "sourceId": "atlas-url-9df80d9e8b9c2f266cd9",
+      "indexSourceId": null
+    },
+    {
+      "producerPointer": "/sources/1",
+      "url": "https://www.tntsports.co.uk/",
+      "normalizedUrl": "https://www.tntsports.co.uk/",
+      "normalizedUrlSha256": "a32c76bbaeb94aacfe89a502e856f653f86c8593f8d357c234d90bccba4ed5ba",
+      "sourceId": "atlas-url-a32c76bbaeb94aacfe89",
+      "indexSourceId": null
+    },
+    {
+      "producerPointer": "/sources/2",
+      "url": "https://www.bein.com/ar/?c=us&",
+      "normalizedUrl": "https://www.bein.com/ar/?c=us&",
+      "normalizedUrlSha256": "adeef3653d008add4db646a85b48737d7075c91fab88c41b064fe158c51e7245",
+      "sourceId": "atlas-url-adeef3653d008add4db6",
+      "indexSourceId": null
+    },
+    {
+      "producerPointer": "/sources/3",
+      "url": "https://www.dazn.com/ca",
+      "normalizedUrl": "https://www.dazn.com/ca",
+      "normalizedUrlSha256": "b7803b881ca7e881209ff422185aaa79d4804890fcb0534acf98a85a68854c06",
+      "sourceId": "atlas-url-b7803b881ca7e881209f",
+      "indexSourceId": null
+    },
+    {
+      "producerPointer": "/sources/4",
+      "url": "https://www.stan.com.au/",
+      "normalizedUrl": "https://www.stan.com.au/",
+      "normalizedUrlSha256": "30510442ac94eda55659edbee6750cc7de416613a26905f521452cab1905c6a6",
+      "sourceId": "atlas-url-30510442ac94eda55659",
+      "indexSourceId": null
+    },
+    {
+      "producerPointer": "/sources/5",
+      "url": "https://www.sonyliv.com/",
+      "normalizedUrl": "https://www.sonyliv.com/",
+      "normalizedUrlSha256": "acd5791a614b9c4596171b333e23fc9c06901d0b238eda4e8475f446c37a36ca",
+      "sourceId": "atlas-url-acd5791a614b9c459617",
+      "indexSourceId": null
+    }
+  ],
+  "network": {
+    "maxOfficialTextOpens": 3,
+    "opensUsed": 1,
+    "queries": 0,
+    "retries": 0,
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/news/0253-0d82037aaedd-f371c464f919-1000--where-to-watch-the-uefa-champions-league-tv-broadcast-partners-streams/",
+    "receipt": "turn869view0",
+    "observedAt": "2026-12-20T10:26:05.846Z",
+    "timePrecision": "batch_end",
+    "publisherBodySha256": null,
+    "edition": "2026/27",
+    "visiblePublicationAndUpdateDate": "2026-12-09",
+    "dateMeaning": "guide date, not competition or legal start/end"
+  },
+  "checks": {
+    "uniqueG20Targets": 19,
+    "namedCountryListings": 17,
+    "regionalOnlyTargets": 2,
+    "consumerUnknown": 19,
+    "approvedDestinations": 0,
+    "highlightsOnlyRetained": true,
+    "brazilExceptionRetained": true,
+    "referencesResolved": 142,
+    "canonicalAndEligibilityAuditPassed": true,
+    "indexCountAndGuideAbsenceMatch": true,
+    "markets": [
+      {
+        "country": "AR",
+        "producerPointer": "/markets/0",
+        "proofLocator": "turn869view0 line75",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "AU",
+        "producerPointer": "/markets/1",
+        "proofLocator": "turn869view0 line87",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "BR",
+        "producerPointer": "/markets/2",
+        "proofLocator": "turn869view0 line76",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "CA",
+        "producerPointer": "/markets/3",
+        "proofLocator": "turn869view0 line77",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "CN",
+        "producerPointer": "/markets/4",
+        "proofLocator": "turn869view0 line91",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "FR",
+        "producerPointer": "/markets/5",
+        "proofLocator": "turn869view0 line31",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "DE",
+        "producerPointer": "/markets/6",
+        "proofLocator": "turn869view0 line33",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "IN",
+        "producerPointer": "/markets/7",
+        "proofLocator": "turn869view0 line93",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "ID",
+        "producerPointer": "/markets/8",
+        "proofLocator": "turn869view0 line94",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "IT",
+        "producerPointer": "/markets/9",
+        "proofLocator": "turn869view0 line39",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "JP",
+        "producerPointer": "/markets/10",
+        "proofLocator": "turn869view0 line95",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "MX",
+        "producerPointer": "/markets/11",
+        "proofLocator": "turn869view0 line82",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "KR",
+        "producerPointer": "/markets/12",
+        "proofLocator": "turn869view0 line107",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "RU",
+        "producerPointer": "/markets/13",
+        "proofLocator": "turn869view0 line55",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "SA",
+        "producerPointer": "/markets/14",
+        "proofLocator": "turn869view0 line69",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "ZA",
+        "producerPointer": "/markets/15",
+        "proofLocator": "turn869view0 line72",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "TR",
+        "producerPointer": "/markets/16",
+        "proofLocator": "turn869view0 line62",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "GB",
+        "producerPointer": "/markets/17",
+        "proofLocator": "turn869view0 line64",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      },
+      {
+        "country": "US",
+        "producerPointer": "/markets/18",
+        "proofLocator": "turn869view0 line85",
+        "mappingMatches": true,
+        "consumerUnknown": true
+      }
+    ]
+  },
+  "interpretation": {
+    "sourceVsDestination": "Official current-edition partner directory is useful announced coverage; not playback or service/account/package proof.",
+    "highlights": "Four starred target-market labels remain highlights-only; no live grant inferred.",
+    "regional": "India/Saudi regional leads do not become country allocations.",
+    "brazil": "Regional ESPN exclusion is not a blanket country blackout; independent country row survives.",
+    "windows": "Exact competition dates/legal/playback windows unknown; null retained; no future rollforward.",
+    "shared": "Local country labels are not canonical providers or separate deals. Shared hosts do not merge agreements; unobserved country URLs stay null.",
+    "freshness": "Guide text reconfirmed; consumer/package/playback freshness unknown. Other destination outcomes remain producer-attributed, not independently reopened.",
+    "mutableLedger": "All5producer inputs match now. A later run-ledger change is as-of drift, not proof of producer falsity."
+  },
+  "limitations": [
+    "No retry of blocked destination or other service retrieval. Producer request outcomes not independently rerun.",
+    "No publisher-body hash or republication permission established.",
+    "Full94passport adapter and normalized provider/service/package identities still held."
+  ],
+  "operations": {
+    "onlyWrittenPaths": [
+      "docs/atlas-uefa-g20-watch-validation-104.md",
+      "docs/atlas-uefa-g20-watch-validation-104.json"
+    ],
+    "producerEdits": false,
+    "indexWrites": false,
+    "codeEdits": false,
+    "git": false,
+    "ui": false,
+    "database": false,
+    "jobs": false,
+    "accounts": false,
+    "playback": false,
+    "media": false,
+    "downloads": false,
+    "spend": 0
+  }
+}

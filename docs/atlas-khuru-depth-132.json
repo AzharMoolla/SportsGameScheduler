@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 1,
+  "batch": "132",
+  "proposalExecuted": "NEXT36-08",
+  "planningSize": 3,
+  "result": "blocked_rulebody_no_current_adoption_context_conflict_preserved",
+  "objectiveFullyResolved": false,
+  "independentReviewRequired": true,
+  "observedDate": "2026-12-20",
+  "firstClockObservationUtc": "2026-12-20T11:28:09Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "clockNote": "Clock observation followed local input reads; no instrumented start or elapsed-effort claim.",
+  "lineage": {
+    "proposal": "docs/atlas-next-research-batches-36.json#/definitions/7",
+    "regionalLead": "docs/atlas-country-bhutan-08c.json#/leads/6",
+    "priorProducer": "docs/atlas-khuru-research-41.json",
+    "priorQa": "docs/atlas-khuru-validation-41.json",
+    "inheritedDisposition": "BLOCKED_rulebody_partial_research_only",
+    "requestedStagingSourceId": "atlas-url-de86661a1325b6ec1e42"
+  },
+  "inputHashes": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "file": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "e0475469d87a24a5afd8d9e8b5e9c6580ed3a9f5cc129fad5a36b32d9ec7781b"
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5"
+    },
+    {
+      "file": "docs/atlas-country-bhutan-08c.json",
+      "sha256": "3cafc1566d107a89d8e3f7e521465c0c76f11d4fbc18b7659150b9f20aaf068e"
+    },
+    {
+      "file": "docs/atlas-country-bhutan-validation-08c.json",
+      "sha256": "f57d6aa4316fd10863607efe97f6693df3263a1853c2a9477582cadc8408d70f"
+    },
+    {
+      "file": "docs/atlas-khuru-research-41.json",
+      "sha256": "6d53a1520b44c3ccfa6370eef7f5724ce0a1a5e688c314452c68f71b30130183"
+    },
+    {
+      "file": "docs/atlas-khuru-validation-41.json",
+      "sha256": "122b533ffa324f205e91820ee6be3e55cbf3f49c95aecb6bb5cd5264d8a403d4"
+    }
+  ],
+  "sources": [
+    {
+      "id": "KH132-S1",
+      "url": "https://education.gov.bt/download-category/pdf/page/12/",
+      "stagingSourceId": "atlas-url-d778efeec66e824a8189",
+      "priorPointer": "docs/atlas-khuru-research-41.json#/sources/8",
+      "role": "government publication category",
+      "access": "opened_readable_search_body_mismatch",
+      "toolReference": "turn964view0",
+      "locator": "lines38-96",
+      "finding": "Opened category12 contains other publications and no Khuru entry. Search metadata still lists the2020 booklet. No rule body or replacement file link obtained.",
+      "findingSha256": "86c53273ff5f0fb2c34235c15816ec50881c3af9511f090f475c6f10f1d9192a"
+    },
+    {
+      "id": "KH132-S2",
+      "url": "https://bhutan.travel/adventure-experiences",
+      "stagingSourceId": "atlas-url-a4a21d3332d5eb895262",
+      "priorPointer": "docs/atlas-khuru-research-41.json#/sources/4",
+      "role": "national tourism cultural description",
+      "access": "opened_readable",
+      "toolReference": "turn964view1",
+      "locator": "Khuru lines87-89; Traditional Sports75-82",
+      "finding": "Tourism describes team dart throwing at a target20m away, teams8-12 and social celebration. No rule version, effective date, category eligibility or competition adoption supplied.",
+      "findingSha256": "3c8ae4a6613bfe8df399d8c0af04c72e6e969a0be5f7a911e63ddd52693c27bc"
+    },
+    {
+      "id": "KH132-S3",
+      "url": "https://www.bbs.bt/181947/",
+      "stagingSourceId": "atlas-url-8ff767a6d05e59b6a1d9",
+      "priorPointer": "docs/atlas-khuru-research-41.json#/sources/3",
+      "role": "national broadcaster reporting association statements",
+      "access": "opened_readable",
+      "toolReference": "turn964view2",
+      "locator": "lines41-64; dynamic site header0",
+      "finding": "BBS reports differing local ranges and attributes35m for men and27m for women to BIGSA. No inspected association rule clause. The changing site header is not article publication date.",
+      "findingSha256": "fb86f20710713757c2eacf7ede1c894ccfac58aef0590f877cb5e2434b1f99c0"
+    },
+    {
+      "id": "KH132-S4",
+      "url": "https://education.gov.bt/download-category/pdf/page/13/",
+      "stagingSourceId": "atlas-url-6bb8c447239fc6b4c5af",
+      "priorPointer": "docs/atlas-khuru-research-41.json#/sources/5",
+      "role": "government category reached through official pagination",
+      "access": "clicked_readable_no_khuru",
+      "toolReference": "turn967view1",
+      "locator": "listing42-102; page12 Next link37",
+      "finding": "Official Next link opens page13, whose inspected listing has other publications. No Khuru body or replacement link. Search/open mismatch does not prove withdrawal.",
+      "findingSha256": "f0dcf156acd1fc08ce81665a93e04e3db16afc851fb8f9dadda928370badd040"
+    },
+    {
+      "id": "KH132-S5",
+      "url": "https://bhutanolympiccommittee.org/",
+      "stagingSourceId": "atlas-url-de33dd1f8ea8cc8cabaf",
+      "priorPointer": "docs/atlas-khuru-research-41.json#/sources/7",
+      "role": "national Olympic committee homepage",
+      "access": "opened_readable_no_relevant_rule_link",
+      "toolReference": "turn967view0",
+      "locator": "lines0-157",
+      "finding": "No Khuru rules or adoption notice in inspected homepage representation. Unrelated School Games parent is not a Khuru event and is not recounted.",
+      "findingSha256": "992ca65e4468672538dc5bf82d066b9612bbfd520dc377838aa4b2fe22764c6d"
+    },
+    {
+      "id": "KH132-S6",
+      "url": "https://education.gov.bt/download/khuru-rules-booklet-2020/",
+      "stagingSourceId": "atlas-url-de86661a1325b6ec1e42",
+      "priorPointer": "docs/atlas-next-research-batches-36.json#/definitions/7/evidence",
+      "role": "government named booklet landing",
+      "access": "search_metadata_only_known_failed_destination_not_opened",
+      "toolReference": "turn962search4",
+      "locator": "search title/download metadata",
+      "finding": "Indexed landing names Khuru Rules booklet,2020; create/update metadata9April2025; file117.21KB and one file. No version value, contents, authorship, effective date or adoption verified.",
+      "findingSha256": "864b897b05ae359f877d4a6ee528ef213a6ca471136ba4705b6fa76db6ad4d68"
+    },
+    {
+      "id": "KH132-S7",
+      "url": "https://education.gov.bt/pages/publications-by-departments/",
+      "stagingSourceId": "atlas-url-0014d6dc081fc5e56151",
+      "priorPointer": "docs/atlas-khuru-research-41.json#/sources/1",
+      "role": "government publication directory",
+      "access": "search_metadata_only_known_failed_destination_not_opened",
+      "toolReference": "turn962search5",
+      "locator": "search Khuru listing",
+      "finding": "Indexed directory separately names Khuru, Degor and Archery booklets. No new verified publisher file link or competition adoption.",
+      "findingSha256": "06e215c9f893f547da9e0741cfa2ab788cc9864495ad0b3ccfce8337f4b29dd0"
+    }
+  ],
+  "sourceHashPolicy": "Input hashes identify local evidence receipts. Source findingSha256 added over UTF8 finding only; not source HTML, raw response bytes or independent source authenticity.",
+  "budget": {
+    "searchQueries": 2,
+    "maxQueries": 2,
+    "primaryTextOpens": 5,
+    "maxPrimaryTextOpens": 5,
+    "queries": [
+      "Khuru BIGSA rules distance 30 metres 2026 official Bhutan",
+      "\"Khuru\" \"rules\" site:education.gov.bt 2020 booklet"
+    ],
+    "failedPrimaryOpens": 0,
+    "knownFailedDestinationRetries": 0,
+    "mediaFetches": 0,
+    "imagesPreviewed": 0,
+    "downloads": 0,
+    "scriptedNetworkRequests": 0,
+    "contact": 0,
+    "spend": 0
+  },
+  "ruleAuthority": {
+    "namedDocument": "Khuru Rules booklet,2020",
+    "host": "Ministry of Education and Skills Development",
+    "ruleIssuingBody": null,
+    "titleYear": 2020,
+    "landingMetadataDate": "2025-04-09",
+    "authorityAttribution": "BBS attributes distance statement to BIGSA; booklet issuing/adopting authority unverified.",
+    "effectiveDate": null,
+    "currentVersion": null,
+    "competitionAdoption": null,
+    "bodyRetrieved": false,
+    "clausePointers": [],
+    "status": "Government hosting does not prove youth scope, authorship or present adoption."
+  },
+  "distanceComparison": [
+    {
+      "sourceId": "KH132-S2",
+      "distanceMetres": 20,
+      "category": null,
+      "context": "undated tourism cultural description",
+      "technicalRule": false
+    },
+    {
+      "sourceId": "KH132-S3",
+      "distanceMetres": 35,
+      "category": "men as reported; ages unknown",
+      "context": "BBS attribution to BIGSA",
+      "technicalRule": false
+    },
+    {
+      "sourceId": "KH132-S3",
+      "distanceMetres": 27,
+      "category": "women as reported; ages unknown",
+      "context": "same report",
+      "technicalRule": false
+    },
+    {
+      "priorPointer": "docs/atlas-khuru-research-41.json#/distanceComparison/2",
+      "distanceMetres": null,
+      "relativeReductionMetres": 10,
+      "context": "inherited historical indoor Paro report; not reopened after prior independent QA failure",
+      "technicalRule": false
+    }
+  ],
+  "distanceDecision": "Preserve20m versus35m/27m without precedence. No official30m statement verified. Commercial/generic aggregator search-only20-30m or25m claims excluded. No arithmetic conversion to absolute indoor distances, universal adult rule or youth rule.",
+  "capsule": {
+    "name": "Khuru",
+    "sourceCommunity": "Bhutan traditional/local dart game; national descriptions do not establish a uniform local community ruleset.",
+    "objective": {
+      "text": "Teams throw darts at a target.",
+      "sourceId": "KH132-S2",
+      "locator": "87-89"
+    },
+    "descriptiveTeamSize": {
+      "range": [
+        8,
+        12
+      ],
+      "sourceId": "KH132-S2",
+      "adoptedCompetitionRule": false
+    },
+    "terminology": "Darts is descriptive, not canonical equivalence to all sports called Darts.",
+    "nativeAlias": null,
+    "scoring": null,
+    "duration": null,
+    "roles": null,
+    "ties": null,
+    "historyChronology": null,
+    "ageVariants": null,
+    "eligibility": null,
+    "safetyRules": null,
+    "languageReviewComplete": false,
+    "communityExpertReviewComplete": false,
+    "holds": [
+      "Rule body and clause-level comparison unavailable",
+      "Current authority/version/adoption unknown",
+      "Dzongkha and local community review pending",
+      "Tourism gender customs not eligibility rules",
+      "No popularity estimate inferred",
+      "Distinct from archery and Degor"
+    ]
+  },
+  "parentObservations": [],
+  "datedParentConclusion": "No exact official dated Khuru parent confirmed. Search-only2025newspaper tournament not restaged as current official event; unrelated School Games not recounted.",
+  "watchResearch": {
+    "scope": "Khuru; exact current edition unestablished",
+    "policy": "docs/data/atlas-watch-coverage-policy-20261220.json",
+    "countryMarkets": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "countryCount": 19,
+    "live": "unknown_in_each_country",
+    "replay": "unknown_in_each_country",
+    "highlights": "unknown_in_each_country",
+    "provider": null,
+    "destinationUrl": null,
+    "territoryEvidence": null,
+    "serviceAvailability": "unknown_in_each_country",
+    "accountRequirement": "unknown",
+    "packageRequirement": "unknown",
+    "validUntil": null,
+    "consumerRightsConclusionsCompleted": 0,
+    "note": "BBS reporting or publisher location is not viewing entitlement. Unknown does not mean unavailable."
+  },
+  "photoResearch": {
+    "status": "not_pursued_no_license_metadata_exposed_in_inspected_text",
+    "candidate": null,
+    "license": null,
+    "mediaFetched": false
+  },
+  "rights": {
+    "publicGitContent": "narrow factual paraphrases, URLs and provenance metadata only",
+    "sourceTextReuse": "not cleared",
+    "rulebookRepublicationApproved": false,
+    "restrictedPayloadEncountered": false,
+    "privateArchiveCreated": false,
+    "note": "No restricted payload retained or full source copied."
+  },
+  "refreshTriggers": [
+    "New publisher-provided accessible body/link; no historical failed endpoint retry here",
+    "Official BIGSA effective rules or named event/category adoption notice",
+    "Official dated Khuru event then exact G20 event-market evidence",
+    "Qualified Dzongkha/community review before guide publication"
+  ],
+  "canonicalEntityIds": null,
+  "canonicalSportId": null,
+  "canonicalRulesetId": null,
+  "canonicalEventId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "automatedFetchingApproved": false,
+  "newPollingJobsApproved": false,
+  "mediaApproved": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "newParentCredit": 0,
+  "newProviderCredit": 0,
+  "countryBaselineComplete": false,
+  "validation": {
+    "withinBudget": true,
+    "allCanonicalIdsNull": true,
+    "allActivationFalse": true,
+    "noCodeIndexGitUiDbJobsChanged": true
+  }
+}

@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "researchedAt": "2026-12-27T08:04:36.133Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "currentPlaybackTested": false,
+  "edition": {
+    "eventRef": "baseball5:wbsc-senior-world-cup:2026-san-juan",
+    "candidateId": "WIKI-e55dda9322251d36",
+    "archiveCandidateId": "SP-0123",
+    "canonicalEventId": null,
+    "host": "San Juan, Puerto Rico",
+    "start": "2026-12-08",
+    "end": "2026-12-13",
+    "precision": "local_date_range"
+  },
+  "marketScope": {
+    "file": "docs/data/atlas-wiki-research-plan.json",
+    "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928",
+    "regionalOrWorldwideRights": false
+  },
+  "sources": [
+    {
+      "id": "B5-W2026-S1",
+      "url": "https://sports.yahoo.co.jp/official/detail/2026120500011-spnaviow",
+      "checkedAt": "2026-12-27T08:04:36.133Z",
+      "publishedDate": "2026-12-05",
+      "role": "WBSC-authored Japanese viewing notice",
+      "evidenceRef": "Live-stream and Japan-viewer paragraph",
+      "sourceReadingOnly": true
+    },
+    {
+      "id": "B5-W2026-S2",
+      "url": "https://www.japan-baseball.jp/en/team/baseball5/2026/worldcup/overview.html",
+      "checkedAt": "2026-12-27T08:04:36.133Z",
+      "publishedDate": null,
+      "role": "National team edition calendar",
+      "evidenceRef": "Tournament overview",
+      "sourceReadingOnly": true
+    },
+    {
+      "id": "B5-W2026-S3",
+      "url": "https://www.youtube.com/watch?v=tO16xZQ50VM",
+      "checkedAt": "2026-12-27T08:04:36.133Z",
+      "publishedDate": null,
+      "role": "WBSC-hosted final video metadata",
+      "evidenceRef": "Video title and publisher",
+      "sourceReadingOnly": true
+    }
+  ],
+  "observations": [
+    {
+      "id": "B5-W2026-JP-LIVE",
+      "scope": "edition",
+      "state": "verified_historical",
+      "sourceIds": [
+        "B5-W2026-S1",
+        "B5-W2026-S2"
+      ],
+      "canonicalEventId": null,
+      "finding": "WBSC announced that viewers in Japan could watch live on its YouTube channel during the 2026 edition. The published notice does not specify every covered match or a distribution rights grant.",
+      "rightsHolder": null,
+      "broadcaster": "World Baseball Softball Confederation",
+      "platform": "YouTube",
+      "destination": "https://www.youtube.com/channel/UC-UXjExO348UiOCxazH69hA",
+      "content": {
+        "kind": "live",
+        "language": null,
+        "sessionCoverage": null
+      },
+      "territory": {
+        "included": [
+          "JP"
+        ],
+        "excluded": [],
+        "status": "publisher_announced",
+        "globalClaim": false
+      },
+      "validity": {
+        "eventStart": "2026-12-08",
+        "eventEnd": "2026-12-13",
+        "rightsStart": null,
+        "rightsEnd": null,
+        "replayExpiry": null,
+        "status": "ended"
+      },
+      "access": {
+        "kind": "unknown",
+        "account": "unknown",
+        "price": null,
+        "currency": null,
+        "blackouts": "unknown",
+        "package": null,
+        "playbackTested": false
+      },
+      "review": {
+        "nextCheckDate": null,
+        "trigger": "A new edition and its own Japan broadcast announcement."
+      },
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "id": "B5-W2026-FINAL-REPLAY",
+      "scope": "event",
+      "state": "availability_unknown",
+      "sourceIds": [
+        "B5-W2026-S3"
+      ],
+      "canonicalEventId": null,
+      "finding": "WBSC published the exact Chinese Taipei versus Cuba final video destination. This confirms the URL and publisher with territorial replay access still unknown.",
+      "rightsHolder": null,
+      "broadcaster": "World Baseball Softball Confederation",
+      "platform": "YouTube",
+      "destination": "https://www.youtube.com/watch?v=tO16xZQ50VM",
+      "content": {
+        "kind": "replay",
+        "language": null,
+        "sessionCoverage": "Championship final"
+      },
+      "territory": {
+        "included": [],
+        "excluded": [],
+        "status": "unknown",
+        "globalClaim": false
+      },
+      "validity": {
+        "eventStart": "2026-12-13",
+        "eventEnd": "2026-12-13",
+        "rightsStart": null,
+        "rightsEnd": null,
+        "replayExpiry": null,
+        "status": "unknown"
+      },
+      "access": {
+        "kind": "unknown",
+        "account": "unknown",
+        "price": null,
+        "currency": null,
+        "blackouts": "unknown",
+        "package": null,
+        "playbackTested": false
+      },
+      "review": {
+        "nextCheckDate": null,
+        "trigger": "Verify territory-specific playback or an explicit distribution notice before publishing a local replay link."
+      },
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    }
+  ],
+  "marketMatrix": [
+    {
+      "market": "AE",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "AR",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "AT",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "AU",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "BE",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "BR",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "CA",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "CH",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "CN",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "DE",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "DK",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "EG",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "ES",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "FI",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "FR",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "GB",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "GH",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "ID",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "IE",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "IN",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "IT",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "JP",
+      "historicalLive": "publisher_announced",
+      "liveObservationId": "B5-W2026-JP-LIVE",
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "KE",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "KR",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "LU",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "MA",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "MX",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "NG",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "NL",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "NO",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "NZ",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "PL",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "PT",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "QA",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "RU",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "SA",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "SE",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "TR",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "US",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    },
+    {
+      "market": "ZA",
+      "historicalLive": "unknown",
+      "liveObservationId": null,
+      "currentReplay": "unknown",
+      "rightsAllocation": "unknown"
+    }
+  ],
+  "counts": {
+    "markets": 40,
+    "publisherAnnouncedHistoricalLive": 1,
+    "territorialReplayVerified": 0,
+    "currentLive": 0
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "batch": 28,
+  "researchedAt": "2026-12-17T11:27:58.141Z",
+  "productionEligible": false,
+  "importEligible": false,
+  "socialActivationEligible": false,
+  "publicationEligible": false,
+  "result": "one_comparable_bounded_historical_cohort_found",
+  "cohortId": "MC-IBM-2025-06-23_30-GB-IBMdem3",
+  "source": {
+    "url": "https://newsroom.ibm.com/image/IBM_Sport_Survey_Report_2025.pdf",
+    "resolvedUrl": "https://filecache.mediaroom.com/mr5mr_ibmnewsroom/199459/IBM_Sport_Survey_Report_2025.pdf",
+    "stagingSourceId": "atlas-url-852494fa0838410fecf6",
+    "publisher": "IBM, study by Morning Consult",
+    "reportDate": "2025-08",
+    "evidenceRefs": [
+      "turn561view2",
+      "turn562view1"
+    ],
+    "pointers": {
+      "methodology": "PDFpage3 /P2 lines12-47",
+      "numeric": "PDFpage60 /P59 lines3623-3638",
+      "rights": "coverP0line1"
+    }
+  },
+  "method": {
+    "fieldworkStart": "2025-06-23",
+    "fieldworkEnd": "2025-06-30",
+    "mode": "online",
+    "weighting": "unweighted",
+    "population": "UK adults18+ qualifying at least average sports fans and following at leastone of12listed sport/properties",
+    "marketSample": 2046,
+    "totalStudySample": 20864,
+    "markets": [
+      "US",
+      "CA",
+      "GB",
+      "FR",
+      "DE",
+      "IT",
+      "ES",
+      "IN",
+      "AE",
+      "SA",
+      "MX",
+      "BR"
+    ],
+    "exactQuestion": "What sports, if any, do you typically follow? Select all that apply.",
+    "questionCode": "IBMdem3",
+    "measure": "selfreportedfollowing,multiplechoice; notviewership,participation oruniqueglobalfans",
+    "samplingRecruitment": "notexposed",
+    "designBasedMarginOfError": null,
+    "coverage": "12screeningoptionsincludingOlympics; noexhaustiveobscuresportsuniverse"
+  },
+  "observations": [
+    {
+      "id": "AUD28-UK-1",
+      "label": "Soccer",
+      "percent": 84,
+      "unit": "percent_selected",
+      "rankWithinSelectedSix": 1,
+      "appFamilyCandidate": "soccer",
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "sourcePage": 60,
+      "questionCode": "IBMdem3",
+      "market": "GB",
+      "denominator": 2046,
+      "productionEligible": false,
+      "importEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "id": "AUD28-UK-2",
+      "label": "Tennis",
+      "percent": 42,
+      "unit": "percent_selected",
+      "rankWithinSelectedSix": 2,
+      "appFamilyCandidate": "tennis",
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "sourcePage": 60,
+      "questionCode": "IBMdem3",
+      "market": "GB",
+      "denominator": 2046,
+      "productionEligible": false,
+      "importEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "id": "AUD28-UK-3",
+      "label": "F1 racing",
+      "percent": 36,
+      "unit": "percent_selected",
+      "rankWithinSelectedSix": 3,
+      "appFamilyCandidate": "motorsport",
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "sourcePage": 60,
+      "questionCode": "IBMdem3",
+      "market": "GB",
+      "denominator": 2046,
+      "productionEligible": false,
+      "importEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "id": "AUD28-UK-4",
+      "label": "Rugby",
+      "percent": 30,
+      "unit": "percent_selected",
+      "rankWithinSelectedSix": 4,
+      "appFamilyCandidate": "rugby",
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "sourcePage": 60,
+      "questionCode": "IBMdem3",
+      "market": "GB",
+      "denominator": 2046,
+      "productionEligible": false,
+      "importEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "id": "AUD28-UK-5",
+      "label": "Cricket",
+      "percent": 28,
+      "unit": "percent_selected",
+      "rankWithinSelectedSix": 5,
+      "appFamilyCandidate": "cricket",
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "sourcePage": 60,
+      "questionCode": "IBMdem3",
+      "market": "GB",
+      "denominator": 2046,
+      "productionEligible": false,
+      "importEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "id": "AUD28-UK-6",
+      "label": "Basketball",
+      "percent": 14,
+      "unit": "percent_selected",
+      "rankWithinSelectedSix": 6,
+      "appFamilyCandidate": "basketball",
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "sourcePage": 60,
+      "questionCode": "IBMdem3",
+      "market": "GB",
+      "denominator": 2046,
+      "productionEligible": false,
+      "importEligible": false,
+      "socialActivationEligible": false
+    }
+  ],
+  "comparability": {
+    "sameQuestion": true,
+    "sameWave": true,
+    "samePopulation": true,
+    "sameMarket": true,
+    "rankingScope": "descendingroundedpointestimatesamongselectedsixUKrowsONLY",
+    "statisticalSignificanceTested": false,
+    "ties": "equalroundedpercenttieswouldshare rank",
+    "globalPopulationRanking": false,
+    "leastPopularClaim": false,
+    "currentEventAudienceForecast": false,
+    "leagueAssignment": "F1labelseries-specific; rugbycodeunspecified; otherlabelsnotindividualleagueaudiences"
+  },
+  "rights": {
+    "cover": "Morning Consult2025allrightsreserved",
+    "commercialDatasetReuse": "unknown_notlicensedbypublicvisibility",
+    "automatedExtraction": "notcleared",
+    "assetsCopied": false,
+    "rawPDFSaved": false,
+    "activationHeld": true
+  },
+  "sourceGaps": [
+    {
+      "url": "https://newsroom.ibm.com/2026-08-24-ibm-study-sports-fans-want-streamlined-digital-experiences-as-platform-choices-expand",
+      "state": "newer_primaryrelease_found",
+      "ref": "turn561view0",
+      "scope": "Newer2026waveexists; notrankedfrom2025numbers"
+    },
+    {
+      "url": "https://newsroom.ibm.com/image/IBM+Sports+Intelligence+Report+August+2026.pdf",
+      "state": "failed",
+      "attempts": 2,
+      "refs": [
+        "turn561view1",
+        "turn562view0"
+      ]
+    },
+    {
+      "url": "https://www.nielsen.com/insights/2025/global-sports-report-2025/",
+      "state": "primarylanding_only",
+      "ref": "turn560view0",
+      "scope": "Noharmonizedtable/methodologyacquired"
+    },
+    {
+      "provider": "YouGov",
+      "state": "prior_permission_hold_preserved",
+      "scope": "ExistingCCBYNC/commercialconsentlimitation; noYouGovnumericdatasetacquired"
+    }
+  ],
+  "dedup": {
+    "priorFiles": [
+      "docs/atlas-audience-review.md",
+      "docs/atlas-audience-review-02.md",
+      "docs/atlas-audience-identity-join.md"
+    ],
+    "priorIBMMorningConsultMatches": 0,
+    "identity": "provider+wave+question+denominator+market+label+metric; releaseandreportnotduplicatewaves"
+  },
+  "budget": {
+    "searchQueries": 4,
+    "primaryOpens": 5,
+    "textFinds": 1,
+    "pdfScreenshotsRequested": 1,
+    "screenshotVisualAcceptance": false
+  },
+  "review": {
+    "nextReviewBy": "2027-03-17",
+    "trigger": "accessible2026primarytablesorrightsclarification",
+    "why": "Historicalwavekeptimmutable; updateonlywithsame-questionmethodverifiednewwave"
+  },
+  "limits": [
+    "No worldranking/newleastpopularclaim",
+    "Qualifyingfanselectionandunweightedmarketpoolpreventpopulationprojection",
+    "SixselectedUKrowsnotcomplete12options; omitOlympicumbrellaandnozero-fillhockey/obscuresports",
+    "No league/providercanonicaljoins/livepostselection",
+    "No paidreport/account/download/spend"
+  ]
+}

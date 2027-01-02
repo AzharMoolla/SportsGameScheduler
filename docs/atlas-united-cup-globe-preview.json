@@ -1,0 +1,64 @@
+{
+  "stage": "offline_source_checked_design_fixture",
+  "asOf": "2026-12-29T08:33:00Z",
+  "productionEligible": false,
+  "publicationEligible": false,
+  "productionWrites": 0,
+  "canonicalVenueId": "765fcdbd-be60-4eb4-b405-e9a87a070121",
+  "scope": "The existing public date-range event points to a combined two-city venue label. There is one public edition event, no coordinate and no observed live signal. Do not make separate map pins from the same canonical ID.",
+  "sources": {
+    "officialEdition": "https://www.unitedcup.com/en/media/news/united-cup-2027-field-announced",
+    "sydneyFaq": "https://www.unitedcup.com/en/sydney/faqs",
+    "publicEvent": "https://silbosports.com/events/e9b2b094-24f2-47b7-8fa9-82712044697b",
+    "coverageResearch": "atlas-united-cup-2027-bundle.json"
+  },
+  "hostCases": [
+    {
+      "city": "Perth",
+      "country": "AU",
+      "venue": "RAC Arena",
+      "timeZone": "Australia/Perth",
+      "role": "Organizer's Perth group stage starts January 1"
+    },
+    {
+      "city": "Sydney",
+      "country": "AU",
+      "venue": "Ken Rosewall Arena",
+      "timeZone": "Australia/Sydney",
+      "role": "Organizer's Sydney competition January 2 to 10"
+    }
+  ],
+  "projected": {
+    "generatedAt": "2026-12-29T08:33:00.000Z",
+    "windowHours": 336,
+    "markers": [],
+    "listOnly": [
+      {
+        "canonicalId": "e9b2b094-24f2-47b7-8fa9-82712044697b",
+        "sportRef": "tennis",
+        "title": "United Cup · tournament dates",
+        "status": "scheduled",
+        "precision": "range",
+        "startsAt": null,
+        "localStartDate": "2027-01-01",
+        "localEndDate": "2027-01-10",
+        "timezone": null,
+        "observedAt": "2026-12-29T08:33:00Z",
+        "sourceAgeSeconds": 0,
+        "sourceUrl": "https://www.unitedcup.com/en/media/news/united-cup-2027-field-announced",
+        "eventPath": "/events/e9b2b094-24f2-47b7-8fa9-82712044697b",
+        "placeLabel": "RAC Arena, Perth & Ken Rosewall Arena, Sydney",
+        "placePrecision": "multi_venue",
+        "locationReason": "no_verified_point_at_stated_precision"
+      }
+    ],
+    "rejected": [],
+    "counts": {
+      "eligibleMarkers": 0,
+      "eligibleListOnly": 1,
+      "rejected": 0
+    },
+    "truncated": false,
+    "maxRowsPerCollection": 500
+  }
+}

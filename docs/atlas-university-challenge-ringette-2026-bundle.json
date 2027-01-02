@@ -1,0 +1,1486 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "stage": "edition_calendar_and_shared_rink_streams",
+  "reviewedAt": "2026-12-29T13:00:52Z",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "publicGitPublicationEligible": true,
+  "edition": {
+    "key": "ringette:university-challenge-cup:2026",
+    "sportCandidateId": "WIKI-28427e0c3d46c177",
+    "nativeDivisionId": "36102",
+    "name": "University Challenge Cup",
+    "sportContext": "Canadian university ringette",
+    "localFrom": "2026-12-27",
+    "localThrough": "2026-12-31",
+    "country": "CA",
+    "timeZone": "America/Toronto",
+    "listedUniversityTeams": 16,
+    "venues": [
+      "University of Guelph Gold",
+      "West End Recreation Centre 2",
+      "University of Guelph Red",
+      "Centre Wellington Community Sportsplex",
+      "West End Recreation Centre 1",
+      "Ice Park",
+      "Kitchener Memorial Auditorium - Kiwanis Arena"
+    ],
+    "venueMapPoints": [
+      {
+        "venueKey": "ca:on:guelph:gryphon-centre-arena",
+        "building": "Gryphon Centre Arena",
+        "address": "149 Reynolds Walk, Guelph, Ontario, Canada",
+        "coordinateScope": "shared_building_footprint",
+        "latitude": 43.532329,
+        "longitude": -80.223509,
+        "rinkKeys": [
+          {
+            "label": "University of Guelph Gold",
+            "key": "gryphon-centre:gold"
+          },
+          {
+            "label": "University of Guelph Red",
+            "key": "gryphon-centre:red"
+          }
+        ],
+        "facilitySource": "https://fitandrec.gryphons.ca/about-us/facilities/gryphon-centre-arena",
+        "footprintSource": "https://www.openstreetmap.org/way/136457585",
+        "footprintVersion": 11,
+        "attribution": "© OpenStreetMap contributors (ODbL)",
+        "license": "https://www.openstreetmap.org/copyright"
+      }
+    ]
+  },
+  "sources": {
+    "organizer": "https://canadianuniversityringette.ca/university-challenge-cup/",
+    "datedSchedule": "https://www.ringettecanadaevents.ca/division/0/36102/games",
+    "organizerCalendar": "https://www.ringettecanadaevents.ca/calendar/master-schedule/2832.ics?SID=14235&DID=36102",
+    "streamingSeries": "https://ringette.live/series/2026-university-challenge-cup"
+  },
+  "counts": {
+    "nativeScheduleSlots": 72,
+    "namedUniversityMatches": 64,
+    "miniGameSlots": 4,
+    "placementSlots": 4,
+    "expectedFutureMatchOrPlacementSlotsOnTwoListedRinkFeeds": 23,
+    "namedMatchArchives": 20
+  },
+  "fixtures": [
+    {
+      "nativeId": "2160690",
+      "calendarUid": "leaguegame-2160690",
+      "type": "university_match",
+      "startsLocal": "2026-12-27T08:30:00-05:00",
+      "startsUtc": "2026-12-27T13:30:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "uOttawa",
+        "University of Regina"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160690",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160686",
+      "calendarUid": "leaguegame-2160686",
+      "type": "university_match",
+      "startsLocal": "2026-12-27T09:00:00-05:00",
+      "startsUtc": "2026-12-27T14:00:00Z",
+      "actualStartUtc": null,
+      "venue": "West End Recreation Centre 2",
+      "participants": [
+        "Trent University",
+        "University of Saskatchewan"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160686",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160696",
+      "calendarUid": "leaguegame-2160696",
+      "type": "university_match",
+      "startsLocal": "2026-12-27T09:00:00-05:00",
+      "startsUtc": "2026-12-27T14:00:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "Wilfrid Laurier University",
+        "University of Lethbridge"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160696",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160691",
+      "calendarUid": "leaguegame-2160691",
+      "type": "university_match",
+      "startsLocal": "2026-12-27T09:45:00-05:00",
+      "startsUtc": "2026-12-27T14:45:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "Brock University",
+        "Nipissing University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160691",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160687",
+      "calendarUid": "leaguegame-2160687",
+      "type": "university_match",
+      "startsLocal": "2026-12-27T10:15:00-05:00",
+      "startsUtc": "2026-12-27T15:15:00Z",
+      "actualStartUtc": null,
+      "venue": "West End Recreation Centre 2",
+      "participants": [
+        "University of Waterloo",
+        "Carleton University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160687",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160697",
+      "calendarUid": "leaguegame-2160697",
+      "type": "university_match",
+      "startsLocal": "2026-12-27T10:15:00-05:00",
+      "startsUtc": "2026-12-27T15:15:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "University of Victoria",
+        "McMaster University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160697",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160692",
+      "calendarUid": "leaguegame-2160692",
+      "type": "university_match",
+      "startsLocal": "2026-12-27T11:00:00-05:00",
+      "startsUtc": "2026-12-27T16:00:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "University of Guelph",
+        "University of Calgary"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160692",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160698",
+      "calendarUid": "leaguegame-2160698",
+      "type": "university_match",
+      "startsLocal": "2026-12-27T11:30:00-05:00",
+      "startsUtc": "2026-12-27T16:30:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "Western University",
+        "Dalhousie University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160698",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160688",
+      "calendarUid": "leaguegame-2160688",
+      "type": "university_match",
+      "startsLocal": "2026-12-27T15:00:00-05:00",
+      "startsUtc": "2026-12-27T20:00:00Z",
+      "actualStartUtc": null,
+      "venue": "West End Recreation Centre 2",
+      "participants": [
+        "University of Lethbridge",
+        "uOttawa"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160688",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160693",
+      "calendarUid": "leaguegame-2160693",
+      "type": "university_match",
+      "startsLocal": "2026-12-27T15:30:00-05:00",
+      "startsUtc": "2026-12-27T20:30:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "McMaster University",
+        "Brock University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160693",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160699",
+      "calendarUid": "leaguegame-2160699",
+      "type": "university_match",
+      "startsLocal": "2026-12-27T16:00:00-05:00",
+      "startsUtc": "2026-12-27T21:00:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "University of Regina",
+        "Wilfrid Laurier University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160699",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160689",
+      "calendarUid": "leaguegame-2160689",
+      "type": "university_match",
+      "startsLocal": "2026-12-27T16:15:00-05:00",
+      "startsUtc": "2026-12-27T21:15:00Z",
+      "actualStartUtc": null,
+      "venue": "West End Recreation Centre 2",
+      "participants": [
+        "Nipissing University",
+        "University of Victoria"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160689",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160694",
+      "calendarUid": "leaguegame-2160694",
+      "type": "university_match",
+      "startsLocal": "2026-12-27T16:45:00-05:00",
+      "startsUtc": "2026-12-27T21:45:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "University of Calgary",
+        "Western University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160694",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160700",
+      "calendarUid": "leaguegame-2160700",
+      "type": "university_match",
+      "startsLocal": "2026-12-27T17:15:00-05:00",
+      "startsUtc": "2026-12-27T22:15:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "Dalhousie University",
+        "University of Guelph"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160700",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160695",
+      "calendarUid": "leaguegame-2160695",
+      "type": "university_match",
+      "startsLocal": "2026-12-27T18:00:00-05:00",
+      "startsUtc": "2026-12-27T23:00:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "University of Waterloo",
+        "Trent University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160695",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160701",
+      "calendarUid": "leaguegame-2160701",
+      "type": "university_match",
+      "startsLocal": "2026-12-27T18:30:00-05:00",
+      "startsUtc": "2026-12-27T23:30:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "University of Saskatchewan",
+        "Carleton University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160701",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160702",
+      "calendarUid": "leaguegame-2160702",
+      "type": "university_match",
+      "startsLocal": "2026-12-28T08:30:00-05:00",
+      "startsUtc": "2026-12-28T13:30:00Z",
+      "actualStartUtc": null,
+      "venue": "West End Recreation Centre 2",
+      "participants": [
+        "University of Saskatchewan",
+        "University of Guelph"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160702",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160710",
+      "calendarUid": "leaguegame-2160710",
+      "type": "university_match",
+      "startsLocal": "2026-12-28T08:30:00-05:00",
+      "startsUtc": "2026-12-28T13:30:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "University of Waterloo",
+        "Western University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160710",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160704",
+      "calendarUid": "leaguegame-2160704",
+      "type": "university_match",
+      "startsLocal": "2026-12-28T09:00:00-05:00",
+      "startsUtc": "2026-12-28T14:00:00Z",
+      "actualStartUtc": null,
+      "venue": "Centre Wellington Community Sportsplex",
+      "participants": [
+        "Brock University",
+        "University of Regina"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160704",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160715",
+      "calendarUid": "leaguegame-2160715",
+      "type": "university_match",
+      "startsLocal": "2026-12-28T09:00:00-05:00",
+      "startsUtc": "2026-12-28T14:00:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "University of Victoria",
+        "University of Lethbridge"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160715",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160703",
+      "calendarUid": "leaguegame-2160703",
+      "type": "university_match",
+      "startsLocal": "2026-12-28T09:45:00-05:00",
+      "startsUtc": "2026-12-28T14:45:00Z",
+      "actualStartUtc": null,
+      "venue": "West End Recreation Centre 2",
+      "participants": [
+        "University of Calgary",
+        "Trent University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160703",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160711",
+      "calendarUid": "leaguegame-2160711",
+      "type": "university_match",
+      "startsLocal": "2026-12-28T09:45:00-05:00",
+      "startsUtc": "2026-12-28T14:45:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "Dalhousie University",
+        "Carleton University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160711",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160705",
+      "calendarUid": "leaguegame-2160705",
+      "type": "university_match",
+      "startsLocal": "2026-12-28T10:15:00-05:00",
+      "startsUtc": "2026-12-28T15:15:00Z",
+      "actualStartUtc": null,
+      "venue": "Centre Wellington Community Sportsplex",
+      "participants": [
+        "Wilfrid Laurier University",
+        "Nipissing University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160705",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160716",
+      "calendarUid": "leaguegame-2160716",
+      "type": "university_match",
+      "startsLocal": "2026-12-28T10:15:00-05:00",
+      "startsUtc": "2026-12-28T15:15:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "uOttawa",
+        "McMaster University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160716",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160706",
+      "calendarUid": "leaguegame-2160706",
+      "type": "university_match",
+      "startsLocal": "2026-12-28T15:00:00-05:00",
+      "startsUtc": "2026-12-28T20:00:00Z",
+      "actualStartUtc": null,
+      "venue": "West End Recreation Centre 2",
+      "participants": [
+        "University of Guelph",
+        "University of Waterloo"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160706",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160708",
+      "calendarUid": "leaguegame-2160708",
+      "type": "university_match",
+      "startsLocal": "2026-12-28T15:30:00-05:00",
+      "startsUtc": "2026-12-28T20:30:00Z",
+      "actualStartUtc": null,
+      "venue": "West End Recreation Centre 1",
+      "participants": [
+        "University of Regina",
+        "University of Victoria"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160708",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160712",
+      "calendarUid": "leaguegame-2160712",
+      "type": "university_match",
+      "startsLocal": "2026-12-28T15:30:00-05:00",
+      "startsUtc": "2026-12-28T20:30:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "Western University",
+        "University of Saskatchewan"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160712",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160717",
+      "calendarUid": "leaguegame-2160717",
+      "type": "university_match",
+      "startsLocal": "2026-12-28T16:00:00-05:00",
+      "startsUtc": "2026-12-28T21:00:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "University of Lethbridge",
+        "Brock University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160717",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160707",
+      "calendarUid": "leaguegame-2160707",
+      "type": "university_match",
+      "startsLocal": "2026-12-28T16:15:00-05:00",
+      "startsUtc": "2026-12-28T21:15:00Z",
+      "actualStartUtc": null,
+      "venue": "West End Recreation Centre 2",
+      "participants": [
+        "Nipissing University",
+        "uOttawa"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160707",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160709",
+      "calendarUid": "leaguegame-2160709",
+      "type": "university_match",
+      "startsLocal": "2026-12-28T16:45:00-05:00",
+      "startsUtc": "2026-12-28T21:45:00Z",
+      "actualStartUtc": null,
+      "venue": "West End Recreation Centre 1",
+      "participants": [
+        "Carleton University",
+        "University of Calgary"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160709",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160713",
+      "calendarUid": "leaguegame-2160713",
+      "type": "university_match",
+      "startsLocal": "2026-12-28T16:45:00-05:00",
+      "startsUtc": "2026-12-28T21:45:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "Trent University",
+        "Dalhousie University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160713",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160718",
+      "calendarUid": "leaguegame-2160718",
+      "type": "university_match",
+      "startsLocal": "2026-12-28T17:15:00-05:00",
+      "startsUtc": "2026-12-28T22:15:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "McMaster University",
+        "Wilfrid Laurier University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160718",
+      "viewing": {
+        "kind": "named_archive_in_shared_series",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160714",
+      "calendarUid": "leaguegame-2160714",
+      "type": "mini_game_slot",
+      "startsLocal": "2026-12-28T19:30:00-05:00",
+      "startsUtc": "2026-12-29T00:30:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": null,
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160714",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160719",
+      "calendarUid": "leaguegame-2160719",
+      "type": "mini_game_slot",
+      "startsLocal": "2026-12-28T20:00:00-05:00",
+      "startsUtc": "2026-12-29T01:00:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": null,
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160719",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160725",
+      "calendarUid": "leaguegame-2160725",
+      "type": "university_match",
+      "startsLocal": "2026-12-29T08:30:00-05:00",
+      "startsUtc": "2026-12-29T13:30:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "Dalhousie University",
+        "University of Regina"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160725",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160723",
+      "calendarUid": "leaguegame-2160723",
+      "type": "university_match",
+      "startsLocal": "2026-12-29T09:00:00-05:00",
+      "startsUtc": "2026-12-29T14:00:00Z",
+      "actualStartUtc": null,
+      "venue": "Centre Wellington Community Sportsplex",
+      "participants": [
+        "Western University",
+        "Carleton University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160723",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160730",
+      "calendarUid": "leaguegame-2160730",
+      "type": "university_match",
+      "startsLocal": "2026-12-29T09:00:00-05:00",
+      "startsUtc": "2026-12-29T14:00:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "McMaster University",
+        "University of Calgary"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160730",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160726",
+      "calendarUid": "leaguegame-2160726",
+      "type": "university_match",
+      "startsLocal": "2026-12-29T09:45:00-05:00",
+      "startsUtc": "2026-12-29T14:45:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "University of Guelph",
+        "Nipissing University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160726",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160724",
+      "calendarUid": "leaguegame-2160724",
+      "type": "university_match",
+      "startsLocal": "2026-12-29T10:15:00-05:00",
+      "startsUtc": "2026-12-29T15:15:00Z",
+      "actualStartUtc": null,
+      "venue": "Centre Wellington Community Sportsplex",
+      "participants": [
+        "University of Lethbridge",
+        "University of Waterloo"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160724",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160731",
+      "calendarUid": "leaguegame-2160731",
+      "type": "university_match",
+      "startsLocal": "2026-12-29T10:15:00-05:00",
+      "startsUtc": "2026-12-29T15:15:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "uOttawa",
+        "University of Saskatchewan"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160731",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160732",
+      "calendarUid": "leaguegame-2160732",
+      "type": "university_match",
+      "startsLocal": "2026-12-29T11:30:00-05:00",
+      "startsUtc": "2026-12-29T16:30:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "Wilfrid Laurier University",
+        "Trent University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160732",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160733",
+      "calendarUid": "leaguegame-2160733",
+      "type": "university_match",
+      "startsLocal": "2026-12-29T12:45:00-05:00",
+      "startsUtc": "2026-12-29T17:45:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "University of Victoria",
+        "Brock University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160733",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160720",
+      "calendarUid": "leaguegame-2160720",
+      "type": "university_match",
+      "startsLocal": "2026-12-29T15:30:00-05:00",
+      "startsUtc": "2026-12-29T20:30:00Z",
+      "actualStartUtc": null,
+      "venue": "West End Recreation Centre 1",
+      "participants": [
+        "University of Calgary",
+        "Dalhousie University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160720",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160727",
+      "calendarUid": "leaguegame-2160727",
+      "type": "university_match",
+      "startsLocal": "2026-12-29T15:30:00-05:00",
+      "startsUtc": "2026-12-29T20:30:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "University of Regina",
+        "McMaster University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160727",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160734",
+      "calendarUid": "leaguegame-2160734",
+      "type": "university_match",
+      "startsLocal": "2026-12-29T16:00:00-05:00",
+      "startsUtc": "2026-12-29T21:00:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "University of Saskatchewan",
+        "University of Lethbridge"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160734",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160721",
+      "calendarUid": "leaguegame-2160721",
+      "type": "university_match",
+      "startsLocal": "2026-12-29T16:45:00-05:00",
+      "startsUtc": "2026-12-29T21:45:00Z",
+      "actualStartUtc": null,
+      "venue": "West End Recreation Centre 1",
+      "participants": [
+        "University of Waterloo",
+        "uOttawa"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160721",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160728",
+      "calendarUid": "leaguegame-2160728",
+      "type": "university_match",
+      "startsLocal": "2026-12-29T16:45:00-05:00",
+      "startsUtc": "2026-12-29T21:45:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "Nipissing University",
+        "Western University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160728",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160722",
+      "calendarUid": "leaguegame-2160722",
+      "type": "university_match",
+      "startsLocal": "2026-12-29T17:00:00-05:00",
+      "startsUtc": "2026-12-29T22:00:00Z",
+      "actualStartUtc": null,
+      "venue": "West End Recreation Centre 2",
+      "participants": [
+        "Carleton University",
+        "University of Guelph"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160722",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160735",
+      "calendarUid": "leaguegame-2160735",
+      "type": "university_match",
+      "startsLocal": "2026-12-29T17:15:00-05:00",
+      "startsUtc": "2026-12-29T22:15:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "Brock University",
+        "Wilfrid Laurier University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160735",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160729",
+      "calendarUid": "leaguegame-2160729",
+      "type": "university_match",
+      "startsLocal": "2026-12-29T18:00:00-05:00",
+      "startsUtc": "2026-12-29T23:00:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "Trent University",
+        "Wilfrid Laurier University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160729",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160740",
+      "calendarUid": "leaguegame-2160740",
+      "type": "university_match",
+      "startsLocal": "2026-12-30T08:30:00-05:00",
+      "startsUtc": "2026-12-30T13:30:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "University of Lethbridge",
+        "University of Calgary"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160740",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160749",
+      "calendarUid": "leaguegame-2160749",
+      "type": "university_match",
+      "startsLocal": "2026-12-30T09:00:00-05:00",
+      "startsUtc": "2026-12-30T14:00:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "uOttawa",
+        "University of Regina"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160749",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160742",
+      "calendarUid": "leaguegame-2160742",
+      "type": "university_match",
+      "startsLocal": "2026-12-30T09:30:00-05:00",
+      "startsUtc": "2026-12-30T14:30:00Z",
+      "actualStartUtc": null,
+      "venue": "Ice Park",
+      "participants": [
+        "University of Victoria",
+        "Carleton University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160742",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160744",
+      "calendarUid": "leaguegame-2160744",
+      "type": "university_match",
+      "startsLocal": "2026-12-30T09:30:00-05:00",
+      "startsUtc": "2026-12-30T14:30:00Z",
+      "actualStartUtc": null,
+      "venue": "Kitchener Memorial Auditorium - Kiwanis Arena",
+      "participants": [
+        "Wilfrid Laurier University",
+        "Nipissing University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160744",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160741",
+      "calendarUid": "leaguegame-2160741",
+      "type": "university_match",
+      "startsLocal": "2026-12-30T09:45:00-05:00",
+      "startsUtc": "2026-12-30T14:45:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "Dalhousie University",
+        "University of Waterloo"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160741",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160750",
+      "calendarUid": "leaguegame-2160750",
+      "type": "university_match",
+      "startsLocal": "2026-12-30T10:15:00-05:00",
+      "startsUtc": "2026-12-30T15:15:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "McMaster University",
+        "University of Saskatchewan"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160750",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160743",
+      "calendarUid": "leaguegame-2160743",
+      "type": "university_match",
+      "startsLocal": "2026-12-30T10:45:00-05:00",
+      "startsUtc": "2026-12-30T15:45:00Z",
+      "actualStartUtc": null,
+      "venue": "Ice Park",
+      "participants": [
+        "University of Guelph",
+        "Trent University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160743",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160745",
+      "calendarUid": "leaguegame-2160745",
+      "type": "university_match",
+      "startsLocal": "2026-12-30T10:45:00-05:00",
+      "startsUtc": "2026-12-30T15:45:00Z",
+      "actualStartUtc": null,
+      "venue": "Kitchener Memorial Auditorium - Kiwanis Arena",
+      "participants": [
+        "Western University",
+        "Brock University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160745",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160736",
+      "calendarUid": "leaguegame-2160736",
+      "type": "university_match",
+      "startsLocal": "2026-12-30T15:30:00-05:00",
+      "startsUtc": "2026-12-30T20:30:00Z",
+      "actualStartUtc": null,
+      "venue": "West End Recreation Centre 1",
+      "participants": [
+        "Carleton University",
+        "Wilfrid Laurier University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160736",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160746",
+      "calendarUid": "leaguegame-2160746",
+      "type": "university_match",
+      "startsLocal": "2026-12-30T15:30:00-05:00",
+      "startsUtc": "2026-12-30T20:30:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "University of Regina",
+        "University of Lethbridge"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160746",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160738",
+      "calendarUid": "leaguegame-2160738",
+      "type": "university_match",
+      "startsLocal": "2026-12-30T16:00:00-05:00",
+      "startsUtc": "2026-12-30T21:00:00Z",
+      "actualStartUtc": null,
+      "venue": "West End Recreation Centre 2",
+      "participants": [
+        "Nipissing University",
+        "University of Victoria"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160738",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160751",
+      "calendarUid": "leaguegame-2160751",
+      "type": "university_match",
+      "startsLocal": "2026-12-30T16:00:00-05:00",
+      "startsUtc": "2026-12-30T21:00:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "University of Calgary",
+        "uOttawa"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160751",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160737",
+      "calendarUid": "leaguegame-2160737",
+      "type": "university_match",
+      "startsLocal": "2026-12-30T16:45:00-05:00",
+      "startsUtc": "2026-12-30T21:45:00Z",
+      "actualStartUtc": null,
+      "venue": "West End Recreation Centre 1",
+      "participants": [
+        "McMaster University",
+        "University of Waterloo"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160737",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160747",
+      "calendarUid": "leaguegame-2160747",
+      "type": "university_match",
+      "startsLocal": "2026-12-30T16:45:00-05:00",
+      "startsUtc": "2026-12-30T21:45:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": [
+        "Trent University",
+        "Western University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160747",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160739",
+      "calendarUid": "leaguegame-2160739",
+      "type": "university_match",
+      "startsLocal": "2026-12-30T17:15:00-05:00",
+      "startsUtc": "2026-12-30T22:15:00Z",
+      "actualStartUtc": null,
+      "venue": "West End Recreation Centre 2",
+      "participants": [
+        "Brock University",
+        "University of Guelph"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160739",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160752",
+      "calendarUid": "leaguegame-2160752",
+      "type": "university_match",
+      "startsLocal": "2026-12-30T17:15:00-05:00",
+      "startsUtc": "2026-12-30T22:15:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": [
+        "University of Saskatchewan",
+        "Dalhousie University"
+      ],
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_table_with_same_calendar_uid",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160752",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160748",
+      "calendarUid": "leaguegame-2160748",
+      "type": "mini_game_slot",
+      "startsLocal": "2026-12-30T19:30:00-05:00",
+      "startsUtc": "2026-12-31T00:30:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": null,
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160748",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160753",
+      "calendarUid": "leaguegame-2160753",
+      "type": "mini_game_slot",
+      "startsLocal": "2026-12-30T20:00:00-05:00",
+      "startsUtc": "2026-12-31T01:00:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": null,
+      "qualifierLabels": null,
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160753",
+      "viewing": null
+    },
+    {
+      "nativeId": "2160754",
+      "calendarUid": "leaguegame-2160754",
+      "type": "placement_slot",
+      "startsLocal": "2026-12-31T09:00:00-05:00",
+      "startsUtc": "2026-12-31T14:00:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": null,
+      "qualifierLabels": [
+        "Consolation Bronze",
+        "Consolation Bronze"
+      ],
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160754",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160756",
+      "calendarUid": "leaguegame-2160756",
+      "type": "placement_slot",
+      "startsLocal": "2026-12-31T09:30:00-05:00",
+      "startsUtc": "2026-12-31T14:30:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": null,
+      "qualifierLabels": [
+        "Champion Bronze",
+        "Champion Bronze"
+      ],
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160756",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160755",
+      "calendarUid": "leaguegame-2160755",
+      "type": "placement_slot",
+      "startsLocal": "2026-12-31T10:30:00-05:00",
+      "startsUtc": "2026-12-31T15:30:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Red",
+      "participants": null,
+      "qualifierLabels": [
+        "Consolation Gold",
+        "Consolation Gold"
+      ],
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160755",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "red",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    },
+    {
+      "nativeId": "2160757",
+      "calendarUid": "leaguegame-2160757",
+      "type": "placement_slot",
+      "startsLocal": "2026-12-31T11:00:00-05:00",
+      "startsUtc": "2026-12-31T16:00:00Z",
+      "actualStartUtc": null,
+      "venue": "University of Guelph Gold",
+      "participants": null,
+      "qualifierLabels": [
+        "Champion Gold",
+        "Champion Gold"
+      ],
+      "scheduleSource": "organizer_calendar",
+      "officialGameUrl": "https://www.ringettecanadaevents.ca/division/0/36102/game/view/2160757",
+      "viewing": {
+        "kind": "shared_rink_feed",
+        "rink": "gold",
+        "destination": "https://ringette.live/series/2026-university-challenge-cup"
+      }
+    }
+  ],
+  "viewing": [
+    {
+      "market": "CA",
+      "service": "Ringette.Live",
+      "evidence": "organizer_linked_shared_rink_programmes_and_named_archive_cards",
+      "rinkFeeds": [
+        "University of Guelph Gold",
+        "University of Guelph Red"
+      ],
+      "programmeUrl": "https://ringette.live/series/2026-university-challenge-cup",
+      "exactNextProgrammeCount": 0,
+      "localPlaybackVerified": false,
+      "access": "Series listing loads publicly. Event-level sign-in or geolocation requirements are unverified."
+    },
+    {
+      "market": "international",
+      "service": "Ringette.Live",
+      "evidence": "organizer_route_only",
+      "localPlaybackVerified": false,
+      "rightsTerritories": null
+    }
+  ],
+  "holds": [
+    "Exact broadcast labels cover two rinks. Do not extend coverage to other rinks, venues or mini games from the shared series.",
+    "Subscribe export uses floating start clocks and a generic two-hour end slot. Interpret the verified Ontario venues in America/Toronto. The displayed scheduled clock is not actual first play. Keep the nominal end outside published start data.",
+    "Later calendar descriptions preserve seed labels after the visible fixture grid resolves teams. Use the native identity and visible grid for the updated participants.",
+    "Wilfrid Laurier appears on December 29 at both 17:15 and 18:00 local. Distinct official IDs and rinks exist. Hold the possible participant overlap for organizer verification.",
+    "Specific international rights, individual future player links and replay playback are open."
+  ],
+  "refreshPolicy": "Before posting or presenting as current, confirm the named game in the organizer table and the matching rink player. Refresh bracket names after qualifiers report and reconcile completed scores separately from the calendar feed."
+}

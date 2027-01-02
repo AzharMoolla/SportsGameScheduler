@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "batch": 211,
+  "kind": "independent_offline_exporter_qa",
+  "reviewedAt": "2026-12-20T20:04:42.221Z",
+  "status": "pass_bounded_offline_controls",
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "objectivesCompleted": 0,
+  "producerPins": [
+    {
+      "path": "scripts/atlas/staged-storage.mjs",
+      "sha256": "39211e5e44b4a03a4a6f3d7b01b30b9aa639835c8808fe929bd0315f504a3c15"
+    },
+    {
+      "path": "scripts/atlas/staged-storage.node-test.mjs",
+      "sha256": "fca35a7b91fe967b0d4c065433cf1af660728936b52c0f6be917bca4844bc5fc"
+    }
+  ],
+  "existingFocusedTests": {
+    "passed": 10,
+    "failed": 0
+  },
+  "independentControls": {
+    "passed": 18,
+    "failed": 0,
+    "names": [
+      "documented root-only limitation {\"nested\":{\"privateResearchOnly\":true}}",
+      "documented root-only limitation {\"privateResearchOnly\":\"true\"}",
+      "documented root-only limitation {\"publicGitPublicationEligible\":\"false\"}",
+      "path attack \"docs/%2e%2e/x.json\"",
+      "path attack \"docs/a/./x.json\"",
+      "path attack \"docs/a.json\\n\"",
+      "path attack \"docs/a.json?x=1\"",
+      "path attack \"C:/docs/x.json\"",
+      "invalid JSON string {\"x\":\"\\uD800\"}",
+      "invalid JSON string {\"x\":{\"\\u0000\":1}}",
+      "invalid JSON string {\"x\":\"\\u0000\"}",
+      "QA root marker denied",
+      "QA mismatch denied",
+      "pending QA not auto promoted",
+      "exact byte limit accepted",
+      "one byte over rejected",
+      "invalid UTF8 valid hash rejected",
+      "SQL literal roundtrip and exact content hash"
+    ]
+  },
+  "harnessNote": "Two Node REPL attempts rejected cross-realm buffers; rerun entirely in native Node CLI passed. These were harness failures, not additional product passes.",
+  "limits": [
+    "Offline only: no SQL executed or database/schema/RLS reviewed",
+    "Root boolean marker coverage only, not nested/string/transformed markers or all-repository DLP",
+    "Path+exact-byte SHA replay identity, not semantic event deduplication or cross-path duplicate suppression",
+    "QA references byte-pinned; acceptance and source-policy permission remain caller decisions"
+  ],
+  "productionEligible": false
+}

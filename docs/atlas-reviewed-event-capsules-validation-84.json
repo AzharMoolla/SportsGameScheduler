@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "batch": "atlas-reviewed-event-capsules-validation-84",
+  "asOfUtc": "2026-12-17T22:18:19.587Z",
+  "status": "offline_QA_pass_bounded_held_projection_only",
+  "earnedPoints": 0,
+  "newEventsCredited": 0,
+  "canonicalNovelty": null,
+  "billedCost": null,
+  "billedCostStatus": "unknown",
+  "producerUnchanged": true,
+  "scope": "Independent offline code/data review of batch84; exact pinned reviewed snapshots only",
+  "reviewedFiles": [
+    {
+      "file": "scripts/atlas/reviewed-event-capsules.mjs",
+      "sha256": "687b7db0b43ca2c665c8c9372fd7bb218deabb73dec542038f21582ce8caa7f6"
+    },
+    {
+      "file": "scripts/atlas/reviewed-event-capsules.node-test.mjs",
+      "sha256": "0db031e2c4d4e255e3461f3d0d8b40e82cbf9049f280e5a3bc781aa57aa51048"
+    },
+    {
+      "file": "docs/atlas-reviewed-event-capsules-84.md",
+      "sha256": "71b8d07c1a401985ea7a87c43183ad8e4afbad75ef3acbc7f021131363c777e0"
+    },
+    {
+      "file": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "sha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c"
+    }
+  ],
+  "acceptedParents": {
+    "fistball78": 4,
+    "cmas82Elite": 1,
+    "total": 5
+  },
+  "tests": {
+    "command": "node --test scripts/atlas/reviewed-event-capsules.node-test.mjs scripts/atlas/research-intake.node-test.mjs scripts/atlas/observation-schema.node-test.mjs",
+    "passed": 27,
+    "failed": 0,
+    "skipped": 0,
+    "independentAdditionalNegativeCasesPassed": 11,
+    "additionalNegativeCases": [
+      "four replacement snapshots with malformed/different JSON rejected by integrity pins",
+      "four additional impossible/date-time boundary cases rejected",
+      "three unsupported CLI arguments rejected with usage errors"
+    ],
+    "cliStdoutEqualsPureProjection": true,
+    "checkedInArtifactEqualsCliStdout": true
+  },
+  "checks": {
+    "exactFourInputPinsMatch": true,
+    "qaBindsExactProducerBytes": true,
+    "provenancePointersResolveAgainstPinnedBytes": true,
+    "acceptedDatesAndLabelsMatchReviewedParents": true,
+    "replayOrderAndIdenticalSnapshotDuplicatesStable": true,
+    "conflictingSnapshotsFailClosed": true,
+    "allReleaseGatesFalse": true,
+    "utcTimesParticipantsNativeUidsCanonicalIdsNull": true,
+    "permissionUnknownAndAllowedUsesEmpty": true,
+    "failedMastersAndRulesAndImageDatesExcluded": true,
+    "eurSrc017Retained": true,
+    "souSrc013OrganizationProvenanceOnly": true,
+    "endDateInclusivityUnknownAllRows": true
+  },
+  "limits": [
+    "No HTTP or live-source revalidation; historical reviewed snapshots are as-of evidence, not current registry assertions.",
+    "End-date inclusivity remains null on all five observations. CMAS producer true is retained solely in immutable provenance, not projected as accepted.",
+    "newEvents:0 means zero event credit/production insertion for this held projector; it does not establish that no new calendar discoveries exist. Canonical novelty remains unassessed and canonical reconciliation is incomplete.",
+    "Replay/deduplication is exact snapshot/observation-key handling, not semantic canonical-event deduplication.",
+    "Batch84 remains held_pending_root_QA. This receipt does not promote producer status, authorize imports/publication or close any coverage objective.",
+    "No registry hash comparisons were required: the producer historical snapshots may legitimately differ from the growing current index."
+  ],
+  "sideEffects": {
+    "http": 0,
+    "services": 0,
+    "binaries": 0,
+    "media": 0,
+    "spend": 0,
+    "ui": 0,
+    "database": 0,
+    "imports": 0,
+    "jobs": 0,
+    "commits": 0,
+    "implementationWrites": 0
+  },
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "canonicalApproved": false,
+  "resolvedFindings": [
+    {
+      "field": "CMAS endDateInclusive",
+      "finding": "Producer true was not explicitly accepted in QA82 acceptedFields.",
+      "resolution": "Root changed projected value to null and updated test/docs/artifact; independently rechecked. Immutable producer remains true."
+    }
+  ]
+}

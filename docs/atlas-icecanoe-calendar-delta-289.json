@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "batch": 289,
+  "status": "overlap_only_zero_requests_no_current_revalidation",
+  "estimatedSizePoints": 1,
+  "earnedPoints": 0,
+  "assembledAtUtc": "2026-12-20T22:11:09.9909356Z",
+  "target": {
+    "url": "https://canotaglace.com/le-circuit/",
+    "sport": "Ice canoe racing",
+    "requestedEdition": 2027,
+    "originalSourceId": "P3-SRC-0094",
+    "existingStagingSourceId": "atlas-url-225297ac56ea857544e2"
+  },
+  "localOverlap": {
+    "outcome": "exact_parent_and_2027_calendar_already_captured",
+    "scope": "Targeted local source index, Atlas filenames, currentness04 packet, prior event01 and Americas258 packet references; not exhaustive identity resolution",
+    "indexLocator": "docs/data/atlas-research-source-index.json /sources entry sourceId atlas-url-225297ac56ea857544e2",
+    "packetLocator": "docs/atlas-source-currentness-04.json /leads/3",
+    "existingEvidenceSummary": "Prior packet reports six advertised2027race labels with stale2023heading and edition conflicts. Rimouski and Quebec previously retained in event research01. Tigidou held; Banquise2027title versus2026Quand/body held. No observations copied or newly accepted.",
+    "decision": "Stop at local overlap under assigned zero-request rule; no claim source unchanged today."
+  },
+  "sourcePolicy": {
+    "status": "unknown_held",
+    "policyRequestsThisBatch": 0,
+    "commercialOrExtractionBanEstablishedThisBatch": false,
+    "clearanceGranted": false,
+    "automatedAcquisitionEligible": false,
+    "bodyTableMediaPdfArchived": false
+  },
+  "newParentObservations": [],
+  "newCanonicalIdentities": 0,
+  "canonicalImports": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "watch": {
+    "countryTargets": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "status": "unknown_all_19_targets",
+    "consumerLinks": []
+  },
+  "requestLedger": {
+    "searchQueries": 0,
+    "textOpens": 0,
+    "policyOpens": 0,
+    "externalRequests": 0,
+    "reason": "Exact requested parent and edition already captured locally",
+    "maxSearchQueries": 2,
+    "maxTextOpensIncludingPolicy": 4
+  },
+  "artifactPolicy": "Original overlap/status receipt and local evidence hashes only. No source body/table/media/PDF retained.",
+  "evidenceFiles": [
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "87cd26bcafe9ce0fb641a2d37bde98fb0a7c9bd5c55709479b521f1c03eff5a0"
+    },
+    {
+      "file": "docs/atlas-source-currentness-04.json",
+      "sha256": "98d3248b85c85fb0f340a099470aaa7198cdcbb8210d770d187de0a95598b4bd"
+    },
+    {
+      "file": "docs/atlas-source-currentness-04.md",
+      "sha256": "61d85607cb22652205d670aacd6a1480d0a2685798f2ff7f61ec05d66bf7ba4b"
+    },
+    {
+      "file": "docs/atlas-event-research-01.json",
+      "sha256": "245a760b5cb14fa2a5e66e569646c5546a21db3bd3db6dfe501e7b24ec000d65"
+    },
+    {
+      "file": "docs/atlas-americas-calendar-delta-258.json",
+      "sha256": "dd8188cf35c2edd1c23abf4b41bf744c185737ff369e532b64ce3ff01c34e171"
+    }
+  ],
+  "nextObjective": "No automatic repeat. A separately scoped edition-change or conflict-resolution investigation requires new evidence and policy review.",
+  "constraints": {
+    "databaseWrites": 0,
+    "gitOperations": 0,
+    "indexWrites": 0,
+    "tests": 0,
+    "uiActions": 0,
+    "spending": 0,
+    "outreach": 0,
+    "jobs": 0
+  }
+}

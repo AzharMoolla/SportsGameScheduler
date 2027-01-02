@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "atlas-trugo-calendar-delta-306",
+  "observedAtUtc": "2026-12-20T22:42:58Z",
+  "scope": "Bounded Australian Trugo 2026/2027 fixture discovery; minimal held research facts only.",
+  "sizePoints": 2,
+  "earnedPoints": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "counts": {
+    "queries": 2,
+    "textOpenAttempts": 4,
+    "futureFixtureObservations": 3,
+    "canonicalEventsAdded": 0
+  },
+  "overlap": {
+    "method": "Case-insensitive targeted rg for trugo|trugo\\.app|victoriantrugo across docs and the complete extracted master-package before acquisition; repeated source/domain/edition check before writing. No matches. This is a targeted textual overlap check, not global novelty or canonical reconciliation.",
+    "inputHashes": [
+      {
+        "path": "docs/data/atlas-research-source-index.json",
+        "sha256": "a6a4fdc4fdb3242cade40616ce3111d4f366a008b45dea6afee2220cee331b92"
+      },
+      {
+        "path": "docs/atlas-acquisition-holds-177.json",
+        "sha256": "550ce9529ea422126cc4fd825ca3c71d571fed1238cb07ea50024ff7b44f4155"
+      },
+      {
+        "path": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/SILBO_SPORTS_COMPLETE_MASTER_AGENT_PACKAGE_2026-12-16_V1.zip",
+        "sha256": "faebd91c9abea8d7fac01b9e02ffb52aa45c84f7c1b988abfe797b6f620db350",
+        "role": "Preserved source packet; targeted search used its already-extracted master-package, no new extraction"
+      },
+      {
+        "path": "master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_EVENT_OBSERVATIONS.csv",
+        "sha256": "561a3dc4d0b214d90e51e54914938494442b0b639585b0f4d2d8b9571ef54464"
+      },
+      {
+        "path": "master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv",
+        "sha256": "22c0000e1753fe046bbcc173b276f01dca077d82d9826d7d095cc8a733c7252e"
+      }
+    ]
+  },
+  "attemptLedger": [
+    {
+      "attempt": 1,
+      "kind": "search",
+      "query": "Trugo Victoria 2026 2027 fixtures official association",
+      "status": "Official South Melbourne club Linktree surfaced; search snippet season was stale and was not accepted as edition evidence."
+    },
+    {
+      "attempt": 2,
+      "kind": "search",
+      "query": "\"Victorian Trugo Association\" fixtures 2026",
+      "status": "Association Play Trugo page surfaced; secondary news snippets not retained as fixture observations."
+    },
+    {
+      "attempt": 3,
+      "kind": "text_open",
+      "url": "https://linktr.ee/southmelbournetrugo",
+      "status": "Readable; live club link explicitly labels Trugo Fixture 2026 / 2027 and targets trugo.app; separate association link. Generic Linktree privacy link is not schedule reuse permission."
+    },
+    {
+      "attempt": 4,
+      "kind": "text_open",
+      "url": "https://trugo.app/",
+      "status": "Readable 2026 / 2027 season heading; homepage Coming up only through December 17, already past at observation time. No homepage fixtures retained. Visible footer inspected; no schedule license or dedicated reuse policy link observed."
+    },
+    {
+      "attempt": 5,
+      "kind": "text_open",
+      "url": "https://sites.google.com/view/victoriantrugo/play-trugo",
+      "status": "Readable association page identifies governing body organizing competition season and competitive teams; social days, private hire and playgroup excluded. No calendar reuse grant or specific extraction ban observed in inspected representation."
+    },
+    {
+      "attempt": 6,
+      "kind": "text_open",
+      "url": "https://trugo.app/fixture",
+      "status": "Readable; explicit 2026 / 2027 selector and January 2027 Round 12 fixture dates; first three chronological future fixtures retained. PDF link not opened/downloaded. No dedicated policy link or explicit commercial/database extraction ban observed in inspected representation."
+    }
+  ],
+  "sourceAssessment": {
+    "associationUrl": "https://sites.google.com/view/victoriantrugo/play-trugo",
+    "clubEndorsementUrl": "https://linktr.ee/southmelbournetrugo",
+    "fixtureUrl": "https://trugo.app/fixture",
+    "authority": "Club-endorsed competition fixture service; association competitive context corroborated, but association ownership/operator of trugo.app not independently established.",
+    "seasonText": "2026 / 2027",
+    "sourceUpdatedAt": null,
+    "caution": "Tool crawl timestamps are not source update timestamps; homepage and fixture page representations differ in freshness. No live detail reconfirmation within cap."
+  },
+  "permission": {
+    "status": "unknown_held",
+    "permissionGranted": false,
+    "specificCommercialOrDatabaseExtractionBanObserved": false,
+    "review": "Bounded visible navigation/footer review on association, club and fixture representations. No affirmative schedule reuse license established. No extra policy endpoint guessed or fetched.",
+    "allowedRetention": "At most three minimal factual research notes; no source body, table, PDF, media or calendar file archived.",
+    "automationEligible": false
+  },
+  "observations": [
+    {
+      "observationId": "research306-round12-brunswick-footscraygumnuts",
+      "sport": "Trugo",
+      "sportCandidateId": null,
+      "seasonText": "2026 / 2027",
+      "eventName": "Brunswick v Footscray Gumnuts",
+      "roundText": "Round 12",
+      "sourceUrl": "https://trugo.app/fixture",
+      "nativeLocator": "Round 12; Wednesday January 13th 2027; rendered line 143",
+      "datePrecision": "day",
+      "startDate": "2027-01-13",
+      "participants": [
+        "Brunswick",
+        "Footscray Gumnuts"
+      ],
+      "venueText": "Temple Park",
+      "sourceEventUid": null,
+      "localStartTime": null,
+      "timezone": null,
+      "startsAtUtc": null,
+      "canonicalEventId": null,
+      "categories": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "research306-round12-yarraville-ascotvale",
+      "sport": "Trugo",
+      "sportCandidateId": null,
+      "seasonText": "2026 / 2027",
+      "eventName": "Yarraville v Ascot Vale",
+      "roundText": "Round 12",
+      "sourceUrl": "https://trugo.app/fixture",
+      "nativeLocator": "Round 12; Thursday January 14th 2027; rendered line 137",
+      "datePrecision": "day",
+      "startDate": "2027-01-14",
+      "participants": [
+        "Yarraville",
+        "Ascot Vale"
+      ],
+      "venueText": "Beaton Reserve",
+      "sourceEventUid": null,
+      "localStartTime": null,
+      "timezone": null,
+      "startsAtUtc": null,
+      "canonicalEventId": null,
+      "categories": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "observationId": "research306-round12-portmelbourne-sandridge",
+      "sport": "Trugo",
+      "sportCandidateId": null,
+      "seasonText": "2026 / 2027",
+      "eventName": "Port Melbourne v Sandridge",
+      "roundText": "Round 12",
+      "sourceUrl": "https://trugo.app/fixture",
+      "nativeLocator": "Round 12; Thursday January 14th 2027; rendered line 139",
+      "datePrecision": "day",
+      "startDate": "2027-01-14",
+      "participants": [
+        "Port Melbourne",
+        "Sandridge"
+      ],
+      "venueText": "Edwards Park",
+      "sourceEventUid": null,
+      "localStartTime": null,
+      "timezone": null,
+      "startsAtUtc": null,
+      "canonicalEventId": null,
+      "categories": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false
+    }
+  ],
+  "viewing": {
+    "status": "unknown",
+    "verifiedTerritories": 0,
+    "territories": [
+      {
+        "territory": "GB",
+        "status": "unknown"
+      },
+      {
+        "territory": "IE",
+        "status": "unknown"
+      },
+      {
+        "territory": "US",
+        "status": "unknown"
+      },
+      {
+        "territory": "CA",
+        "status": "unknown"
+      },
+      {
+        "territory": "AU",
+        "status": "unknown"
+      },
+      {
+        "territory": "NZ",
+        "status": "unknown"
+      },
+      {
+        "territory": "FR",
+        "status": "unknown"
+      },
+      {
+        "territory": "DE",
+        "status": "unknown"
+      },
+      {
+        "territory": "ES",
+        "status": "unknown"
+      },
+      {
+        "territory": "IT",
+        "status": "unknown"
+      },
+      {
+        "territory": "NL",
+        "status": "unknown"
+      },
+      {
+        "territory": "BE",
+        "status": "unknown"
+      },
+      {
+        "territory": "CH",
+        "status": "unknown"
+      },
+      {
+        "territory": "AT",
+        "status": "unknown"
+      },
+      {
+        "territory": "PT",
+        "status": "unknown"
+      },
+      {
+        "territory": "SE",
+        "status": "unknown"
+      },
+      {
+        "territory": "NO",
+        "status": "unknown"
+      },
+      {
+        "territory": "DK",
+        "status": "unknown"
+      },
+      {
+        "territory": "FI",
+        "status": "unknown"
+      }
+    ],
+    "note": "No broadcaster, streaming, territory availability or viewing-rights inference."
+  },
+  "stopReason": "Useful bounded yield reached; two queries and four text opens exhausted. All writes frozen after these two receipts. No jobs, DB, Git/index, tests, UI, media, spending, outreach or publication."
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion":1,
+  "batch":272,
+  "status":"backup_read_grant_applied_catalog_and_application_denials_verified_scheduled_backup_pending",
+  "observedAtUtc":"2026-12-20T21:34:57Z",
+  "earnedPoints":0,
+  "regressionRepairCredit":0,
+  "migrationVersion":"20261220213413",
+  "table":"private.atlas_research_documents",
+  "problem":"Initial new-table backup-reader revoke conflicts with existing full application-schema dump selection",
+  "change":"Grant SELECT on this table only to existing silbo_backup_reader",
+  "unchanged":{"roleAttributes":true,"forceRls":true,"rls":true,"consumerPolicies":0,"anonymousSelect":false,"authenticatedSelect":false,"serviceRoleSelect":false},
+  "catalogVerification":{"backupSchemaUsage":true,"backupSelect":true,"backupInsert":false,"backupUpdate":false,"backupDelete":false,"existingBackupBypassRls":true},
+  "actualApplicationTableReadDenials":3,
+  "backupDirectRoleTest":"Connector cannot SET ROLE to existing BYPASSRLS backup role; no role membership or privilege escalation added for testing",
+  "scheduledBackupVerifiedAfterChange":false,
+  "restoreVerified":false,
+  "initial207TestInterpretationCorrection":"Reported four denials were three actual application-table SELECT denials plus one backup-role assumption denial. The initial harness did not exercise a backup-role table SELECT.",
+  "privateBackupCodeCopied":false,
+  "manualBackupDispatches":0,
+  "canonicalImports":0,
+  "productionEligible":false
+}

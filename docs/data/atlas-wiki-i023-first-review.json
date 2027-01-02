@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I023",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:39:16.725Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "ten": "https://www.ukgameshows.com/ukgs/Tenball",
+    "umb": "https://files.umb-carom.org/Public/Rules/CAROM%20BILLIARD%20RULES.pdf#page=16",
+    "append": "https://files.umb-carom.org/Public/Rules/CAROM%20GAMES%20RULES%20APPENDIX.pdf",
+    "five": "https://www.umb-carom.org/uploads/documents/kcvo2ulr.nvw.pdf#page=4",
+    "bocc": "https://www.fssi.it/wp-content/uploads/2023/02/Programma-Campionato-Italiano-Biliardo-Sportivo-Boccette-2023.pdf#page=2",
+    "art": "https://files.umb-carom.org/Public/Rules/Rules_World_Championship_%20Artistic.pdf",
+    "english": "https://www.wpbsa.com/rules/",
+    "kaisa": "https://bin.yhdistysavain.fi/1583423/9oO9S7OodePzPVHe0Mbz0Y4T-M/Kaisa%20s%C3%A4%C3%A4nn%C3%B6t%20-%20updated%202022.1.2022.pdf#page=1",
+    "bags": "https://www.brucemuseum.ca/collection/bagatelle-games/",
+    "bar": "https://lewesbarbilliards.uk/docs/LDBBL_rules_2025.pdf#page=1",
+    "bumper": "https://www.billiardsforum.com/pool-rules/bumper-pool-rules",
+    "dan": "https://dendanskebillardunion.dk/",
+    "goriz": "https://www.biliardimontegrappa.com/pdf/regolamento%20tecnico%20goriziana.pdf#page=2",
+    "mall": "https://mallhistory.org/explorations/show/whymall/item/396.html",
+    "croq": "https://worldcroquet.org/croquet-information/association-croquet/",
+    "golf": "https://worldcroquet.org/croquet-information/golf-croquet/the-rules-of-golf-croquet/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-f773c88eb3e2cb21",
+      "sourceLabel": "Tenball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0508"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "ten"
+      ],
+      "note": "A UK television archive records the named historical cue-sport format. Keep the title distinct from WPA ten-ball pool.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7573929d706d3a99",
+      "sourceLabel": "Carom billiards",
+      "sourceOccurrences": [
+        "WIKI-OCC-0509"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "umb",
+        "append"
+      ],
+      "note": "UMB establishes carom billiards discipline contexts. Link exact subdisciplines, rules and governing edition separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d0491e605307835d",
+      "sourceLabel": "Straight rail",
+      "sourceOccurrences": [
+        "WIKI-OCC-0510"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "umb"
+      ],
+      "note": "UMB carom rules support free-game discipline context. Preserve named free-game variants and positional rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e767eff978e682f6",
+      "sourceLabel": "Balkline",
+      "sourceOccurrences": [
+        "WIKI-OCC-0511"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "umb",
+        "append"
+      ],
+      "note": "Technical rules distinguish balkline forms. Keep table line spacing and subtype attached to the record.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-161c91639ce03163",
+      "sourceLabel": "One-cushion carom",
+      "sourceOccurrences": [
+        "WIKI-OCC-0512"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "umb"
+      ],
+      "note": "UMB carom rules establish a cushion variant. Do not pool results with three-cushion.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1f757e68a8d9a832",
+      "sourceLabel": "Three-cushion billiards",
+      "sourceOccurrences": [
+        "WIKI-OCC-0513"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0295"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "umb"
+      ],
+      "note": "A governed carom discipline. Store competition, match format and edition independently.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-099c32d9d15f5386",
+      "sourceLabel": "Five-pins",
+      "sourceOccurrences": [
+        "WIKI-OCC-0514"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "five"
+      ],
+      "note": "UMB publishes a named world ruleset. Keep pin specifications distinct from related regional games and bowling.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c7aac01c40d5ea6d",
+      "sourceLabel": "Boccette",
+      "sourceOccurrences": [
+        "WIKI-OCC-0515"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "bocc"
+      ],
+      "note": "An Italian sports federation publishes a named national competition document. Keep cue-less rules and eligibility evidence separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dd2b050d3b50a711",
+      "sourceLabel": "Four-ball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0516"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "umb"
+      ],
+      "note": "Exact Asian or other regional four-ball rules remain open. Avoid assigning a single global identity on the name alone.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cb82aa1e7cf0d8a8",
+      "sourceLabel": "Artistic billiards",
+      "sourceOccurrences": [
+        "WIKI-OCC-0517"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0304"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "art"
+      ],
+      "note": "UMB publishes world championship conditions. Separate carom artistic scoring from pocket artistic pool.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-48545e6bdbd8d259",
+      "sourceLabel": "Hybrid carom–pocket games",
+      "sourceOccurrences": [
+        "WIKI-OCC-0518"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "english"
+      ],
+      "note": "Editorial grouping based on scoring or table features. Preserve individual rule sets before adding competitions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d314beb2b47b6b8f",
+      "sourceLabel": "English billiards",
+      "sourceOccurrences": [
+        "WIKI-OCC-0519"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0296"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "english"
+      ],
+      "note": "WPBSA publishes a distinct code. Keep it separate from pool and carom-only events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8862ec5ac7f7fb29",
+      "sourceLabel": "Bottle pool",
+      "sourceOccurrences": [
+        "WIKI-OCC-0520"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Need an exact dated rules source identifying equipment and scoring.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8fc19c192eedd344",
+      "sourceLabel": "Cowboy",
+      "sourceOccurrences": [
+        "WIKI-OCC-0521"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Context places it in pool. Verify the rules and period before expanding aliases.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c74916b60cdffa73",
+      "sourceLabel": "Kaisa",
+      "sourceOccurrences": [
+        "WIKI-OCC-0522"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "kaisa"
+      ],
+      "note": "Finnish federation rulebook establishes the named sport. Keep local match types and calendars separately scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ffca49d5eb435c8c",
+      "sourceLabel": "Slosh",
+      "sourceOccurrences": [
+        "WIKI-OCC-0523"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "An exact cue-game source is required to identify the informal game and exact scoring.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f4dc42970e3007a6",
+      "sourceLabel": "Obstacle variations",
+      "sourceOccurrences": [
+        "WIKI-OCC-0524"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "bags",
+        "bar"
+      ],
+      "note": "Editorial grouping. Preserve obstacles, cue play and scoring by named game.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-33686d4959d3238b",
+      "sourceLabel": "Bagatelle",
+      "sourceOccurrences": [
+        "WIKI-OCC-0525"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "bags"
+      ],
+      "note": "Museum collection documents historical game apparatus and family. Map versions by device and period.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a8d13f6b326f8528",
+      "sourceLabel": "Bar billiards",
+      "sourceOccurrences": [
+        "WIKI-OCC-0526"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "bar"
+      ],
+      "note": "The Lewes league publishes current league-scoped rules. Keep organizer and playing variant explicit.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-675fad71e0e06baf",
+      "sourceLabel": "Bumper pool",
+      "sourceOccurrences": [
+        "WIKI-OCC-0527"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "bumper"
+      ],
+      "note": "Specialist rules support a particular table variant. Verify competition organizer and tournament before publication.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-39a20a2d25082996",
+      "sourceLabel": "Pin billiards",
+      "sourceOccurrences": [
+        "WIKI-OCC-0528"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "five",
+        "dan"
+      ],
+      "note": "Family heading for pin-based billiards formats. Keep a distinct scope for each rule and pin arrangement.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6df5ed86db4f2be0",
+      "sourceLabel": "Danish pin billiards",
+      "sourceOccurrences": [
+        "WIKI-OCC-0529"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "dan"
+      ],
+      "note": "Danish Billiards Union recognizes keglebillard internally. Use local rules and match type for precise classification.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-803fafd9900668ca",
+      "sourceLabel": "Goriziana",
+      "sourceOccurrences": [
+        "WIKI-OCC-0530"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "goriz"
+      ],
+      "note": "Italian technical rule lead supports a named nine-pin variant. Confirm federation version for eligibility and competition claims.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-aab2b248b7cf4967",
+      "sourceLabel": "Pall-mall",
+      "sourceOccurrences": [
+        "WIKI-OCC-0531"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "mall"
+      ],
+      "note": "Public history collection documents early game apparatus. Keep historic field-game context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-159a067e57730567",
+      "sourceLabel": "Croquet",
+      "sourceOccurrences": [
+        "WIKI-OCC-0532",
+        "WIKI-OCC-2424"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "croq",
+        "golf"
+      ],
+      "note": "World Croquet Federation provides separate association and golf rules. Attach competition records to their exact code.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Croquet",
+      "pageUrl": "https://worldcroquet.org/croquet-information/association-croquet/",
+      "creator": null,
+      "description": "World Croquet Federation is a lead for an association-croquet action image. Confirm a specific asset and rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

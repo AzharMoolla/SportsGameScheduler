@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I012",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:26:57.264Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "rules": "https://www.worldathletics.org/en/organisation/documents/book-of-rules",
+    "tech": "https://www.worldathletics.org/en/organisation/documents/technical-information",
+    "long": "https://www.worldathletics.org/en/disciplines/jumps/long-jump",
+    "twenty": "https://www.olympedia.org/sports/ATH",
+    "para": "https://www.paralympic.org/athletics/rules",
+    "so": "https://2026specialolympicsusagames.org/sports/athletics",
+    "boom": "https://www.ifbaonline.com/rules-records",
+    "boom26": "https://www.usba.org/wbc-2026/",
+    "wma": "https://world-masters-athletics.org/wp-content/uploads/2023/04/WMA-Rules-of-Competition-as-of-June-2024.pdf",
+    "highlands": "https://www.hlhighlandgames.scot/visitors/heavyweight",
+    "keg": "https://www.theworldsstrongestman.com/events/toss/",
+    "m600": "https://worldathletics.org/records/all-time-toplists/middlelong/600-metres/all/men/senior"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-398b34e502432106",
+      "sourceLabel": "Long jump",
+      "sourceOccurrences": [
+        "WIKI-OCC-0242"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "long"
+      ],
+      "note": "World Athletics standard horizontal jump. Link programme results to this event scope and keep standing historical records separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7f7357b622e0f8da",
+      "sourceLabel": "Standing long jump",
+      "sourceOccurrences": [
+        "WIKI-OCC-0243"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "twenty",
+        "so"
+      ],
+      "note": "Olympedia provides historic programme evidence. Standing youth or adaptive formats need their own rules and edition linkage.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c6f6244b41464947",
+      "sourceLabel": "Triple jump",
+      "sourceOccurrences": [
+        "WIKI-OCC-0244"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "World Athletics governs the horizontal jump as a separate event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-346e70c415bca0a1",
+      "sourceLabel": "Standing triple jump",
+      "sourceOccurrences": [
+        "WIKI-OCC-0245"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "twenty"
+      ],
+      "note": "The Olympic archive verifies a discontinued standing variant. It remains separate from the modern run-up event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c4e08da538c9038a",
+      "sourceLabel": "High jump",
+      "sourceOccurrences": [
+        "WIKI-OCC-0246"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "World Athletics governs the bar-clearance event. Preserve standing and adaptive formats separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-83b87cf284ae14fa",
+      "sourceLabel": "Standing high jump",
+      "sourceOccurrences": [
+        "WIKI-OCC-0247"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "twenty"
+      ],
+      "note": "Historical Olympic results provide an exact discontinued standing event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-045a755520e54805",
+      "sourceLabel": "Pole vault",
+      "sourceOccurrences": [
+        "WIKI-OCC-0248"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "Separate vertical jump event with event-specific equipment and competition rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6a8e4e893fe21d28",
+      "sourceLabel": "Vertical jump",
+      "sourceOccurrences": [
+        "WIKI-OCC-0249"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "The label may mean a field-event family or a standing performance assessment. Keep the frozen occurrence and identify its intended subject before publishing an event identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2d321f1c40b49759",
+      "sourceLabel": "Boomerang",
+      "sourceOccurrences": [
+        "WIKI-OCC-0250"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "boom",
+        "boom26"
+      ],
+      "note": "Independent federation rules define multiple boomerang events, with a national association documenting the 2026 championship. Attribute those dates to the organizer and event after review.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-316fa7a600357ed3",
+      "sourceLabel": "Discus",
+      "sourceOccurrences": [
+        "WIKI-OCC-0251"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules",
+        "para"
+      ],
+      "note": "Both governing sources establish event scope. Equipment and classification vary and should be retained at class level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d81ed9069a20d2e6",
+      "sourceLabel": "Hammer throw",
+      "sourceOccurrences": [
+        "WIKI-OCC-0252"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules",
+        "wma"
+      ],
+      "note": "Track-and-field discipline. Keep implement weight and its use in combined events as separate attributes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a551dc005db85565",
+      "sourceLabel": "Javelin",
+      "sourceOccurrences": [
+        "WIKI-OCC-0253"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules",
+        "para"
+      ],
+      "note": "Separate throwing discipline. Implement specifications and eligible classifications must come from the applicable rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e7deba1d72a70f2d",
+      "sourceLabel": "Shot put",
+      "sourceOccurrences": [
+        "WIKI-OCC-0254"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules",
+        "para"
+      ],
+      "note": "Separate throwing discipline. Retain relevant age or para classifications at entry and result level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1b4683c8b551991b",
+      "sourceLabel": "Parasports",
+      "sourceOccurrences": [
+        "WIKI-OCC-0255"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "para"
+      ],
+      "note": "A heading grouping adapted disciplines in this list. Preserve the event names and classifications beneath it.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-79e574c5a0e913f9",
+      "sourceLabel": "Club throw",
+      "sourceOccurrences": [
+        "WIKI-OCC-0256",
+        "WIKI-OCC-2315"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "para"
+      ],
+      "note": "World Para Athletics documents a distinct throwing discipline. Its class and implement scope must come from the rule edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-922649ac6cf6a49b",
+      "sourceLabel": "Softball throw",
+      "sourceOccurrences": [
+        "WIKI-OCC-0257",
+        "WIKI-OCC-2316"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "so"
+      ],
+      "note": "Special Olympics establishes an athletics programme context. Preserve it as a throwing-event format separate from softball games.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1f373df39b19f4b5",
+      "sourceLabel": "Throws pentathlon",
+      "sourceOccurrences": [
+        "WIKI-OCC-0258",
+        "WIKI-OCC-0350",
+        "WIKI-OCC-1994"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "wma"
+      ],
+      "note": "The World Masters rules establish a particular multi-event programme. Preserve the ruleset and implement classes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-504f123f88efcf0d",
+      "sourceLabel": "Traditional",
+      "sourceOccurrences": [
+        "WIKI-OCC-0259"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "highlands"
+      ],
+      "note": "Local Highland Games heavy-event guidance supports a subheading for traditional field events. Do not generalize rules across festivals.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-664ce2f75cd077d7",
+      "sourceLabel": "Keg-tossing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0260"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "keg"
+      ],
+      "note": "A strongman organizer describes the event family. Keep keg toss as a separately scoped implement format from Highland weight over bar.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-45343dd685c379a3",
+      "sourceLabel": "Weight over bar",
+      "sourceOccurrences": [
+        "WIKI-OCC-0261"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "highlands"
+      ],
+      "note": "Highland Games evidence supports the height format. Preserve implement, class and scoring for each event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-57a92370606e2a17",
+      "sourceLabel": "Weight throw",
+      "sourceOccurrences": [
+        "WIKI-OCC-0262",
+        "WIKI-OCC-2372"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wma",
+        "highlands"
+      ],
+      "note": "Masters athletics and Highland Games list implement events with differing rules. Keep their event codes separate and do not pool records.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c6034eff1f020d32",
+      "sourceLabel": "Endurance",
+      "sourceOccurrences": [
+        "WIKI-OCC-0263"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "This inventory grouping cuts across many event types. Keep all child distances and surfaces independently scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b565679f4d2fc922",
+      "sourceLabel": "Middle-distance",
+      "sourceOccurrences": [
+        "WIKI-OCC-0264"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "rules",
+        "m600"
+      ],
+      "note": "A track event family with individual distance identities. Do not use the heading as a result or competition identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c48bf2fa332547ad",
+      "sourceLabel": "500 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0265"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "The federation rules support the athletics family. Find a dated exact-distance result and relevant track geometry before considering a format identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-524391eff60591f8",
+      "sourceLabel": "600 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0266"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "m600"
+      ],
+      "note": "World Athletics has an exact senior toplist. This proves a ranked competition distance within the federation source.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Boomerang",
+      "pageUrl": "https://www.usba.org/wbc-2026/",
+      "creator": null,
+      "description": "National association coverage of the 2026 World Boomerang Championships. Confirm a specific in-competition image and its rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

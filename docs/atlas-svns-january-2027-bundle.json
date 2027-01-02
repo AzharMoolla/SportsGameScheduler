@@ -1,0 +1,664 @@
+{
+  "schema": "atlas-research-receipt-v1",
+  "batch": "atlas-dec28-watch-svns-january",
+  "checkedAt": "2026-12-28T08:49:01.627Z",
+  "benchmark": {
+    "startedAt": "2026-12-28T08:43:05.302Z",
+    "finishedAt": "2026-12-28T08:49:01.627Z",
+    "wallSeconds": 356,
+    "method": "Official schedule, venue and team sources, broadcaster programmes, corroborated Nairobi fixture data and official match-centre sample.",
+    "counts": {
+      "nairobiFixtureClocks": 30,
+      "nairobiPrimaryMatchedIds": 4,
+      "singaporeVenuesDays": 2,
+      "singaporeStanProgrammes": 6,
+      "singaporeMarkets": 7
+    }
+  },
+  "singapore": {
+    "editionKey": "rugby-sevens:hsbc-svns-1:2027:singapore",
+    "season": "2026/27",
+    "division": 1,
+    "round": 3,
+    "startDate": "2027-01-30",
+    "endDate": "2027-01-31",
+    "venue": "National Stadium, The Kallang",
+    "country": "SG",
+    "timezone": "Asia/Singapore",
+    "sources": {
+      "calendar": "https://www.svns.com/en/news/1045878/hsbc-svns-series-and-world-championship-2027-schedule-confirmed-as-road-to-los-angeles-2028-gathers-pace",
+      "edition": "https://www.svns.com/en/events/Singapore",
+      "venue": "https://www.thekallang.com.sg/en/things-to-do/events/hsbc-svns-singapore.html",
+      "partner": "https://www.axs.com/hsbc-svns-2027",
+      "leagueDraw": "https://www.svns.com/en/news/1050066/media-wrap-cape-town",
+      "localFederationDraw": "https://singaporerugby.com/news/lion-city-shield-set-to-ignite-hsbc-svns-singapore-with-regional-rugby-rivalries"
+    },
+    "pools": {
+      "women": {
+        "editionKey": "rugby-sevens:hsbc-svns-1:2027:singapore:women",
+        "A": [
+          "NZL",
+          "FRA",
+          "FIJ",
+          "CAN"
+        ],
+        "B": [
+          "AUS",
+          "USA",
+          "JPN",
+          "ESP"
+        ]
+      },
+      "men": {
+        "editionKey": "rugby-sevens:hsbc-svns-1:2027:singapore:men",
+        "A": [
+          "ARG",
+          "FRA",
+          "AUS",
+          "ESP"
+        ],
+        "B": [
+          "RSA",
+          "FIJ",
+          "NZL",
+          "USA"
+        ]
+      }
+    },
+    "venueDayStarts": [
+      {
+        "zone": "Asia/Singapore",
+        "local": "2027-01-30T10:30:00+08:00",
+        "utc": "2027-01-30T02:30:00Z",
+        "sourceUrl": "https://www.thekallang.com.sg/en/things-to-do/events/hsbc-svns-singapore.html"
+      },
+      {
+        "zone": "Asia/Singapore",
+        "local": "2027-01-31T12:00:00+08:00",
+        "utc": "2027-01-31T04:00:00Z",
+        "sourceUrl": "https://www.thekallang.com.sg/en/things-to-do/events/hsbc-svns-singapore.html"
+      }
+    ],
+    "matches": {
+      "status": "date and draw only",
+      "reason": "The official 2027 index has a ticket link without a match schedule. The completed fixtures on the Singapore landing page are from Jan 31–Feb 1 2026, despite the 2027 header. No exact current match clock, match ID, or timing-provider tournament UUID attributed to Singapore."
+    },
+    "viewing": [
+      {
+        "market": "SG",
+        "provider": "beIN SPORTS",
+        "scope": "Official series market assignment.",
+        "sources": [
+          "https://www.svns.com/en/where-to-watch"
+        ],
+        "held": "Dated local programme and channel."
+      },
+      {
+        "market": "AU",
+        "provider": "Stan Sport",
+        "scope": "First-party edition schedule names six sessions for the 2026/27 Singapore stop.",
+        "sources": [
+          "https://www.svns.com/en/where-to-watch",
+          "https://www.stan.com.au/watch/sport/rugby/world-rugby-sevens"
+        ],
+        "held": null
+      },
+      {
+        "market": "NZ",
+        "provider": "Sky TV",
+        "scope": "Official series assignment. NZ Rugby names Sky for all matches featuring both New Zealand teams.",
+        "sources": [
+          "https://www.svns.com/en/where-to-watch",
+          "https://www1.allblacks.com/watch/where-to-watch"
+        ],
+        "held": "Exact platform, channel and programme."
+      },
+      {
+        "market": "GB",
+        "provider": "RugbyPass TV",
+        "scope": "Organizer confirms live edition coverage Jan 30–31 and the rights guide explicitly names the UK free feed.",
+        "sources": [
+          "https://www.svns.com/en/news/1050066/media-wrap-cape-town",
+          "https://www.svns.com/en/where-to-watch"
+        ],
+        "held": "Dated programme asset and clock."
+      },
+      {
+        "market": "CA",
+        "provider": "TSN",
+        "scope": "Rights guide assigns TSN and Rugby Canada confirms Canadian rights partnership through 2029.",
+        "sources": [
+          "https://www.svns.com/en/where-to-watch",
+          "https://rugby.ca/en/news/2025/02/rugby-canada-announces-tsn-as-the-home-of-rugby-in-canada"
+        ],
+        "held": "Dated package or channel. The 2026 Singapore TSN+ listing is historical."
+      },
+      {
+        "market": "US",
+        "provider": "Paramount+",
+        "scope": "Rights guide and official U.S. exclusive deal through 2029 cover HSBC SVNS.",
+        "sources": [
+          "https://www.svns.com/en/where-to-watch",
+          "https://www.world.rugby/news/1000200/world-rugby-announces-landmark-rights-agreement-with-cbs-sports-making-paramount-the-home-of-world-rugby-in-the-us-through-to-2029?lang=en"
+        ],
+        "held": "Edition-specific Paramount+ card, CBS linear subchannel and clock."
+      },
+      {
+        "market": "ZA",
+        "provider": "SuperSport",
+        "scope": "New Zealand Rugby's series directory identifies South Africa. SuperSport's calendar lists exact Singapore dates.",
+        "sources": [
+          "https://www1.allblacks.com/watch/where-to-watch",
+          "https://campaigns.supersport.com/rugby/sevens/content/0ac16fc2-c820-4382-9a53-ca1a34f7bd67/series-schedule"
+        ],
+        "held": "Channel and dated programme."
+      }
+    ],
+    "stanProgrammes": {
+      "sourceUrl": "https://www.stan.com.au/watch/sport/rugby/world-rugby-sevens",
+      "timezoneEvidence": "Sydney AEDT inferred from both Day 1 and Day 2 first-session labelled kickoffs matching separately published Singapore venue starts after 3-hour conversion. The provider labels refer to sessions, with no team fixtures attached.",
+      "windows": [
+        {
+          "date": "2027-01-30",
+          "session": 1,
+          "scheduleEventValue": "8676201",
+          "broadcastStart": {
+            "zone": "Australia/Sydney",
+            "local": "2027-01-30T13:25:00+11:00",
+            "utc": "2027-01-30T02:25:00Z"
+          },
+          "providerLabelledKickoff": {
+            "zone": "Australia/Sydney",
+            "local": "2027-01-30T13:30:00+11:00",
+            "utc": "2027-01-30T02:30:00Z"
+          }
+        },
+        {
+          "date": "2027-01-30",
+          "session": 2,
+          "scheduleEventValue": "8676204",
+          "broadcastStart": {
+            "zone": "Australia/Sydney",
+            "local": "2027-01-30T16:50:00+11:00",
+            "utc": "2027-01-30T05:50:00Z"
+          },
+          "providerLabelledKickoff": {
+            "zone": "Australia/Sydney",
+            "local": "2027-01-30T16:55:00+11:00",
+            "utc": "2027-01-30T05:55:00Z"
+          }
+        },
+        {
+          "date": "2027-01-30",
+          "session": 3,
+          "scheduleEventValue": "8676203",
+          "broadcastStart": {
+            "zone": "Australia/Sydney",
+            "local": "2027-01-30T20:15:00+11:00",
+            "utc": "2027-01-30T09:15:00Z"
+          },
+          "providerLabelledKickoff": {
+            "zone": "Australia/Sydney",
+            "local": "2027-01-30T20:20:00+11:00",
+            "utc": "2027-01-30T09:20:00Z"
+          }
+        },
+        {
+          "date": "2027-01-31",
+          "session": 1,
+          "scheduleEventValue": "8676206",
+          "broadcastStart": {
+            "zone": "Australia/Sydney",
+            "local": "2027-01-31T14:55:00+11:00",
+            "utc": "2027-01-31T03:55:00Z"
+          },
+          "providerLabelledKickoff": {
+            "zone": "Australia/Sydney",
+            "local": "2027-01-31T15:00:00+11:00",
+            "utc": "2027-01-31T04:00:00Z"
+          }
+        },
+        {
+          "date": "2027-01-31",
+          "session": 2,
+          "scheduleEventValue": "8676205",
+          "broadcastStart": {
+            "zone": "Australia/Sydney",
+            "local": "2027-01-31T17:00:00+11:00",
+            "utc": "2027-01-31T06:00:00Z"
+          },
+          "providerLabelledKickoff": {
+            "zone": "Australia/Sydney",
+            "local": "2027-01-31T17:05:00+11:00",
+            "utc": "2027-01-31T06:05:00Z"
+          }
+        },
+        {
+          "date": "2027-01-31",
+          "session": 3,
+          "scheduleEventValue": "8676202",
+          "broadcastStart": {
+            "zone": "Australia/Sydney",
+            "local": "2027-01-31T21:00:00+11:00",
+            "utc": "2027-01-31T10:00:00Z"
+          },
+          "providerLabelledKickoff": {
+            "zone": "Australia/Sydney",
+            "local": "2027-01-31T21:05:00+11:00",
+            "utc": "2027-01-31T10:05:00Z"
+          }
+        }
+      ]
+    }
+  },
+  "nairobi": {
+    "editionKey": "rugby-sevens:hsbc-svns-2:2027:nairobi",
+    "season": "2026/27",
+    "division": 2,
+    "round": 1,
+    "startDate": "2027-01-23",
+    "endDate": "2027-01-24",
+    "venue": "Talanta Sports Stadium",
+    "venueAlias": "Raila Odinga International Stadium",
+    "city": "Nairobi",
+    "country": "KE",
+    "timezone": "Africa/Nairobi",
+    "officialFixturesUrl": "https://www.svns.com/en/fixtures-and-results/svns2/nairobi/matches",
+    "sources": {
+      "worldRugby": "https://www.svns.com/en/news/1050207/hsbc-svns-2-teams-confirmed-for-2027-as-race-to-la28-gathers-pace",
+      "host": "https://www.kru.co.ke/news/hsbc-svns-2-teams-and-2027-schedule-confirmed-as-race-to-la28-olympic-games-gathers-momentum",
+      "fixtureTimes": "https://wetalkrugby.com/hsbc-svns-2-2027-fixtures-teams/",
+      "referenceIds": "https://rugbyfancentral.com/hsbc-svns/fixtures/?svns_city=nairobi"
+    },
+    "format": "Single round robin, 15 matches per competition. No separate finals are listed.",
+    "groups": {
+      "women": {
+        "key": "rugby-sevens:hsbc-svns-2:2027:nairobi:women",
+        "worldRugbyTournamentId": "6f643172-a9fa-4ad4-8c55-9eb5f257dcd9",
+        "matches": [
+          {
+            "home": "ARG",
+            "away": "GBR",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T10:00:00+03:00",
+              "utc": "2027-01-23T07:00:00Z"
+            },
+            "matchId": "8a99d580-ab01-49c6-83e4-cdbdc1633452",
+            "idStatus": "verified",
+            "officialSourceUrl": "https://www.svns.com/en/match/8a99d580-ab01-49c6-83e4-cdbdc1633452"
+          },
+          {
+            "home": "BRA",
+            "away": "POL",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T10:22:00+03:00",
+              "utc": "2027-01-23T07:22:00Z"
+            },
+            "matchId": "57a0736e-6726-40aa-ac08-c1923ac75dad",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "RSA",
+            "away": "CHN",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T10:44:00+03:00",
+              "utc": "2027-01-23T07:44:00Z"
+            },
+            "matchId": "bcb28773-34fa-455e-a397-8302481ce806",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "GBR",
+            "away": "POL",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T13:22:00+03:00",
+              "utc": "2027-01-23T10:22:00Z"
+            },
+            "matchId": "ce71caef-1782-47aa-b18c-1fe25923972e",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "BRA",
+            "away": "CHN",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T13:44:00+03:00",
+              "utc": "2027-01-23T10:44:00Z"
+            },
+            "matchId": "9e2953ee-2bcc-4890-b842-a3e142da020d",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "ARG",
+            "away": "RSA",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T14:06:00+03:00",
+              "utc": "2027-01-23T11:06:00Z"
+            },
+            "matchId": "5f247ec9-eafe-49d4-9b8e-9d6b203b8f5d",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "GBR",
+            "away": "CHN",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T16:34:00+03:00",
+              "utc": "2027-01-23T13:34:00Z"
+            },
+            "matchId": "aa0ce142-4d80-4308-ac48-d35a398e8ef8",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "ARG",
+            "away": "POL",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T16:56:00+03:00",
+              "utc": "2027-01-23T13:56:00Z"
+            },
+            "matchId": "c72ea4b0-e40c-4930-b4ef-c012d6feb1f8",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "BRA",
+            "away": "RSA",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T17:18:00+03:00",
+              "utc": "2027-01-23T14:18:00Z"
+            },
+            "matchId": "7608946e-e167-424e-ad81-c9624ff2ccfa",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "ARG",
+            "away": "CHN",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-24T11:00:00+03:00",
+              "utc": "2027-01-24T08:00:00Z"
+            },
+            "matchId": "39e4555b-3583-44dd-90f0-01edccfe11a1",
+            "idStatus": "verified",
+            "officialSourceUrl": "https://www.svns.com/en/match/39e4555b-3583-44dd-90f0-01edccfe11a1"
+          },
+          {
+            "home": "BRA",
+            "away": "GBR",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-24T11:22:00+03:00",
+              "utc": "2027-01-24T08:22:00Z"
+            },
+            "matchId": "6e8d1e48-6ed2-44be-85d9-abf6cbeb8472",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "RSA",
+            "away": "POL",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-24T11:44:00+03:00",
+              "utc": "2027-01-24T08:44:00Z"
+            },
+            "matchId": "b3439619-76cc-4a13-b4be-cd24a1b93359",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "CHN",
+            "away": "POL",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-24T15:12:00+03:00",
+              "utc": "2027-01-24T12:12:00Z"
+            },
+            "matchId": "2c9a18c4-8d26-428d-9a40-ad6493d5fce5",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "BRA",
+            "away": "ARG",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-24T15:34:00+03:00",
+              "utc": "2027-01-24T12:34:00Z"
+            },
+            "matchId": "d1aa95c6-03bc-4b38-bc3f-1c891972204f",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "GBR",
+            "away": "RSA",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-24T15:56:00+03:00",
+              "utc": "2027-01-24T12:56:00Z"
+            },
+            "matchId": "eb4114db-4efc-476e-932c-ef868d6e1dae",
+            "idStatus": "candidate from corroborating index"
+          }
+        ]
+      },
+      "men": {
+        "key": "rugby-sevens:hsbc-svns-2:2027:nairobi:men",
+        "worldRugbyTournamentId": "4e41ddb5-650f-4f33-8f0b-5ac83b3764f6",
+        "matches": [
+          {
+            "home": "URU",
+            "away": "SAM",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T11:06:00+03:00",
+              "utc": "2027-01-23T08:06:00Z"
+            },
+            "matchId": "cf49dbc9-d836-4389-8347-f0365602b5b9",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "GBR",
+            "away": "GER",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T11:28:00+03:00",
+              "utc": "2027-01-23T08:28:00Z"
+            },
+            "matchId": "3a347edb-4e3a-43b9-ac2e-36cfd808026e",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "KEN",
+            "away": "HKG",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T11:50:00+03:00",
+              "utc": "2027-01-23T08:50:00Z"
+            },
+            "matchId": "66181e95-2ea7-487e-b2ce-d584007e11bf",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "GER",
+            "away": "HKG",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T14:28:00+03:00",
+              "utc": "2027-01-23T11:28:00Z"
+            },
+            "matchId": "affc9565-d91d-4e52-ac89-907064a31128",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "GBR",
+            "away": "URU",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T14:50:00+03:00",
+              "utc": "2027-01-23T11:50:00Z"
+            },
+            "matchId": "08d7466a-93b1-4ead-bc89-8f6eb1ec86f1",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "KEN",
+            "away": "SAM",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T15:12:00+03:00",
+              "utc": "2027-01-23T12:12:00Z"
+            },
+            "matchId": "f2b3a00b-c02f-4727-b7f9-66d42117c6ad",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "GER",
+            "away": "SAM",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T17:40:00+03:00",
+              "utc": "2027-01-23T14:40:00Z"
+            },
+            "matchId": "17d79975-8dde-422c-b4fe-73b0ae109fae",
+            "idStatus": "verified",
+            "officialSourceUrl": "https://www.svns.com/en/match/17d79975-8dde-422c-b4fe-73b0ae109fae"
+          },
+          {
+            "home": "GBR",
+            "away": "HKG",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T18:02:00+03:00",
+              "utc": "2027-01-23T15:02:00Z"
+            },
+            "matchId": "3d3062a7-6ed8-4b85-a8bb-f483725ee209",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "KEN",
+            "away": "URU",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-23T18:24:00+03:00",
+              "utc": "2027-01-23T15:24:00Z"
+            },
+            "matchId": "9acf254d-9c8d-4ee1-a179-7bf7e0c360d8",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "URU",
+            "away": "HKG",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-24T12:06:00+03:00",
+              "utc": "2027-01-24T09:06:00Z"
+            },
+            "matchId": "8b6faf72-e84c-4dbf-bbec-a84c0fd8de49",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "GBR",
+            "away": "SAM",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-24T12:28:00+03:00",
+              "utc": "2027-01-24T09:28:00Z"
+            },
+            "matchId": "b59de170-5c66-428f-9c62-3b824d66f95c",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "KEN",
+            "away": "GER",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-24T12:50:00+03:00",
+              "utc": "2027-01-24T09:50:00Z"
+            },
+            "matchId": "1830e940-7346-49e2-a099-1c70eeb5f0fe",
+            "idStatus": "verified",
+            "officialSourceUrl": "https://www.svns.com/en/match/1830e940-7346-49e2-a099-1c70eeb5f0fe"
+          },
+          {
+            "home": "SAM",
+            "away": "HKG",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-24T16:18:00+03:00",
+              "utc": "2027-01-24T13:18:00Z"
+            },
+            "matchId": "c4e7c019-e79d-4387-bf79-3450ca84f898",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "GER",
+            "away": "URU",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-24T16:40:00+03:00",
+              "utc": "2027-01-24T13:40:00Z"
+            },
+            "matchId": "52a7cb49-e8c9-4f1e-a5e6-51a10185435b",
+            "idStatus": "candidate from corroborating index"
+          },
+          {
+            "home": "KEN",
+            "away": "GBR",
+            "kickoff": {
+              "zone": "Africa/Nairobi",
+              "local": "2027-01-24T17:02:00+03:00",
+              "utc": "2027-01-24T14:02:00Z"
+            },
+            "matchId": "790f6807-dc55-4889-936e-0e67d031adba",
+            "idStatus": "candidate from corroborating index"
+          }
+        ]
+      }
+    },
+    "viewing": [
+      {
+        "market": "GB",
+        "provider": "RugbyPass TV",
+        "scope": "Organizer guide covers SVNS 2 and identifies the UK free route. Dedicated Nairobi programme unverified.",
+        "sourceUrl": "https://www.svns.com/en/where-to-watch"
+      }
+    ],
+    "heldViewing": {
+      "markets": [
+        "KE",
+        "AU",
+        "NZ",
+        "CA",
+        "US",
+        "ZA"
+      ],
+      "reason": "No dated Nairobi provider programmes or event-specific territory assignments verified. Generic multi-tier rights guide is not precise enough to attach Singapore routes to Nairobi."
+    },
+    "fixtureEvidence": "Kickoffs corroborated by two dated fixture listings. Four official match pages also verify edition, venue, match ID and epoch; 26 remaining IDs are retained as secondary candidates. Organizer blocked the larger burst with HTTP 429."
+  },
+  "separate": [
+    {
+      "name": "HSBC SVNS Perth",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-07",
+      "venue": "HBF Park",
+      "sourceUrl": "https://www.svns.com/en/news/1045878/hsbc-svns-series-and-world-championship-2027-schedule-confirmed-as-road-to-los-angeles-2028-gathers-pace"
+    },
+    {
+      "name": "Lion City Shield",
+      "startDate": "2027-01-29",
+      "endDate": "2027-01-31",
+      "sourceUrl": "https://singaporerugby.com/news/lion-city-shield-set-to-ignite-hsbc-svns-singapore-with-regional-rugby-rivalries"
+    }
+  ],
+  "researchOnly": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "playbackVerified": false,
+  "mediaRetrieved": false
+}

@@ -1,0 +1,98 @@
+{
+  "batch": 192,
+  "asOfUtc": "2026-12-20T13:47:17.0679895Z",
+  "scope": "Read-only metadata and allowlisted existing operations artifact summary; no source fetch or database query",
+  "githubReadRequests": [
+    "GET repos/AzharMoolla/SportsGameScheduler/actions/workflows",
+    "GET repos/AzharMoolla/SportsGameScheduler/actions/runs?per_page=100",
+    "GET repos/AzharMoolla/silbo-recovery/actions/workflows",
+    "GET repos/AzharMoolla/silbo-recovery/actions/runs?per_page=5",
+    "GET repos/AzharMoolla/SportsGameScheduler/actions/runs/50622794897/artifacts",
+    "GET repos/AzharMoolla/SportsGameScheduler/actions/artifacts/17363988915/zip"
+  ],
+  "githubReadRequestCount": 6,
+  "operations": {
+    "workflowId": 451952382,
+    "workflowState": "active",
+    "latestRunId": 50622794897,
+    "createdAtUtc": "2026-12-20T12:05:28Z",
+    "updatedAtUtc": "2026-12-20T12:07:25Z",
+    "conclusion": "success",
+    "recentFailureRunIds": [50514251390, 50484422656, 50446673747],
+    "failureCauses": "Not inspected; latest success does not erase prior failures"
+  },
+  "social": {
+    "workflowId": 452773367,
+    "workflowState": "active",
+    "latestRunId": 50518721554,
+    "createdAtUtc": "2026-12-19T17:41:04Z",
+    "updatedAtUtc": "2026-12-19T17:42:59Z",
+    "conclusion": "success",
+    "currentUtcDayRunObserved": false,
+    "currentUtcDayPublicDeliveryVerified": false,
+    "deliveryAcceptance": "Hold; run metadata is not a public delivery receipt"
+  },
+  "sourceWatch": {
+    "workflowId": 452870403,
+    "workflowState": "active",
+    "latestRunId": 50503329061,
+    "createdAtUtc": "2026-12-19T15:12:03Z",
+    "updatedAtUtc": "2026-12-19T15:12:23Z",
+    "conclusion": "success",
+    "currentUtcDayRunObserved": false,
+    "perSourceHealthVerified": false
+  },
+  "backup": {
+    "workflowId": 452049743,
+    "workflowState": "active",
+    "latestRunId": 50552077562,
+    "createdAtUtc": "2026-12-19T23:10:23Z",
+    "updatedAtUtc": "2026-12-19T23:10:54Z",
+    "conclusion": "success",
+    "latestSuccessfulRunWithin26Hours": true,
+    "ageBasis": "Run updated_at; approximately 14 hours 36 minutes at audit start, not archive event time",
+    "archiveContentsOrRestoreVerified": false
+  },
+  "dataHealth": {
+    "artifactId": 17363988915,
+    "artifactName": "silbo-operations-50622794897",
+    "artifactCreatedAtUtc": "2026-12-20T12:07:21Z",
+    "artifactExpired": false,
+    "member": "operations/data-health.json",
+    "checkedAtUtc": "2026-12-20T12:06:53.747Z",
+    "ok": true,
+    "eventsChecked": 24090,
+    "reviewedAliases": 369,
+    "upcomingDuplicateGroups": 0,
+    "counts": {
+      "unresolved-bracket-participants": 125,
+      "upcoming-event-not-checked-in-12h": 1
+    },
+    "absentErrorCountKeys": ["upcoming-event-not-checked-in-48h", "stale-live-status", "possible-duplicate-fixtures"],
+    "warningDisposition": "Retained; no muting",
+    "sourceCoverageAcceptance": "Hold; aggregate pass does not establish every source is healthy or complete"
+  },
+  "otherWorkflowObservation": "Live Data Monitor API state is active but local workflow has no schedule; active is not evidence of a running timer",
+  "unverified": [
+    "Current UTC day social delivery",
+    "Per-source upstream health and World Athletics structured-format recovery",
+    "Official daily ICS timing jitter resolution",
+    "Live database or cron state",
+    "Recovery archive contents and restoration"
+  ],
+  "safety": {
+    "creditsSpent": 0,
+    "baselineChange": 0,
+    "dispatch": false,
+    "rerun": false,
+    "workflowChange": false,
+    "newActivation": false,
+    "sourceFetch": false,
+    "databaseQuery": false,
+    "posting": false,
+    "deploy": false,
+    "existingJobsLeftUnchanged": true,
+    "secretsOrFullLogsEmitted": false
+  },
+  "toolNote": "Python launcher was unavailable before any subprocess ran; request six used Node built-ins to read the existing ZIP in memory and print only allowlisted scalar counts. No raw artifact or logs were persisted."
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion":1,
+  "batch":222,
+  "producerBatch":220,
+  "status":"pass_bounded_licence_and_returned_proxy_fields_with_identity_interval_holds",
+  "reviewedAtUtc":"2026-12-20T20:21:00Z",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "productionEligible":false,
+  "producerUnchanged":true,
+  "inputs":[
+    {"path":"docs/atlas-open-interest-proxy-220.json","sha256":"754a19a5105a809ae95bda31ba0128d44ec772129281ac9b37fc0be8f635231e"},
+    {"path":"docs/atlas-open-interest-proxy-220.md","sha256":"a9f2d312f5305f43425ff1b00b3730aebf403822eec408c37c25a17771244b29"}
+  ],
+  "checks":[
+    {"area":"licence","result":"Official Access policy Data licensing section declares API data CC0 1.0. Documentation footer separately declares CC BY-SA4.0 text and MIT-0 code. This establishes API dataset declaration, not a licence for article text, media or all linked resources."},
+    {"area":"response","result":"Independent same exact request returns one Korfball/en.wikipedia monthly item: timestamp2026110100, all-access, user,6272views. Minimal field equality verified; no raw body or byte hash retained."},
+    {"area":"interval","result":"Reference rendered endpoint headings but no parameter or UTC boundary definitions. Exact monthly completeness and interval semantics remain held, with no substitution of timestamp interpretation for documented boundaries."},
+    {"area":"identity","result":"No separate article/page-ID/namespace/redirect-resolution request was made. Returned title equality does not resolve canonical sport identity or all alternate-title traffic."},
+    {"area":"meaning","result":"Official concepts page defines page views as content requests with qualifying responses; identifies spider/automated categories and excludes alternate-title redirects from destination views. Repeat requests are not people; user is a classification, not proof of unique humans. English article attention cannot establish global following, viewership or a league ranking."},
+    {"area":"client_policy","result":"Official Access policy requires client identification and waiting for a request to finish before another. QA used one web-tool call listing four opens; underlying dispatch and headers are not visible. Sequential-client compliance was not demonstrated. No automated client, extra sampling or collection approval follows."},
+    {"area":"gates","result":"Producer correctly retains zero audience observations and all baseline/ranking/scoring/social/import/publication eligibility false. Missing data is unknown rather than zero. Producer remains historical and unchanged; QA is a separate evidence overlay, not a baseline release."}
+  ],
+  "qaRequests":[
+    {"url":"https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/documentation/access-policy.html","result":"readable","locator":"74–91,100"},
+    {"url":"https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html","result":"readable_headings_only_parameter_definitions_absent","locator":"67–83"},
+    {"url":"https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Korfball/monthly/2026110100/2026113000","result":"readable_one_item_minimal_fields_checked"},
+    {"url":"https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/concepts/page-views.html","result":"readable","locator":"68–80"}
+  ],
+  "requestCounts":{"searchQueries":0,"openAttempts":4,"readableOpens":4,"findRequests":0,"budgetMaxOpens":4,"meaning":"Declared tool operations, not HTTP, tokens or cost; one call listed four opens and actual dispatch sequencing is unknown"},
+  "remainingHolds":["Article page identity/namespace and redirect binding","Documented endpoint monthly UTC boundaries/completeness","Identified bounded sequential application client","Comparable cohort and validation before ranking or editorial use"],
+  "baselineEligible":false,
+  "rankingEligible":false,
+  "socialActivationEligible":false,
+  "canonicalImports":0,
+  "databaseWrites":0,
+  "mediaFetches":0,
+  "rawResponseArchived":false
+}

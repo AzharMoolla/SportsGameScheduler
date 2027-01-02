@@ -1,0 +1,596 @@
+{
+  "schema": "atlas-research-receipt-v1",
+  "checkedOn": "2026-12-28",
+  "existingScope": "docs/atlas-event-research-01.md already contains date-only January 10–24; add venue clocks and eligible viewing to that edition, without creating a duplicate. The November 2026 Fukuoka offer and October 2025 London event are separate editions.",
+  "edition": {
+    "title": "January Grand Sumo Tournament (Hatsu Basho)",
+    "originalTitle": "令和九年一月場所",
+    "sport": "sumo",
+    "category": "men's professional Grand Sumo",
+    "startsOn": "2027-01-10",
+    "endsOn": "2027-01-24",
+    "localZone": "Asia/Tokyo",
+    "venue": "Ryōgoku Kokugikan",
+    "city": "Tokyo",
+    "area": "Sumida",
+    "country": "JP",
+    "guideId": "639",
+    "idScope": "JSA January Tokyo guide ID",
+    "dateSource": "https://www.sumo.or.jp/EnTicket/year_schedule",
+    "venueCalendar": "https://kokugikan.sumo.or.jp/Schedule/show/2027-01",
+    "scheduleSource": "https://www.sumo.or.jp/Watching/guide/tokyo/schedule/639/",
+    "gateSources": [
+      "https://www.sumo.or.jp/Watching/guide/tokyo/nursing/639/",
+      "https://sumo.pia.jp/sumo01.jsp"
+    ],
+    "banzuke": {
+      "publishedOn": "2026-12-21",
+      "source": "https://sumo.or.jp/ResultBanzuke/table/",
+      "scope": "current edition, rotating results surface"
+    },
+    "excluded": {
+      "date": "2027-01-09",
+      "name": "dohyō-matsuri (pre-tournament ring ceremony)",
+      "source": "https://www.sumo.or.jp/IrohaEventSchedule/index/2027-01"
+    }
+  },
+  "scheduleNotes": {
+    "gates": "Planned venue opening times from current edition first-party ticket/visitor guidance.",
+    "firstBouts": "Date-specific approximate time of first bouts across the tournament programme.",
+    "juryōDohyōIri": "Date-specific approximate Jūryō ring-entry ceremony.",
+    "makuuchiDohyōIri": "Date-specific approximate Makuuchi ring-entry ceremony.",
+    "cards": "JSA expects day-of torikumi cards by 08:00 JST (23:00 UTC on previous day). No bout-level starting clocks confirmed. Day 1 Makuuchi results URL rotates across editions.",
+    "resultsSurface": "https://www.sumo.or.jp/EnHonbashoMain/torikumi/1/1/",
+    "usualScheduleLocal": "JSA's illustrative agenda shows Jūryō bouts at about 14:35, Yokozuna ring entry about 15:55, Makuuchi bouts about 16:05, final-bout bow ceremony about 17:55 and close around 18:00. These are general examples without a complete dated timetable for these additional roles.",
+    "finalDayNote": "JSA gives a roughly 17:15 JST koreyori sanyaku ceremony ahead of the last three bouts and final awards after the bow ceremony. No specific championship-deciding bout time."
+  },
+  "viewing": [
+    {
+      "country": "JP",
+      "tier": "exact_dated_public_screening",
+      "provider": "NHK Fukushima",
+      "service": "Live TV reception on a public screen",
+      "location": "NHK Fukushima Broadcasting Station, 1-2 Wasedacho, Fukushima",
+      "firstDate": "2027-01-10",
+      "lastDate": "2027-01-24",
+      "frequency": "daily",
+      "zone": "Asia/Tokyo",
+      "start": "15:00",
+      "end": "18:00",
+      "utcStart": "06:00",
+      "utcEnd": "09:00",
+      "access": "free on site",
+      "source": "https://www.event.nhk.or.jp/e-portal/detail.html?id=4974",
+      "note": "NHK local listing gives broadcast start and planned end. Timing can change, with no household channel or app named."
+    },
+    {
+      "country": "GB",
+      "tier": "exact_dated_public_screening",
+      "provider": "Japan House London",
+      "service": "NHK WORLD-JAPAN GRAND SUMO Highlights",
+      "location": "The Shop and The Hall, 101–111 Kensington High Street, London W8 5SA",
+      "firstDate": "2027-01-10",
+      "lastDate": "2027-01-24",
+      "frequency": "daily",
+      "zone": "Europe/London",
+      "start": "16:30",
+      "end": "17:00",
+      "utcStart": "16:30",
+      "utcEnd": "17:00",
+      "language": "en",
+      "access": "free on site",
+      "content": "same-day highlights",
+      "source": "https://www.japanhouselondon.uk/whats-on/grand-sumo-highlights-at-japan-house-london-jan-2027/",
+      "corroboration": "https://kensingtonandchelsea.london/events/grand-sumo-highlights-japan-house-london-january-2027",
+      "note": "January 8 preview at the same local time is a separate programme. January 9 has no screening."
+    },
+    {
+      "country": "US",
+      "tier": "current_provider_competition_claim",
+      "provider": "Sling TV",
+      "service": "NHK WORLD PREMIUM",
+      "language": "ja",
+      "content": "live, all Grand Sumo tournaments per Sling",
+      "access": "subscription",
+      "source": "https://home.sling.com/whatson/international/nhk-world-premium-blog-en",
+      "rightsHolderAnnouncement": "https://nhkworldpremium.com/en/information/93",
+      "note": "No named January 2027 slot verified."
+    },
+    {
+      "country": "CA",
+      "tier": "current_provider_competition_claim",
+      "provider": "toober",
+      "service": "NHK WORLD PREMIUM",
+      "language": "ja",
+      "content": "live Grand Sumo per toober",
+      "access": "subscription",
+      "source": "https://www.toober.com/ca/nhkworldpremium",
+      "rightsHolderAnnouncement": "https://nhkworldpremium.com/en/information/93",
+      "note": "No named January 2027 slot verified."
+    },
+    {
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "tier": "current_provider_competition_claim",
+      "provider": "Jme",
+      "service": "Jme",
+      "content": "Grand Sumo live and highlights during Grand Tournaments",
+      "access": "subscription",
+      "source": "https://support.jme.tv/hc/en-us/articles/13836066470556-What-is-Jme",
+      "availabilityThrough": "2027-03-31",
+      "availabilitySource": "https://hello.jme.tv/ja-jp/notice",
+      "note": "Existing service continues through January. No named January slot or new sign-up guarantee."
+    }
+  ],
+  "currentCarriage": [
+    {
+      "country": "GB",
+      "service": "NHK WORLD PREMIUM",
+      "provider": "Freeview 272 via compatible connected device",
+      "source": "https://www.nhk-world-premium.uk/",
+      "note": "Channel access only. No January Hatsu programme or domestic sports-rights guarantee in this source."
+    },
+    {
+      "country": "US",
+      "service": "NHK WORLD PREMIUM",
+      "provider": "DISH",
+      "source": "https://www.dish.com/add-ons/international",
+      "note": "Japanese channel carriage, no named January tournament or slot."
+    },
+    {
+      "country": "US",
+      "service": "NHK WORLD-JAPAN",
+      "provider": "Sling Freestream",
+      "source": "https://www.sling.com/whatson/international/stream-nhk-world-japan-sling-tv",
+      "note": "English channel and recurring highlights stated, no named January slot."
+    },
+    {
+      "country": "CA",
+      "service": "NHK WORLD-JAPAN",
+      "provider": "Rogers",
+      "source": "https://www.rogers.com/tv/channels/nhk-world",
+      "note": "English channel access only."
+    }
+  ],
+  "held": [
+    {
+      "countries": [
+        "JP"
+      ],
+      "service": "ABEMA",
+      "reason": "Official broadcaster guide lists recurring coverage for 2026. Its current editorial coverage identifies Hatsu 2027, without a verified edition-specific broadcast announcement or clock.",
+      "sources": [
+        "https://abema.tv/lp/sumo-schedule",
+        "https://times.abema.tv/articles/-/10291450?page=1"
+      ]
+    },
+    {
+      "countries": [
+        "JP"
+      ],
+      "service": "NHK General/BS/BSP4K/NHK ONE",
+      "reason": "Fukushima listing establishes a single public screening offer. December 28 spot checks did not verify current-edition domestic named channel/app programme clocks. Prior edition schedules and third-party generic estimates are insufficient."
+    },
+    {
+      "countries": [
+        "US",
+        "CA",
+        "GB"
+      ],
+      "service": "NHK WORLD-JAPAN English home live",
+      "reason": "Await official edition EPG and explicit availability; approximate date-specific consumer guides are leads.",
+      "secondarySources": [
+        "https://www.spotsports.com/watch/guides/grand-sumo-tournament",
+        "https://oshisumo.app/guides/hatsu-basho-2027/",
+        "https://jife.com/guides/watch-sumo-and-baseball-in-english"
+      ],
+      "conditionalProgrammeClocks": [
+        {
+          "date": "2027-01-10",
+          "jst": "17:10",
+          "utc": "08:10"
+        },
+        {
+          "date": "2027-01-17",
+          "jst": "17:10",
+          "utc": "08:10"
+        },
+        {
+          "date": "2027-01-23",
+          "jst": "17:10",
+          "utc": "08:10"
+        },
+        {
+          "date": "2027-01-24",
+          "jst": "16:30",
+          "utc": "07:30"
+        }
+      ]
+    },
+    {
+      "countries": [
+        "US",
+        "CA",
+        "GB"
+      ],
+      "service": "NHK WORLD PREMIUM exact home programme",
+      "reason": "Edition clocks not in the public broadcaster schedule checked on December 28; latest visible schedule date was January 5. UK channel carriage is separately noted.",
+      "source": "https://nhkworldpremium.com/backend/api/v1/front/episodes?lang=en"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "date": "2027-01-10",
+      "gates": {
+        "local": "2027-01-10T08:45:00+09:00",
+        "utc": "2027-01-09T23:45:00Z"
+      },
+      "firstBouts": {
+        "local": "2027-01-10T09:10:00+09:00",
+        "utc": "2027-01-10T00:10:00Z"
+      },
+      "juryōDohyōIri": {
+        "local": "2027-01-10T14:05:00+09:00",
+        "utc": "2027-01-10T05:05:00Z"
+      },
+      "makuuchiDohyōIri": {
+        "local": "2027-01-10T15:30:00+09:00",
+        "utc": "2027-01-10T06:30:00Z"
+      }
+    },
+    {
+      "day": 2,
+      "date": "2027-01-11",
+      "gates": {
+        "local": "2027-01-11T08:45:00+09:00",
+        "utc": "2027-01-10T23:45:00Z"
+      },
+      "firstBouts": {
+        "local": "2027-01-11T09:20:00+09:00",
+        "utc": "2027-01-11T00:20:00Z"
+      },
+      "juryōDohyōIri": {
+        "local": "2027-01-11T14:15:00+09:00",
+        "utc": "2027-01-11T05:15:00Z"
+      },
+      "makuuchiDohyōIri": {
+        "local": "2027-01-11T15:40:00+09:00",
+        "utc": "2027-01-11T06:40:00Z"
+      }
+    },
+    {
+      "day": 3,
+      "date": "2027-01-12",
+      "gates": {
+        "local": "2027-01-12T08:45:00+09:00",
+        "utc": "2027-01-11T23:45:00Z"
+      },
+      "firstBouts": {
+        "local": "2027-01-12T09:10:00+09:00",
+        "utc": "2027-01-12T00:10:00Z"
+      },
+      "juryōDohyōIri": {
+        "local": "2027-01-12T14:15:00+09:00",
+        "utc": "2027-01-12T05:15:00Z"
+      },
+      "makuuchiDohyōIri": {
+        "local": "2027-01-12T15:40:00+09:00",
+        "utc": "2027-01-12T06:40:00Z"
+      }
+    },
+    {
+      "day": 4,
+      "date": "2027-01-13",
+      "gates": {
+        "local": "2027-01-13T08:45:00+09:00",
+        "utc": "2027-01-12T23:45:00Z"
+      },
+      "firstBouts": {
+        "local": "2027-01-13T09:10:00+09:00",
+        "utc": "2027-01-13T00:10:00Z"
+      },
+      "juryōDohyōIri": {
+        "local": "2027-01-13T14:15:00+09:00",
+        "utc": "2027-01-13T05:15:00Z"
+      },
+      "makuuchiDohyōIri": {
+        "local": "2027-01-13T15:40:00+09:00",
+        "utc": "2027-01-13T06:40:00Z"
+      }
+    },
+    {
+      "day": 5,
+      "date": "2027-01-14",
+      "gates": {
+        "local": "2027-01-14T08:45:00+09:00",
+        "utc": "2027-01-13T23:45:00Z"
+      },
+      "firstBouts": {
+        "local": "2027-01-14T09:10:00+09:00",
+        "utc": "2027-01-14T00:10:00Z"
+      },
+      "juryōDohyōIri": {
+        "local": "2027-01-14T14:15:00+09:00",
+        "utc": "2027-01-14T05:15:00Z"
+      },
+      "makuuchiDohyōIri": {
+        "local": "2027-01-14T15:40:00+09:00",
+        "utc": "2027-01-14T06:40:00Z"
+      }
+    },
+    {
+      "day": 6,
+      "date": "2027-01-15",
+      "gates": {
+        "local": "2027-01-15T08:45:00+09:00",
+        "utc": "2027-01-14T23:45:00Z"
+      },
+      "firstBouts": {
+        "local": "2027-01-15T09:20:00+09:00",
+        "utc": "2027-01-15T00:20:00Z"
+      },
+      "juryōDohyōIri": {
+        "local": "2027-01-15T14:15:00+09:00",
+        "utc": "2027-01-15T05:15:00Z"
+      },
+      "makuuchiDohyōIri": {
+        "local": "2027-01-15T15:40:00+09:00",
+        "utc": "2027-01-15T06:40:00Z"
+      }
+    },
+    {
+      "day": 7,
+      "date": "2027-01-16",
+      "gates": {
+        "local": "2027-01-16T08:45:00+09:00",
+        "utc": "2027-01-15T23:45:00Z"
+      },
+      "firstBouts": {
+        "local": "2027-01-16T09:20:00+09:00",
+        "utc": "2027-01-16T00:20:00Z"
+      },
+      "juryōDohyōIri": {
+        "local": "2027-01-16T14:15:00+09:00",
+        "utc": "2027-01-16T05:15:00Z"
+      },
+      "makuuchiDohyōIri": {
+        "local": "2027-01-16T15:40:00+09:00",
+        "utc": "2027-01-16T06:40:00Z"
+      }
+    },
+    {
+      "day": 8,
+      "date": "2027-01-17",
+      "gates": {
+        "local": "2027-01-17T08:45:00+09:00",
+        "utc": "2027-01-16T23:45:00Z"
+      },
+      "firstBouts": {
+        "local": "2027-01-17T09:15:00+09:00",
+        "utc": "2027-01-17T00:15:00Z"
+      },
+      "juryōDohyōIri": {
+        "local": "2027-01-17T14:15:00+09:00",
+        "utc": "2027-01-17T05:15:00Z"
+      },
+      "makuuchiDohyōIri": {
+        "local": "2027-01-17T15:40:00+09:00",
+        "utc": "2027-01-17T06:40:00Z"
+      }
+    },
+    {
+      "day": 9,
+      "date": "2027-01-18",
+      "gates": {
+        "local": "2027-01-18T08:45:00+09:00",
+        "utc": "2027-01-17T23:45:00Z"
+      },
+      "firstBouts": {
+        "local": "2027-01-18T09:20:00+09:00",
+        "utc": "2027-01-18T00:20:00Z"
+      },
+      "juryōDohyōIri": {
+        "local": "2027-01-18T14:15:00+09:00",
+        "utc": "2027-01-18T05:15:00Z"
+      },
+      "makuuchiDohyōIri": {
+        "local": "2027-01-18T15:40:00+09:00",
+        "utc": "2027-01-18T06:40:00Z"
+      }
+    },
+    {
+      "day": 10,
+      "date": "2027-01-19",
+      "gates": {
+        "local": "2027-01-19T08:45:00+09:00",
+        "utc": "2027-01-18T23:45:00Z"
+      },
+      "firstBouts": {
+        "local": "2027-01-19T09:20:00+09:00",
+        "utc": "2027-01-19T00:20:00Z"
+      },
+      "juryōDohyōIri": {
+        "local": "2027-01-19T14:15:00+09:00",
+        "utc": "2027-01-19T05:15:00Z"
+      },
+      "makuuchiDohyōIri": {
+        "local": "2027-01-19T15:40:00+09:00",
+        "utc": "2027-01-19T06:40:00Z"
+      }
+    },
+    {
+      "day": 11,
+      "date": "2027-01-20",
+      "gates": {
+        "local": "2027-01-20T08:45:00+09:00",
+        "utc": "2027-01-19T23:45:00Z"
+      },
+      "firstBouts": {
+        "local": "2027-01-20T09:20:00+09:00",
+        "utc": "2027-01-20T00:20:00Z"
+      },
+      "juryōDohyōIri": {
+        "local": "2027-01-20T14:15:00+09:00",
+        "utc": "2027-01-20T05:15:00Z"
+      },
+      "makuuchiDohyōIri": {
+        "local": "2027-01-20T15:40:00+09:00",
+        "utc": "2027-01-20T06:40:00Z"
+      }
+    },
+    {
+      "day": 12,
+      "date": "2027-01-21",
+      "gates": {
+        "local": "2027-01-21T08:45:00+09:00",
+        "utc": "2027-01-20T23:45:00Z"
+      },
+      "firstBouts": {
+        "local": "2027-01-21T09:20:00+09:00",
+        "utc": "2027-01-21T00:20:00Z"
+      },
+      "juryōDohyōIri": {
+        "local": "2027-01-21T14:15:00+09:00",
+        "utc": "2027-01-21T05:15:00Z"
+      },
+      "makuuchiDohyōIri": {
+        "local": "2027-01-21T15:40:00+09:00",
+        "utc": "2027-01-21T06:40:00Z"
+      }
+    },
+    {
+      "day": 13,
+      "date": "2027-01-22",
+      "gates": {
+        "local": "2027-01-22T10:30:00+09:00",
+        "utc": "2027-01-22T01:30:00Z"
+      },
+      "firstBouts": {
+        "local": "2027-01-22T10:55:00+09:00",
+        "utc": "2027-01-22T01:55:00Z"
+      },
+      "juryōDohyōIri": {
+        "local": "2027-01-22T14:15:00+09:00",
+        "utc": "2027-01-22T05:15:00Z"
+      },
+      "makuuchiDohyōIri": {
+        "local": "2027-01-22T15:40:00+09:00",
+        "utc": "2027-01-22T06:40:00Z"
+      }
+    },
+    {
+      "day": 14,
+      "date": "2027-01-23",
+      "gates": {
+        "local": "2027-01-23T10:30:00+09:00",
+        "utc": "2027-01-23T01:30:00Z"
+      },
+      "firstBouts": {
+        "local": "2027-01-23T10:55:00+09:00",
+        "utc": "2027-01-23T01:55:00Z"
+      },
+      "juryōDohyōIri": {
+        "local": "2027-01-23T14:15:00+09:00",
+        "utc": "2027-01-23T05:15:00Z"
+      },
+      "makuuchiDohyōIri": {
+        "local": "2027-01-23T15:40:00+09:00",
+        "utc": "2027-01-23T06:40:00Z"
+      }
+    },
+    {
+      "day": 15,
+      "date": "2027-01-24",
+      "gates": {
+        "local": "2027-01-24T10:00:00+09:00",
+        "utc": "2027-01-24T01:00:00Z"
+      },
+      "firstBouts": {
+        "local": "2027-01-24T10:25:00+09:00",
+        "utc": "2027-01-24T01:25:00Z"
+      },
+      "juryōDohyōIri": {
+        "local": "2027-01-24T13:45:00+09:00",
+        "utc": "2027-01-24T04:45:00Z"
+      },
+      "makuuchiDohyōIri": {
+        "local": "2027-01-24T15:15:00+09:00",
+        "utc": "2027-01-24T06:15:00Z"
+      }
+    }
+  ],
+  "measurement": {
+    "elapsedWallSeconds": 300,
+    "dateResolvedVenueDays": 15,
+    "venueClocks": 60,
+    "exactDatedPublicScreeningSeries": 2,
+    "exactDatedHouseholdProgrammes": 0,
+    "conditionalEnglishHouseholdClocks": 4
+  },
+  "researchOnly": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "playbackVerified": false,
+  "mediaRetrieved": false,
+  "nhkWorldJapanFollowup": {
+    "checkedOn": "2026-12-29",
+    "service": "NHK WORLD-JAPAN international English feed",
+    "programmeRoute": "https://www3.nhk.or.jp/nhkworld/en/tv/sumo/",
+    "liveProgrammes": [
+      {
+        "day": 1,
+        "editionGuideId": "639",
+        "episodeId": "512100920270110001",
+        "advertisedStartUtc": "2027-01-10T08:10:00Z",
+        "advertisedEndUtc": "2027-01-10T09:00:00Z",
+        "advertisedReplayFromUtc": "2027-01-10T09:00:00Z",
+        "advertisedReplayThroughUtc": "2027-01-17T09:00:00.000Z",
+        "guideUrl": "https://masterpl.hls.nhkworld.jp/epg/w/20270110.json"
+      },
+      {
+        "day": 8,
+        "editionGuideId": "639",
+        "episodeId": "512101020270117001",
+        "advertisedStartUtc": "2027-01-17T08:10:00Z",
+        "advertisedEndUtc": "2027-01-17T09:00:00Z",
+        "advertisedReplayFromUtc": "2027-01-17T09:00:00Z",
+        "advertisedReplayThroughUtc": "2027-01-24T09:00:00.000Z",
+        "guideUrl": "https://masterpl.hls.nhkworld.jp/epg/w/20270117.json"
+      },
+      {
+        "day": 14,
+        "editionGuideId": "639",
+        "episodeId": "512101120270123001",
+        "advertisedStartUtc": "2027-01-23T08:10:00Z",
+        "advertisedEndUtc": "2027-01-23T09:00:00Z",
+        "advertisedReplayFromUtc": "2027-01-23T09:00:00Z",
+        "advertisedReplayThroughUtc": "2027-01-30T09:00:00.000Z",
+        "guideUrl": "https://masterpl.hls.nhkworld.jp/epg/w/20270123.json"
+      },
+      {
+        "day": 15,
+        "editionGuideId": "639",
+        "episodeId": "512101220270124001",
+        "advertisedStartUtc": "2027-01-24T07:30:00Z",
+        "advertisedEndUtc": "2027-01-24T09:00:00Z",
+        "advertisedReplayFromUtc": "2027-01-24T09:00:00Z",
+        "advertisedReplayThroughUtc": "2027-01-31T09:00:00.000Z",
+        "guideUrl": "https://masterpl.hls.nhkworld.jp/epg/w/20270124.json"
+      }
+    ],
+    "highlights": {
+      "datedBroadcasts": 57,
+      "competitionDays": 15,
+      "scope": "January 11–25 Japan-date EPG; four possible transmissions per day, with three absent early-evening repeats. Stored as broadcast occurrences.",
+      "openingGuide": "https://masterpl.hls.nhkworld.jp/epg/w/20270111.json",
+      "finalGuide": "https://masterpl.hls.nhkworld.jp/epg/w/20270125.json"
+    },
+    "countryEntitlementsVerified": false,
+    "actualPlaybackVerified": false,
+    "localEvidence": "atlas-dossier-sumo.md#january-regional-viewing-evidence"
+  }
+}

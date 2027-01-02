@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "batch": 72,
+  "reviewDate": "2026-12-17",
+  "sourceFile": "docs/atlas-fim-viewing-72.json",
+  "sourceSha256": "9c783b3fce592586c0b77fcae71b8dbf1aba266d9c6e2a10c8ef5beaf0ca8936",
+  "disposition": "accepted_bounded_partial_research_question_open",
+  "producerImmutable": true,
+  "questionClosed": false,
+  "earnedPoints": 0,
+  "canonicalEntityIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "budget": {
+    "primaryTextOpenLimit": 3,
+    "primaryTextOpens": 3,
+    "successfulTextOpens": 2,
+    "queries": 0,
+    "retries": 0,
+    "accounts": 0,
+    "playback": 0,
+    "mediaFetches": 0,
+    "spend": 0,
+    "imports": 0,
+    "outreach": 0
+  },
+  "checks": {
+    "producerInputHashesChecked": 7,
+    "producerInputHashesMatch": true,
+    "indexAsOf": {
+      "sha256": "db459fa5a751f10f85ba98bae0845f28b9f973c16421826bab0423dc8a4e7ece",
+      "originalUrlGroups": 457,
+      "totalUrlGroups": 1724,
+      "newResearchUrls": 1267,
+      "referencedExistingUrls": 58,
+      "matchesProducerSnapshot": true,
+      "note": "Producer packet observed by QA records 1724, not 1717. Root may regenerate later; snapshot counts are provenance, not objective points."
+    },
+    "sharedNormalizerSourceHashesChecked": 5,
+    "sharedNormalizerSourceHashesPass": true,
+    "existingIndexIdsChecked": 3,
+    "existingIndexIdsPreserved": true,
+    "priorReferencePointersChecked": 14,
+    "priorReferencePointersValid": true,
+    "pamplonaIdentity": "yield13:xtrial-pamplona-2026 / V27-XTRIAL preserved",
+    "eventMarketCells": 8,
+    "unknownAvailabilityCells": 8,
+    "verifiedTerritorialEntitlements": 0,
+    "allEightCellsUnknown": true,
+    "allPromotionGatesFalse": true,
+    "allCanonicalIdsNull": true,
+    "contractMergePerformed": false
+  },
+  "findings": [
+    {
+      "id": "F72-QA-01",
+      "state": "supported_as_of_public_numbered_calendar",
+      "url": "https://fim-moto.tv/x_trial",
+      "evidenceRef": "turn791view0",
+      "lines": "23–25, 40–82",
+      "evidence": "Platform enumerates all eight 2027 rounds in date order: Madrid 28 Nov 2026; Navarra Arena 27 Dec 2026; First Direct Bank Arena 23 Jan 2027; Le Phare 30 Jan; Barcelona 7 Feb; Palais des Sports 19 Feb; Clermont-Ferrand 5 Mar; TBA 3 Apr. Consecutive rounds 2 and 3 establish the next confirmed listed championship round, beyond a selected sample. Round 8 venue remains TBA. Observed published schedule only; later additions or changes remain possible."
+    },
+    {
+      "id": "F72-QA-02",
+      "state": "supported",
+      "url": "https://fim-xtrial.com/en/calendar/leeds",
+      "evidenceRef": "turn791view2",
+      "lines": "21–41",
+      "evidence": "Organizer identifies 2027 calendar, number 03, Leeds, 23 January 2027, United Kingdom, First Direct Bank Arena. Season 2027 spans calendar years: Pamplona is 27 December 2026, round 2. Calendar-date precision retained; no UTC conversion. Leeds local schedule was not promoted into start timestamps."
+    },
+    {
+      "id": "F72-QA-03",
+      "state": "supported_with_entitlement_hold",
+      "url": "https://fim-moto.tv/x_trial",
+      "evidenceRef": "turn791view0",
+      "lines": "18–25",
+      "evidence": "Live series promotion and all-eight-round pass support announced destination and inclusion only. Organizer VideoPass navigation and GB venue do not establish CA/US/GB/AU territorial entitlement, blackouts, price, playback success or replay expiry."
+    },
+    {
+      "id": "F72-QA-04",
+      "state": "prior_evidence_retained_not_freshly_reopened",
+      "url": "https://fim-moto.tv/terms_and_conditions",
+      "evidence": "General account/subscription and personal noncommercial-use restrictions retained from producer and QA27. Budget used for chronology; no fresh terms-version or current-rights certification. No commercial republication license or merged rights contract."
+    }
+  ],
+  "failures": [
+    {
+      "tier": "source_access_tool_failure",
+      "url": "https://fim-xtrial.com/es/calendario/pamplona",
+      "evidenceRef": "turn791view1",
+      "detail": "Independent open returned internal error / inaccessible via tool. No retry. Not evidence of source removal, cancellation or viewing unavailability. Date and round corroborated by readable official platform; identity retained from QA27."
+    }
+  ],
+  "corrections": [],
+  "limitations": [
+    "Accepted as bounded partial research only; NEXT36-28 remains open, zero earned points, no whole-question closure.",
+    "Three attempted primary text opens exhausted QA budget: two readable, one tool error; zero queries.",
+    "Eight unknown cells record research gaps, not eight completed territorial rights checks or unavailability.",
+    "No playback, login, accounts, purchase, media, UI, imports, jobs, outreach or spend.",
+    "No new canonical entities or shared-contract/permission merge; URL identity only. Producer files unchanged.",
+    "Manual review dates retained: 25 December 2026 and 21 January 2027; no job scheduled. Stop live interpretation after event dates; replay requires separate evidence."
+  ]
+}

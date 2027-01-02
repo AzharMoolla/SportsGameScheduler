@@ -1,0 +1,506 @@
+{
+  "schemaVersion": 1,
+  "batch": 94,
+  "role": "independent_offline_qa",
+  "checkedAt": "2026-12-20T09:28:36.730Z",
+  "result": "pass_offline_reconciliation_and_proposed_contract_only",
+  "producerReviewStatusPreserved": "pending in immutable producer; acceptance recorded only here",
+  "networkRequests": 0,
+  "earnedPoints": 0,
+  "externalRightsVerified": false,
+  "currentPlaybackTested": false,
+  "uiTested": false,
+  "databaseTested": false,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEditionId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "producerSnapshots": [
+    {
+      "path": "docs/atlas-viewer-watch-markets-94.md",
+      "sha256": "5da7c4d8348a66025d2f3b2342d85091a8ca591c6ca90a26cb9958e147bd79d6"
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-94.json",
+      "sha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c"
+    }
+  ],
+  "inputHashAudit": {
+    "count": 24,
+    "matched": 24,
+    "meaning": "Exact local byte identity versus producer as-of; no external freshness assertion",
+    "inputs": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3",
+        "matches": true
+      },
+      {
+        "path": "AGENT_PROJECT_PLAYBOOK.md",
+        "sha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae",
+        "matches": true
+      },
+      {
+        "path": "docs/BENCHMARKS.md",
+        "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-program.md",
+        "sha256": "2394ead34ab452460e4bdd6f9fc30af610a73444ed2a82bf67ef3eacce9c8157",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "2394ead34ab452460e4bdd6f9fc30af610a73444ed2a82bf67ef3eacce9c8157",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-viewing-contract.md",
+        "sha256": "b609a4b8dc5b28ba4d003baac849574142a1928d93f459165b4a64cb2542ab26",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "b609a4b8dc5b28ba4d003baac849574142a1928d93f459165b4a64cb2542ab26",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-watch-evidence.md",
+        "sha256": "013bb330ac6c5890033dde868e2b762b46384878a55fa108069cc8a3a4d4b919",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "013bb330ac6c5890033dde868e2b762b46384878a55fa108069cc8a3a4d4b919",
+        "matches": true
+      },
+      {
+        "path": "docs/data/atlas-market-inventory.json",
+        "sha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-viewing-research-27.json",
+        "sha256": "45af7f7ac4461e974fbb5d7fe25a0137ee39e6a75a5b37d4cf61a4d2fd082772",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "45af7f7ac4461e974fbb5d7fe25a0137ee39e6a75a5b37d4cf61a4d2fd082772",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-viewing-validation-27.json",
+        "sha256": "68663a84bfabeab508b9ab41fff0d8fff692db4126f1b393216a9461014f3d74",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "68663a84bfabeab508b9ab41fff0d8fff692db4126f1b393216a9461014f3d74",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-research-refresh-37.json",
+        "sha256": "1b888223de3837e066b35598814857bfcb59d1fbee2cff94ac98b00f679c7360",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "1b888223de3837e066b35598814857bfcb59d1fbee2cff94ac98b00f679c7360",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-research-refresh-validation-37.json",
+        "sha256": "a23251925a81346d029df75d2d5bb2ab4400222aeb668ea80602485f161576cb",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "a23251925a81346d029df75d2d5bb2ab4400222aeb668ea80602485f161576cb",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-senegal-watch-62.json",
+        "sha256": "abada07888d2bab7a1f81e85ad0136a90fdaaeaef21b6618309e57e8e8ad2b5e",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "abada07888d2bab7a1f81e85ad0136a90fdaaeaef21b6618309e57e8e8ad2b5e",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-senegal-watch-validation-62.json",
+        "sha256": "b996d8490013163a79230264fddcf681b33bee4a157adf4c7c2d8dea42817a6f",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "b996d8490013163a79230264fddcf681b33bee4a157adf4c7c2d8dea42817a6f",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-fim-viewing-72.json",
+        "sha256": "9c783b3fce592586c0b77fcae71b8dbf1aba266d9c6e2a10c8ef5beaf0ca8936",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "9c783b3fce592586c0b77fcae71b8dbf1aba266d9c6e2a10c8ef5beaf0ca8936",
+        "matches": true
+      },
+      {
+        "path": "docs/atlas-fim-viewing-validation-72.json",
+        "sha256": "f888314c9e80f40a4bcfdb4277b3de07be9d032f51d0a58cf018fe38a16d2dfa",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "f888314c9e80f40a4bcfdb4277b3de07be9d032f51d0a58cf018fe38a16d2dfa",
+        "matches": true
+      },
+      {
+        "path": "src/lib/i18n.ts",
+        "sha256": "1837a4ff707d2efd87582a33241ac28f19f028b1ba240317250807d7041eafda",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "1837a4ff707d2efd87582a33241ac28f19f028b1ba240317250807d7041eafda",
+        "matches": true
+      },
+      {
+        "path": "src/lib/broadcastCountry.ts",
+        "sha256": "1535963de8fa5e73f1b00bbae9a1b727a710f93585b857c8d9a84d6ae5a7cb43",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "1535963de8fa5e73f1b00bbae9a1b727a710f93585b857c8d9a84d6ae5a7cb43",
+        "matches": true
+      },
+      {
+        "path": "src/lib/watchProviders.ts",
+        "sha256": "a674aeaf55d072ea24048a08ceefa9c541ca914bdbd996d665b587cad2fee881",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "a674aeaf55d072ea24048a08ceefa9c541ca914bdbd996d665b587cad2fee881",
+        "matches": true
+      },
+      {
+        "path": "src/data/watchLinks.ts",
+        "sha256": "8ab2815fce08ea4640c7e49703e21982996ea9b168e1af6db1757efd1e9f066a",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "8ab2815fce08ea4640c7e49703e21982996ea9b168e1af6db1757efd1e9f066a",
+        "matches": true
+      },
+      {
+        "path": "src/data/__tests__/watchLinks.test.ts",
+        "sha256": "f246455aed2985973d82271981cd3b7a83d15e92e264c569d755d91a56b22ce2",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "f246455aed2985973d82271981cd3b7a83d15e92e264c569d755d91a56b22ce2",
+        "matches": true
+      },
+      {
+        "path": "tests/e2e/watch-region.spec.ts",
+        "sha256": "4836f1cfac4ab382c91607d4a57655ccbbe620d7061477e7d08655728b5071a9",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "4836f1cfac4ab382c91607d4a57655ccbbe620d7061477e7d08655728b5071a9",
+        "matches": true
+      },
+      {
+        "path": "scripts/atlas/watch-evidence.mjs",
+        "sha256": "65bce401d7488f556fd70eee69b68238d11a7efdad290c466b4eaea9e66479d1",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "65bce401d7488f556fd70eee69b68238d11a7efdad290c466b4eaea9e66479d1",
+        "matches": true
+      },
+      {
+        "path": "scripts/atlas/watch-evidence.node-test.mjs",
+        "sha256": "494ac71ed844a65b343e595bc8879e48540473c9b6c356971c0fee88dfa93e04",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "494ac71ed844a65b343e595bc8879e48540473c9b6c356971c0fee88dfa93e04",
+        "matches": true
+      },
+      {
+        "path": "src/components/WatchOptionsPanel.tsx",
+        "sha256": "cda13a9a3b04045b2b9a2e5af00bad80eb5b15c4b758fa993022f6d26ea2327f",
+        "pointer": "whole file",
+        "asOf": "2026-12-20T09:23:40.692Z",
+        "actualSha256": "cda13a9a3b04045b2b9a2e5af00bad80eb5b15c4b758fa993022f6d26ea2327f",
+        "matches": true
+      }
+    ]
+  },
+  "verifiedInventory": {
+    "providers": 111,
+    "catalogRules": 148,
+    "staticMarkets": 35,
+    "uiCountryCodes": [
+      "US",
+      "CA",
+      "GB",
+      "IE",
+      "FR",
+      "ES",
+      "PT",
+      "BR",
+      "MX"
+    ],
+    "examples": [
+      {
+        "code": "GB",
+        "providers": 25,
+        "rules": 27,
+        "uiSelectable": true
+      },
+      {
+        "code": "CA",
+        "providers": 20,
+        "rules": 22,
+        "uiSelectable": true
+      },
+      {
+        "code": "US",
+        "providers": 32,
+        "rules": 37,
+        "uiSelectable": true
+      },
+      {
+        "code": "NG",
+        "providers": 2,
+        "rules": 0,
+        "uiSelectable": false
+      }
+    ],
+    "g20CountryCodes": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "g20CountriesMissingStatic": [
+      "CN",
+      "ID",
+      "KR",
+      "RU",
+      "TR"
+    ],
+    "g20CountriesMissingUi": [
+      "AR",
+      "AU",
+      "CN",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR"
+    ],
+    "g20RepresentedStatic": 14,
+    "additionalStaticOutsideG20": 21,
+    "membershipReceipt": {
+      "status": "lead_attributed_not_independently_browsed_by_QA94",
+      "publisher": "Government of Canada",
+      "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/g20/index.aspx?lang=eng",
+      "locator": "lines51–74",
+      "reportedDate": "2026-12-20",
+      "reportedApproximateTimeUtc": "09:24",
+      "exactObservedAtUtc": null,
+      "scope": "Membership planning only, not entitlement"
+    },
+    "separateInstitutionalGroups": [
+      "WM94-GROUP-EU",
+      "WM94-GROUP-AU"
+    ],
+    "auCountryMeaning": "Australia; African Union research namespace is never viewer country AU",
+    "england": "broadcastCountryCode England -> GB; GB-ENG restriction context is proposed and not retained by production normalizer"
+  },
+  "contractChecks": [
+    {
+      "id": "mandatory-passport",
+      "result": "pass",
+      "finding": "Every sport/league/event passport requires explicit watchRights including unknown; sport directory leads do not grant sport-wide rights."
+    },
+    {
+      "id": "shared-records",
+      "result": "pass",
+      "finding": "Shared provider, exact normalized destination URL and distinct evidenced agreement/term reused; per-country conclusions reference coverage and exclusions. URL identity alone does not merge agreements."
+    },
+    {
+      "id": "political-versus-contractual-region",
+      "result": "pass",
+      "finding": "EU, Europe, African Union, Africa and sub-Saharan wording remain distinct; political membership never expands contractual coverage."
+    },
+    {
+      "id": "service-versus-rights",
+      "result": "pass_contract_only",
+      "finding": "Worldwide rights require independent platform/service, account/package and territory evidence; no inferred global service availability."
+    },
+    {
+      "id": "no-entitlement-inference",
+      "result": "pass",
+      "finding": "Publisher/venue/account country, language and official YouTube ownership do not establish viewer rights. Missing or failed evidence stays unknown, not unavailable."
+    },
+    {
+      "id": "scope-and-time",
+      "result": "pass",
+      "finding": "Exact subject/content/feed/package/window/blackout evidence; live expiry cannot establish replay; platform-specific blackout permits independent broadcaster."
+    },
+    {
+      "id": "planned-batches-and-credit",
+      "result": "pass",
+      "finding": "Five planned batches reuse existing objectives and sources without Cartesian per-country fetches. 205–410 minutes sums correctly and is neither measured throughput nor comprehensive completion. No network budget, timers or new spending."
+    }
+  ],
+  "gateAudit": {
+    "recursiveCanonicalIdsAllNull": true,
+    "recursiveEligibilityGatesAllFalse": true,
+    "batchesPlannedOnly": true,
+    "approvedNetworkBudget": null,
+    "programmeChanged": false,
+    "producerUnchanged": true
+  },
+  "tests": {
+    "baselineCommand": "node --test scripts/atlas/watch-evidence.node-test.mjs",
+    "baselinePassed": 5,
+    "baselineFailed": 0,
+    "baselineMeaning": "Existing local synthetic routing/safety and six historical research rows; no current external evidence",
+    "adHocCommand": "node --input-type=module (stdin only, no source file changes)",
+    "syntheticScopedChecks": [
+      {
+        "case": "GB-ENG explicit subnational exclusion",
+        "result": "unavailable"
+      },
+      {
+        "case": "CA platform blackout with separately evidenced broadcaster",
+        "result": "alternate broadcaster survives"
+      },
+      {
+        "case": "US platform blackout with separately evidenced broadcaster",
+        "result": "alternate broadcaster survives"
+      },
+      {
+        "case": "Official YouTube provenance without territory",
+        "result": "unknown"
+      },
+      {
+        "case": "Missing CN market evidence",
+        "result": "unknown"
+      },
+      {
+        "case": "Live legal expiry and separate replay query",
+        "result": "expired live observation; unknown replay"
+      },
+      {
+        "case": "One shared URL with explicit FR exclusion",
+        "result": "CA fixture verified; FR unavailable"
+      }
+    ],
+    "ngSelectorCheck": "Static source inspection only: NG absent from regionOptions, two providers and no catalogue rule",
+    "regionalNamespaceCheck": "Contract inspection only; no agreement adapter exists",
+    "browserRun": false
+  },
+  "integrationHolds": [
+    {
+      "id": "service-country-proof",
+      "severity": "required_before_integration",
+      "finding": "Current pure resolver can yield verified_destination for synthetic worldwide announcement + synthetic playback in CN without a distinct country service-availability evidence object. Proposed contract is stricter than current resolver. Add reviewed adapter/validation before integration; this QA does not approve it."
+    },
+    {
+      "id": "shared-passport-adapter",
+      "severity": "required_before_integration",
+      "finding": "Shared agreement/destination/coverage/passport, package and language fields are proposed; existing resolver does not integrate or enforce the whole contract. Production UI/DB not implemented or accepted by this report."
+    },
+    {
+      "id": "blackout-identity",
+      "severity": "required_before_integration",
+      "finding": "Current resolver identifies blackout platforms by name; normalized provider/agreement identity remains a reviewed adapter requirement."
+    }
+  ],
+  "clarifications": [
+    {
+      "id": "four-market-wording",
+      "finding": "WM94-03 newValidation mentions four-market terms and WM94-04 unknowns across all four markets; their scope and WM94-05 explicitly require G20 plus wider major markets. Treat four as acceptance examples only, never a completion ceiling. No producer edit made."
+    }
+  ],
+  "priorWork": {
+    "research27": "140 unknown prior cells",
+    "senegal62": "70 unknown prior cells; NG included; three URLs replicate one agreement",
+    "fim72": "8 unknown prior cells; NG absent; Pamplona overlaps27",
+    "rule": "Not additive unique new94 coverage; R37-12/13 are unexecuted manual proposals, not jobs or replay evidence"
+  },
+  "unchangedScope": "Only validation-94.md/json written. No producer/source/index/status/programme edits, Git operations, network, playback, UI/DB operations, media or spending.",
+  "integrationCounterexample": {
+    "label": "Synthetic only; no real rights or playback",
+    "now": "2026-12-20T10:00:00Z",
+    "query": {
+      "eventRef": "QA94",
+      "market": "CN",
+      "contentKind": "live",
+      "asOfLocalDate": "2026-12-20"
+    },
+    "options": {
+      "now": 1797760800000
+    },
+    "rows": [
+      {
+        "observationId": "synthetic-QA94",
+        "subject": {
+          "kind": "event",
+          "researchRef": "QA94"
+        },
+        "sourceType": "official_event",
+        "sourceUrl": "https://example.org/evidence",
+        "observedAt": "2026-12-20T09:00:00Z",
+        "territory": {
+          "scope": "worldwide_explicit_announcement",
+          "subnationalRestrictions": "none"
+        },
+        "announcementStatus": "official_announcement_verified",
+        "contentKinds": [
+          "live"
+        ],
+        "platforms": [
+          {
+            "name": "Platform A",
+            "url": "https://example.org/live"
+          }
+        ],
+        "blackoutStatus": "clear",
+        "playbackVerified": true,
+        "playbackContentKind": "live",
+        "playbackVerifiedAt": "2026-12-20T09:00:00Z"
+      }
+    ],
+    "reproduction": "resolveWatchEvidence(rows,query,options)",
+    "actual": {
+      "state": "verified_destination",
+      "destinationCount": 1
+    },
+    "expectedAfterReviewedAdapter": {
+      "state": "unknown",
+      "destinationCount": 0,
+      "reason": "Separate explicit country service/platform/package availability evidence missing; worldwide rights alone cannot populate service coverage."
+    },
+    "note": "No service-availability schema is invented here; implementer must design and validate the separate reviewed assertion. Retain positive explicit-country and excluded-country cases."
+  }
+}

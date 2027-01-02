@@ -1,0 +1,17 @@
+# Independent acquisition-holds QA177
+
+**PASS for bounded offline future-research controls only. Zero credit, objectives, source/event credit and complete country baselines.** All product activation gates remain false. The [structured receipt](atlas-acquisition-holds-validation-177.json) records exact input hashes, packet pointers, identity checks and limits. Producer177 was not edited.
+
+At 2026-12-20T13:25:19.276Z, 50/50 declared input hashes match and all 64 packet pins resolve against their same retained, hashed byte buffers. Six unique holds map169/172/137/168/144/PDC. Fifteen source identity checks pass; eleven retained URL strings independently hash to the declared IDs, three IJF identities are historical public-packet references, and CMAS matches an opaque URL-digest prefix. The source-index payload was not opened. Five in-memory counterchecks reject an absent pointer, changed bytes and an adjacent wrong identity, accept the root pointer, and keep an empty render separate from readable proof.
+
+120 retains six existing groups and its manual FIM targets; PDC is a mapping into its existing group, not a new group.165 retains nineteen G20 cases plus separate Nigeria, its exact country questions/triggers, six non-ledger historical input-integrity differences and correction limits.177 neither copies those country tables nor clears those holds.
+
+CMAS is the existing underwater-hockey parent, without Gateball inheritance. IJF excludes IBSA/para and unrelated styles. FIH platform-policy review is separate from public competition facts, with men/women distinct. WTT/ITTF Brazil and PSA/SQUASHTV holds concern only the specified failed or shell representations. Readable sibling articles and shared brands/hosts establish no broader prohibition or market-wide unavailability.
+
+Packet and attempt-batch timestamps cannot refresh successful proof. Null success/inventory/playback clocks remain unestablished. Sky's timestamp agrees with producer95's readable contextual guide, which QA95 did not independently reopen; it proves no PDC body, country service or playback.97 completion times an empty render only. FIH successful context remains attributed to its QA receipt. Existing48h source/24h playback gates remain unchanged. Resume conditions require meaningful exact applicable evidence and, where held, permission/qualified review before separately bounded research; they create no retry loop, due job or cadence.
+
+No172 Markdown drift observed; current actual SHA equals producer177 expected SHA. Historical172 pointer correction remains lineage, not index/body clearance. The three172 historical snapshot/pointer tuples agree with sanitized172 and the public174 QA as-of.174 remains optional, offline and nonintegrated; no helper execution or source/body clearance follows.
+
+Only public local receipt inputs were inspected. No private archive/payload, source-index payload, source body, policy page or network URL was dereferenced. This does not revalidate external truth, private archive bytes, historical execution or current live services. Public-Git eligibility concerns sanitized original metadata only, subject to the future actual-index guard; all registry activation gates remain false and existing operational permissions are unchanged.
+
+Only this validation pair was written. No Git, code/UI, database, import, deployment, spend, media, post or job action occurred; paid services and enabled jobs were left unchanged. The first read-only Python launch was unavailable; the checks completed with installed Node.

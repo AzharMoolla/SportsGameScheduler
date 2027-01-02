@@ -1,0 +1,589 @@
+{
+  "schemaVersion": 1,
+  "completedAt": "2026-12-17T10:52:20.188Z",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "countryCoverageComplete": false,
+  "comparison": {
+    "indexGroups": 1326,
+    "rows": 42,
+    "distinctUrls": 42,
+    "idMismatches": 0,
+    "normalizationMismatches": 0,
+    "existingRows": 1,
+    "newUrls": 41,
+    "producerNoveltyDifferences": [],
+    "nonFalseFlags": [],
+    "parts": {
+      "18a": {
+        "rows": 18,
+        "sha256": "e9791542e2a03b679f67b00e33cd645947dfe9e4ad0d69aa18731dd2cc647633",
+        "existingRows": 0
+      },
+      "18b": {
+        "rows": 24,
+        "sha256": "c720483afd3c91b781e1d8e56a05f5324788713a078ae6f9434e7dbcb51c22c1",
+        "existingRows": 1
+      }
+    }
+  },
+  "geography": [
+    {
+      "part": "18a",
+      "isoAlpha3": "BHR",
+      "m49": "048",
+      "matches": true
+    },
+    {
+      "part": "18a",
+      "isoAlpha3": "PRK",
+      "m49": "408",
+      "matches": true
+    },
+    {
+      "part": "18a",
+      "isoAlpha3": "SYR",
+      "m49": "760",
+      "matches": true
+    },
+    {
+      "part": "18a",
+      "isoAlpha3": "TKM",
+      "m49": "795",
+      "matches": true
+    },
+    {
+      "part": "18a",
+      "isoAlpha3": "YEM",
+      "m49": "887",
+      "matches": true
+    },
+    {
+      "part": "18a",
+      "isoAlpha3": "ISR",
+      "m49": "376",
+      "matches": true
+    },
+    {
+      "part": "18b",
+      "isoAlpha3": "AUS",
+      "m49": "036",
+      "matches": true
+    },
+    {
+      "part": "18b",
+      "isoAlpha3": "NZL",
+      "m49": "554",
+      "matches": true
+    },
+    {
+      "part": "18b",
+      "isoAlpha3": "FJI",
+      "m49": "242",
+      "matches": true
+    },
+    {
+      "part": "18b",
+      "isoAlpha3": "PNG",
+      "m49": "598",
+      "matches": true
+    },
+    {
+      "part": "18b",
+      "isoAlpha3": "TON",
+      "m49": "776",
+      "matches": true
+    },
+    {
+      "part": "18b",
+      "isoAlpha3": "WLF",
+      "m49": "876",
+      "matches": true
+    },
+    {
+      "part": "18b",
+      "isoAlpha3": "TKL",
+      "m49": "772",
+      "matches": true
+    }
+  ],
+  "budget": {
+    "primaryOpens": 4,
+    "queries": 0,
+    "tournamentPageAcquisition": 0
+  },
+  "sampleChecks": [
+    {
+      "url": "https://chess-results.com/fed.aspx/download/elolisten/Download/Download/Impressum.aspx?lan=1",
+      "ref": "turn484view0",
+      "result": "Section3explicitlybarstournamentdata/gamecopyingandrepublicationtoothersites; organizerown-eventexception. Policyreadingonly;rightsblockretained,notournamentdataset."
+    },
+    {
+      "url": "https://manatai.malo.wf/index.php/manatai-2023/inscriptions/",
+      "ref": "turn484view1",
+      "result": "Visible2027edition14-21AugustWallis despite2023path supported. Parentmixescompetitionandnoncompetitiondays; noall-daysraceassumption."
+    },
+    {
+      "url": "https://athleticsfiji.com/competition-calendar/",
+      "ref": "turn484view2",
+      "result": "Suva9/23Jan2027summermeetingsand26-27Marchnationals supported; venueavailabilitydatechangewarning, notapprovalguarantee. Brisbane7-10Jan2027explicitlyAustralia notFiji. AdditionalFebruary/Marchrowsnotaddedbyreview."
+    },
+    {
+      "url": "https://www.tsssa.org.nz/tsssa-events-1/ki-o-rahi",
+      "ref": "turn484view3",
+      "result": "Currentprimarydate24August2027,rain26August2027 atTSBHubFieldsHawera, differscollector2026date.2027divisionguidanceand2026resultsvideoareseparatecontexts."
+    }
+  ],
+  "findings": [
+    {
+      "id": "QA18-FRESHNESS-01",
+      "leadId": "EXP18B-013",
+      "kind": "current_source_observation_differs_from_collector",
+      "status": "review_overlay_only",
+      "originalPreserved": true,
+      "oldClaim": "25August2026/rain27August2026",
+      "freshClaim": {
+        "date": "2027-08-24",
+        "rainDate": "2027-08-26",
+        "venue": "TSB Hub Fields, Hawera",
+        "precision": "day",
+        "canonicalId": null,
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false
+      },
+      "action": "Do not use producer historical2026dateaslatestsource state; preserve bothdatedobservations; noautomaticcanonicalnew-eventclaim."
+    }
+  ],
+  "limitations": [
+    "13geotargetsnot14; no duplicate7thAsiaareaadded",
+    "No source/eventcanonicalnovelty orcountrybaselineapproval",
+    "ChessResultsrepublishingrightsblocked, alternativeorganizersrequired",
+    "Venueclocks/UTC/currentrules/media/viewing/reusepermissionnotcleared"
+  ],
+  "rowReconciliation": [
+    {
+      "part": "18a",
+      "id": "EXP18A-001",
+      "url": "https://almawrooth.org/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "inspected"
+    },
+    {
+      "part": "18a",
+      "id": "EXP18A-002",
+      "url": "https://ich.unesco.org/en/decisions/13.COM/10.B.41",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "challenge"
+    },
+    {
+      "part": "18a",
+      "id": "EXP18A-003",
+      "url": "https://olympic.tm/tm/about-us/show/21",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "inspected"
+    },
+    {
+      "part": "18a",
+      "id": "EXP18A-004",
+      "url": "https://riadi.alwehda.gov.sy/?p=168990",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "inspected"
+    },
+    {
+      "part": "18a",
+      "id": "EXP18A-005",
+      "url": "https://www.ayelet-sport.org.il/webSite/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "inspected"
+    },
+    {
+      "part": "18a",
+      "id": "EXP18A-006",
+      "url": "https://www.ayelet-sport.org.il/website/linksIgud.asp?catID=297",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "18a",
+      "id": "EXP18A-007",
+      "url": "https://lloc.gov.bh/Legislation/HTM/K3022",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "18a",
+      "id": "EXP18A-008",
+      "url": "https://korea-dpr.com/folk-games/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "inspected"
+    },
+    {
+      "part": "18a",
+      "id": "EXP18A-009",
+      "url": "https://www.sportcom.gov.tm/item/3456",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "18a",
+      "id": "EXP18A-010",
+      "url": "https://www.sportcom.gov.tm/item/3540",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "18a",
+      "id": "EXP18A-011",
+      "url": "https://olympic.tm/en",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "inspected"
+    },
+    {
+      "part": "18a",
+      "id": "EXP18A-012",
+      "url": "https://chess-results.com/fed.aspx/download/elolisten/Download/Download/fed.aspx?fed=YEM&lan=1",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "integrity_hold"
+    },
+    {
+      "part": "18a",
+      "id": "EXP18A-013",
+      "url": "https://t.me/s/SyrMOYAS?q=%23%D9%88%D8%B2%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "inspected"
+    },
+    {
+      "part": "18a",
+      "id": "EXP18A-014",
+      "url": "https://almawrooth.org/registration-sea/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "inspected"
+    },
+    {
+      "part": "18a",
+      "id": "EXP18A-015",
+      "url": "https://www.ayelet-sport.org.il/webSite/Pages.asp?ContentID=112",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "18a",
+      "id": "EXP18A-016",
+      "url": "https://www.ayelet-sport.org.il/webSite/Pages.asp?ContentID=279",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "18a",
+      "id": "EXP18A-017",
+      "url": "https://chess-results.com/tnr1448527.aspx?lan=1",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "18a",
+      "id": "EXP18A-018",
+      "url": "https://chess-results.com/fed.aspx/download/elolisten/Download/Download/Impressum.aspx?lan=1",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "inspected"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-001",
+      "url": "https://anssacc.org/perth-2027/venue-perth/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-002",
+      "url": "https://anssacc.org/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-003",
+      "url": "https://sportnz.org.nz//",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "readable"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-004",
+      "url": "https://www.pngolympic.org/games/pacific-games",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-005",
+      "url": "https://www.fijisportscouncil.com.fj/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-006",
+      "url": "https://www.tokelau.org.nz/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-007",
+      "url": "https://www.wallis-et-futuna.gouv.fr/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-008",
+      "url": "https://www.tasanoc.org/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-009",
+      "url": "https://wallis-futuna.travel/en/discover-our-islands/traditional-skills-crafts",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-010",
+      "url": "https://manatai.malo.wf/index.php/manatai-2023/inscriptions/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "readable"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-011",
+      "url": "https://www.tokelau.org.nz/Tokelau%2BGovernment/Government%2BDepartments/Office%2Bof%2Bthe%2BCouncil%2Bfor%2Bthe%2BOngoing%2BGovernment%2BOCOG/Tokelau%2BSports.html",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-012",
+      "url": "https://athleticsfiji.com/competition-calendar/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "readable"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-013",
+      "url": "https://www.tsssa.org.nz/tsssa-events-1/ki-o-rahi",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "readable"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-014",
+      "url": "https://www.tongatourism.travel/tonga-stories/post/tonga-showcases-culture-and-sporting-spirit-in-pacific-digital-relay-for-tahiti-2027",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-015",
+      "url": "https://www.ofcproleague.com/media/ljdjrir2/ofc-pro-league-2027-fixtures.pdf",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-016",
+      "url": "https://www.ofcproleague.com/news/tickets-on-sale-for-ofc-pro-league-s-return-to-port-moresby/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-017",
+      "url": "https://anssacc.org/perth-2027/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-018",
+      "url": "https://www.ausport.gov.au/schools/resource-hub/yulunga",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "readable"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-019",
+      "url": "https://matangitonga.to/2026/10/12/tasanoc-announces-tonga-games-2026",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "failed"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-020",
+      "url": "https://anssacc.org/rules/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-021",
+      "url": "https://anssacc.org/about/terms-of-use/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-022",
+      "url": "https://anssacc.org/media-policy/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-023",
+      "url": "https://sportnz.org.nz/find-a-sport-or-recreation-activity/",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [
+        null
+      ],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    },
+    {
+      "part": "18b",
+      "id": "EXP18B-024",
+      "url": "https://www.pngolympic.org/sports/national-federations-member-database",
+      "normalizationMatches": true,
+      "idMatches": true,
+      "indexMatches": [],
+      "producerNoveltyMatches": true,
+      "evidenceMode": "partial"
+    }
+  ]
+}

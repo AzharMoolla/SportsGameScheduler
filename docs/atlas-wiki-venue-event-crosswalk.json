@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "stage": "event_venue_cross_reference",
+  "researchedAt": "2026-12-27T09:06:19.690Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "coordinateSourceLicense": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+  "previousMethod": "docs/atlas-venue-coordinates-01.md",
+  "records": [
+    {
+      "key": "ca:edmonton:rogers-place",
+      "name": "Rogers Place",
+      "aliases": [],
+      "country": "CA",
+      "city": "Edmonton",
+      "type": "arena_building",
+      "linkSource": "https://wjra.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/schedule/tournament?tournament=true",
+      "identitySource": "https://www.edmonton.ca/attractions_events/rogers-place",
+      "scope": "2027 World Juniors, Edmonton games only",
+      "limit": "The arena is distinct from the ICE District, its public plaza and the Downtown Community Arena.",
+      "coordinates": {
+        "wikidataId": "Q5339036",
+        "revisionId": 2503875845,
+        "claimId": "q5339036$A3731077-5565-4102-AD07-42E490378481",
+        "latitude": 53.546944444444,
+        "longitude": -113.49777777778,
+        "precisionDegrees": 0.00027777777777778,
+        "referenceHash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+        "globe": "Q2",
+        "source": "https://www.wikidata.org/wiki/Special:EntityData/Q5339036.json?revision=2503875845",
+        "state": "source_coordinate_candidate"
+      },
+      "footprintReview": {
+        "way": 448626254,
+        "version": 33,
+        "mappedName": "Rogers Place",
+        "checkedOn": "2026-12-27",
+        "source": "https://www.openstreetmap.org/way/448626254",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "https://www.openstreetmap.org/copyright",
+        "coordinateInside": true,
+        "confirmation": "verified_within_named_footprint"
+      },
+      "independentFootprintReview": true,
+      "governmentProjectPointReview": {
+        "source": "https://majorprojects.alberta.ca/details/Rogers-Place-Hockey-Arena/756",
+        "latitude": 53.5467758178711,
+        "longitude": -113.496971130371,
+        "reportedCrs": "EPSG:4326",
+        "footprintWayVersion": 33,
+        "coordinateInside": true,
+        "wikidataPointInsideSameFootprint": true,
+        "scope": "Both points support building-level placement. Treat the Alberta project pin and Wikidata point as distinct observations. Entrance accuracy and coordinate reuse for the government point remain open."
+      },
+      "displayPointEligible": false,
+      "canonicalVenueId": null,
+      "publicFixtureEvidence": {
+        "observedOn": "2026-12-28",
+        "venueRowId": "5d091140-d514-4d7f-80e7-b203df6d3f40",
+        "scope": "Two already-public canonical NHL games with independent venue schedules",
+        "venueRecordFields": "The provider row has the venue name and fixture joins. City, country, timezone and coordinates are null.",
+        "localClockSource": "https://www.alberta.ca/albertas-new-time-system-abt",
+        "regionalListing": "https://www.sportsnet.ca/nhl/article/sportsnet-announces-2026-27-oilers-schedule/",
+        "fixtures": [
+          {
+            "eventId": "cdfd0498-ac62-408d-8372-09ce61463a8f",
+            "providerEventId": "2592183",
+            "localStart": "2027-01-07T19:00:00-06:00",
+            "startsAt": "2027-01-08T01:00:00Z",
+            "venueSource": "https://www.rogersplace.com/events/oilers/?eid=9557&es=icedis-9557-oilers-vs-panthers-2027-01-07"
+          },
+          {
+            "eventId": "fd8b2c1b-6bea-4841-8b68-37cf8f0f585f",
+            "providerEventId": "2592194",
+            "localStart": "2027-01-09T14:30:00-06:00",
+            "startsAt": "2027-01-09T20:30:00Z",
+            "venueSource": "https://www.rogersplace.com/events/oilers/?eid=9558&es=icedis-9558-oilers-vs-islanders-2027-01-09"
+          }
+        ],
+        "importEligible": false,
+        "displayEligible": false
+      },
+      "eventSourceVenueMatch": {
+        "officialSchedule": "https://cdn.hockeycanada.ca/hockey-canada/Team-Canada/Men/Junior/2027/downloads/2027-wjc-can-media-guide.pdf#page=3",
+        "eventId": "841cb06e-cd39-46a3-8f9a-6e13ee39007d",
+        "providerEventId": "hockey:449720",
+        "startsAt": "2026-12-28T23:00:00Z",
+        "existingVenueId": null,
+        "scope": "Hockey Canada names Rogers Place for Canada–Latvia. The matched public WCH U20 event has no venue foreign key. A future reviewed attachment can reuse the existing public event."
+      },
+      "hostedArenaJoin": {
+        "verifiedOn": "2026-12-28",
+        "publicArenaVenueId": "5d091140-d514-4d7f-80e7-b203df6d3f40",
+        "scope": "arena_building_name",
+        "events": [
+          {
+            "gameNumber": 1,
+            "publicEventId": "f6d79f1c-6d43-48f6-a767-380f6e581773"
+          },
+          {
+            "gameNumber": 3,
+            "publicEventId": "75ac3895-0585-4c80-86bc-25e5f9c4f102"
+          },
+          {
+            "gameNumber": 5,
+            "publicEventId": "bbd38035-774d-43af-a78c-eb287e98956e"
+          },
+          {
+            "gameNumber": 7,
+            "publicEventId": "2074d13e-53f7-4b8d-b89c-4b3173078456"
+          },
+          {
+            "gameNumber": 10,
+            "publicEventId": "841cb06e-cd39-46a3-8f9a-6e13ee39007d"
+          },
+          {
+            "gameNumber": 11,
+            "publicEventId": "ab4443d3-2bab-48fc-8ef8-d5365033b21a"
+          },
+          {
+            "gameNumber": 13,
+            "publicEventId": "8923139f-c197-4668-a911-50149af466b6"
+          }
+        ],
+        "productionMigration": "20261228035800",
+        "sourceUrls": [
+          "https://cdn.hockeycanada.ca/hockey-canada/Team-Canada/Men/Junior/2027/downloads/2027-wjc-can-media-guide.pdf#page=3",
+          "https://stats.iihf.com/hydra/781/IHM781000_08_4_1.pdf#page=1"
+        ],
+        "displayPointEligible": false
+      },
+      "productionPointEvidence": {
+        "verifiedOn": "2026-12-29",
+        "migration": "20261229090600",
+        "source": "https://github.com/AzharMoolla/SportsGameScheduler/pull/67",
+        "publicVenueId": "5d091140-d514-4d7f-80e7-b203df6d3f40",
+        "latitude": 53.546944444444,
+        "longitude": -113.49777777778,
+        "precision": "building",
+        "publicLinkedEventCount": 50
+      }
+    },
+    {
+      "key": "ca:red-deer:marchant-crane-centrium",
+      "name": "Marchant Crane Centrium",
+      "aliases": [
+        "Peavey Mart Centrium",
+        "WP Centrium"
+      ],
+      "country": "CA",
+      "city": "Red Deer",
+      "type": "arena_building",
+      "linkSource": "https://wjra.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/schedule/tournament?tournament=true",
+      "identitySource": "https://www.westernerpark.ca/venues/centrium/",
+      "scope": "2027 World Juniors, Red Deer games only",
+      "limit": "The arena is distinct from the entire Westerner Park complex. The footprint retains an older sponsor name and the source does not state coordinate precision.",
+      "coordinates": {
+        "wikidataId": "Q5323711",
+        "revisionId": 2586781156,
+        "claimId": "q5323711$D63523C8-EE44-4100-97E1-E282D0819C32",
+        "latitude": 52.2283,
+        "longitude": -113.806,
+        "precisionDegrees": null,
+        "referenceHash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+        "globe": "Q2",
+        "source": "https://www.wikidata.org/wiki/Special:EntityData/Q5323711.json?revision=2586781156",
+        "state": "source_coordinate_candidate"
+      },
+      "footprintReview": {
+        "way": 258844416,
+        "version": 8,
+        "mappedName": "Peavey Mart Centrium",
+        "checkedOn": "2026-12-27",
+        "source": "https://www.openstreetmap.org/way/258844416",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "https://www.openstreetmap.org/copyright",
+        "coordinateInside": true,
+        "confirmation": "verified_within_named_footprint"
+      },
+      "independentFootprintReview": true,
+      "displayPointEligible": false,
+      "canonicalVenueId": null,
+      "eventSourceVenueMatch": {
+        "officialSchedule": "https://cdn.hockeycanada.ca/hockey-canada/Team-Canada/Men/Junior/2027/downloads/2027-wjc-can-media-guide.pdf#page=3",
+        "eventId": "f7cff6a0-1720-4e70-b701-d097b481e591",
+        "providerEventId": "hockey:449719",
+        "startsAt": "2026-12-28T20:30:00Z",
+        "existingVenueId": null,
+        "scope": "Hockey Canada names Marchant Crane Centrium for Slovakia–United States. The matched public WCH U20 event has no venue foreign key. A future reviewed attachment can reuse the existing public event."
+      },
+      "hostedArenaJoin": {
+        "verifiedOn": "2026-12-28",
+        "publicArenaVenueId": "d087cae3-5af0-4616-8dae-f8b250349011",
+        "scope": "arena_building_name",
+        "events": [
+          {
+            "gameNumber": 2,
+            "publicEventId": "b93b1988-7589-46b6-839f-61af405b1885"
+          },
+          {
+            "gameNumber": 4,
+            "publicEventId": "58964ba5-dd8e-4642-8363-1e0c6aca49ac"
+          },
+          {
+            "gameNumber": 6,
+            "publicEventId": "2416da7e-7c4f-4ae9-aacc-cfe906c4a472"
+          },
+          {
+            "gameNumber": 8,
+            "publicEventId": "30e5801f-ecd9-4724-9ddf-3774ce7b9fa4"
+          },
+          {
+            "gameNumber": 9,
+            "publicEventId": "f7cff6a0-1720-4e70-b701-d097b481e591"
+          },
+          {
+            "gameNumber": 12,
+            "publicEventId": "15d757ae-be6b-4172-a778-e935ba8288f4"
+          }
+        ],
+        "productionMigration": "20261228035800",
+        "sourceUrls": [
+          "https://cdn.hockeycanada.ca/hockey-canada/Team-Canada/Men/Junior/2027/downloads/2027-wjc-can-media-guide.pdf#page=3",
+          "https://stats.iihf.com/hydra/781/IHM781000_08_4_1.pdf#page=1"
+        ],
+        "displayPointEligible": false
+      },
+      "productionPointEvidence": {
+        "verifiedOn": "2026-12-29",
+        "migration": "20261229090600",
+        "source": "https://github.com/AzharMoolla/SportsGameScheduler/pull/67",
+        "publicVenueId": "d087cae3-5af0-4616-8dae-f8b250349011",
+        "latitude": 52.2283,
+        "longitude": -113.806,
+        "precision": "building",
+        "publicLinkedEventCount": 8
+      }
+    },
+    {
+      "key": "au:perth:rac-arena",
+      "name": "RAC Arena",
+      "aliases": [
+        "Perth Arena"
+      ],
+      "country": "AU",
+      "city": "Perth",
+      "type": "arena_building",
+      "linkSource": "https://www.unitedcup.com/en/perth/gate-opening-times",
+      "identitySource": "https://www.venueswest.wa.gov.au/venues/rac-arena",
+      "scope": "United Cup 2027, Perth team ties",
+      "limit": "The arena hosts Perth ties. Retain separate venue links for the Sydney ties.",
+      "coordinates": {
+        "wikidataId": "Q2035401",
+        "revisionId": 2414919458,
+        "claimId": "q2035401$E35A7296-0CE6-4545-A324-E50937D0E5C8",
+        "latitude": -31.948333333333,
+        "longitude": 115.85194444444,
+        "precisionDegrees": 0.00027777777777778,
+        "referenceHash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+        "globe": "Q2",
+        "source": "https://www.wikidata.org/wiki/Special:EntityData/Q2035401.json?revision=2414919458",
+        "state": "source_coordinate_candidate"
+      },
+      "footprintReview": {
+        "way": 150405797,
+        "version": 10,
+        "mappedName": "RAC Arena",
+        "checkedOn": "2026-12-27",
+        "source": "https://www.openstreetmap.org/way/150405797",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "https://www.openstreetmap.org/copyright",
+        "coordinateInside": true,
+        "confirmation": "verified_within_named_footprint"
+      },
+      "independentFootprintReview": true,
+      "displayPointEligible": false,
+      "canonicalVenueId": null
+    },
+    {
+      "key": "au:sydney:ken-rosewall-arena",
+      "name": "Ken Rosewall Arena",
+      "aliases": [],
+      "country": "AU",
+      "city": "Sydney Olympic Park",
+      "type": "arena_building",
+      "linkSource": "https://www.unitedcup.com/en/sydney/getting-here",
+      "identitySource": "https://www.tennis.com.au/nsw/about-us/ken-rosewall-arena",
+      "scope": "United Cup 2027, Sydney team ties",
+      "limit": "The coordinate source describes the parent tennis centre. The point falls inside the named arena footprint, but retain the subject-scope discrepancy until the arena has an independently identified venue point.",
+      "coordinates": {
+        "wikidataId": "Q2759057",
+        "revisionId": 2506988709,
+        "claimId": "q2759057$50859F12-FAE7-4231-988B-32C1DE58BDFA",
+        "latitude": -33.855,
+        "longitude": 151.072222,
+        "precisionDegrees": 0.0001,
+        "referenceHash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+        "globe": "Q2",
+        "source": "https://www.wikidata.org/wiki/Special:EntityData/Q2759057.json?revision=2506988709",
+        "state": "source_coordinate_candidate"
+      },
+      "footprintReview": {
+        "way": 598236198,
+        "version": 2,
+        "mappedName": "Ken Rosewall Arena",
+        "checkedOn": "2026-12-27",
+        "source": "https://www.openstreetmap.org/way/598236198",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "https://www.openstreetmap.org/copyright",
+        "coordinateInside": true,
+        "confirmation": "coordinate_subject_scope_held"
+      },
+      "independentFootprintReview": true,
+      "displayPointEligible": false,
+      "canonicalVenueId": null
+    },
+    {
+      "key": "au:sydney:sydney-superdome",
+      "name": "Afterpay Arena",
+      "aliases": [
+        "Sydney SuperDome",
+        "Qudos Bank Arena"
+      ],
+      "country": "AU",
+      "city": "Sydney Olympic Park",
+      "type": "arena_building",
+      "linkSource": "https://nwc2027.com/news/one-court-one-dream-every-match-netball-world-cup-sydney-2027-be-played-afterpay-arena",
+      "identitySource": "https://afterpayarena.com.au/Venue-Information/Location",
+      "scope": "Netball World Cup Sydney 2027, all scheduled matches",
+      "limit": "Distinguish the former Qudos Bank Arena from nearby Quaycentre and other precinct venues.",
+      "coordinates": {
+        "wikidataId": "Q1851216",
+        "revisionId": 2560223649,
+        "claimId": "q1851216$BA84B4E4-674A-4708-A8A5-1E20CD9D29E5",
+        "latitude": -33.844444,
+        "longitude": 151.061944,
+        "precisionDegrees": 0.0001,
+        "referenceHash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+        "globe": "Q2",
+        "source": "https://www.wikidata.org/wiki/Special:EntityData/Q1851216.json?revision=2560223649",
+        "state": "source_coordinate_candidate"
+      },
+      "independentFootprintReview": false,
+      "displayPointEligible": false,
+      "canonicalVenueId": null
+    },
+    {
+      "key": "ca:ottawa:td-place-arena",
+      "name": "The Arena at TD Place",
+      "aliases": [
+        "TD Place Arena",
+        "Ottawa Civic Centre"
+      ],
+      "country": "CA",
+      "city": "Ottawa",
+      "type": "arena_building",
+      "linkSource": "https://www.iwbf.org/news/full-competition-schedule-announced-for-ottawa-2026-iwbf-world-championships",
+      "identitySource": "https://www.tdplace.ca/wp-content/uploads/2025/12/2025-Site-Map.pdf",
+      "scope": "September 2026 IWBF World Championships, designated arena games only",
+      "limit": "Coordinate precision is absent. Arena is distinct from the stadium and other arena venues used in the edition.",
+      "coordinates": {
+        "wikidataId": "Q1143666",
+        "revisionId": 2463475312,
+        "claimId": "q1143666$E93C5029-8E39-4335-BA62-0C097DCB5283",
+        "latitude": 45.3988,
+        "longitude": -75.685,
+        "precisionDegrees": null,
+        "referenceHash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+        "globe": "Q2",
+        "source": "https://www.wikidata.org/wiki/Special:EntityData/Q1143666.json?revision=2463475312",
+        "state": "source_coordinate_candidate"
+      },
+      "independentFootprintReview": false,
+      "displayPointEligible": false,
+      "canonicalVenueId": null
+    },
+    {
+      "key": "nl:rotterdam:ahoy-complex",
+      "name": "Rotterdam Ahoy",
+      "aliases": [],
+      "country": "NL",
+      "city": "Rotterdam",
+      "type": "sports_and_events_complex",
+      "linkSource": "https://www.worldkorfball27.nl/programma-speelsteden/",
+      "identitySource": "https://www.ahoy.nl/en/visit-ahoy",
+      "scope": "2027 IKF World Korfball Championship, scheduled semifinal and final venue",
+      "limit": "Complex point resolution does not identify the event hall or spectator entrance.",
+      "coordinates": {
+        "wikidataId": "Q179426",
+        "revisionId": 2539167144,
+        "claimId": "q179426$742B1051-FD7E-4B54-8273-C97079797C9B",
+        "latitude": 51.882778,
+        "longitude": 4.488056,
+        "precisionDegrees": 0.00001,
+        "referenceHash": "732ec1c90a6f0694c7db9a71bf09fe7f2b674172",
+        "globe": "Q2",
+        "source": "https://www.wikidata.org/wiki/Special:EntityData/Q179426.json?revision=2539167144",
+        "state": "source_coordinate_candidate"
+      },
+      "independentFootprintReview": false,
+      "displayPointEligible": false,
+      "canonicalVenueId": null
+    },
+    {
+      "key": "hk:kowloon:kwun-tong-promenade",
+      "name": "Kwun Tong Promenade",
+      "aliases": [],
+      "country": "HK",
+      "city": "Kowloon",
+      "type": "waterfront_area",
+      "linkSource": "https://www.dragonboat.sport/news/official-invitation-2027-18th-idbf-world-dragon-boat-racing-championships-hong-kong-china/",
+      "identitySource": "https://www.lcsd.gov.hk/en/parks/ktp/",
+      "scope": "2027 IDBF Dragon Boat Racing world championship venue announcement",
+      "limit": "Promenade reference point. Do not place individual water races, starting lanes or rights using the point.",
+      "coordinates": {
+        "wikidataId": "Q15914457",
+        "revisionId": 2571240621,
+        "claimId": "Q15914457$361CC5E3-8CBE-4E5D-AB72-CA16ED99D2EC",
+        "latitude": 22.3094,
+        "longitude": 114.2194,
+        "precisionDegrees": 0.00027777777777778,
+        "referenceHash": "0ee3b3ba1c958f4c3dcba7ed8091fe4b57311348",
+        "globe": "Q2",
+        "source": "https://www.wikidata.org/wiki/Special:EntityData/Q15914457.json?revision=2571240621",
+        "state": "source_coordinate_candidate"
+      },
+      "independentFootprintReview": false,
+      "displayPointEligible": false,
+      "canonicalVenueId": null
+    },
+    {
+      "key": "nl:vlist:fierljeppen-site",
+      "name": "Vlist fierljeppen site",
+      "aliases": [],
+      "country": "NL",
+      "city": "Vlist",
+      "type": "outdoor_site",
+      "linkSource": "https://nederlandsefierljepbond.nl/index.php/wedstrijdinfo/?id_wedstrijd=4953&nm=Nederlandse_Kampioenschappen_Fierljeppen_Vlist_29-08-2",
+      "identitySource": "https://pbholland.com/index.php/vlist/",
+      "scope": "2026 Dutch championship, event 4953",
+      "limit": "Oost-Vlisterdijk 1 names the jumping location. Do not use the town or bridge centroid.",
+      "coordinates": null,
+      "independentFootprintReview": false,
+      "displayPointEligible": false,
+      "canonicalVenueId": null
+    },
+    {
+      "key": "fr:courchevel:le-praz-skimo-site",
+      "name": "Courchevel Le Praz",
+      "aliases": [],
+      "country": "FR",
+      "city": "Courchevel",
+      "type": "multi_course_departure_area",
+      "linkSource": "https://ismf-ski.com/events/ismf-courchevel-world-cup-2/",
+      "identitySource": "https://www.skimo-worldcup.com/program-world-cup-2027/",
+      "scope": "Courchevel individual and vertical World Cup scheduled start area, January 2027",
+      "limit": "The promoter distinguishes start area, vertical finish and awards building. Need distinct course or start-line location evidence.",
+      "coordinates": null,
+      "independentFootprintReview": false,
+      "displayPointEligible": false,
+      "canonicalVenueId": null
+    }
+  ]
+}

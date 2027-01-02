@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "batch": 121,
+  "status": "PASS_BOUNDED_RESEARCH_ONLY_WITH_ASOF_DRIFT",
+  "asOf": "2026-12-20T11:06:02.594Z",
+  "deadlineUtc": "2026-12-20T15:07:59Z",
+  "reviewScope": "Independent three-official-text-open review plus local structural/hash/source-identity checks; no consumer acceptance or playback",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3"
+    },
+    {
+      "path": "AGENT_PROJECT_PLAYBOOK.md",
+      "sha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae"
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4"
+    },
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "0e6ffec91a1e5f16c8dff2abd64317ed6b97aad67b6496836ca990eb056fc461"
+    },
+    {
+      "path": "docs/atlas-volleyball-g20-watch-121.md",
+      "sha256": "6274a8dd968c0bb3d0cb71e4469246182bc52c62a4bfb2c3ca4540ccf3c18dd9"
+    },
+    {
+      "path": "docs/atlas-volleyball-g20-watch-121.json",
+      "sha256": "ec93ebe72f2bc39a69366c8253533c7d514e9cd788ff1919a0c02059fc7a27d2"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "17e05c1f41700308c8d1197ed44c415172a12b90e8ef18c3b9d2dd4d9dd39c6e"
+    },
+    {
+      "path": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5"
+    }
+  ],
+  "producerPinnedInputHashes": {
+    "checked": 5,
+    "matched": 4,
+    "mismatched": 1,
+    "drift": [
+      {
+        "path": "docs/atlas-six-hour-run-20261220.md",
+        "producerSha256": "fa97102d6446b42fd7cba8fe22b6dfdc4bd3cb75b2eae9063fbbcaa5922c2406",
+        "qaSha256": "0e6ffec91a1e5f16c8dff2abd64317ed6b97aad67b6496836ca990eb056fc461",
+        "classification": "Mutable run-log as-of drift; does not contradict event findings."
+      }
+    ]
+  },
+  "sourceIdentityChecks": [
+    {
+      "receipt": 1,
+      "url": "https://www.fivb.com/stellar-squads-announced-for-2026-womens-club-world-championship/",
+      "sourceId": "atlas-url-3e22337540ffaebe7eb7",
+      "sha256UrlFirst20Matches": true,
+      "presentInObservedIndex": false,
+      "indexReuseClaimMatches": true,
+      "independentlyReopened": false
+    },
+    {
+      "receipt": 2,
+      "url": "https://www.volleyballworld.com/volleyball/competitions/club-world-championship-women/news/osasco-and-vakifbank-meet-in-club-worlds-semis-again-after-15-years",
+      "sourceId": "atlas-url-22574d64f544972b45d0",
+      "sha256UrlFirst20Matches": true,
+      "presentInObservedIndex": false,
+      "indexReuseClaimMatches": true,
+      "independentlyReopened": true
+    },
+    {
+      "receipt": 3,
+      "url": "https://subscribe.volleyballworld.com/volleyball-tv1",
+      "sourceId": "atlas-url-3d7ba32153ebbb19c7af",
+      "sha256UrlFirst20Matches": true,
+      "presentInObservedIndex": false,
+      "indexReuseClaimMatches": true,
+      "independentlyReopened": false
+    },
+    {
+      "receipt": 4,
+      "url": "https://support.volleyballworld.com/hc/en-us/articles/30760435436572-What-types-of-content-or-events-do-I-get-access-to",
+      "sourceId": "atlas-url-d6d9740ecca50de2068b",
+      "sha256UrlFirst20Matches": true,
+      "presentInObservedIndex": false,
+      "indexReuseClaimMatches": true,
+      "independentlyReopened": true
+    },
+    {
+      "receipt": 5,
+      "url": "https://support.volleyballworld.com/hc/en-us/articles/26331550093980-VBTV-Availability-Update-in-Southeast-Asia",
+      "sourceId": "atlas-url-5bbb54db8840db3476c5",
+      "sha256UrlFirst20Matches": true,
+      "presentInObservedIndex": false,
+      "indexReuseClaimMatches": true,
+      "independentlyReopened": true
+    }
+  ],
+  "officialReceipts": [
+    {
+      "producerReceipt": 2,
+      "qaEvidenceRef": "turn937view0",
+      "url": "https://www.volleyballworld.com/volleyball/competitions/club-world-championship-women/news/osasco-and-vakifbank-meet-in-club-worlds-semis-again-after-15-years",
+      "locator": "lines 8-24,32-35,48-53",
+      "narrowFact": "Women’s 2026 edition runs 8–13 December; article dated 12 December announces VBTV live coverage. This is historical on 20 December; no current playback rights established."
+    },
+    {
+      "producerReceipt": 4,
+      "qaEvidenceRef": "turn937view2",
+      "url": "https://support.volleyballworld.com/hc/en-us/articles/30760435436572-What-types-of-content-or-events-do-I-get-access-to",
+      "locator": "lines 30-46,55-58",
+      "narrowFact": "General subscription content includes Club World Champs; territory restrictions depend on broadcast agreements. No exact-edition country package established."
+    },
+    {
+      "producerReceipt": 5,
+      "qaEvidenceRef": "turn937view1",
+      "url": "https://support.volleyballworld.com/hc/en-us/articles/26331550093980-VBTV-Availability-Update-in-Southeast-Asia",
+      "locator": "lines 30-60",
+      "narrowFact": "Named policy markets are TH/KH/LA/MM/VN. Live migration, continued VBTV non-live access and existing-subscription caveat are separate. Indonesia is not named; neither permission nor exclusion follows."
+    }
+  ],
+  "checks": {
+    "exactWomenEdition": true,
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-13",
+    "historicalAtQa": true,
+    "currentLiveEligible": false,
+    "announcedProviderIsNotCountryRights": true,
+    "serviceAndContentSeparated": true,
+    "liveReplayHighlightsSeparated": true,
+    "grandfatherScopeUnresolved": true,
+    "indonesiaInferenceWithheld": true,
+    "countryTargetsMatchPolicy": true,
+    "uniqueCountryTargets": 19,
+    "all19ConsumerConclusionsUnknown": true,
+    "approvedConsumerLinks": 0,
+    "exactPlayerUrls": 0,
+    "exactEditionRightsWindow": "unknown",
+    "generalSubscriptionNotExactCountryPackage": true,
+    "fiveReceiptIdsUnique": true,
+    "fiveSourceIdsRecomputed": true,
+    "observedIndexCountsMatch": true,
+    "canonicalIdsNull": true,
+    "allActivationGuardsFalse": true,
+    "allCreditCountersZero": true,
+    "producerBudgetInternallyConsistent": true
+  },
+  "countryTargets": [
+    "AR",
+    "AU",
+    "BR",
+    "CA",
+    "CN",
+    "FR",
+    "DE",
+    "IN",
+    "ID",
+    "IT",
+    "JP",
+    "MX",
+    "KR",
+    "RU",
+    "SA",
+    "ZA",
+    "TR",
+    "GB",
+    "US"
+  ],
+  "counts": {
+    "countryTargets": 19,
+    "completedConsumerConclusions": 0,
+    "approvedConsumerLinks": 0,
+    "newCanonicalEntities": 0,
+    "earnedPoints": 0,
+    "completedObjectivesAdded": 0
+  },
+  "budget": {
+    "maximumOfficialTextOpens": 3,
+    "actualOfficialTextOpens": 3,
+    "searchQueries": 0,
+    "openToolCalls": 1,
+    "failedOpens": 0,
+    "retries": 0,
+    "alternateRoutes": 0,
+    "mediaRequests": 0,
+    "downloads": 0,
+    "loginAttempts": 0,
+    "playbackChecks": 0,
+    "paidActions": 0
+  },
+  "publicationBoundary": {
+    "publicRepositoryAcknowledged": true,
+    "restrictedTermsEncounteredInReturnedText": false,
+    "restrictedNumericDatasetsCopied": false,
+    "sourceBodyStored": false,
+    "narrowFactSummariesOnly": true,
+    "permissionClearanceClaimed": false
+  },
+  "limitations": [
+    "Only producer receipts 2,4,5 independently reopened; FIVB receipt 1 and subscription receipt 3 metadata reviewed locally, not freshly fetched.",
+    "Three-open budget exhausted; no terms-policy review or license clearance inferred from public accessibility.",
+    "Producer historical search/open counts are internally consistent but not independently replayed.",
+    "No exact-event country rights window, replay retention, highlights inventory, package, account or playback acceptance proven.",
+    "Run log changed since producer hash; source index and other four pinned inputs match."
+  ],
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "activationGuards": {
+    "canonicalIds": null,
+    "production": false,
+    "import": false,
+    "publication": false,
+    "social": false,
+    "polling": false,
+    "ui": false,
+    "database": false,
+    "jobs": false,
+    "spend": false,
+    "contact": false
+  }
+}

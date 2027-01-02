@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I014",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:28:40.445Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "rules": "https://www.worldathletics.org/en/organisation/documents/book-of-rules",
+    "tower": "https://www.towerrunning.com/races/",
+    "snow": "https://www.worldsnowshoe.org/trophy-room",
+    "fell": "https://www.fellrunner.org.uk/faq/frequently-asked-questions",
+    "trail": "https://www.worldathletics.org/en/organisation/hosting/other-events/mountain-and-trail",
+    "mountain": "https://www.wmra.info/results/world-trophy-championships/",
+    "walk": "https://usarw.racewalk.com/records/",
+    "walk26": "https://usarw.racewalk.com/new-race-distances-for-2026/",
+    "walk35": "https://worldathletics.org/competitions/world-athletics-race-walking-tour/news/katsuki-35km-race-walk-japan-nomi",
+    "walk50": "https://www.worldathletics.org/en/competitions/world-athletics-championships/iaaf-world-championships-qat-2019-7125365/results/men/50-kilometres-race-walk/final-28813/heat-1-42604/result",
+    "sky": "https://www.skyrunning.com/about-isf/",
+    "straight": "https://worldathletics.org/news/news/gay-clocks-1941-on-straight-200m-in-mancheste",
+    "short": "https://www.sport-record.de/leichtathletik/x-indoor-wr.pdf#page=1",
+    "newEngland": "https://www.usatfne.org/records/open/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-bb1f0654dd0749b4",
+      "sourceLabel": "Tower running",
+      "sourceOccurrences": [
+        "WIKI-OCC-0292"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0325"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "tower"
+      ],
+      "note": "Towerrunning World Association archive provides individual competitions. Record a building or structure as the venue, with separate course and classification data.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-30e05b72d16d4975",
+      "sourceLabel": "Snowshoe running",
+      "sourceOccurrences": [
+        "WIKI-OCC-0293",
+        "WIKI-OCC-2349"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "snow"
+      ],
+      "note": "World Snowshoe Federation supports a championship identity. Keep race distance and snow conditions scoped by edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f41144982843c451",
+      "sourceLabel": "Fell running",
+      "sourceOccurrences": [
+        "WIKI-OCC-0294"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0322"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fell"
+      ],
+      "note": "The Fell Runners Association sets a regional discipline scope. Preserve the differences from international mountain or trail racing.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-91d7c9b5f8f3d8ff",
+      "sourceLabel": "Trail running",
+      "sourceOccurrences": [
+        "WIKI-OCC-0295"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0320"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "trail"
+      ],
+      "note": "World Athletics lists joint championship governance. Keep course length and terrain distinct from associated mountain categories.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-96e6e7d00b3d42a3",
+      "sourceLabel": "Mountain running",
+      "sourceOccurrences": [
+        "WIKI-OCC-0296"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0321"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "mountain",
+        "trail"
+      ],
+      "note": "WMRA historical results and current joint programme sources support a separate competition scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-eff12afc071c4b6b",
+      "sourceLabel": "Racewalking",
+      "sourceOccurrences": [
+        "WIKI-OCC-0297",
+        "WIKI-OCC-1885"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "rules",
+        "walk26"
+      ],
+      "note": "The rulebook supports the discipline. Store event distance, track or road and validity dates separately, including changes to the championship programme.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-606754e6c04a2cf5",
+      "sourceLabel": "Mile walk",
+      "sourceOccurrences": [
+        "WIKI-OCC-0298"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "walk"
+      ],
+      "note": "The USA records source provides an exact race-walk lead. Keep it separate from running and from approximate metric distances.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c72f9a579808302a",
+      "sourceLabel": "3000 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0299"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "walk"
+      ],
+      "note": "Race-walking branch, exact track distance. Restrict to the category and surface in the published competition results.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c88510f0dfcfb55a",
+      "sourceLabel": "5000 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0300"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "walk"
+      ],
+      "note": "Race-walking branch, exact track distance. Keep it distinct from both the running and road-distance subjects.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-529a78fb0e9ffaad",
+      "sourceLabel": "10,000 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0301"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "walk"
+      ],
+      "note": "Race-walking branch, exact track distance. Distinguish 10,000m from any 10km road result.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d5f0c5f3da542c8a",
+      "sourceLabel": "20,000 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0302"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "walk",
+        "rules"
+      ],
+      "note": "Race-walking branch, exact track distance. Preserve track versus 20km on road.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e422ebaf0dddd4dc",
+      "sourceLabel": "35 kilometres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0303"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "walk35",
+        "walk26"
+      ],
+      "note": "World Athletics race report substantiates historical use. The post-2025 championship transition requires effective dates.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-daa3c1df7eaeb8b6",
+      "sourceLabel": "50 kilometres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0304"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "walk50"
+      ],
+      "note": "Official Doha results establish a historical championship event. No future championship schedule is inferred.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-badca97736946275",
+      "sourceLabel": "50 miles",
+      "sourceOccurrences": [
+        "WIKI-OCC-0305"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "walk"
+      ],
+      "note": "Need an exact, judged walk competition or archive record that separates 50 miles from intermediate splits.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-805dc7f6929155f5",
+      "sourceLabel": "100 kilometres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0306"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "walk"
+      ],
+      "note": "Need an exact judged walk and route or a historical record, distinct from similarly named 100-mile races and ultra runs.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-91920cd3f419a689",
+      "sourceLabel": "Skyrunning",
+      "sourceOccurrences": [
+        "WIKI-OCC-0307"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0323"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "sky"
+      ],
+      "note": "International Skyrunning Federation establishes governance and category distinctions. Keep course and altitude thresholds at ruleset level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3be1266cb30d1a7f",
+      "sourceLabel": "Sprint",
+      "sourceOccurrences": [
+        "WIKI-OCC-0308",
+        "WIKI-OCC-1675"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "Parent for flat sprint events. Hurdles and sprint relays remain separate formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6411ca44b63753f7",
+      "sourceLabel": "60 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0309"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "Flat sprint occurrence. Keep short-track sprint distinct from 60 metres hurdles.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4014336838c77f91",
+      "sourceLabel": "100 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0310"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "Flat sprint occurrence. Do not pool with 100m hurdles or yard-distance results.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d843f9f9a52b6d7b",
+      "sourceLabel": "200 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0311"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "Standard sprint event. Distinguish straight-course and other separately governed results.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9a34629f4a841269",
+      "sourceLabel": "200 metres straight",
+      "sourceOccurrences": [
+        "WIKI-OCC-0312"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "straight"
+      ],
+      "note": "World Athletics documents the Manchester straight-course variant. Results remain separate from the standard bend event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bd2063dd26f7ba73",
+      "sourceLabel": "400 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0313"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rules"
+      ],
+      "note": "Standard flat sprint, distinct from 400m hurdles and the imperial quarter-mile.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9ac753aeb3632c26",
+      "sourceLabel": "50 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0314"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "short"
+      ],
+      "note": "Historical indoor record progressions support an archival sprint format. Confirm exact timing and editions before display.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1a0527bcbefbb1a4",
+      "sourceLabel": "55 metres",
+      "sourceOccurrences": [
+        "WIKI-OCC-0315"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "newEngland"
+      ],
+      "note": "Regional USATF records are a scoped sprint lead. No global programme status inferred.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7c5ff61c92211cbf",
+      "sourceLabel": "60-yard dash",
+      "sourceOccurrences": [
+        "WIKI-OCC-0316"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Separate this precise historical or testing distance from the 60m event. An exact governing source is still needed.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Mountain running",
+      "pageUrl": "https://www.wmra.info/results/world-trophy-championships/",
+      "creator": null,
+      "description": "WMRA results and coverage can lead to competition imagery. Verify a specific page image and rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "task": 189,
+  "kind": "independent-offline-normalized-identity-validation",
+  "reviewedAt": "2026-12-20T13:45:12.455Z",
+  "baseCheckpoint": "75f24c3b1a2dc69e4cc460d4712fdfb724ec2a36",
+  "status": "offline-checks-pass-live-acceptance-held",
+  "earnedPoints": 0,
+  "wholeQuestionClosure": false,
+  "inputHashes": [
+    {
+      "path": "docs/atlas-calendar-normalized-identity-validation-188.md",
+      "sha256": "0406b4b98fc236969d25d5f028ede45f21aca7989756c44c73b2f7944e2c00f7"
+    },
+    {
+      "path": "docs/atlas-calendar-normalized-identity-validation-188.json",
+      "sha256": "05f8f5c356181572e6603fb7b429ce174bd5c42316779940a1f891753ee717a2"
+    },
+    {
+      "path": "docs/atlas-athletics-calendar-diagnostic-validation-184.json",
+      "sha256": "4206a98a0e4996769ba3c32df4fc261d0567a8de12637301590c8a75aee7dd86"
+    },
+    {
+      "path": "worker/official-calendars.ts",
+      "sha256": "eda4ae66585b77accf15246f37c586e2a2b103fc71e7ac92716850ba37d2498b"
+    },
+    {
+      "path": "src/lib/__tests__/officialCalendars.test.ts",
+      "sha256": "bb8eae37b53d0dac36d6e7f3819ab3fd08d066e9605d107b79267a75fc6d651f"
+    },
+    {
+      "path": "src/lib/__tests__/icsFeed.test.ts",
+      "sha256": "aff724ba9d276433585fdf6cefb324eed07460b0ab9a340aaf978acbc36e6c23"
+    },
+    {
+      "path": "supabase/functions/ics-feed-ingest/index.ts",
+      "sha256": "5c8470c715b980a6e04babc26230b3e05677c8f985b02880f98d4d1b6959f300"
+    },
+    {
+      "path": "supabase/functions/_shared/ics-feed.ts",
+      "sha256": "6e653afd87f4dbd63251d0861020e6c1090c45b74a5fe4bd952e28197f466c9c"
+    }
+  ],
+  "producerParserAndTestHashesMatch": true,
+  "checks": {
+    "focusedVitest": {
+      "command": "npx --no-install vitest run src/lib/__tests__/officialCalendars.test.ts src/lib/__tests__/icsFeed.test.ts",
+      "passed": true,
+      "files": 2,
+      "tests": 8
+    },
+    "independentSynthetic": {
+      "passed": true,
+      "assertions": 82,
+      "containers": [
+        "legacy __NEXT_DATA__",
+        "Flight initialData"
+      ],
+      "validRowsPerContainer": 72,
+      "identityRejectionsPerContainer": 22,
+      "positiveAssertionsPerContainer": 7,
+      "guardRejectionsPerContainer": 12,
+      "method": "In-memory TypeScript transpilation of exact current parser and ICS module; separately constructed invented fixtures; no persisted test files"
+    },
+    "readOnlyDiff": {
+      "comparedTo": "75f24c3",
+      "intendedParserChangeOnly": true,
+      "sharedTextHelperUnchanged": true,
+      "icsFeedAndIngestAndIcsTestsUnchanged": true,
+      "otherTrackedImplementationChanges": false,
+      "unrelatedConcurrentDocumentationPreserved": true
+    },
+    "fullReleaseGatesRun": false
+  },
+  "findings": {
+    "blockingBugsFound": [],
+    "normalizedEmptyStrings": "Whitespace, literal NBSP, each supported NBSP entity, markup-only and combined markup/entity whitespace rejected separately as name and venue",
+    "truthyNonstrings": "true, number, object and array rejected separately as name and venue with exact review Error, never TypeError",
+    "validText": "Accents, Japanese Unicode, ampersand decoding and existing tab/newline/NBSP whitespace cleanup preserved",
+    "identityAndDates": "72 native IDs retained, official result URLs unchanged, all-day UTC representation and exclusive end preserved; UIDs stable across distinct generation timestamps",
+    "preservedGuards": [
+      "69-row lower rejection",
+      "151-row upper rejection",
+      "wrong season",
+      "wrong group",
+      "duplicate native ID",
+      "fractional ID",
+      "unsafe ID",
+      "invalid date",
+      "start before lower bound",
+      "start after upper bound",
+      "negative range",
+      "range longer than seven days"
+    ],
+    "incidentScope": "Invented static fixtures only; no current official source incident established"
+  },
+  "preserved": [
+    "shared text normalization",
+    "other adapters",
+    "source selection and CMS source policy",
+    "daily ICS jitter/grace",
+    "refresh fairness",
+    "budgets",
+    "Worker jobs"
+  ],
+  "held": [
+    "source75 rights/acquisition",
+    "current official payload/compatibility",
+    "deployed Worker/function compatibility",
+    "live freshness",
+    "pagination/completeness and identity continuity",
+    "two consecutive scheduled four-feed receipts",
+    "lead full release checks"
+  ],
+  "controls": {
+    "networkRequests": 0,
+    "sourceBodiesSaved": 0,
+    "mediaAcquired": 0,
+    "newCanonicalIds": [],
+    "implementationChanges": false,
+    "productionChanges": false,
+    "gitReadOnlyInspection": true,
+    "gitMutations": 0,
+    "uiActions": 0,
+    "databaseActions": 0,
+    "imports": 0,
+    "jobsChanged": false,
+    "posts": 0,
+    "spend": 0,
+    "baselineChanges": 0
+  },
+  "gates": {
+    "activation": false,
+    "import": false,
+    "publication": false,
+    "promotion": false,
+    "deploy": false,
+    "newCanonical": false
+  },
+  "ownedFiles": [
+    "docs/atlas-calendar-normalized-identity-validation-QA-189.md",
+    "docs/atlas-calendar-normalized-identity-validation-QA-189.json"
+  ]
+}

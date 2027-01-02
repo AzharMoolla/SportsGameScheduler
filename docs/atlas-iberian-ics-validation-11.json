@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-12-17T09:38:54Z",
+  "reviewKind": "independent bounded offline fixture/code QA",
+  "scope": "one filtered three-event native-source excerpt and pure held C02 prototype; not full RFC 5545 parser",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "validation": {
+    "command": "node --test scripts/atlas/iberian-ics-parser.node-test.mjs",
+    "passed": 8,
+    "failed": 0,
+    "nativeUidCount": 3,
+    "retainedAllowedFieldLines": 24,
+    "excludedFieldsAbsentFromFixture": true,
+    "attributionAndModificationNoticePresent": true,
+    "legalPolicyFreshlyVerified": false,
+    "rawSourcePrefixAvailableForIndependentReconstruction": false,
+    "retainedPrefixBytes": 18962,
+    "totalNodeReceiveBytes": null,
+    "hashScope": "receipt SHA-256 of retained raw byte prefix only; neither whole feed nor reduced JSON",
+    "rangeHonoredWith206": false,
+    "realEventsDateOnlyExclusiveEnd": true,
+    "canonicalIdsNull": true,
+    "classification": ["motoring exhibition", "car track session", "motorcycle track session"],
+    "competitiveClassificationPrimaryVerified": false
+  },
+  "findings": [
+    {
+      "id": "C02-QA-01",
+      "status": "open",
+      "kind": "comparison boundary defect",
+      "reproduction": "Parse two identical UID:x date-only VEVENTs as D; compareSnapshots(D,D)",
+      "observed": "Both event records hold duplicate_uid; comparison returns []",
+      "recommendation": "Emit explicit duplicate/input-ambiguity hold; do not interpret empty change list as accepted snapshot"
+    },
+    {
+      "id": "C02-QA-02",
+      "status": "open",
+      "kind": "supported-field numeric conversion defect",
+      "reproduction": "SEQUENCE:9007199254740993; separately SEQUENCE consisting of 400 nines",
+      "observed": "First rounds to 9007199254740992; second becomes Infinity and JSON null; neither receives invalid_sequence",
+      "recommendation": "Validate supported integer range and safe conversion; preserve raw field and hold unsupported values"
+    },
+    {
+      "id": "C02-QA-03",
+      "status": "open",
+      "kind": "unsupported component contamination",
+      "reproduction": "VEVENT contains BEGIN:VALARM, SUMMARY:Alarm label, END:VALARM",
+      "observed": "Event summary becomes Alarm label; no nested-component issue",
+      "recommendation": "Hold unsupported nested components and exclude their fields from event facts; no full component engine required"
+    },
+    {
+      "id": "C02-QA-04",
+      "status": "boundary documented; optional guard open",
+      "kind": "unsupported recurrence silently filtered",
+      "reproduction": "VEVENT contains RRULE:FREQ=DAILY;COUNT=2",
+      "observed": "No recurrence-specific issue/hold; existing global manual holds and false eligibility remain",
+      "recommendation": "Keep filtered nonrecurring-excerpt scope; explicit unsupported-recurrence hold before wider reuse, not recurrence implementation"
+    },
+    {
+      "id": "C02-QA-05",
+      "status": "open",
+      "kind": "contradictory explicit date-value type accepted",
+      "reproduction": "parseCalendarDate('20261219', { VALUE: 'DATE-TIME' })",
+      "observed": "valid true, precision day",
+      "recommendation": "Reject/hold contradictory explicit VALUE declarations or narrow strict-date claim to accepted fixture syntax"
+    }
+  ],
+  "disposition": "Evidence supports only a licensed-as-recorded filtered three-event held offline prototype; robustness findings are not repaired by this review",
+  "sideEffects": {
+    "sourceRequests": 0,
+    "producerEdits": 0,
+    "databaseOrUiChanges": 0,
+    "gitOperations": 0,
+    "spending": 0,
+    "outreach": 0
+  },
+  "resolutionAppendix": {
+    "reviewedAtUtc": "2026-12-17T09:41:45Z",
+    "producerRepairReportedAtUtc": "2026-12-17T09:41:18Z",
+    "historyNotice": "Original validation/findings/disposition above preserve the pre-repair review. This appendix supersedes their open status.",
+    "focusedTestsPassed": 13,
+    "focusedTestsFailed": 0,
+    "independentOriginalFiveReproductionsRerun": true,
+    "resolutions": [
+      { "id": "C02-QA-01", "status": "resolved", "verified": "Duplicate snapshots emit snapshot_duplicate_uid and held_event_shape preflight holds before Map lookup" },
+      { "id": "C02-QA-02", "status": "resolved", "verified": "Both unsafe inputs return null sequence, retain exact raw digits, carry unsafe_sequence and trigger comparison hold" },
+      { "id": "C02-QA-03", "status": "resolved", "verified": "Nested VALARM summary is excluded from event facts; unsupported_component holds parsing/comparison" },
+      { "id": "C02-QA-04", "status": "resolved as unsupported boundary", "verified": "RRULE, RECURRENCE-ID, RDATE and EXDATE trigger unsupported_recurrence and held comparison; no expansion" },
+      { "id": "C02-QA-05", "status": "resolved", "verified": "Explicit DATE-TIME/eight-digit contradiction rejected; incompatible and unsupported VALUE declarations tested" }
+    ],
+    "realFixtureTestStillPasses": true,
+    "canonicalIdsRemainNull": true,
+    "allPromotionFlagsRemainFalse": true,
+    "recommendation": "Lead C02 acceptance within real filtered three-event offline fixture and explicitly synthetic revision-test scope",
+    "unchangedLimits": ["prefix-only hash and 18962-byte measurement", "total receive bytes unknown", "licensed-as-recorded attribution provenance; no fresh policy verification", "independent aggregator", "exhibition and track sessions not proven competitive fixtures", "primary dates/classification not verified", "no production or publication promotion"]
+  }
+}

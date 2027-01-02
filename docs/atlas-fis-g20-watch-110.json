@@ -1,0 +1,628 @@
+{
+  "schemaVersion": 1,
+  "batch": 110,
+  "asOf": "2026-12-20T10:35:01.066Z",
+  "status": "staged_official_season_guideline_only_qa_required",
+  "plannedSizePoints": 3,
+  "earnedPoints": 0,
+  "canonicalIds": null,
+  "newEventCredit": 0,
+  "newSourceCredit": 0,
+  "subject": {
+    "sport": "Alpine Skiing",
+    "competition": "Audi FIS Alpine Ski World Cup",
+    "season": "2026/27",
+    "legalRightsStart": null,
+    "legalRightsEnd": null,
+    "exactSeasonDates": null,
+    "meaning": "26/27 guide filename and internalAlpine26/27references; no publication/revisiondate found"
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "78be0c122b594683bb9a71ac1c52b1381add56129188f7cf3f33978bba32d2d3"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "deb6b5b2160c59e3e5c0fb1661de2f6bb1a6b8308bfcfe107e219df46a209b9b"
+    }
+  ],
+  "sources": [
+    {
+      "id": "FIS110-S1",
+      "url": "https://www.fis-ski.com/DB/general/event-details.html?eventid=63024&racecodex=0003&seasoncode=2027&sectorcode=JP",
+      "urlSha256": "15353e03867e7ab77325e542f23966210044d905121645c7f0d3322dd6869c04",
+      "summary": "SkiJumping Lillehammer page did not expose search-index WhereToWatch table in returned text. Outofscope for finalAlpine guide; do not transfer provider hints.",
+      "summarySha256": "3b61bbcf508494cf5e10dc4096e27d24fe1075cb9feb23be481175246ae7ad7d",
+      "rawBodySha256": null,
+      "observedAt": "2026-12-20T10:35:01.065Z",
+      "publicationDate": null,
+      "locator": "lines14–21,47–239; no rendered watchtable",
+      "status": "readable_official_text",
+      "indexMatches": []
+    },
+    {
+      "id": "FIS110-S2",
+      "url": "https://assets.fis-ski.com/f/252177/x/2506c72074/26_27-howtocovertheworldcup.pdf",
+      "urlSha256": "5b9d49e43510b979c5c6cc5ee13db41c34f5d723504f68d2ea54be64e5619224",
+      "summary": "Alpine26/27 media guide lists broadcaster country/region guidelines, expressly not every race and subjecttochange. HostAustria internationalrights contact differs from otherhosts; no viewer entitlement follows. Footage rights permission separate.",
+      "summarySha256": "4fff661793990befe56701596a7b0c1cfada960970d6ad5fd2980095eccca788",
+      "rawBodySha256": null,
+      "observedAt": "2026-12-20T10:35:01.065Z",
+      "publicationDate": null,
+      "locator": "PDFpage1 lines0–31,page4 lines103–143",
+      "status": "readable_official_text",
+      "indexMatches": []
+    },
+    {
+      "id": "FIS110-S3",
+      "url": "https://watch.fis-ski.com/en/home",
+      "urlSha256": "e4d4008a4c7c3aa6d648d7f36263186fe1912a3ee31907d195747d1cccd6427a",
+      "summary": "Current2026/27 Alpine catalogue shows StMoritzDec18–20 and otherdisciplines separately. Shared platform is not sharedrightscontract.",
+      "summarySha256": "45ef13e0be01b4596e580e35b03a3b63be95b779becc5fd73ce892700221676e",
+      "rawBodySha256": null,
+      "observedAt": "2026-12-20T10:35:01.066Z",
+      "publicationDate": null,
+      "locator": "lines10–44",
+      "status": "readable_official_text",
+      "indexMatches": []
+    },
+    {
+      "id": "FIS110-S4",
+      "url": "https://watch.fis-ski.com/en/event/ott_event/Hp4WtTfaBwdc6RCTplPQW",
+      "urlSha256": "9d5d85908cc686c9fd2eb3ba2b01914da182810206d3aba801ae765511e845bb",
+      "summary": "ExactAlpine WomenGiantSlalom first-run page names StMoritzSwitzerlandDec20,2026; no startclock or country/account/package conditions in inspected text. Listing not successfulplayback.",
+      "summarySha256": "945de28523ea3f7864e4cd7f5710b058c2cf2cde7b9152a8a08086af3e4be7fc",
+      "rawBodySha256": null,
+      "observedAt": "2026-12-20T10:35:01.066Z",
+      "publicationDate": null,
+      "locator": "lines10–12,18–27",
+      "status": "readable_official_text",
+      "indexMatches": []
+    }
+  ],
+  "namedCountryGuidelines": [
+    {
+      "id": "FIS110-A1",
+      "country": "DE",
+      "rightsHolderLabels": [
+        "ZDF",
+        "ARD"
+      ],
+      "websiteText": [
+        "www.zdf.de/sport",
+        "www.sportschau.de"
+      ],
+      "locator": "FIS110-S2 page4 lines112–113",
+      "meaning": "official_season_guideline_not_exact_race_grant",
+      "allRacesCovered": false,
+      "exactCountryPlayback": null,
+      "consumerDestinationVerified": false
+    },
+    {
+      "id": "FIS110-A2",
+      "country": "IT",
+      "rightsHolderLabels": [
+        "RAI"
+      ],
+      "websiteText": [
+        "www.rai.it"
+      ],
+      "locator": "FIS110-S2 page4 lines114",
+      "meaning": "official_season_guideline_not_exact_race_grant",
+      "allRacesCovered": false,
+      "exactCountryPlayback": null,
+      "consumerDestinationVerified": false
+    },
+    {
+      "id": "FIS110-A3",
+      "country": "FR",
+      "rightsHolderLabels": [
+        "L’Equipe"
+      ],
+      "websiteText": [
+        "www.lequipe.fr"
+      ],
+      "locator": "FIS110-S2 page4 lines115",
+      "meaning": "official_season_guideline_not_exact_race_grant",
+      "allRacesCovered": false,
+      "exactCountryPlayback": null,
+      "consumerDestinationVerified": false
+    },
+    {
+      "id": "FIS110-A4",
+      "country": "GB",
+      "rightsHolderLabels": [
+        "BBC"
+      ],
+      "websiteText": [
+        "www.bbc.com/sport"
+      ],
+      "locator": "FIS110-S2 page4 lines124",
+      "meaning": "official_season_guideline_not_exact_race_grant",
+      "allRacesCovered": false,
+      "exactCountryPlayback": null,
+      "consumerDestinationVerified": false
+    },
+    {
+      "id": "FIS110-A5",
+      "country": "US",
+      "rightsHolderLabels": [],
+      "websiteText": [
+        "skiandsnowboard.live"
+      ],
+      "locator": "FIS110-S2 page4 lines127",
+      "meaning": "official_season_guideline_not_exact_race_grant",
+      "allRacesCovered": false,
+      "exactCountryPlayback": null,
+      "consumerDestinationVerified": false
+    },
+    {
+      "id": "FIS110-A6",
+      "country": "CA",
+      "rightsHolderLabels": [
+        "CBC"
+      ],
+      "websiteText": [
+        "www.cbc.ca"
+      ],
+      "locator": "FIS110-S2 page4 lines128",
+      "meaning": "official_season_guideline_not_exact_race_grant",
+      "allRacesCovered": false,
+      "exactCountryPlayback": null,
+      "consumerDestinationVerified": false
+    },
+    {
+      "id": "FIS110-A7",
+      "country": "JP",
+      "rightsHolderLabels": [
+        "J Sports"
+      ],
+      "websiteText": [
+        "www.jsports.co.jp"
+      ],
+      "locator": "FIS110-S2 page4 lines131",
+      "meaning": "official_season_guideline_not_exact_race_grant",
+      "allRacesCovered": false,
+      "exactCountryPlayback": null,
+      "consumerDestinationVerified": false
+    },
+    {
+      "id": "FIS110-A8",
+      "country": "CN",
+      "rightsHolderLabels": [
+        "CCTV"
+      ],
+      "websiteText": [
+        "www.tv.cctv.com"
+      ],
+      "locator": "FIS110-S2 page4 lines132",
+      "meaning": "official_season_guideline_not_exact_race_grant",
+      "allRacesCovered": false,
+      "exactCountryPlayback": null,
+      "consumerDestinationVerified": false
+    },
+    {
+      "id": "FIS110-A9",
+      "country": "KR",
+      "rightsHolderLabels": [
+        "JTBC"
+      ],
+      "websiteText": [
+        "www.jtbc.co.kr"
+      ],
+      "locator": "FIS110-S2 page4 lines133",
+      "meaning": "official_season_guideline_not_exact_race_grant",
+      "allRacesCovered": false,
+      "exactCountryPlayback": null,
+      "consumerDestinationVerified": false
+    }
+  ],
+  "regionalGuidelines": [
+    {
+      "id": "FIS110-R1",
+      "sourceTerritory": "Europe",
+      "provider": "Eurosport",
+      "websiteText": "www.eurosport.com",
+      "explicitCountryList": null,
+      "locator": "FIS110-S2 line129"
+    },
+    {
+      "id": "FIS110-R2",
+      "sourceTerritory": "Asia",
+      "provider": "Eurosport",
+      "websiteText": "www.eurosport.com",
+      "explicitCountryList": null,
+      "locator": "FIS110-S2 line130"
+    },
+    {
+      "id": "FIS110-R3",
+      "sourceTerritory": "Latin & South America",
+      "provider": "ESPN SUR",
+      "websiteText": "www.espn.com",
+      "explicitCountryList": null,
+      "locator": "FIS110-S2 line134"
+    }
+  ],
+  "countryTargets": [
+    {
+      "market": "AR",
+      "guidelineRefs": [],
+      "sourceClassification": "unknown_no_enumerated_country_allocation",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "AU",
+      "guidelineRefs": [],
+      "sourceClassification": "unknown_no_enumerated_country_allocation",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "BR",
+      "guidelineRefs": [],
+      "sourceClassification": "unknown_no_enumerated_country_allocation",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "CA",
+      "guidelineRefs": [
+        "FIS110-A6"
+      ],
+      "sourceClassification": "named_country_guideline",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "CN",
+      "guidelineRefs": [
+        "FIS110-A8"
+      ],
+      "sourceClassification": "named_country_guideline",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "FR",
+      "guidelineRefs": [
+        "FIS110-A3"
+      ],
+      "sourceClassification": "named_country_guideline",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "DE",
+      "guidelineRefs": [
+        "FIS110-A1"
+      ],
+      "sourceClassification": "named_country_guideline",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "IN",
+      "guidelineRefs": [],
+      "sourceClassification": "unknown_no_enumerated_country_allocation",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "ID",
+      "guidelineRefs": [],
+      "sourceClassification": "unknown_no_enumerated_country_allocation",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "IT",
+      "guidelineRefs": [
+        "FIS110-A2"
+      ],
+      "sourceClassification": "named_country_guideline",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "JP",
+      "guidelineRefs": [
+        "FIS110-A7"
+      ],
+      "sourceClassification": "named_country_guideline",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "MX",
+      "guidelineRefs": [],
+      "sourceClassification": "unknown_no_enumerated_country_allocation",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "KR",
+      "guidelineRefs": [
+        "FIS110-A9"
+      ],
+      "sourceClassification": "named_country_guideline",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "RU",
+      "guidelineRefs": [],
+      "sourceClassification": "unknown_no_enumerated_country_allocation",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "SA",
+      "guidelineRefs": [],
+      "sourceClassification": "unknown_no_enumerated_country_allocation",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "ZA",
+      "guidelineRefs": [],
+      "sourceClassification": "unknown_no_enumerated_country_allocation",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "TR",
+      "guidelineRefs": [],
+      "sourceClassification": "unknown_no_enumerated_country_allocation",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "GB",
+      "guidelineRefs": [
+        "FIS110-A4"
+      ],
+      "sourceClassification": "named_country_guideline",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    },
+    {
+      "market": "US",
+      "guidelineRefs": [
+        "FIS110-A5"
+      ],
+      "sourceClassification": "named_country_guideline",
+      "exactRaceLive": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "serviceAvailability": "unknown",
+      "account": "unknown",
+      "package": "unknown",
+      "blackouts": "unknown",
+      "consumerDestination": null,
+      "completedRights": false,
+      "playbackVerified": false
+    }
+  ],
+  "currentListingCandidate": {
+    "url": "https://watch.fis-ski.com/en/event/ott_event/Hp4WtTfaBwdc6RCTplPQW",
+    "name": "St. Moritz Women’s Giant Slalom 1st run",
+    "date": "2026-12-20",
+    "sport": "Alpine Skiing",
+    "precision": "date_only_listing",
+    "venueCountry": "CH",
+    "viewerCountries": null,
+    "startTime": null,
+    "timezone": null,
+    "canonicalEventId": null,
+    "noNewIdentityAccepted": true,
+    "temporalStatus": "same_local_calendar_date_current_status_unverified",
+    "playbackVerified": false,
+    "proof": "FIS110-S4 lines10–12"
+  },
+  "guards": [
+    "No Alpine allocation transferred to SkiJumping,NordicCombined,freestyle,snowboard,para or Olympics.",
+    "Same platform does not prove same agreement; guide broadregions not expanded into political/countrymemberships.",
+    "USA row lists website but no separate rights-holder text; provider identity leftempty. UK/Ireland/overseas wording does not enumerate overseasentitlements.",
+    "All website strings transcribed, not fetched/normalized consumer playback URLs.",
+    "Season/currentlisting dates are not legal-rightswindow, publicationdate or currenteventstatus.",
+    "No media permission/license inferred; no contact or footage acquisition.",
+    "Guide internalScandinavia countryenumeration exists but outsideG20; not needed to infer Europe membership."
+  ],
+  "methodology": [
+    "Use one versioned Alpine guide for candidatecountry joins; retain explicit not-all-races caveat and regionaluncertainty.",
+    "Next exactevent-by-country check must use broadcaster schedule plus currentservice/package/blackout terms, separate replay/highlights/audio.",
+    "Keep host-rightsagent distinction separate from viewermarket; eventsource and sourceURLs are not newacceptedfixtures/providers.",
+    "Refresh on new guideversion, broadcaster change, exactrace schedule, brokenlink or legalexpiry; no scheduledjob approved."
+  ],
+  "counters": {
+    "queries": 1,
+    "officialOpenOperations": 5,
+    "uniquePages": 4,
+    "readable": 5,
+    "pdfLineWindowReopens": 1,
+    "failures": 0,
+    "retriesAfterFailure": 0,
+    "mediaRequests": 0,
+    "screenshots": 0,
+    "localDownloads": 0,
+    "playbackTests": 0,
+    "namedG20Guidelines": 9,
+    "g20Targets": 19,
+    "verifiedConsumerLinks": 0,
+    "imports": 0
+  },
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialEligible": false
+}

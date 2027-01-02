@@ -1,0 +1,23 @@
+{
+ "$schema":"http://json-schema.org/draft-07/schema#",
+ "title":"Atlas event observation v1; cross-field checks require observation-validate.mjs",
+ "type":"object",
+ "required":["observation_id","source_id","source_document_ref","source_event_id","canonical_event_id","identity_status","sport_ref","ruleset_ref","organizer_ref","competition_ref","edition_ref","kind","parent_event_ref","round_or_session_ref","category","original_date_text","original_time_text","precision","local_start_date","local_end_date","end_date_inclusivity","timezone","timezone_evidence","starts_at_utc","ends_at_utc","venue_ref","place_precision","coordinates_evidence","participants","participant_status","status","status_evidence","payload_hash","parser_version","material_revision","publication_gate","rejection_reasons","source_published_at","retrieved_at","observed_at","parsed_at","staged_at","imported_at"],
+ "properties":{
+  "observation_id":{"type":"string","minLength":1},"source_id":{"type":"string","minLength":1},"source_document_ref":{"type":"string","minLength":1},"source_event_id":{"type":"string","minLength":1},
+  "canonical_event_id":{"type":["string","null"]},"identity_status":{"enum":["unresolved","matched","approved"]},
+  "sport_ref":{"type":["string","null"]},"ruleset_ref":{"type":["string","null"]},"organizer_ref":{"type":["string","null"]},"competition_ref":{"type":["string","null"]},"edition_ref":{"type":["string","null"]},
+  "kind":{"enum":["match","meeting","race","card","bout","session","tournament","other"]},"parent_event_ref":{"type":["string","null"]},"round_or_session_ref":{"type":["string","null"]},
+  "category":{"type":"object"},"original_date_text":{"type":"string","minLength":1},"original_time_text":{"type":["string","null"]},
+  "precision":{"enum":["unknown","date","range","time"]},"local_start_date":{"type":["string","null"],"format":"date"},"local_end_date":{"type":["string","null"],"format":"date"},"end_date_inclusivity":{"enum":["inclusive","exclusive","not_applicable","unknown"]},
+  "timezone":{"type":["string","null"]},"timezone_evidence":{"type":["string","null"]},"starts_at_utc":{"type":["string","null"],"format":"date-time"},"ends_at_utc":{"type":["string","null"],"format":"date-time"},
+  "venue_ref":{"type":["string","null"]},"place_precision":{"enum":["country","region","city","venue","multi_site","virtual","unknown"]},"coordinates_evidence":{"type":["string","null"]},
+  "participants":{"type":"array","items":{"type":"object","required":["source_label","canonical_ref"],"properties":{"source_label":{"type":"string","minLength":1},"canonical_ref":{"type":["string","null"]},"role":{"type":["string","null"]}}}},"participant_status":{"enum":["confirmed","partial","unknown"]},
+  "status":{"enum":["scheduled","tentative","postponed","cancelled","live","finished"]},"status_evidence":{"type":"string","minLength":1},
+  "payload_hash":{"type":"string","pattern":"^[a-f0-9]{64}$"},"parser_version":{"type":"string","minLength":1},"material_revision":{"type":"object"},
+  "publication_gate":{"enum":["staged","review","approved","retired"]},"rejection_reasons":{"type":"array","items":{"type":"string"}},
+  "source_published_at":{"type":["string","null"],"format":"date-time"},"retrieved_at":{"type":"string","format":"date-time"},"observed_at":{"type":"string","format":"date-time"},"parsed_at":{"type":"string","format":"date-time"},"staged_at":{"type":"string","format":"date-time"},"imported_at":{"type":["string","null"],"format":"date-time"},
+  "time_disambiguation_evidence":{"type":["string","null"]},"live_state_observed_at":{"type":["string","null"],"format":"date-time"},"revision_status":{"enum":["unverified","verified"]},"production_eligible":{"type":"boolean"}
+ },
+ "additionalProperties":false
+}

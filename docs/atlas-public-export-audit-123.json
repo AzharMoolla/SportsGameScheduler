@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "batch": 123,
+  "recordKind": "sanitized_export_audit_summary",
+  "status": "bounded_private_audit_complete_correction_in_progress",
+  "publicGitPublicationEligible": true,
+  "scope": "India91 quartet, US122 pair, index references and three existing byte archives; not an all-repository disclosure audit",
+  "privateAuditHashes": [
+    {
+      "format": "json",
+      "sha256": "d1d347733a09f991ad412211def1ab33bdfc8d3162f9889230dce72697caddbd",
+      "archiveKey": "silbo-20261220/atlas-public-export-audit-123.json"
+    },
+    {
+      "format": "md",
+      "sha256": "bde5292f407e6971084f03d3d597eab660817e035bf80ef13d249283f2a2d8a8",
+      "archiveKey": "silbo-20261220/atlas-public-export-audit-123.md"
+    }
+  ],
+  "findings": {
+    "knownIndia91TrackedPaths": 4,
+    "payloadBearingPaths": 3,
+    "indexContainsCopiedObservationTable": false,
+    "indexReferencesOnly": true,
+    "examinedByteArchiveFiles": 3,
+    "decodedArchiveEntries": 5,
+    "targetCorpusFoundInExaminedArchives": false,
+    "newUs122PayloadEverStagedOrPushed": false
+  },
+  "correction": {
+    "india91OriginalsPrivatelyHashPreserved": true,
+    "currentIndia91PathsSanitized": true,
+    "us122OriginalsOutsideGit": true,
+    "publicExportGuard": "batch124_in_progress",
+    "historicalGitErasure": false,
+    "publicHistoryRewritePerformed": false
+  },
+  "limitations": [
+    "Earlier public commits remain reachable; replacing current files does not erase history",
+    "No claim that all public facts are categorically protected; this addresses project private-evidence export contract",
+    "No all-repository DLP or external cache audit completed"
+  ],
+  "earnedPoints": 0,
+  "canonicalIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false
+}

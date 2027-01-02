@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Atlas offline research lead intake v2; claims are not verified receipts",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "scope", "snapshots", "counts", "collectionCounts", "observations", "issues", "productionEligible", "importEligible", "publicationEligible"],
+  "properties": {
+    "schemaVersion": {"const": 2},
+    "scope": {"type": "string"},
+    "snapshots": {"type": "array", "items": {"$ref": "#/definitions/snapshot"}},
+    "counts": {"type": "object", "additionalProperties": false, "required": ["observations", "urlGroups", "primaryLeadRows", "supplementalPathways"], "properties": {"observations": {"type": "integer", "minimum": 0}, "urlGroups": {"type": "integer", "minimum": 0}, "primaryLeadRows": {"type": "integer", "minimum": 0}, "supplementalPathways": {"type": "integer", "minimum": 0}}},
+    "collectionCounts": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["file", "pointer", "recordType", "projectedRows", "rejectedRows"], "properties": {"file": {"type": "string"}, "pointer": {"type": "string"}, "recordType": {"enum": ["primary_lead", "supplemental_check"]}, "projectedRows": {"type": "integer", "minimum": 0}, "rejectedRows": {"type": "integer", "minimum": 0}}}},
+    "observations": {"type": "array", "items": {"$ref": "#/definitions/observation"}},
+    "issues": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["file", "pointer", "code"], "properties": {"file": {"type": "string"}, "pointer": {"type": "string"}, "code": {"enum": ["unsupported_collection_shape", "missing_or_invalid_url", "invalid_source_url", "unsupported_snapshot_shape"]}}}},
+    "productionEligible": {"const": false}, "importEligible": {"const": false}, "publicationEligible": {"const": false}
+  },
+  "definitions": {
+    "sha": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "claim": {"type": "object", "additionalProperties": false, "required": ["pointer", "value"], "properties": {"pointer": {"type": "string"}, "value": {}}},
+    "claims": {"type": "array", "items": {"$ref": "#/definitions/claim"}},
+    "snapshot": {"type": "object", "additionalProperties": false, "required": ["file", "snapshotSHA256"], "properties": {"file": {"type": "string", "minLength": 1}, "snapshotSHA256": {"$ref": "#/definitions/sha"}}},
+    "snapshotRef": {"type": "object", "additionalProperties": false, "required": ["file", "pointer", "snapshotSHA256"], "properties": {"file": {"type": "string"}, "pointer": {"type": "string"}, "snapshotSHA256": {"$ref": "#/definitions/sha"}}},
+    "observation": {
+      "type": "object", "additionalProperties": false,
+      "required": ["observationId", "recordType", "sourceId", "sourceUrl", "rawUrl", "originalSourceIds", "producerSourceIdClaims", "provenance", "rawSnapshotRef", "evidence", "researchTargetAreas", "sourceJurisdictionLabels", "researchTargetAreaClaims", "sourceJurisdictionClaims", "eventLocationClaims", "verifiedEventLocation", "claimedRole", "claimedPublisher", "authority", "permission", "issues", "productionEligible", "importEligible", "publicationEligible"],
+      "properties": {
+        "observationId": {"type": "string", "pattern": "^atlas-intake-[a-f0-9]{24}$"},
+        "recordType": {"enum": ["primary_lead", "supplemental_check"]},
+        "sourceId": {"type": "string", "minLength": 1},
+        "sourceUrl": {"type": "string", "format": "uri", "pattern": "^https?://"}, "rawUrl": {"type": "string"},
+        "originalSourceIds": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "producerSourceIdClaims": {"$ref": "#/definitions/claims"},
+        "provenance": {"type": "object", "additionalProperties": false, "required": ["file", "pointer", "originalLeadId", "snapshotSHA256"], "properties": {"file": {"type": "string"}, "pointer": {"type": "string"}, "originalLeadId": {"type": ["string", "null"]}, "snapshotSHA256": {"$ref": "#/definitions/sha"}}},
+        "rawSnapshotRef": {"$ref": "#/definitions/snapshotRef"},
+        "evidence": {"type": "object", "additionalProperties": false, "required": ["tier", "claims", "verificationStatus"], "properties": {"tier": {"enum": ["inspected", "readable", "partial", "search_only", "unopened", "failed", "integrityheld", "unknown"]}, "claims": {"$ref": "#/definitions/claims"}, "verificationStatus": {"const": "producer_claim_only"}}},
+        "researchTargetAreaClaims": {"$ref": "#/definitions/claims"},
+        "researchTargetAreas": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "sourceJurisdictionLabels": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "sourceJurisdictionClaims": {"$ref": "#/definitions/claims"},
+        "eventLocationClaims": {"$ref": "#/definitions/claims"},
+        "verifiedEventLocation": {"type": "null"},
+        "claimedRole": {"$ref": "#/definitions/claims"}, "claimedPublisher": {"$ref": "#/definitions/claims"},
+        "authority": {"type": "object", "additionalProperties": false, "required": ["status", "claims"], "properties": {"status": {"const": "unverified"}, "claims": {"$ref": "#/definitions/claims"}}},
+        "permission": {"type": "object", "additionalProperties": false, "required": ["status", "claims", "allowedUses"], "properties": {"status": {"const": "unknown"}, "claims": {"$ref": "#/definitions/claims"}, "allowedUses": {"type": "array", "maxItems": 0}}},
+        "issues": {"type": "array", "items": {"enum": ["unmapped_missing_or_conflicting_evidence", "producer_source_id_mismatch", "invalid_original_lead_id", "evidence_collection_conflict"]}},
+        "productionEligible": {"const": false}, "importEligible": {"const": false}, "publicationEligible": {"const": false}
+      }
+    }
+  }
+}

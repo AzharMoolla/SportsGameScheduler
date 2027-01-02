@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I027",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:43:48.684Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "top": "https://topgolf.com/us/faq/",
+    "fiba": "https://about.fiba.basketball/en/our-sport/official-basketball-rules",
+    "three": "https://fiba3x3.basketball/en/rules.html",
+    "beach": "https://biblus.accasoftware.com/wp-content/uploads/2025/01/Fiba-Guide-to-Basketball-Facilities.pdf#page=275",
+    "biddy": "https://www.biddybb.com/",
+    "ncaa": "https://www.ncaa.org/championships/playing-rules/mens-basketball-playing-rules/",
+    "deaf": "https://www.dibf.org/official-basketball-rules",
+    "donkey": "https://www.donkeysports.com/docs/Statement_of_donkey_treatment.pdf#page=1",
+    "piter": "https://piterbasket.com/rules.shtml",
+    "pop": "https://popashot.net/pages/rules",
+    "rez": "https://www.cascadiadaily.com/2026/mar/21/lummi-nation-boys-girls-find-success-using-their-own-version-of-rez-ball/",
+    "six": "https://www.iowapbs.org/iowapathways/artifact/1497/iowa-girls-6-6-basketball-players-tell-their-stories",
+    "slam": "https://slamballleague.com/slamball-rules/",
+    "street": "https://nycgovparks.org/parks/holcombe-rucker-park",
+    "super": "https://www.wowincevents.com/productcart/pc/Basketball-Arcade-Game-Rental-Super-Shot-p75.htm",
+    "uni": "https://unicycling.org/rulebook/",
+    "water": "https://www.knzb.nl/waterbasketbal/spelregels-waterbasketbal",
+    "wheel": "https://www.iwbf.org/news/iwbf-releases-2026-official-wheelchair-basketball-rules-5v5",
+    "net": "https://netball.sport/game/the-rules-of-netball/",
+    "fast": "https://netball.sport/game/formats-of-the-sport/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-5c041948f36c0a8b",
+      "sourceLabel": "Topgolf",
+      "sourceOccurrences": [
+        "WIKI-OCC-0608"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "top"
+      ],
+      "note": "A branded venue and suite of golf challenges. Catalogue any named organized competition separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1695341e0397d7c6",
+      "sourceLabel": "Urban golf",
+      "sourceOccurrences": [
+        "WIKI-OCC-0609"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find an organizer and rules for the formal urban golf variant. Distinguish venues and city-wide promotional events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5e520dc614e1f16e",
+      "sourceLabel": "Basketball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0610",
+        "WIKI-OCC-2454"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0059"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "fiba"
+      ],
+      "note": "Reuse existing app identity. Preserve governing, season and format scope for league integrations.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-465a6eecc508343e",
+      "sourceLabel": "3x3 basketball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0611"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0060"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "three"
+      ],
+      "note": "FIBA publishes an independent format and rules. Keep tournament and ranking identity separate from full-court basketball.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-08421f4ab91cfc01",
+      "sourceLabel": "Beach basketball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0612"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "beach"
+      ],
+      "note": "Facility guidance is a scoped lead. A named beach organizer and rules source must establish playable competition scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-932f87c9770a2824",
+      "sourceLabel": "Biddy Basketball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0613"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "biddy"
+      ],
+      "note": "Youth organization publishes league material. Preserve direct organizer and division rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-380bdc85aea2ed74",
+      "sourceLabel": "College basketball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0614",
+        "WIKI-OCC-2519"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "ncaa"
+      ],
+      "note": "Participation level across jurisdiction-specific competitions. NCAA is a source for its scope only.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a162093b438522e0",
+      "sourceLabel": "Deaf basketball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0615",
+        "WIKI-OCC-2303"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "deaf"
+      ],
+      "note": "DIBF rules provide formal code and competition lead. Use the event’s eligibility and rules edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d5d2a45fd4f1a6a7",
+      "sourceLabel": "Donkey basketball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0616"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "donkey"
+      ],
+      "note": "Operator statements document a local entertainment practice. Treat as documentary context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bb371dd822ecff5d",
+      "sourceLabel": "Hotshot",
+      "sourceOccurrences": [
+        "WIKI-OCC-0617"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Various basketball shooting challenges use similar names. Require the exact organizer and game.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-27bf9b246f4c9a30",
+      "sourceLabel": "One-on-one",
+      "sourceOccurrences": [
+        "WIKI-OCC-0618"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "fiba"
+      ],
+      "note": "Basketball play format in this branch. A governing or organizer-specific ruleset is needed for competition display.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-080b32ca423c3f37",
+      "sourceLabel": "Piterbasket",
+      "sourceOccurrences": [
+        "WIKI-OCC-0619"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "piter"
+      ],
+      "note": "Saint Petersburg organizer publishes named rules. Check fixture status and venue before listing events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-74617679965a0964",
+      "sourceLabel": "Pop-A-Shot",
+      "sourceOccurrences": [
+        "WIKI-OCC-0620"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "pop"
+      ],
+      "note": "Brand publishes qualifier rules for a named national championship. Machine model and organizer scope remain explicit.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-33d1720a68683916",
+      "sourceLabel": "Rezball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0621"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "rez"
+      ],
+      "note": "Local reporting documents reservation community basketball styles. Preserve Indigenous community attribution and variation.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-031b5b4e81515f07",
+      "sourceLabel": "Roller basketball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0622"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Need an exact dated organizer or rules source for the roller-based discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ac9a77d5499a84e1",
+      "sourceLabel": "Six-on-six basketball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0623"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "six"
+      ],
+      "note": "Iowa PBS documents the historical girls’ rules and context. Preserve era and geography.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-57381db8e5eaf591",
+      "sourceLabel": "Slamball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0624"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "slam"
+      ],
+      "note": "League publishes a distinct trampoline basketball code. Current season and status require separate edition evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-267fd50f699892f0",
+      "sourceLabel": "Streetball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0625"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "street"
+      ],
+      "note": "NYC Parks documents historic venue context. Streetball comprises multiple local and tournament rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-464d572e9c625a74",
+      "sourceLabel": "Super Shot",
+      "sourceOccurrences": [
+        "WIKI-OCC-0626"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "super"
+      ],
+      "note": "Supplier evidence identifies an arcade product. An organized competitive programme remains unverified.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-74614a9f3cfb8277",
+      "sourceLabel": "Twenty-one",
+      "sourceOccurrences": [
+        "WIKI-OCC-0627"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "The source refers to a playground format. Locate exact gameplay evidence before mapping alternate titles or competition rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6d21cbe8793dcfcf",
+      "sourceLabel": "Unicycle basketball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0628"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "uni"
+      ],
+      "note": "International Unicycling Federation provides a named discipline and rules. Scope competitions to the correct rulebook edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b8da7e4b8bea83c5",
+      "sourceLabel": "Water basketball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0629",
+        "WIKI-OCC-1891"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "water"
+      ],
+      "note": "The Dutch swimming federation publishes rules. Keep adaptive classification and local games separately scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4a6bd17b156e2eac",
+      "sourceLabel": "Wheelchair basketball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0630",
+        "WIKI-OCC-2287"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0061"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wheel"
+      ],
+      "note": "IWBF describes the 2026 five-a-side rules. Keep classifications, 3x3 and event-level rules distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dd64f2957b1f08ac",
+      "sourceLabel": "Netball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0631"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0052"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "net"
+      ],
+      "note": "World Netball has governing rules. Distinguish multiple formats and venue variants.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9fc6e80d97f27907",
+      "sourceLabel": "Fast5 netball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0632"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0053"
+      ],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "fast"
+      ],
+      "note": "World Netball defines a named modified format. Store event rule versions, particularly trial rules, separately.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Wheelchair basketball",
+      "pageUrl": "https://www.iwbf.org/news/iwbf-releases-2026-official-wheelchair-basketball-rules-5v5",
+      "creator": null,
+      "description": "Governing body release is a lead for a real wheelchair basketball image. Verify the individual image and publication rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion":1,
+  "batch":233,
+  "status":"parked_exact_endpoint_UTC_semantics_unverified",
+  "observedAtUtc":"2026-12-20T20:46:40Z",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "inputs":[
+    {"path":"docs/atlas-interest-identity-interval-223.json","sha256":"74844199f519aa0320c06a7bddb09504148498abebca79037a8d9a062167cf03"},
+    {"path":"docs/atlas-interest-identity-interval-223.md","sha256":"c10e07e01f8a6e5089439053b589235cf204860db83e0565c63906f47247b317"},
+    {"path":"docs/atlas-source-holds-validation-231.json","sha256":"4a7cd5d52160e4206607d130b03f82cc0a1b3ef5088913341974de633894f0e0"},
+    {"path":"docs/atlas-source-holds-validation-231.md","sha256":"574f646a15a7f69014b9efb7d03c9f3d64cba674cb61c9b7a5294708a2c92ecf"}
+  ],
+  "methodDelta":"One different official source-code mirror route, not repeated rendered reference/client pages or the unrelated root REST Math specification",
+  "sources":[
+    {"url":"https://github.com/wikimedia/analytics-aqs","status":"readable_official_mirror_root","locator":"README and v1 directory link","finding":"Root identifies a pageviews REST service but does not define monthly UTC/start/end semantics; current deployment equivalence not established"},
+    {"url":"https://github.com/wikimedia/analytics-aqs/tree/master/v1","status":"inaccessible_tool_result_no_retry","finding":"Linked source directory could not be inspected; no parameter/implementation evidence acquired"}
+  ],
+  "requestLedger":{
+    "queries":["site:gitlab.wikimedia.org pageviews monthly UTC start end api specification","site:github.com/wikimedia pageviews monthly UTC swagger"],
+    "opens":[{"url":"https://github.com/wikimedia/analytics-aqs","result":"readable"},{"url":"https://github.com/wikimedia/analytics-aqs/tree/master/v1","method":"clicked visible v1 directory link","result":"failed_no_retry"}],
+    "queryCount":2,"openAttemptCount":2,"maxQueries":2,"maxOpens":4,
+    "meaning":"Declared tool operations, not HTTP counts, tokens or billed cost"
+  },
+  "terminalDecision":"Park this branch. No repeated broad searches or expanded sampling under the existing protocol. Reopen only if a separately supplied authoritative exact-endpoint specification or documented provider clarification becomes available; no outreach or recurring task created.",
+  "exactRestMonthlyUtcSemanticsVerified":false,
+  "exactRestCompletenessVerified":false,
+  "newPageviewSamples":0,
+  "sourceBodiesStored":false,
+  "nativeHttpRequests":0,
+  "retries":0,
+  "productionEligible":false,
+  "baselineEligible":false,
+  "rankingEligible":false,
+  "scoringEligible":false,
+  "socialActivationEligible":false,
+  "canonicalImports":0,
+  "databaseWrites":0,
+  "mediaFetches":0,
+  "jobsCreated":0,
+  "independentQaPending":true,
+  "localWriteControl":"Initial PowerShell/Python pipeline was rejected by automatic execution policy before execution; purpose-built apply_patch used for the two authorized receipt files instead"
+}

@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "batch": 135,
+  "status": "bounded_public_facts_pending_independent_review",
+  "scope": "One independent NHRL championship context, with separately scoped league basics and 2026 judging context",
+  "planningSizePoints": 3,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "startedAt": "2026-12-20T11:34:48Z",
+  "asOf": "2026-12-20T11:36:08.751Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "lineage": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "file": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4"
+    },
+    {
+      "file": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "307346f050be5f8de816ca1359709762d8dc4535bcb97826231133d1cc032e9b"
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "file": "docs/atlas-robot-combat-90.md",
+      "sha256": "6f9a403595b9043c30692ebe0e11224aef963c319b13dbdbc157d45a1bbca27f"
+    },
+    {
+      "file": "docs/atlas-robot-combat-90.json",
+      "sha256": "4193b28b4b7f4f59970e2d451abd354f6d821fc4824cc43136cccb47c4c61b44"
+    },
+    {
+      "file": "docs/atlas-robot-combat-validation-90.md",
+      "sha256": "38f7f5e6ec6b15ee3044a01d815efecfb9e223e21193201abc6811c1b5af6e26"
+    },
+    {
+      "file": "docs/atlas-robot-combat-validation-90.json",
+      "sha256": "37f6085b701009bb03fb07c85720e17e637a1a2d660541a83004b615d021feaf"
+    },
+    {
+      "file": "docs/atlas-research-source-index.md",
+      "sha256": "e8d23d34348876ae287396edab96da493660523e32dc91528c743ce618c8d3e3"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "role": "preserved master taxonomy preflight input"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f",
+      "role": "preserved master taxonomy preflight input"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500",
+      "role": "preserved master taxonomy preflight input"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a",
+      "role": "preserved master taxonomy preflight input"
+    }
+  ],
+  "sources": [
+    {
+      "id": "ROBOT135-CHAMP",
+      "url": "https://www.nhrl.io/about-pro-tour-2026",
+      "locator": "lines2-28; copyright line55",
+      "evidenceRef": "turn978view0",
+      "cachedAgeReported": "yesterday",
+      "role": "official exact championship guide",
+      "stagingSourceId": "atlas-url-36fc9e2cd5341d3585ef",
+      "canonicalSourceId": null,
+      "publicationDate": null,
+      "sourceBodySha256": null,
+      "rawResponseRetained": false,
+      "productionEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "id": "ROBOT135-BASICS",
+      "url": "https://www.nhrl.io/rules",
+      "locator": "lines2-20; copyright line44",
+      "evidenceRef": "turn978view1",
+      "cachedAgeReported": "yesterday",
+      "role": "general league rules summary; not championship format override",
+      "stagingSourceId": "atlas-url-a8219d0e9063693d9985",
+      "canonicalSourceId": null,
+      "publicationDate": null,
+      "sourceBodySha256": null,
+      "rawResponseRetained": false,
+      "productionEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "id": "ROBOT135-JUDGING",
+      "url": "https://www.nhrl.io/2026-rules-qanda",
+      "locator": "lines2-28,36-41,88-99",
+      "evidenceRef": "turn978view2",
+      "cachedAgeReported": "last week",
+      "role": "edition-labeled judging explanation, partial spectator context",
+      "stagingSourceId": "atlas-url-82a33933c2c1d07600d0",
+      "canonicalSourceId": null,
+      "publicationDate": null,
+      "sourceBodySha256": null,
+      "rawResponseRetained": false,
+      "productionEligible": false,
+      "publicationEligible": false
+    },
+    {
+      "id": "ROBOT135-CHANNEL",
+      "url": "https://www.youtube.com/@nhrl",
+      "locator": "CHAMP line16; exact href extracted from same official guide HTML",
+      "evidenceRef": "native HTML href extraction",
+      "role": "announced official channel destination; not opened or played",
+      "stagingSourceId": "atlas-url-4def8bfc1df3a4b14f05",
+      "canonicalSourceId": null,
+      "publicationDate": null,
+      "sourceBodySha256": null,
+      "rawResponseRetained": false,
+      "productionEligible": false,
+      "publicationEligible": false
+    }
+  ],
+  "preflight": {
+    "seed": "Q1052229",
+    "seedPointer": "docs/atlas-wikidata-seed-pilot-88.json#/rows/24",
+    "priorResearch": "docs/atlas-robot-combat-90.json",
+    "priorQA": "docs/atlas-robot-combat-validation-90.json",
+    "searchExpression": "nhrl|norwalk|robot combat|battlebots",
+    "searched": [
+      "preserved master-package text/CSV files",
+      "docs/data/atlas-research-source-index.json"
+    ],
+    "observed": "Master-package search returned no matching line; current source-index matches were BattleBots references. This is no novelty/absence/completeness proof.",
+    "identityBoundary": "NHRL is attributed only to its own competition. No automatic merge with BattleBots, Destruct-A-Thon, the television show, other leagues or a universal governing body."
+  },
+  "authority": {
+    "publisher": "NHRL",
+    "claim": "Official publisher for its own league/championship context",
+    "universalGoverningAuthority": null,
+    "canonicalIdentityVerified": false
+  },
+  "parentObservations": [
+    {
+      "id": "ROBOT135-P1",
+      "label": "2026 NHRL Pro World Championship",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "publishedStartTime": "10:00 AM",
+      "publishedZone": "Eastern",
+      "ianaTimeZone": null,
+      "utcStart": null,
+      "publishedEndTime": null,
+      "venue": "House of Havoc",
+      "locality": "Norwalk, CT",
+      "sourceId": "ROBOT135-CHAMP",
+      "locator": "lines2-10",
+      "precision": "source_published_local_start_only",
+      "historicalAtRetrieval": true,
+      "actualOccurrenceVerified": false,
+      "canonicalEventId": null
+    }
+  ],
+  "spectatorGuide": {
+    "weightClasses": {
+      "values": [
+        "3lb",
+        "12lb",
+        "30lb"
+      ],
+      "sourceId": "ROBOT135-CHAMP",
+      "locator": "line4"
+    },
+    "championshipFormat": {
+      "summary": "Groups of four play round robin; top two advance to single elimination. 3lb has 32 entrants/eight groups and a 16-bot bracket; each heavier class has 24 entrants/six groups and a 12-bot bracket.",
+      "sourceId": "ROBOT135-CHAMP",
+      "locator": "lines24-28"
+    },
+    "generalFightBasics": {
+      "summary": "Three-minute head-to-head bouts can end by tap-out, knockout or judges decision at time.",
+      "sourceId": "ROBOT135-BASICS",
+      "locator": "lines6,13-14"
+    },
+    "generalTournamentFormat": {
+      "summary": "The overview describes three qualifying rounds and two wins to reach single elimination; do not substitute this for the championship groups.",
+      "sourceId": "ROBOT135-BASICS",
+      "locator": "lines19-20"
+    },
+    "judging": {
+      "summary": "The 2026 Q&A discusses Attack and Condition, effective attacks, end-of-match functionality demonstration and a Judging Steward. It says losing an active weapon does not automatically lose the fight. Full scoring allocation and tie-break procedure remain unverified.",
+      "sourceId": "ROBOT135-JUDGING",
+      "locator": "lines19-28,88-99",
+      "completeScoringGuide": false,
+      "fullGuidelinesOpened": false
+    },
+    "terms": [
+      {
+        "term": "tap-out",
+        "meaning": "A way a bout ends before the time limit; detailed procedure unverified.",
+        "sourceId": "ROBOT135-BASICS",
+        "locator": "line6"
+      },
+      {
+        "term": "single elimination",
+        "meaning": "One loss eliminates a robot from the championship bracket.",
+        "sourceId": "ROBOT135-CHAMP",
+        "locator": "line24"
+      }
+    ],
+    "constructionInstructionsIncluded": false
+  },
+  "currentness": {
+    "editionExplicit": 2026,
+    "eventInPast": true,
+    "guideStillProspectiveInWording": true,
+    "sourceRevisionDate": null,
+    "freshContentRevisionVerified": false,
+    "resultsVerified": false,
+    "futureEditionInferred": false,
+    "limitation": "Retrieval and crawl ages do not confirm a content revision, occurrence, current replay inventory or later edition."
+  },
+  "viewing": {
+    "subject": "ROBOT135-P1",
+    "announcedLeads": [
+      {
+        "provider": "DAZN",
+        "content": "live",
+        "sourceId": "ROBOT135-CHAMP",
+        "locator": "line14",
+        "destinationUrl": null,
+        "announcedPrice": "free",
+        "territoryWording": "fans around the world",
+        "countryEntitlementVerified": false
+      },
+      {
+        "provider": "YouTube",
+        "content": "unspecified watch announcement; not established replay/highlights inventory",
+        "sourceId": "ROBOT135-CHAMP",
+        "locator": "line16",
+        "destinationUrl": "https://www.youtube.com/@nhrl",
+        "announcedPrice": "free",
+        "countryEntitlementVerified": false
+      }
+    ],
+    "countryResearch": [
+      {
+        "country": "AR",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "AU",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "BR",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "CA",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "CN",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "FR",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "DE",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "IN",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "ID",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "IT",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "JP",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "MX",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "KR",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "RU",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "SA",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "ZA",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "TR",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "GB",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      },
+      {
+        "country": "US",
+        "rights": "unknown",
+        "serviceAvailability": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "accountRequirement": "unknown",
+        "packageRequirement": "unknown",
+        "blackout": "unknown",
+        "validity": "unknown",
+        "consumerWatchVerified": false
+      }
+    ],
+    "completedConsumerConclusions": 0,
+    "unknownCountryCount": 19,
+    "interpretation": "A broad organizer announcement is a historical lead. No global YouTube guarantee, China block, platform-country availability, account/package access or current playable inventory inferred.",
+    "playbackAccessed": false
+  },
+  "photoMetadata": {
+    "candidateFilePages": [],
+    "imagesFetched": 0,
+    "licenseVerified": false,
+    "observation": "Guide includes image links at lines30-38 without exposed file-description licensing; not followed. No reuse-ready photo candidate."
+  },
+  "rights": {
+    "textReuse": "unknown_not_cleared",
+    "scheduleReuse": "unknown_not_cleared",
+    "photoReuse": "unknown_not_cleared",
+    "watchRights": "country_entitlement_unknown",
+    "termsPagesOpened": 0,
+    "publicationBoundary": "Public repository contains narrow factual metadata and URLs only; no copied source corpus or restricted payload retained.",
+    "privateArchiveRequired": false
+  },
+  "networkReceipt": {
+    "searchQueryCap": 2,
+    "searchQueries": 2,
+    "queries": [
+      "site.nhrl.io 2026 rules competition judging NHRL",
+      "site:nhrl.io 2026 schedule watch youtube"
+    ],
+    "queryNote": "First discovery query used literal site.nhrl.io rather than a site: operator. Nonofficial results were discovery noise and not evidence.",
+    "officialTextOpenCap": 5,
+    "officialTextOpenAttempts": 4,
+    "successfulOfficialTextOpens": 4,
+    "distinctOfficialPages": 3,
+    "webOpens": 3,
+    "nativeTextGets": 1,
+    "nativeGetPurpose": "Same successful championship guide reread in memory only to extract exact YouTube href; no media destination requested.",
+    "failedOpens": 0,
+    "retriesAfterFailure": 0,
+    "mediaRequests": 0,
+    "downloads": 0,
+    "playerLoads": 0,
+    "loginOperations": 0,
+    "contactOperations": 0,
+    "spendActions": 0,
+    "actualTokens": null,
+    "actualMonetaryCost": null
+  },
+  "refreshTriggers": [
+    "Independently reopen exact championship guide before promoting historical date or destination.",
+    "Verify full edition rules/judging guidelines and any amendments before presenting complete scoring.",
+    "Check an announced later edition independently; do not roll forward the 2026 date.",
+    "Before consumer recommendation verify each country right, service, account/package, blackout and live/replay/highlights validity separately.",
+    "Obtain an exact media description page and license before any photo use."
+  ],
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "gates": {
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "canonicalPromotionEligible": false,
+    "mergeEligible": false,
+    "watchVerified": false,
+    "rightsVerified": false,
+    "photoReady": false,
+    "socialActivationEligible": false,
+    "fixtureActivationEligible": false
+  },
+  "newSportsCredited": 0,
+  "newEventsCredited": 0,
+  "independentQARequired": true,
+  "ownedFiles": [
+    "docs/atlas-robot-league-depth-135.md",
+    "docs/atlas-robot-league-depth-135.json"
+  ]
+}

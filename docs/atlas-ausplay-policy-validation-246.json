@@ -1,0 +1,40 @@
+{
+  "schemaVersion":1,
+  "batch":246,
+  "producerBatch":242,
+  "status":"pass_bounded_conservative_policy_park_dataset_specific_licence_unknown",
+  "reviewedAtUtc":"2026-12-20T20:53:47Z",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "productionEligible":false,
+  "producerUnchanged":true,
+  "inputs":[
+    {"path":"docs/atlas-ausplay-participation-proxy-242.json","sha256":"a0c32a9ce60de61c66fa3555dcd20c144c23b188d094be347e380d7f2397023d"},
+    {"path":"docs/atlas-ausplay-participation-proxy-242.md","sha256":"dbfa7560bebd80cff23cf1a5414c0eb0e1023f813ce98f71ecced54e2890f39e"}
+  ],
+  "checks":[
+    {"area":"publisher_default","result":"ASC official Copyright page independently declares CC BY-NC-ND4.0 for website material unless otherwise noted, with listed excluded resources and commercial/derivative-use limitations. This supports the conservative project park for the proposed commercial/derivative participation-table use; no legal ruling about factual use is made."},
+    {"area":"dataset_scope","result":"The declaration is a website default, not an independently verified resource-specific AusPlay dataset licence. Its unless-otherwise-noted qualifier remains material. No applicable dataset-specific permissive exception or linked dataset licence was established from the inspected policy page. Different catalogue metadata was not opened or inherited."},
+    {"area":"clearinghouse","result":"Independent Clearinghouse policy open failed. Producer's separate Clearinghouse wording was not independently reconfirmed, and was not retried. The readable ASC default alone does not prove every AusPlay resource has identical licensing."},
+    {"area":"permission_path","result":"The ASC policy identifies an official copyright enquiry form for uses outside its default licence. Form was not opened or submitted; no outreach or permission grant follows."},
+    {"area":"payload_and_metric","result":"Selected producer JSON/MD retain policy metadata, URLs and zero participation values. Observations are empty; period, denominator, methodology and cohort remain null. No table/report/portal, values, raw bodies or media acquired by QA. Participation remains distinct from audience or global following."},
+    {"area":"accounting","result":"Producer arrays agree with declared1search/2opens; historical execution not replayed. QA used2official policy opens,1readable/1failed,0searches/0retries, below3-open cap. These are tool requests, not HTTP, tokens or cost."}
+  ],
+  "qaRequests":[
+    {"url":"https://www.ausport.gov.au/clearinghouse/copyright","result":"inaccessible_no_retry"},
+    {"url":"https://www.ausport.gov.au/legal_information/copyright","result":"readable_policy","locators":"61–83,86–89"}
+  ],
+  "qaOpenAttempts":2,
+  "qaReadableOpens":1,
+  "qaFailedOpens":1,
+  "qaSearchQueries":0,
+  "qaOpenBudget":3,
+  "retainedParticipationValues":0,
+  "remainingHolds":["Applicable resource-specific AusPlay licence or permission","Independent Clearinghouse policy confirmation","Comparable population/period/denominator and methodology only after permission"],
+  "baselineEligible":false,
+  "rankingEligible":false,
+  "canonicalImports":0,
+  "databaseWrites":0,
+  "mediaFetches":0,
+  "wholeQuestionClosure":false
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "batch": 192,
+  "validatedAtUtc": "2026-12-20T13:50:18.185Z",
+  "result": "PASS_BOUNDED_RECEIPT_CONSISTENCY_REMOTE_TRUTH_UNVERIFIED",
+  "mode": "Independent offline saved-metadata and public-local-source review",
+  "producerAuditAsOfUtc": "2026-12-20T13:47:17.0679895Z",
+  "inputSha256": {
+    "AGENTS.md": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+    "docs/OPERATIONS.md": "56d5f1882b2f99e124872ed5ea0d7e7686238846cd24ed269a850ee091451bc0",
+    "docs/atlas-existing-operations-audit-192.md": "66b9253e677a8e2a5b317b51805e73c8ba2fc17ed1a43d975d3daca6a307ff53",
+    "docs/atlas-existing-operations-audit-192.json": "555835afc49ec8db18c75095f1f60108071447c6f55e04dc05fc128ca77f19a1",
+    ".github/workflows/silbo-operations.yml": "87c9a907e7dc17364c11a274b2d0e7aca35b9f55c578b6281d39e0cb824c663e",
+    ".github/workflows/silbo-buffer-drafts.yml": "2cb11ef4177d442a5854f3ce092f183ac722a570f37435448546ade3dceb2c5b",
+    ".github/workflows/silbo-source-watch.yml": "27b45f6bd188931e56b79cc08630f3d206df2d3c4113e973cb5c7cdc8b3f8c24",
+    ".github/workflows/live-data-monitor.yml": "e48710c87540b17f054fea51635b45a87fc1ed77ecd6665aa083f822508d55d8",
+    "scripts/operations/data-health.mjs": "aec18ac5e674a1681da92313e1f6e4a6e258cb3d375889126413f0e61d57900f"
+  },
+  "githubReceipt": {
+    "producerDeclaredReads": 6,
+    "savedEndpointCount": 6,
+    "allSavedMethodsGet": true,
+    "qaAdditionalReads": 0,
+    "executionIndependentlyVerified": false,
+    "socialAndSourceWatchRunSearchScope": "Latest 100 main-repository runs; not exhaustive absence proof",
+    "backupRunSearchScope": "Latest five recovery-repository runs"
+  },
+  "artifact": {
+    "attribution": "Producer saved receipt only",
+    "runId": 50622794897,
+    "artifactId": 17363988915,
+    "name": "silbo-operations-50622794897",
+    "member": "operations/data-health.json",
+    "checkedAtUtc": "2026-12-20T12:06:53.747Z",
+    "createdAtUtc": "2026-12-20T12:07:21Z",
+    "nameRunPointerConsistent": true,
+    "checkedToArtifactSeconds": 27.253,
+    "artifactToRunUpdatedSeconds": 4,
+    "remoteArtifactSha256": null,
+    "rawApiOrArtifactEvidenceStoredInReceipt": false,
+    "remoteTruthReplayableOffline": false
+  },
+  "health": {
+    "producerAggregateOk": true,
+    "eventsChecked": 24090,
+    "reviewedAliases": 369,
+    "upcomingDuplicateGroups": 0,
+    "unresolvedBracketFindings": 125,
+    "twelveHourWarnings": 1,
+    "warningsRetained": true,
+    "missingCountInterpretation": {
+      "upcoming-event-not-checked-in-48h": "UNKNOWN_NOT_SEPARATELY_REPORTED",
+      "stale-live-status": "UNKNOWN_NOT_SEPARATELY_REPORTED",
+      "possible-duplicate-fixtures": "UNKNOWN_NOT_SEPARATELY_REPORTED"
+    },
+    "rowScope": "Fetched public source rows including aliases: 30-day past / 180-day future plus live or null-start rows; 30000-row ceiling",
+    "aliasDefinition": "Fetched rows with canonical_event_id; excluded from findings and duplicate assessment",
+    "freshnessHorizonDays": 30,
+    "upcomingDuplicateScope": "Duplicate groups starting at or after check time within fetched inventory",
+    "timestampMeaning": "Assessment time, not inserts or source completion",
+    "historical484ComparisonSupported": false,
+    "allDatabaseOrSourcesVerified": false,
+    "currentWorldAthleticsRecoveryVerified": false,
+    "dailyIcsJitterResolvedVerified": false,
+    "deploymentVerified": false
+  },
+  "operations": {
+    "producerLatestConclusion": "success",
+    "priorFailureRunIds": [50514251390, 50484422656, 50446673747],
+    "priorFailureCauses": "UNINSPECTED",
+    "activeStates": "Producer-attributed API-active; local schedule declarations inspected only",
+    "legacyMonitorLocalScheduleCommented": true,
+    "liveVariablesOrCronVerified": false
+  },
+  "social": {
+    "latestSavedRunId": 50518721554,
+    "latestSavedRunUtcDate": "2026-12-19",
+    "twentiethDecemberRunObservedInSavedScope": false,
+    "twentiethDecemberPublicDeliveryVerified": false,
+    "acceptance": "HOLD"
+  },
+  "backup": {
+    "latestSavedRunId": 50552077562,
+    "ageBasis": "Run updated_at at producer audit start; not archive event time",
+    "ageSeconds": 52583.067,
+    "ageHours": 14.6064075,
+    "within26HoursAtProducerAuditStart": true,
+    "runUpdateReaches26HoursAtUtc": "2026-12-21T01:10:54.000Z",
+    "archiveContentOrRestorationVerified": false,
+    "freshnessBeyondSavedObservationClaimed": false
+  },
+  "safety": {
+    "networkRequests": 0,
+    "githubReads": 0,
+    "databaseQueries": 0,
+    "sourceFetches": 0,
+    "privateArchiveParses": 0,
+    "mediaReads": 0,
+    "fixtureRecordsRead": 0,
+    "gitMutations": 0,
+    "configurationMutations": 0,
+    "dispatches": 0,
+    "jobsStarted": 0,
+    "posts": 0,
+    "creditsSpent": 0,
+    "baselineChanges": 0,
+    "newActivation": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "productionEligible": false,
+    "deploymentEligible": false,
+    "existingJobsLeftUnchanged": true,
+    "secretValuesOrFullLogsEmitted": false,
+    "writtenPaths": [
+      "docs/atlas-existing-operations-audit-validation-192.md",
+      "docs/atlas-existing-operations-audit-validation-192.json"
+    ]
+  }
+}

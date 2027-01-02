@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "batch": 206,
+  "title": "Floorball U19 2027 calendar, rules-version and viewing leads",
+  "asOf": "2026-12-20T20:00:50Z",
+  "status": "bounded_research_pending_independent_QA",
+  "estimatedSizePoints": 3,
+  "earnedPoints": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "selection": {
+    "family": "team_ball",
+    "crosscut": "youth",
+    "queueBasis": "Global expansion family/crosscut backlog; not a newly created programme objective.",
+    "localOverlap": ["docs/atlas-global-expansion-06b.json", "docs/atlas-global-expansion-07b.json", "docs/atlas-global-expansion-12b.json", "docs/atlas-image-research-02.json", "docs/atlas-world-games-watch-106.json", "docs/data/atlas-source-triage.json"],
+    "delta": "Earlier local evidence covers directories, Singapore domestic leads, a photo lead and historical World Games viewing. This pass narrowly targets the upcoming international men's U19 final and the current official rules version; it does not claim floorball is new or absent from the database.",
+    "searchLimit": "Bounded filename/text overlap inspection, not exhaustive semantic identity resolution. A broad rg encountered large minified snapshots; no payload copied into this receipt."
+  },
+  "calendarLead": {
+    "name": "Men's U19 World Floorball Championships 2027",
+    "sourceUrl": "https://floorball.sport/hosts-for-2027-u19-world-floorball-championships-announced/",
+    "calendarUrl": "https://floorball.sport/upcoming-events/",
+    "evidenceTier": "search_excerpt_with_initial_direct_header_only_and_failed_body_followup",
+    "startDate": "2027-02-17",
+    "endDateInclusive": "2027-02-21",
+    "datePrecision": "date_only_lead_not_verified_ingest",
+    "cityLead": "Riga",
+    "countryLead": "LV",
+    "nativeEventId": null,
+    "venue": null,
+    "timeZone": null,
+    "holds": ["Independent direct body confirmation required", "Resolve venue and native identity before import", "Do not turn dates into UTC kickoff timestamps", "Do not infer individual fixture coverage", "Future schedule PDF surfaced in search but was not opened"]
+  },
+  "rulesLead": {
+    "url": "https://inside.floorball.sport/governance/rules-of-the-game/",
+    "evidenceTier": "direct_readable",
+    "observation": "Official landing page identifies the 2026 rules as effective 2026-07-01 and separately lists 3v3 rules and older editions/translations.",
+    "scope": "Version/source metadata only; no rulebook content extracted or stored.",
+    "holds": ["SharePoint rulebook not opened", "Do not apply older translations or general beginner penalties to current competition rules", "Competition adoption and country exemptions require edition-specific confirmation", "Copyright notices are present for older documents; no open reuse licence established"]
+  },
+  "watchLead": {
+    "url": "https://floorball.sport/your-guide-to-following-the-eurofloorball-cup-challenge-and-u19-aofc-qualifiers-simultaneously/",
+    "evidenceTier": "direct_readable",
+    "scope": "Historical 2026 EuroFloorball Cup/Challenge and men's U19 2027 AOFC qualification viewing guide, not the 2027 Riga final.",
+    "destinationLead": "https://app.floorball.sport/",
+    "observation": "IFF names its App for the listed competitions and describes registration plus paid livestream access. Destination and country playback were not tested.",
+    "linkCaution": "Visible desktop-app anchor resolves through an archive.floorball.sport link in the retrieved page; app hostname is a named lead, not a tested direct playback destination.",
+    "countryAvailability": "unknown_all_19_G20_markets",
+    "holds": ["No 2027-final rights rollforward", "No worldwide availability inference", "Service/account/payment eligibility, inventory, live/replay and geo restrictions unverified", "No account signup or purchase"]
+  },
+  "photoMetadata": {
+    "sourceUrl": "https://floorball.sport/your-guide-to-following-the-eurofloorball-cup-challenge-and-u19-aofc-qualifiers-simultaneously/",
+    "captionSubject": "UKS Bankowka Zielonka",
+    "creditedPhotographer": "Lukas Sedlak (source uses diacritics)",
+    "usePermission": "unknown",
+    "status": "page_caption_reference_only_not_a_cleared_asset",
+    "holds": ["No image opened or fetched", "Credit request does not establish reuse licence", "Visual/intended-use/ownership and Design approval required"]
+  },
+  "researchLedger": {
+    "queries": ["site.floorball.sport 2027 U19 world championships dates rules", "site:floorball.sport rules game 2026 2027 rules official", "site:floorball.sport 2027 U19 watch app broadcast restrictions"],
+    "searchQueries": 3,
+    "openAttempts": [
+      {"url": "https://floorball.sport/upcoming-events/", "result": "initial direct page returned navigation; event date observed only in search excerpt"},
+      {"url": "https://www.floorball.sport/hosts-for-2027-u19-world-floorball-championships-announced/", "result": "redirected to non-www; initial output navigation/header; date observed only in search excerpt"},
+      {"url": "https://floorball.sport/upcoming-events/", "result": "body followup at line85 failed internal error"},
+      {"url": "https://www.floorball.sport/hosts-for-2027-u19-world-floorball-championships-announced/", "result": "body followup at line85 failed internal error"},
+      {"url": "https://inside.floorball.sport/governance/rules-of-the-game/", "result": "readable version metadata"},
+      {"url": "https://floorball.sport/your-guide-to-following-the-eurofloorball-cup-challenge-and-u19-aofc-qualifiers-simultaneously/", "result": "readable historical guide"}
+    ],
+    "openAttemptCount": 6,
+    "budget": {"maxQueries": 4, "maxOpenAttempts": 6},
+    "measureMeaning": "Declared browser-tool requests, not HTTP requests, unique sources, billed tokens or cost"
+  },
+  "countryTargets": ["AR", "AU", "BR", "CA", "CN", "FR", "DE", "IN", "ID", "IT", "JP", "MX", "KR", "RU", "SA", "ZA", "TR", "GB", "US"],
+  "followup": {
+    "sizeEstimate": 2,
+    "outcome": "Independently confirm final-edition dates/native identity and one official 2027-final viewing allocation; capture explicit territorial scope and exceptions, then queue unresolved G20 countries rather than fabricate a complete baseline.",
+    "refreshTriggers": ["Official schedule revision", "Final-edition broadcast announcement", "Rules edition replacement or competition exemption update"],
+    "noPollingJobCreated": true
+  },
+  "newCanonicalIdentities": 0,
+  "canonicalImports": 0,
+  "completeCountryBaselines": 0,
+  "verifiedConsumerWatchLinks": 0,
+  "mediaFetches": 0
+}

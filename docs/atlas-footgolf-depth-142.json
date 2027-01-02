@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "batch": 142,
+  "asOf": "2026-12-20T11:49:39.4709950Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "status": "bounded_receipt_pending_independent_qa_calendar_unreadable",
+  "plannedSizePoints": 3,
+  "earnedPoints": 0,
+  "canonicalIds": null,
+  "newCanonicalIdentities": 0,
+  "subject": {
+    "sport": "FootGolf",
+    "governingBody": "Federation for International FootGolf (FIFG)",
+    "season": 2026,
+    "seasonBasis": "Explicit World Tour 2026 competition rules. No annual rollforward.",
+    "historicalEventEvidence": true
+  },
+  "lineage": {
+    "archiveSportId": null,
+    "archiveSportIdStatus": "Unreconciled; exact-string short preflight yielded no sport seed; absence is not novelty.",
+    "existingContextOnly": [
+      {
+        "file": "docs/atlas-global-expansion-09a.json",
+        "locator": "GE09A-18 / Monaco multisport club sections"
+      },
+      {
+        "file": "docs/atlas-global-expansion-13a.json",
+        "locator": "Namibia federation-recognition report; not a calendar"
+      }
+    ],
+    "noMergeWithOtherSports": true,
+    "noNewSportProviderEventOrEditionCredit": true
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "path": "AGENT_PROJECT_PLAYBOOK.md",
+      "sha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae"
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4"
+    },
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "a543b77d3352fe8e57f955b2ba47c5b8da94702fd5301078d1f459027f277d48"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07"
+    },
+    {
+      "path": "docs/data/schedule-sources.json",
+      "sha256": "cca934a386dea3739dd63adbc9f03ebbfd701d49cbf804f0036a7e91b9c076ed"
+    },
+    {
+      "path": "docs/data/atlas-taxonomy-review.json",
+      "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b"
+    },
+    {
+      "path": "docs/atlas-global-expansion-09a.json",
+      "sha256": "9ef3dd6ef15e24d6f868f3c09ea18b139374895a417635b4ade867b5b9c914e3"
+    },
+    {
+      "path": "docs/atlas-global-expansion-13a.json",
+      "sha256": "7528a018b2daafda52d268f6376761143a1d27ae961b56e9f4d110bcae14a969"
+    }
+  ],
+  "privateReceipt": {
+    "path": "C:/Users/azhar/.codex/private-research/silbo-20261220/footgolf142/official-text-receipts.json",
+    "sha256": "d6d62003939b7a328d9ce8f077d4bc628336508096ba377b25e435ce1b65f155",
+    "representation": "JSON of returned web-tool text receipts, not fetched HTTP-body bytes",
+    "restrictedPayloadExported": false
+  },
+  "sources": [
+    {
+      "id": "FG142-S01",
+      "url": "https://www.footgolf.sport/",
+      "readStatus": "readable",
+      "locator": "Calendar link14; game description lines169–187",
+      "role": "official authority, calendar path, short objective"
+    },
+    {
+      "id": "FG142-S02",
+      "url": "https://fifg.bluegolf.com/bluegolf/fifg25/schedule/full.htm?type=5",
+      "readStatus": "failed_once_tool_inaccessible_no_retry",
+      "locator": "FIFG homepage Calendar link14",
+      "role": "officially linked calendar route; legacy path contains fifg25 and does not prove 2026 coverage"
+    },
+    {
+      "id": "FG142-S03",
+      "url": "https://www.footgolf.sport/wp-content/uploads/2026/12/FIFG-Competition-Rules-2026-FINAL-v2.pdf",
+      "readStatus": "readable_text",
+      "locator": "page1 lines0–29, page2–3 lines42–87",
+      "role": "2026 competition version and category vocabulary"
+    },
+    {
+      "id": "FG142-S04",
+      "url": "https://www.footgolf.sport/footgolf-rules/",
+      "readStatus": "page_resolved_text_not_examined_in_detail",
+      "locator": "homepage FootGolf Rules link18",
+      "role": "official detailed rulebook route only; no extra mechanic claims"
+    },
+    {
+      "id": "FG142-S05",
+      "url": "https://www.footgolf.sport/acapulcoworldcup2026/",
+      "readStatus": "readable",
+      "locator": "lines67–69,113–127,256–258,284–285",
+      "role": "historical 2026 announced parent dates and broadcast announcement"
+    }
+  ],
+  "calendar": {
+    "officialGlobalPathSource": "FG142-S01",
+    "destinationSource": "FG142-S02",
+    "reliable2026CalendarPayloadEstablished": false,
+    "coverage": "Calendar directory route only; no complete global, country or season coverage claim.",
+    "newFixturesExtracted": 0
+  },
+  "parentObservations": [
+    {
+      "id": "FG142-P01",
+      "nativeId": null,
+      "name": "FIFG FootGolf World Championship Acapulco 2026",
+      "relation": "umbrella_parent",
+      "parentObservationId": null,
+      "startDate": "2026-05-27",
+      "endDate": "2026-06-07",
+      "country": "MX",
+      "place": "Acapulco, Guerrero",
+      "category": "World Championship",
+      "source": "FG142-S05",
+      "locator": "lines2–5,67,113–127",
+      "datePrecision": "date_only",
+      "timezone": null,
+      "startTime": null,
+      "occurrenceVerified": false
+    },
+    {
+      "id": "FG142-P02",
+      "nativeId": null,
+      "name": "Individual World Championship",
+      "relation": "announced_segment_parent",
+      "parentObservationId": "FG142-P01",
+      "startDate": "2026-05-27",
+      "endDate": "2026-06-01",
+      "country": "MX",
+      "place": "Acapulco, Guerrero",
+      "category": "Individual",
+      "source": "FG142-S05",
+      "locator": "lines68,124,256–258",
+      "datePrecision": "date_only",
+      "timezone": null,
+      "startTime": null,
+      "occurrenceVerified": false
+    },
+    {
+      "id": "FG142-P03",
+      "nativeId": null,
+      "name": "Team World Championship",
+      "relation": "announced_segment_parent",
+      "parentObservationId": "FG142-P01",
+      "startDate": "2026-06-02",
+      "endDate": "2026-06-07",
+      "country": "MX",
+      "place": "Acapulco, Guerrero",
+      "category": "Team",
+      "source": "FG142-S05",
+      "locator": "lines69,125,256–258",
+      "datePrecision": "date_only",
+      "timezone": null,
+      "startTime": null,
+      "occurrenceVerified": false
+    }
+  ],
+  "parentCounting": "Three hierarchical observations, one umbrella event; not three independent World Tour tournaments. No fixture/canonical import.",
+  "spectatorGuide": {
+    "objective": "Kick the ball from the teeing zone into the hole using as few kicks as possible.",
+    "terms": [
+      "teeing zone",
+      "green zone",
+      "hole",
+      "kick"
+    ],
+    "source": "FG142-S01",
+    "locator": "lines169–187",
+    "ruleVersionSource": "FG142-S03",
+    "competitionVersion": "FIFG Competition Rules 2026; 1.0 14.1.2026 / Masters & Prize Credit update (December 2026)",
+    "versionLocator": "page1 footer line29",
+    "scopeCaveat": "Brief objective only. Competition guidelines and general playing rules are distinct documents; local rules may apply.",
+    "competitionVocabulary": [
+      "Masters",
+      "Majors / FIFG 1000",
+      "FIFG 500"
+    ],
+    "performanceIsNotAudiencePopularity": true
+  },
+  "watchPassport": {
+    "subject": "FIFG FootGolf World Championship Acapulco 2026 only",
+    "source": "FG142-S05",
+    "locator": "FAQ lines284–285",
+    "announcement": {
+      "live": "Official social platforms announced; exact destination unknown",
+      "highlights": "Televisa announced; exact channel/destination unknown",
+      "replay": null
+    },
+    "countryMarketBase": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "markets": [
+      {
+        "country": "AR",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "AU",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "BR",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "CA",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "CN",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "FR",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "DE",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "IN",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "ID",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "IT",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "JP",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "MX",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "KR",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "RU",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "SA",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "ZA",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "TR",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "GB",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      },
+      {
+        "country": "US",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "providerDestination": null,
+        "territoryEntitlement": null,
+        "serviceAvailability": null,
+        "account": null,
+        "package": null,
+        "validity": null,
+        "consumerApproved": false
+      }
+    ],
+    "completedConsumerRightsConclusions": 0,
+    "unknownDoesNotMeanUnavailable": true,
+    "officialAnnouncementIsNotCountryPlayback": true,
+    "eventCountryIsNotViewerCountry": true
+  },
+  "photoMetadata": {
+    "candidates": [],
+    "mediaFetched": 0,
+    "reuseClearance": false,
+    "reason": "No licensed photo metadata established within budget."
+  },
+  "counters": {
+    "searchQueries": 2,
+    "officialTextOpenAttempts": 5,
+    "successfulPageResolutions": 4,
+    "failedOpenAttempts": 1,
+    "failedRetries": 0,
+    "mediaRequests": 0,
+    "downloads": 0,
+    "playersOpened": 0,
+    "logins": 0,
+    "contacts": 0,
+    "parentObservations": 3,
+    "independentUmbrellaEvents": 1,
+    "globalCalendarRowsRead": 0,
+    "countryCompletenessClaims": 0,
+    "watchMarkets": 19,
+    "completedCountryRightsConclusions": 0,
+    "imports": 0,
+    "earnedPoints": 0
+  },
+  "refreshTriggers": [
+    "Official season-specific calendar becomes publicly readable; verify season selector and stable native IDs before extracting.",
+    "Official calendar correction, cancellation or edition-specific date change.",
+    "Rulebook or 2026 competition-guidelines revision; do not silently apply a 2027 document.",
+    "Exact official stream/channel, territory, package, playback-validity and service availability proof published.",
+    "Seed identity supplied or independently reconciled; preserve current null until reviewed."
+  ],
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "activationEligible": false,
+  "newPollingJobsApproved": false,
+  "deploymentApproved": false,
+  "spendApproved": false,
+  "independentQaRequired": true
+}

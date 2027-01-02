@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "batch": 153,
+  "asOf": "2026-12-20T12:24:53.051Z",
+  "status": "PASS_bounded_Australia_research_overlay_ONLY; consumer_rights_activation_HOLD",
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "completeCountryBaselines": 0,
+  "inputs": [
+    {
+      "path": "docs/atlas-ucl-australia-watch-153.json",
+      "sha256": "84ba264f8b06b024eaafb30c75a8236a57bf586d33b3f0e1e99b319ab4618e55"
+    },
+    {
+      "path": "docs/atlas-ucl-australia-watch-153.md",
+      "sha256": "5732afcd9c42ad877ef971ff1156cd4b9cc7c5350775baa24ccacf87c5cc739d"
+    }
+  ],
+  "producerInputComparisons": [
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "producerSha256": "3919e344fb4b7277151cfa80516c8c2d6d8b5e616c1664b2cfd0c1d7bff7df16",
+      "currentSha256": "a8523eaf93e6b3aebc74f1adf02fb04822f601e9572a05a2576f0729d3f5a566",
+      "matches": false,
+      "mutableLedger": true,
+      "meaning": "Mutable run-ledger as-of drift is not evidence of producer falsity."
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "producerSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "currentSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "matches": true,
+      "mutableLedger": false,
+      "meaning": "Immutable input comparison."
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "producerSha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "currentSha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "matches": true,
+      "mutableLedger": false,
+      "meaning": "Immutable input comparison."
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "producerSha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "currentSha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "matches": true,
+      "mutableLedger": false,
+      "meaning": "Immutable input comparison."
+    }
+  ],
+  "baselineReference": {
+    "path": "docs/atlas-uefa-g20-watch-104.json",
+    "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+    "marketCodes": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "marketCount": 19,
+    "uniqueCountries": 19,
+    "overlayCountries": [
+      "AU"
+    ],
+    "other18Researched": false,
+    "other18Unchanged": true,
+    "baselineCountryPointer": "/markets/1",
+    "providerId": "P104-AU-1",
+    "providerPointer": "/providers/2",
+    "destinationId": "D104-AU-1",
+    "destinationPointer": "/destinations/2",
+    "providerObjectsCopied": false,
+    "baselineHashMatches": true
+  },
+  "sourceReconciliation": [
+    {
+      "producerPointer": "/sources/0",
+      "id": "S153-UEFA",
+      "url": "https://www.uefa.com/uefachampionsleague/news/0253-0d82037aaedd-f371c464f919-1000--where-to-watch-the-uefa-champions-league-tv-broadcast-partners-streams/",
+      "urlSha256": "9df80d9e8b9c2f266cd9560a36efd938faa777776411258a3ffd2daf433cf5eb",
+      "producerReceipt": "turn1044view1",
+      "producerLocator": "lines7-14 edition; line87 Australia/Stan Sport; line119 update",
+      "independentlyReopened": false
+    },
+    {
+      "producerPointer": "/sources/1",
+      "id": "S153-STAN-UCL",
+      "url": "https://www.stan.com.au/watch/sport/football/uefa-champions-league",
+      "urlSha256": "c603a8f4da9d4bafbad2aa5f1ef46450d8b7a6bebdccf78ec8945b27d84f1d53",
+      "producerReceipt": "turn1041view0; turn1042view2; turn1045view1",
+      "producerLocator": "line15 live package; line68 exact2026/27 programme label; lines564-566 and661-665 content headings; lines916-917 live/on-demand; lines934-944 Australia",
+      "independentlyReopened": true
+    },
+    {
+      "producerPointer": "/sources/2",
+      "id": "S153-STAN-SPORT",
+      "url": "https://www.stan.com.au/watch/sport",
+      "urlSha256": "3c2f89f94cebb74afaba5aa56253586f36a29a1ef71907f1638bc7db300c333c",
+      "producerReceipt": "turn1041view1; turn1042view0",
+      "producerLocator": "find-rendered lines580-585 formats; lines593-602 base plan/account; lines617-618 Australia; original open708lines versus find699lines, dynamic schedule drift",
+      "independentlyReopened": true
+    },
+    {
+      "producerPointer": "/sources/3",
+      "id": "S153-STAN-PLANS",
+      "url": "https://help.stan.com.au/hc/en-us/articles/115005777028-Stan-subscription-plans",
+      "urlSha256": "d1a2be695ab9e9bca492026b254184efd435bf579fbd43d61df16ead76b41f6c",
+      "producerReceipt": "turn1041view2",
+      "producerLocator": "lines7-26 core subscription plus Sport add-on; lines65-67 billing/device caveats",
+      "independentlyReopened": true
+    },
+    {
+      "producerPointer": "/sources/4",
+      "id": "S153-STAN-ACCOUNT",
+      "url": "https://help.stan.com.au/hc/en-us/articles/360002394355-How-do-I-sign-up-to-Stan-Sport",
+      "urlSha256": "58a16a5cdbb44db85324a274ae7cd36d18f9b627ce30520083456088aa412c4f",
+      "producerReceipt": "turn1044view0",
+      "producerLocator": "line12 base plan; lines16-19 account/payment setup; lines32-36 existing account and add-on; launch/rugby legacy wording at20-28 not season evidence",
+      "independentlyReopened": false
+    }
+  ],
+  "network": {
+    "maxOfficialTextOpens": 3,
+    "opensUsed": 3,
+    "queries": 0,
+    "findCalls": 7,
+    "failedOpens": 0,
+    "retries": 0,
+    "media": 0,
+    "players": 0,
+    "downloads": 0,
+    "logins": 0,
+    "contact": 0,
+    "spend": 0,
+    "observedAt": "2026-12-20T12:24:53.051Z",
+    "timePrecision": "batch_end",
+    "publisherBodySha256": null,
+    "receipts": [
+      {
+        "sourceId": "S153-STAN-UCL",
+        "receipt": "turn1047view0; turn1048view0; turn1048view1; turn1048view2",
+        "locator": "line15; line68 exact edition; lines564-566,661-665 headings; lines916-917 all-match statement; lines934-944 Australia"
+      },
+      {
+        "sourceId": "S153-STAN-SPORT",
+        "receipt": "turn1047view1; turn1048view3; turn1048view4; turn1049view0; turn1049view1",
+        "locator": "lines13-15;580-585;593-602 base/account;617-618 Australia; Stan account literal find had no match but logged-in/profile text is explicit"
+      },
+      {
+        "sourceId": "S153-STAN-PLANS",
+        "receipt": "turn1047view2",
+        "locator": "lines7-26 paid base-plus-Sport;65-67 caveats"
+      }
+    ]
+  },
+  "producerBudgetAudit": {
+    "queries": 2,
+    "officialTextOpens": 5,
+    "finds": 7,
+    "queryStringsRecorded": 2,
+    "sourceObjects": 5,
+    "countersInternallyConsistent": true,
+    "scope": "Historical producer retrieval outcomes are attributed; this QA does not reproduce the searches or fourth/fifth source opens."
+  },
+  "checks": {
+    "exactEditionLabel": true,
+    "australiaExplicit": true,
+    "AUNotAfricanUnion": true,
+    "exactCompetitionRouteDistinctFrom104HomepageShell": true,
+    "allMatchLiveOnDemandAnnouncement": true,
+    "basePlusSportRequired": true,
+    "accountFlowCorroborated": true,
+    "newAccountPaymentDetails": "producer_attributed_not_independently_reopened",
+    "highlightHeadingsOnly": true,
+    "completeHighlightInventory": false,
+    "other18Unresearched": true,
+    "noProviderObjectDuplication": true,
+    "canonicalFieldsChecked": 7,
+    "canonicalAllNull": true,
+    "activationFieldsChecked": 13,
+    "activationAllFalse": true,
+    "gatesAllFalse": true,
+    "sourceReferencesChecked": 7,
+    "sourceReferencesResolve": true,
+    "zeroCredit": true,
+    "noUnrelatedRightsInheritance": true
+  },
+  "findings": [
+    {
+      "id": "QA153-EDITION-TERRITORY",
+      "result": "PASS_bounded",
+      "fact": "The exact Stan UCL route combines a 2026/27 programme label with an Australian all-match live/on-demand announcement. This is service-announced coverage, not an independent event inventory or playback test."
+    },
+    {
+      "id": "QA153-PACKAGE",
+      "result": "PASS_bounded",
+      "fact": "Stan FAQ and plans establish a paid Sport add-on above a base Stan plan; logged-in account/profile instructions corroborate account use. No price value adopted and no account action performed."
+    },
+    {
+      "id": "QA153-INVENTORY",
+      "result": "HOLD",
+      "fact": "Replay, minis and highlights collection headings are present; visible classic titles are historical. No complete 2026/27 highlight inventory, exact replay/highlights expiry or reconciled schedule established."
+    },
+    {
+      "id": "QA153-ALLOCATION",
+      "result": "PASS_lineage_only",
+      "fact": "UEFA exact-edition Australia/Stan allocation relies on producer and independently accepted104 receipts, not a fourth official open in this QA."
+    },
+    {
+      "id": "QA153-RESTRICTIONS",
+      "result": "HOLD",
+      "fact": "Overseas/subnational restrictions, blackouts, exact legal windows, device eligibility and actual playback remain unresolved. UNKNOWN is not unavailable."
+    }
+  ],
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEditionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "gates": {
+    "researchComplete": false,
+    "independentQaAccepted": false,
+    "rightsApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "socialActivationEligible": false,
+    "newPollingJobsApproved": false
+  },
+  "limitations": [
+    "No independent reopen of UEFA or account-signup help in this bounded QA. New-account payment detail requirement remains producer-attributed.",
+    "Season label and provider marketing do not prove individual event occurrence, full inventory, timezone or precise contractual dates.",
+    "No Kayo, darts, Foxtel, rugby or generic Stan rights transferred. All19 consumer conclusions stay UNKNOWN; no complete country baseline.",
+    "Historical producer tool counters checked for internal consistency, not independently reconstructed network logs."
+  ],
+  "exportBoundary": {
+    "representation": "Public URLs and narrow attributed factual summaries only",
+    "fullSourceBodiesStored": false,
+    "policyCorpusStored": false,
+    "privateArchiveRequired": false
+  },
+  "operations": {
+    "onlyWrittenPaths": [
+      "docs/atlas-ucl-australia-watch-validation-153.md",
+      "docs/atlas-ucl-australia-watch-validation-153.json"
+    ],
+    "producerEdits": false,
+    "indexWrites": false,
+    "codeEdits": false,
+    "git": false,
+    "ui": false,
+    "database": false,
+    "jobs": false,
+    "accounts": false,
+    "playback": false,
+    "media": false,
+    "downloads": false,
+    "spend": 0
+  }
+}

@@ -1,0 +1,2113 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "state": "editorial_research_only",
+  "reviewedAt": "2026-12-30",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "publicGitPublicationEligible": true,
+  "method": "Candidate order uses the number of distinct matching liked sports, with candidate ID as a stable tie-break. Evidence is a factual comparison within the stated rulesets. This set contains no audience-preference estimate or current watch claims.",
+  "bridges": [
+    {
+      "id": "batting-and-fielding",
+      "subjects": [
+        "WIKI-6499a6369ed23b93",
+        "WIKI-19cf6ecd6aedee8a"
+      ],
+      "sharedTrait": "MLB baseball and MCC cricket organize play around a batter, ball delivery and a fielding side.",
+      "difference": "Baseball runs use a diamond and ordered bases. Cricket uses running between wickets, boundaries and other scoring routes.",
+      "evidenceRefs": [
+        "atlas-dossier-baseball.md",
+        "atlas-dossier-cricket.md",
+        "atlas-affinity-primary-rules-20261227.md"
+      ]
+    },
+    {
+      "id": "base-runners-and-outs",
+      "subjects": [
+        "WIKI-6499a6369ed23b93",
+        "WIKI-6205a7de4ea2381c"
+      ],
+      "sharedTrait": "The sampled MLB and WBSC fast-pitch codes share three-out batting turns and ordered-base run scoring.",
+      "difference": "The WBSC fast-pitch code uses a seven-inning regulation game. The sampled standard baseball code uses nine.",
+      "evidenceRefs": [
+        "atlas-dossier-baseball.md",
+        "atlas-dossier-fast-pitch-softball.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-28",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "base-runners-and-outs/bounded-factual-overlay-20261228",
+        "sources": [
+          {
+            "url": "https://mktg.mlbstatic.com/mlb/official-information/2026-official-baseball-rules.pdf",
+            "edition": "Official Baseball Rules, 2026 Edition",
+            "locator": "Definitions: INNING; 5.08(a); 7.01(a)"
+          },
+          {
+            "url": "https://static.wbsc.org/uploads/federations/0/cms/documents/155d2e6c-3f40-07f0-ed40-35113c1a4758.pdf",
+            "edition": "Official Rules of Softball Fast Pitch 2026–2029, released December 2025",
+            "locator": "1.1.5; 1.2.1; 1.2.5"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-6499a6369ed23b93",
+            "toCandidateId": "WIKI-6205a7de4ea2381c",
+            "readerUse": "For an explicit request to compare baseball's innings, outs and runners with another code, explain the fast-pitch seven-inning framework.",
+            "transferLimit": "No promise of shorter viewing time, familiar pitch mechanics, identical equipment or same broadcaster."
+          },
+          {
+            "fromCandidateId": "WIKI-6205a7de4ea2381c",
+            "toCandidateId": "WIKI-6499a6369ed23b93",
+            "readerUse": "For an explicit fast-pitch follower asking about baseball, use runs and outs as an entry point and explain the nine-inning regulation structure.",
+            "transferLimit": "Do not infer enthusiasm for longer games, MLB specifically, or every baseball/softball variant."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "batting-innings",
+      "subjects": [
+        "WIKI-19cf6ecd6aedee8a",
+        "WIKI-6205a7de4ea2381c"
+      ],
+      "sharedTrait": "Cricket and fast-pitch softball both distinguish batting from fielding sides, while their innings and run-scoring structures differ.",
+      "difference": "The sports count batting turns and runs differently. Fast-pitch uses bases and cricket uses wickets.",
+      "evidenceRefs": [
+        "atlas-dossier-cricket.md",
+        "atlas-dossier-fast-pitch-softball.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-28",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "batting-innings/bounded-factual-overlay-20261228",
+        "sources": [
+          {
+            "url": "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf",
+            "edition": "2017 Code, 4th Edition 2026, preface dated 1 October 2026",
+            "locator": "13.1–13.3; 18.1"
+          },
+          {
+            "url": "https://static.wbsc.org/uploads/federations/0/cms/documents/155d2e6c-3f40-07f0-ed40-35113c1a4758.pdf",
+            "edition": "Official Rules of Softball Fast Pitch 2026–2029, released December 2025",
+            "locator": "1.1.2; 1.1.4–1.1.6; 1.2.5"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-19cf6ecd6aedee8a",
+            "toCandidateId": "WIKI-6205a7de4ea2381c",
+            "readerUse": "For an explicit interest in comparing batting-side run accumulation, introduce softball's outs and base-running vocabulary.",
+            "transferLimit": "Do not map cricket innings to softball innings or overs to outs. Test, ODI and T20 preferences remain unspecified."
+          },
+          {
+            "fromCandidateId": "WIKI-6205a7de4ea2381c",
+            "toCandidateId": "WIKI-19cf6ecd6aedee8a",
+            "readerUse": "For a softball follower asking how cricket scoring works, contrast the base circuit with wickets, boundaries and the chosen innings agreement.",
+            "transferLimit": "A guide must select a cricket format before making scheduling or duration claims. No assumed appeal of multi-day play."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "territory-with-ball-in-hand",
+      "subjects": [
+        "WIKI-07aa74b318236cdb",
+        "WIKI-c889e06a36c540ce"
+      ],
+      "sharedTrait": "Rugby union and NFL football both let a ball carrier gain territory by running.",
+      "difference": "Union play has its own phase rules and requires grounding for the standard try. The NFL uses downs and a different touchdown test.",
+      "evidenceRefs": [
+        "atlas-dossier-rugby-union.md",
+        "atlas-dossier-american-football.md",
+        "atlas-affinity-primary-rules-20261227.md"
+      ]
+    },
+    {
+      "id": "union-variants",
+      "subjects": [
+        "WIKI-07aa74b318236cdb",
+        "WIKI-619125542e79c032"
+      ],
+      "sharedTrait": "Sevens uses the rugby union law framework with explicit changes to team numbers, match time and scoring procedures.",
+      "difference": "Sevens uses smaller teams and shorter matches. Use the specific competition format for restarts and timing.",
+      "evidenceRefs": [
+        "atlas-dossier-rugby-union.md",
+        "atlas-dossier-rugby-sevens.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-28",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "union-variants/bounded-factual-overlay-20261228",
+        "sources": [
+          {
+            "url": "https://passport.world.rugby/laws-of-the-game/laws-by-number/3-team/",
+            "edition": null,
+            "locator": "3.1–3.2"
+          },
+          {
+            "url": "https://passport.world.rugby/laws-of-the-game/variations-7s-10s-u19-game-on/sevens/3-team/",
+            "edition": null,
+            "locator": "3.1 replacement"
+          },
+          {
+            "url": "https://passport.world.rugby/laws-of-the-game/variations-7s-10s-u19-game-on/sevens/5-time/",
+            "edition": null,
+            "locator": "5.1–5.2 replacements"
+          },
+          {
+            "url": "https://passport.world.rugby/laws-of-the-game/variations-7s-10s-u19-game-on/sevens/8-scoring/",
+            "edition": null,
+            "locator": "8.7, 8.8(c), 8.30"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-07aa74b318236cdb",
+            "toCandidateId": "WIKI-619125542e79c032",
+            "readerUse": "For an explicit union follower asking for a smaller-team comparison, identify sevens and explain its separate law variations.",
+            "transferLimit": "No identical restarts, conversions, competition schedule or league-style tackle count. A shorter regulation match does not prove a shorter whole tournament session."
+          },
+          {
+            "fromCandidateId": "WIKI-619125542e79c032",
+            "toCandidateId": "WIKI-07aa74b318236cdb",
+            "readerUse": "For a sevens follower asking about fifteen-a-side union, compare the base law framework and changed team/time context.",
+            "transferLimit": "Do not infer preference for longer match structure or apply sevens substitution/conversion conditions to XV."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "goals-and-possession",
+      "subjects": [
+        "WIKI-e992efb245e402b6",
+        "WIKI-0ad3b111d17d2a3e"
+      ],
+      "sharedTrait": "Outdoor horse polo and standard water polo each give spectators a simple idea to follow as teams contest possession and try to score goals.",
+      "difference": "The Argentine outdoor polo example has four players on horseback per side. Standard water polo has seven starters per side in a pool. They use different equipment, phases and possession rules.",
+      "evidenceRefs": [
+        "atlas-dossier-horse-polo.md",
+        "atlas-dossier-water-polo.md",
+        "atlas-affinity-primary-rules-20261227.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-28",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "goals-and-possession/rules-and-direction-20261228",
+        "sources": [
+          {
+            "url": "https://aapolo.com/bundles/web/files/Reglamento_Liga_Federal_2026.pdf",
+            "edition": "February2026, expressly for2026 application",
+            "locator": "IV.5, PDFpage3"
+          },
+          {
+            "url": "https://www.aapolo.com/noticias/detalle/9158",
+            "edition": "Spring2026 amendments, dated5October2026, immediate application to Argentina tournaments"
+          },
+          {
+            "url": "https://resources.fina.org/fina/document/2026/11/26/a63658dd-6078-4ef8-ab2a-2da081347f6b/_2026-11-26_World-Aquatics_CR.pdf",
+            "edition": "In force November2026, official index updated26November2026"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-e992efb245e402b6",
+            "toCandidateId": "WIKI-0ad3b111d17d2a3e",
+            "readerUse": "For a field-polo follower who asks for another team-goal comparison, introduce standard water polo through possession, attempts and the displayed clock. Explain seven aquatic starters before following an event.",
+            "transferLimit": [
+              "Mounted movement, mallet use and outdoor chukker/restart rules.",
+              "Four-player team structure or Argentine goal-post boundary rule.",
+              "Any country's broadcaster, subscription, replay or image permissions."
+            ]
+          },
+          {
+            "fromCandidateId": "WIKI-0ad3b111d17d2a3e",
+            "toCandidateId": "WIKI-e992efb245e402b6",
+            "readerUse": "For a water-polo follower requesting an equestrian contrast, use the Argentine four-player outdoor example to follow team possession and goal attempts. Identify mounted mallet play and the selected jurisdiction before discussing its clock and restarts.",
+            "transferLimit": [
+              "Aquatic goalkeeper role, swimming context,28-second possession or18-second rebound reset.",
+              "Water Polo4s or arena polo format assumptions.",
+              "Rules from one edition into a differently governed championship."
+            ]
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "net-rallies",
+      "subjects": [
+        "WIKI-25d274acb87f7e2d",
+        "WIKI-01e756bd3e32037d"
+      ],
+      "sharedTrait": "Indoor and beach volleyball each limit return contacts, with a crucial difference in how a blocking touch counts.",
+      "difference": "The sampled indoor game has six players per side. Beach doubles has two and counts a block within its team contacts.",
+      "evidenceRefs": [
+        "atlas-dossier-volleyball.md",
+        "atlas-dossier-beach-volleyball.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-28",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "net-rallies/bounded-factual-overlay-20261228",
+        "sources": [
+          {
+            "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+            "edition": "Official Volleyball Rules 2025–2028, English v05, linked by official current-edition index",
+            "locator": "7.3.1; 9.1; 14.4.1"
+          },
+          {
+            "url": "https://www.fivb.com/wp-content/uploads/2025/02/FIVB-BeachVolleyball_Rules2025_2028-EN-v01.pdf",
+            "edition": "Official Beach Volleyball Rules 2025–2028, English v01, implementation 1 January 2025",
+            "locator": "4.1.1; 9.1; 14.4.1"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-25d274acb87f7e2d",
+            "toCandidateId": "WIKI-01e756bd3e32037d",
+            "readerUse": "For an indoor follower requesting a two-player rally comparison, highlight beach contact counting before explaining individual events.",
+            "transferLimit": "Do not carry indoor block exemption, six-player roles, rotations or broadcaster entitlement into beach."
+          },
+          {
+            "fromCandidateId": "WIKI-01e756bd3e32037d",
+            "toCandidateId": "WIKI-25d274acb87f7e2d",
+            "readerUse": "For a beach follower asking about the six-player code, use the familiar rally idea and point out the indoor block exemption.",
+            "transferLimit": "No assumed preference for indoor specialist roles, same set formats, atmosphere or viewing access."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "serve-and-return",
+      "subjects": [
+        "WIKI-1c84d0a8afe07d0a",
+        "WIKI-010715adb1429358"
+      ],
+      "sharedTrait": "Tennis and table tennis both start points with a serve and use rallies over a net.",
+      "difference": "Table tennis uses a table and an 11-point standard game. The tennis example uses court-based points, games and sets.",
+      "evidenceRefs": [
+        "atlas-dossier-tennis.md",
+        "atlas-dossier-table-tennis.md"
+      ]
+    },
+    {
+      "id": "timed-ice-ovals",
+      "subjects": [
+        "WIKI-91acd03278d78862",
+        "WIKI-2f99beaeaf650492"
+      ],
+      "sharedTrait": "Long-track and short-track speed skating are both ice-oval racing disciplines.",
+      "difference": "Typical long-track pairs are timed on a 400 m oval. Short track races in packs on a 111.12 m oval.",
+      "evidenceRefs": [
+        "atlas-dossier-long-track-speed-skating.md",
+        "atlas-dossier-short-track-speed-skating.md"
+      ]
+    },
+    {
+      "id": "aggregate-sliding-time",
+      "subjects": [
+        "WIKI-4f316e332d1d50de",
+        "WIKI-f145f2970ec265e2"
+      ],
+      "sharedTrait": "Artificial-track luge and bobsleigh compare timed runs on an ice course.",
+      "difference": "A singles luge athlete races feet first. A two-person bobsleigh uses a crew and a steerable sled.",
+      "evidenceRefs": [
+        "atlas-dossier-luge.md",
+        "atlas-dossier-bobsleigh.md"
+      ]
+    },
+    {
+      "id": "combined-event-score",
+      "subjects": [
+        "WIKI-e114aa284aaf594c",
+        "WIKI-a97f41652f586c92"
+      ],
+      "sharedTrait": "The sampled outdoor decathlon and heptathlon both combine running, jumps and throws into one points total.",
+      "difference": "The senior men's outdoor decathlon contains ten events. The senior women's outdoor heptathlon contains seven.",
+      "evidenceRefs": [
+        "atlas-dossier-decathlon.md",
+        "atlas-dossier-heptathlon.md"
+      ]
+    },
+    {
+      "id": "sticks-goals-and-line-changes",
+      "subjects": [
+        "WIKI-e9bf4f98fc5069be",
+        "WIKI-5fe4cefad980fa90"
+      ],
+      "sharedTrait": "Both codes use teams with sticks, goals and a goalkeeper, and permit substitutions during play.",
+      "difference": "In the sampled NHL rules the game is played on ice with a puck. Standard floorball uses shoes and a perforated ball on an indoor court.",
+      "evidenceRefs": [
+        "atlas-dossier-ice-hockey.md",
+        "atlas-dossier-floorball.md",
+        "atlas-affinity-shortlist.md"
+      ]
+    },
+    {
+      "id": "front-wall-rallies",
+      "subjects": [
+        "WIKI-b9dcaca59f5921b4",
+        "WIKI-4ec15f01d0c9e88a"
+      ],
+      "sharedTrait": "IRF racquetball and World Squash singles both require a valid rally return to reach the front wall.",
+      "difference": "A squash return must clear the tin and stay below the outer line. The IRF identifies the ceiling as part of the playable court during racquetball rallies.",
+      "evidenceRefs": [
+        "atlas-dossier-racquetball.md",
+        "atlas-dossier-squash.md",
+        "atlas-affinity-shortlist.md"
+      ]
+    },
+    {
+      "id": "fencing-point-scoring",
+      "subjects": [
+        "WIKI-271b568bc96b989c",
+        "WIKI-df3ed551f1d3dba1"
+      ],
+      "sharedTrait": "Foil and épée use the point and an electrical scoring system on a fencing strip.",
+      "difference": "Foil uses a defined torso target and priority. Épée permits touches across the body and can register a double hit under its timing rule.",
+      "evidenceRefs": [
+        "atlas-dossier-foil.md",
+        "atlas-dossier-epee.md",
+        "atlas-affinity-shortlist.md"
+      ]
+    },
+    {
+      "id": "rink-invasion-ringette",
+      "subjects": [
+        "WIKI-e9bf4f98fc5069be",
+        "WIKI-28427e0c3d46c177"
+      ],
+      "sharedTrait": "Ice hockey and ringette use skates and sticks to attack an opposing goal on a rink.",
+      "difference": "Ringette uses a rubber ring and requires a pass across the blue line. Ice hockey uses a puck and has its own offside rule.",
+      "evidenceRefs": [
+        "atlas-dossier-ice-hockey.md",
+        "atlas-dossier-ringette.md",
+        "atlas-affinity-shortlist.md"
+      ]
+    },
+    {
+      "id": "court-scoring-netball",
+      "subjects": [
+        "WIKI-5e520dc614e1f16e",
+        "WIKI-dd64f2957b1f08ac"
+      ],
+      "sharedTrait": "Basketball and netball involve team passing and shooting through an elevated ring.",
+      "difference": "Netball restricts goal attempts to the two designated shooting positions inside the circle. In FIBA basketball, any player can score and dribbling can advance the ball.",
+      "evidenceRefs": [
+        "atlas-dossier-basketball.md",
+        "atlas-dossier-netball.md",
+        "atlas-affinity-shortlist.md"
+      ]
+    },
+    {
+      "id": "rink-boards-and-transition",
+      "subjects": [
+        "WIKI-e9bf4f98fc5069be",
+        "WIKI-2f010d52fa99a8af"
+      ],
+      "sharedTrait": "Both forms use a boarded arena, a goal crease and fast changes between attack and defense.",
+      "difference": "Ice hockey players skate and move a puck with a flat stick. Box lacrosse uses running, a pocketed stick and a 30-second possession clock in the NLL.",
+      "evidenceRefs": [
+        "atlas-dossier-ice-hockey.md",
+        "atlas-dossier-box-lacrosse.md"
+      ]
+    },
+    {
+      "id": "two-basket-possessions",
+      "subjects": [
+        "WIKI-5e520dc614e1f16e",
+        "WIKI-031b5b4e81515f07"
+      ],
+      "sharedTrait": "Both documented formats organize team possessions around two elevated baskets.",
+      "difference": "The Skate Basket code requires roller skates. Standard basketball uses an unskated court, with its own movement and possession rules.",
+      "evidenceRefs": [
+        "atlas-dossier-basketball.md",
+        "atlas-dossier-roller-basketball.md"
+      ]
+    },
+    {
+      "id": "skates-sticks-and-goals",
+      "subjects": [
+        "WIKI-291d2aacc4ba8b2d",
+        "WIKI-e78cc21e95537908"
+      ],
+      "sharedTrait": "Players skate with sticks and score by moving a ball into a goal.",
+      "difference": "Full-field bandy uses a large ice field. Rinkball uses a rink with smaller playing dimensions and a different rule code.",
+      "evidenceRefs": [
+        "atlas-dossier-bandy.md",
+        "atlas-dossier-rinkball.md"
+      ]
+    },
+    {
+      "id": "timed-courses-on-snow",
+      "subjects": [
+        "WIKI-30e05b72d16d4975",
+        "WIKI-e4465a6e0087775c"
+      ],
+      "sharedTrait": "Both reward endurance over marked snow courses where terrain and conditions affect racing.",
+      "difference": "Snowshoe racers run on snowshoes. Cross-country skiers glide with skis and use events defined by skiing techniques and distances.",
+      "evidenceRefs": [
+        "atlas-dossier-snowshoe-running.md",
+        "atlas-dossier-cross-country-skiing.md",
+        "atlas-wssf-ciaspolada-2027-bundle.json",
+        "atlas-fis-cross-country-engadin-2027-bundle.json"
+      ]
+    },
+    {
+      "id": "passes-to-an-elevated-basket",
+      "subjects": [
+        "WIKI-8f861f14d3a4ed8c",
+        "WIKI-dd64f2957b1f08ac"
+      ],
+      "sharedTrait": "Both use team passing and off-ball movement to create a clear shot at an elevated target.",
+      "difference": "Indoor korfball players rotate attack and defence after two goals. In standard netball, the Goal Shooter and Goal Attack score from inside their goal circle.",
+      "evidenceRefs": [
+        "atlas-dossier-korfball.md",
+        "atlas-dossier-netball.md",
+        "atlas-netherlands-korfbal-league-round8-2027-bundle.json"
+      ]
+    },
+    {
+      "id": "returning-the-ball-across-a-net",
+      "subjects": [
+        "WIKI-25d274acb87f7e2d",
+        "WIKI-57f659b92af23d55"
+      ],
+      "sharedTrait": "Both use team coordination to return a ball across a net where the opposing side cannot keep the rally alive.",
+      "difference": "The Nigerian school Loofball code uses catches and passes before return. Standard indoor volleyball uses contacts without catching or throwing the ball.",
+      "evidenceRefs": [
+        "atlas-dossier-loofball.md",
+        "atlas-dossier-volleyball.md"
+      ]
+    },
+    {
+      "id": "running-between-wickets-under-pressure",
+      "subjects": [
+        "WIKI-19cf6ecd6aedee8a",
+        "WIKI-a6ceb6de77530093"
+      ],
+      "sharedTrait": "Calling and judging a quick run between wickets before a fielder can break the stumps.",
+      "difference": "Indoor wickets change the total but do not end the pair’s batting turn. Do not carry outdoor dismissal progression or boundary scoring across.",
+      "evidenceRefs": [
+        "atlas-dossier-cricket.md",
+        "atlas-dossier-indoor-cricket.md"
+      ],
+      "firstWatchDirection": "Outdoor Twenty20 cricket → WICF indoor cricket",
+      "beginnerCue": "Follow the same pair for four overs and watch the team total drop by five when one batter is dismissed. Both batters stay for the allocation.",
+      "ruleReferences": [
+        {
+          "sport": "Outdoor women’s franchise T20",
+          "edition": "TATA WPL 2026 Match Playing Conditions",
+          "locator": "1.1, 13.5, 13.6.1.1, 18.1.1",
+          "fact": "Eleven players per side, one innings of up to 20 overs, and batters score a completed run by crossing and making their ground at the opposite ends. An innings may finish earlier, including when all out.",
+          "url": "https://www.wplt20.com/cms/files/vnnp2s7xqnss/5YGfBzHF1A043i9SJnZY3U/19c28d4f6f530b4f7700616b4a945212/TATA_WPL_2026_Playing_Conditions.pdf"
+        },
+        {
+          "sport": "WICF-endorsed eight-a-side indoor cricket",
+          "edition": "Australian Indoor Cricket official rules, WICF-endorsed",
+          "locator": "Rule 2(B), (H)–(K); Batting & Scoring and Fielding sections",
+          "fact": "Sixteen overs per innings with four four-over batting pairs. A dismissal deducts five runs and the pair keeps batting. Net contacts can add bonus runs to completed running, under the net-zone rules.",
+          "url": "https://indoorcricket.au/official-rules/"
+        }
+      ],
+      "januaryEvidence": [
+        {
+          "date": "2027-01-14",
+          "label": "Royal Challengers Bengaluru vs Mumbai Indians, WPL opener",
+          "status": "Official edition/match clock, 19:30 IST / 14:00 UTC. The exact rule comparator is dated 2026; January 2027 competition-specific amendments remain unverified. No January WICF fixture required for the directional playing guide.",
+          "url": "https://www.wplt20.com/matches/10514d40-cdf3-41f5-8953-0e5872418d14/royal-challengers-bengaluru-women-vs-mumbai-indians-women"
+        }
+      ]
+    },
+    {
+      "id": "measuring-a-draw-to-target",
+      "subjects": [
+        "WIKI-5a50601319465f75",
+        "WIKI-346b81b9aaf2e64a"
+      ],
+      "sharedTrait": "Judging line and delivery weight so a piece stops close to the scoring target.",
+      "difference": "Curling measures eligible stones against the fixed tee and permits regulated sweeping. In bowls the biased delivery is measured against the jack, which can be displaced during play.",
+      "evidenceRefs": [
+        "atlas-dossier-curling.md",
+        "atlas-dossier-bowls.md"
+      ],
+      "firstWatchDirection": "Four-player curling → indoor flat-green bowls",
+      "beginnerCue": "When an end finishes, find the opponent’s nearest bowl to the jack. Count only the winning side’s bowls inside that distance.",
+      "ruleReferences": [
+        {
+          "sport": "Four-player curling",
+          "edition": "World Curling Rules of Curling, September 2026",
+          "locator": "R8 and R12(b)",
+          "fact": "An eligible stone must lie in or touch the house. One point counts for each of one team’s eligible stones closer to the tee than the nearest opposition stone; R8 regulates brushing in play.",
+          "url": "https://worldcurling.org/wp-content/uploads/2026/10/Rules-of-Curling-2026.pdf#page=19"
+        },
+        {
+          "sport": "Flat-green bowls",
+          "edition": "World Bowls Crystal Mark Fourth Edition",
+          "locator": "Definitions D.2 (Bias); Law 22.1 (The shot)",
+          "fact": "A shot counts for each bowl closer to the jack than the nearest opposing bowl. The bowl’s shape supplies its bias, producing a curved line.",
+          "url": "https://www.worldbowls.com/wp-content/uploads/2023/05/Laws_of_the_Sport_Fourth_Edition.pdf#page=20"
+        }
+      ],
+      "januaryEvidence": [
+        {
+          "dateWindow": [
+            "2027-01-02",
+            "2027-01-08"
+          ],
+          "label": "Newfoundland and Labrador provincial four-player curling championships",
+          "status": "Provincial calendar event window. No in-market rights inference.",
+          "url": "https://curlingnl.ca/scoreboard/"
+        },
+        {
+          "dateWindow": [
+            "2027-01-08",
+            "2027-01-24"
+          ],
+          "label": "World Bowls Tour World Indoor Bowls Championships at Potters",
+          "status": "Organizer edition anchor. Match set format depends on event conditions.",
+          "url": "https://www.pottersresorts.com/world-bowls/schedule/",
+          "fixture": {
+            "label": "Open Pairs preliminary A",
+            "start": "2027-01-08T09:30:00Z",
+            "printedCode": "PPA"
+          }
+        }
+      ]
+    },
+    {
+      "id": "creating-a-shot-with-stick-passes",
+      "subjects": [
+        "WIKI-247c8c6d233dbfa4",
+        "WIKI-7bd09a605a574bca"
+      ],
+      "sharedTrait": "Using a stick pass to move a defender and open a shooting lane for a teammate.",
+      "difference": "The outdoor attacking-circle condition does not apply to a valid open-play shot in quad rink hockey. The playing surface and normal team size also change.",
+      "evidenceRefs": [
+        "atlas-dossier-field-hockey.md",
+        "atlas-dossier-quad-hockey.md"
+      ],
+      "firstWatchDirection": "Outdoor field hockey → quad rink hockey",
+      "beginnerCue": "Watch the attacker without the ball on the far side. See how a lateral pass changes the goalkeeper’s angle, then spot a legal rink shot taken before the attacker reaches the penalty area.",
+      "ruleReferences": [
+        {
+          "sport": "FIH outdoor field hockey",
+          "edition": "Rules of Hockey 2027, effective at international level 1 November 2026",
+          "locator": "2.1, 8.1 and 9.5",
+          "fact": "At most 11 players per side on the field. To score under standard field rules an attacker must play the ball inside the circle and it must stay in the circle until crossing the goal line.",
+          "url": "https://www.fih.hockey/static-assets/pdf/02_2026-11-10_fih_rules_of_hockey_2027_clean.pdf#page=29"
+        },
+        {
+          "sport": "World Skate quad rink hockey",
+          "edition": "World Skate Official Regulations English 2023, read alongside the WSE Champions League Women 2026–27 Rulebook",
+          "locator": "Articles 2.2, 6.1, 7.1 and 7.2(a)",
+          "fact": "Normal on-rink team is one goalkeeper and four rink players on skates. A legal open-play shot can score from anywhere on the rink, subject to the normal goal-validity requirements.",
+          "url": "https://www.worldskate.org/rink-hockey/about/regulations.html?download=6058%3Arink-hockey-official-regulation-2023-english-version",
+          "competitionRulebook": "https://europe.worldskate.org/wp-content/uploads/WSE00012026_Womens_WSE_Champions_League.pdf"
+        }
+      ],
+      "januaryEvidence": [
+        {
+          "date": "2027-01-03",
+          "label": "Hockey India League opening window, Mohali",
+          "status": "Domestic fixture anchor only. This comparison states international FIH rules and does not establish adoption of every rule by HIL.",
+          "url": "https://hockeyindialeague.com/index.php/news/mohali-to-host-hero-hockey-india-league-2027-from-january-3-to-24-fixtures-announced"
+        },
+        {
+          "date": "2027-01-16",
+          "label": "WSE Champions League Women matchday 3",
+          "status": "Use Generali HC Palau–Benfica as a supported round example. The other fixture with a conflicting opponent is excluded.",
+          "url": "https://europe.worldskate.org/benfica-and-vila-sana-remain-the-two-leaders/"
+        }
+      ]
+    },
+    {
+      "id": "how-a-telemark-landing-is-scored",
+      "subjects": [
+        "WIKI-4f8d2e24f6cfe565",
+        "WIKI-ad936b9bf02c988b"
+      ],
+      "sharedTrait": "A judged Telemark landing after a jump affects the result.",
+      "difference": "The Otepää Nordic combined Elimination Race subtracts jump distance for a missed landing. Telemark Classic adds time to the timed run for its landing infringement.",
+      "evidenceRefs": [
+        "atlas-dossier-nordic-combined.md",
+        "atlas-dossier-telemark-skiing.md"
+      ],
+      "firstWatchDirection": "Nordic combined → Telemark skiing",
+      "beginnerCue": "Look for one foot forward at landing. Compare how the judge’s call changes a jump distance at Otepää and the race clock in Telemark Classic.",
+      "ruleReferences": [
+        {
+          "sport": "FIS Nordic combined",
+          "edition": "Otepää World Cup Elimination Race, announced 14 December 2026",
+          "locator": "A new approach to ski jumping",
+          "fact": "Judges record the Telemark landing. A missed landing reduces jump distance by five metres. This applies to the Elimination Race format.",
+          "url": "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae"
+        },
+        {
+          "sport": "FIS Telemark skiing",
+          "edition": "Telemark ICR 2026/2027",
+          "locator": "1711.1.1–1711.1.2",
+          "fact": "A missed Telemark landing carries a one-second time penalty. Parallel ski contact is permitted with an immediate continuous transition into the stance.",
+          "url": "https://assets.fis-ski.com/f/252177/x/d0f5d0554e/icr-telemark-rules-2026_tm_spring-version_clean.pdf#page=16"
+        }
+      ],
+      "januaryEvidence": [
+        {
+          "date": "2027-01-17",
+          "label": "Otepää Nordic combined Elimination Race debut",
+          "status": "FIS announces a new competition format for both fields. The organizer publishes one combined ski-phase block.",
+          "url": "https://www.owc.ee/en/NC2026/spectators26"
+        }
+      ]
+    },
+    {
+      "id": "handball-rules-court-to-sand",
+      "subjects": [
+        "WIKI-8f3fdc8081bc49b8",
+        "WIKI-76d7c28a2a81af6f"
+      ],
+      "sharedTrait": "Both IHF formats use a specialist goalkeeper area, transition play and attacks on the opposing goal.",
+      "difference": "Indoor uses seven players and an aggregate match score. Beach uses four players on court, two separately scored periods and some two-point goals.",
+      "evidenceRefs": [
+        "atlas-dossier-indoor-handball.md",
+        "atlas-dossier-beach-handball.md"
+      ],
+      "firstWatchDirection": "Indoor handball to Beach handball",
+      "beginnerCue": "Notice when the scoreboard resets for the second beach period and how a split leads to a shoot-out.",
+      "ruleReferences": [
+        {
+          "sport": "IHF indoor handball",
+          "edition": "IHF indoor rules, 2025",
+          "locator": "Rule 4 and playing time",
+          "fact": "Seven players on court per side and a single match score.",
+          "url": "https://www.ihf.info/sites/default/files/2025-07/09A%20-%20Rules%20of%20the%20Game_Indoor%20Handball_E.pdf"
+        },
+        {
+          "sport": "IHF beach handball",
+          "edition": "IHF beach rules, 2026",
+          "locator": "Rules 2, 4 and 9",
+          "fact": "Four players on court and separately scored periods. Certain goals count for two points.",
+          "url": "https://www.ihf.info/sites/default/files/2026-02/09B%20-%20Rules%20of%20the%20Game_Beach%20Handball_E.pdf"
+        }
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "handball-rules-court-to-sand/governing-rules-20261230",
+        "sources": [
+          {
+            "url": "https://www.ihf.info/sites/default/files/2025-07/09A%20-%20Rules%20of%20the%20Game_Indoor%20Handball_E.pdf",
+            "edition": "IHF indoor rules, 2025",
+            "locator": "Rules 2, 4 and 9"
+          },
+          {
+            "url": "https://www.ihf.info/sites/default/files/2026-02/09B%20-%20Rules%20of%20the%20Game_Beach%20Handball_E.pdf",
+            "edition": "IHF beach rules, 2026",
+            "locator": "Rules 2, 4 and 9"
+          },
+          {
+            "url": "https://www.ihf.info/sites/default/files/competitions/95941d05-5522-437c-8d32-b950fd0e6fb4/pdf/72OMR.PDF",
+            "edition": "Zagreb 2026 women’s final",
+            "locator": "First and second periods and shoot-out"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-8f3fdc8081bc49b8",
+            "toCandidateId": "WIKI-76d7c28a2a81af6f",
+            "readerUse": "Watch the transition and see the second period start from zero.",
+            "transferLimit": "Two periods score independently. A split produces a shoot-out and certain goals count for two points."
+          },
+          {
+            "fromCandidateId": "WIKI-76d7c28a2a81af6f",
+            "toCandidateId": "WIKI-8f3fdc8081bc49b8",
+            "readerUse": "Follow the goalkeeper area and a counterattack, then read the running total across both halves.",
+            "transferLimit": "Indoor uses seven players on court and an aggregate match score."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "defending-an-audible-ball",
+      "subjects": [
+        "WIKI-c561ab3c6c7dad36",
+        "WIKI-1094bf09d143eabf"
+      ],
+      "sharedTrait": "Three defenders listen for an audible ball and cover the width between goalposts.",
+      "difference": "Current IBSA Goalball describes tactile court lines and two twelve-minute halves. FISPIC Torball uses orientation mats and three suspended cords with two five-minute halves.",
+      "evidenceRefs": [
+        "atlas-dossier-goalball.md",
+        "atlas-dossier-torball.md"
+      ],
+      "firstWatchDirection": "Goalball to Torball",
+      "beginnerCue": "Follow how each defender locates a lane. In Torball, the shot must pass beneath all three cords before it reaches the opposite end.",
+      "ruleReferences": [
+        {
+          "sport": "Goalball",
+          "edition": "Current IBSA overview",
+          "locator": "Sound, Touch and Eyeshades and How Goalball is Played",
+          "fact": "Three on-court players use tactile court markings and an audible ball. Regulation has two twelve-minute halves.",
+          "url": "https://ibsasport.org/goalball"
+        },
+        {
+          "sport": "Torball",
+          "edition": "FISPIC September 2026 revision",
+          "locator": "Sections 0.1, 1.2.3 and 5.1.1",
+          "fact": "The audible ball travels under three cords. Orientation mats and five-minute halves are part of the rules.",
+          "url": "https://fispic.it/wp-content/uploads/2026/09/Regolamento-Tecnico-Torball.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "wheelchair-court-spacing",
+      "subjects": [
+        "WIKI-4a6bd17b156e2eac",
+        "WIKI-b8581d3ae5663fce"
+      ],
+      "sharedTrait": "Wheelchair basketball and wheelchair rugby use chair positioning to open and close passing lanes on an indoor court.",
+      "difference": "Wheelchair basketball scores through a raised basket, while wheelchair rugby scores through controlled goal-line crossing. Use each code’s separate classification rules.",
+      "evidenceRefs": [
+        "atlas-dossier-wheelchair-basketball.md",
+        "atlas-dossier-wheelchair-rugby.md"
+      ]
+    },
+    {
+      "id": "puck-control-on-ice",
+      "subjects": [
+        "WIKI-e9bf4f98fc5069be",
+        "WIKI-c56b47ea4602fb31"
+      ],
+      "sharedTrait": "Ice hockey and Para ice hockey share puck possession, goals, faceoffs and special-team situations.",
+      "difference": "Para ice hockey uses a sledge and two short sticks that serve propulsion and puck control. Equipment and classification follow its own rules.",
+      "evidenceRefs": [
+        "atlas-dossier-ice-hockey.md",
+        "atlas-dossier-sledge-hockey.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-29",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "puck-control-on-ice/bounded-factual-overlay-20261229",
+        "sources": [
+          {
+            "url": "https://blob.iihf.com/iihf-media/iihfmvc/media/downloads/rule%20book/2026-27_iihf_rule_book.pdf#page=134",
+            "edition": "IIHF Official Rule Book 2026–27",
+            "locator": "Section 10, start of game and periods"
+          },
+          {
+            "url": "https://www.paralympic.org/ice-hockey/about",
+            "edition": "World Para Ice Hockey sport guide",
+            "locator": "Equipment and regulation periods"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-e9bf4f98fc5069be",
+            "toCandidateId": "WIKI-c56b47ea4602fb31",
+            "readerUse": "Start with the puck, goal crease and faceoffs familiar to hockey viewers, then introduce the sledge and two sticks.",
+            "transferLimit": "The sampled Para format uses three 15-minute regulation periods and separate equipment and classification rules."
+          },
+          {
+            "fromCandidateId": "WIKI-c56b47ea4602fb31",
+            "toCandidateId": "WIKI-e9bf4f98fc5069be",
+            "readerUse": "Follow the familiar sequence from faceoff to puck possession and scoring chances.",
+            "transferLimit": "The sampled IIHF format uses three 20-minute regulation periods. Overtime and other details depend on the competition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "alpine-gates-and-timing",
+      "subjects": [
+        "WIKI-c3d70cacd8981791",
+        "WIKI-73e25932633ad0fc"
+      ],
+      "sharedTrait": "Alpine and Para alpine athletes race timed downhill, slalom and giant slalom courses through gates.",
+      "difference": "Para categories use sport-class factors and separate rules for guides and equipment. Compare times within the precise race and class scope.",
+      "evidenceRefs": [
+        "atlas-dossier-alpine-skiing.md",
+        "atlas-dossier-para-alpine-skiing.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-29",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "alpine-gates-and-timing/bounded-factual-overlay-20261229",
+        "sources": [
+          {
+            "url": "https://assets.fis-ski.com/f/252177/x/aaa441df78/icr-17-11-2026.pdf#page=66",
+            "edition": "FIS Alpine ICR, November 2026",
+            "locator": "615.1, finish, gates and timing"
+          },
+          {
+            "url": "https://assets.fis-ski.com/f/252177/x/2060238961/2026_07_01-fis-para-alpine-rules-and-regulations_v2_clean.pdf#page=54",
+            "edition": "FIS Para Alpine ICR, November 2026",
+            "locator": "407.3, ranking by factored time"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-c3d70cacd8981791",
+            "toCandidateId": "WIKI-73e25932633ad0fc",
+            "readerUse": "Show Alpine viewers both the net and factored times in a Para alpine result.",
+            "transferLimit": "Factored time depends on sport class and event. Guide and equipment rules are specific to Para alpine."
+          },
+          {
+            "fromCandidateId": "WIKI-73e25932633ad0fc",
+            "toCandidateId": "WIKI-c3d70cacd8981791",
+            "readerUse": "Connect downhill, slalom and giant slalom through the shared goal of carrying speed through a timed course.",
+            "transferLimit": "Each event has its own timing and sanctioning rules. Raw clocks from separate events are not a shared ranking."
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-aerial-link-up",
+      "subjects": [
+        "WIKI-69f692c2632633d2",
+        "WIKI-8d7cbd8e5dc40fc6"
+      ],
+      "sharedTrait": "Association football and Freeflyball use feet and head to control the ball and build attacking passes.",
+      "difference": "The observed Freeflyball exhibition used a raised goal, indoor court scoring zones and a possession clock. Association football uses its own field and goal-scoring structure.",
+      "evidenceRefs": [
+        "atlas-dossier-association-football.md",
+        "atlas-dossier-freeflyball.md"
+      ]
+    },
+    {
+      "id": "footvolley-aerial-control",
+      "subjects": [
+        "WIKI-b6790bf05d087eb3",
+        "WIKI-8d7cbd8e5dc40fc6"
+      ],
+      "sharedTrait": "Footvolley and Freeflyball both emphasize aerial ball control through the feet and head.",
+      "difference": "Footvolley sends the ball across a net. Freeflyball links passes to a raised goal on a marked court.",
+      "evidenceRefs": [
+        "atlas-dossier-footvolley.md",
+        "atlas-dossier-freeflyball.md"
+      ]
+    },
+    {
+      "id": "court-possession-and-distance",
+      "subjects": [
+        "WIKI-5e520dc614e1f16e",
+        "WIKI-8d7cbd8e5dc40fc6"
+      ],
+      "sharedTrait": "Basketball spectators can recognize the marked court, possession clock and distance-based scoring in Freeflyball.",
+      "difference": "Basketball shoots a ball with the hands through a basket. Freeflyball uses a raised goal, feet and head, with a separate scoring-zone scheme.",
+      "evidenceRefs": [
+        "atlas-dossier-basketball.md",
+        "atlas-dossier-freeflyball.md"
+      ]
+    },
+    {
+      "id": "cue-control-and-local-format",
+      "subjects": [
+        "WIKI-54f3d1e60fbfe60a",
+        "WIKI-ffca49d5eb435c8c"
+      ],
+      "sharedTrait": "Snooker and Calgary club Slosh use cue and table-ball control.",
+      "difference": "The Calgary Slosh league publishes mixed handicapped partners. Its complete local scoring remains open and cannot be inferred from snooker rules.",
+      "evidenceRefs": [
+        "atlas-dossier-snooker.md",
+        "atlas-dossier-slosh.md"
+      ]
+    },
+    {
+      "id": "ice-house-and-stone",
+      "subjects": [
+        "WIKI-5a50601319465f75",
+        "WIKI-78bbeb037ba38eab"
+      ],
+      "sharedTrait": "Curling and wheelchair curling place stones in the house and score by distance to the button.",
+      "difference": "Wheelchair curling excludes sweeping. Wheelchair mixed doubles has distinct pre-positioned stones and deliveries.",
+      "evidenceRefs": [
+        "atlas-dossier-curling.md",
+        "atlas-dossier-wheelchair-curling.md"
+      ]
+    },
+    {
+      "id": "nearest-to-target-placement",
+      "subjects": [
+        "WIKI-bf7071d27792264d",
+        "WIKI-78bbeb037ba38eab"
+      ],
+      "sharedTrait": "Boccia and wheelchair curling reward deliberate blocking and placing a delivered object closer to the target.",
+      "difference": "Boccia measures balls relative to a jack on a court. Wheelchair curling uses stones, a fixed button and ice.",
+      "evidenceRefs": [
+        "atlas-dossier-boccia.md",
+        "atlas-dossier-wheelchair-curling.md"
+      ]
+    },
+    {
+      "id": "speed-ski-timed-descent",
+      "subjects": [
+        "WIKI-c3d70cacd8981791",
+        "WIKI-77fe72b62a4243c0"
+      ],
+      "sharedTrait": "Alpine speed races and speed skiing both ask skiers to manage a timed snow descent and maintain control at speed.",
+      "difference": "Alpine races rank elapsed time through their course. Speed skiing ranks measured speed across the official timing section.",
+      "evidenceRefs": [
+        "atlas-dossier-alpine-skiing.md",
+        "atlas-dossier-speed-skiing.md"
+      ]
+    },
+    {
+      "id": "skate-timing-and-edges",
+      "subjects": [
+        "WIKI-c9a25e8a807bb8c7",
+        "WIKI-9f82b01e53ea47c7"
+      ],
+      "sharedTrait": "Ice dance and synchronized skating both reward coordinated timing and edge control in a judged programme.",
+      "difference": "Ice dance is a two-skater discipline. Synchronized skating judges a team performing formations and elements together.",
+      "evidenceRefs": [
+        "atlas-dossier-ice-dancing.md",
+        "atlas-dossier-synchronized-skating.md"
+      ]
+    },
+    {
+      "id": "ffkda-judged-programmes",
+      "subjects": [
+        "WIKI-2461da55d3df64e1",
+        "WIKI-946eacce89d28c6b"
+      ],
+      "sharedTrait": "The French federation provides separately judged presentations and officiated bout categories in its Karate and sanctioned Krav Maga programmes.",
+      "difference": "Each has its own rules and medals. The FFKDA Krav Maga competition identifies its Technique class as a judged pair event.",
+      "evidenceRefs": [
+        "atlas-dossier-karate.md",
+        "atlas-dossier-krav-maga.md"
+      ]
+    },
+    {
+      "id": "biathlon-adjusted-race-result",
+      "subjects": [
+        "WIKI-c6f92e35c46d277c",
+        "WIKI-d3feffee35b854af"
+      ],
+      "sharedTrait": "Winter biathlon and Biathlon Orienteering both use a timed course and a separately scored component that can affect the race result.",
+      "difference": "The IBU sport races on cross-country skis. The IBOF classes use running-based navigation and their own elapsed or adjusted result fields.",
+      "evidenceRefs": [
+        "atlas-dossier-biathlon.md",
+        "atlas-dossier-orienteering-shooting.md"
+      ]
+    },
+    {
+      "id": "takraw-volleyball-rally",
+      "subjects": [
+        "WIKI-25d274acb87f7e2d",
+        "WIKI-a69028d278f677ab"
+      ],
+      "sharedTrait": "Both net sports reward coordinated receiving, setting and attacking within a rally.",
+      "difference": "Volleyball uses different permitted contacts and larger indoor teams. Sepak takraw has its own regu roles and scoring.",
+      "evidenceRefs": [
+        "atlas-dossier-volleyball.md",
+        "atlas-dossier-sepak-takraw.md"
+      ]
+    },
+    {
+      "id": "footvolley-football-ball-control",
+      "subjects": [
+        "WIKI-69f692c2632633d2",
+        "WIKI-b6790bf05d087eb3"
+      ],
+      "sharedTrait": "Football and Footvolley both reward controlled touches and aerial play with the feet or head.",
+      "difference": "Association football advances toward goals. Footvolley returns the ball over a net on a sand court.",
+      "evidenceRefs": [
+        "atlas-dossier-association-football.md",
+        "atlas-dossier-footvolley.md"
+      ]
+    },
+    {
+      "id": "footvolley-beach-doubles",
+      "subjects": [
+        "WIKI-01e756bd3e32037d",
+        "WIKI-b6790bf05d087eb3"
+      ],
+      "sharedTrait": "Both disciplines use doubles team positioning on a sand court and count touches during a net rally.",
+      "difference": "Their legal ball contacts, scoring provisions and permitted forms of play differ.",
+      "evidenceRefs": [
+        "atlas-dossier-beach-volleyball.md",
+        "atlas-dossier-footvolley.md"
+      ]
+    },
+    {
+      "id": "darts-and-recurve-match-scoring",
+      "subjects": [
+        "WIKI-f0b88bf4eb706c16",
+        "WIKI-7da047f961abbb3e"
+      ],
+      "sharedTrait": "PDC steel-tip darts and World Archery recurve matchplay group individual scoring attempts into sets.",
+      "difference": "Recurve awards set points by comparing arrow totals within each set. PDC 501 darts groups completed legs into sets under its event format.",
+      "evidenceRefs": [
+        "atlas-dossier-darts.md",
+        "atlas-dossier-target-archery.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-29",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "darts-and-recurve-match-scoring/bounded-factual-overlay-20261229",
+        "sources": [
+          {
+            "url": "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf#page=21",
+            "edition": "DRA Rule Book effective March 31 2026",
+            "locator": "§6.16 and scoring rules"
+          },
+          {
+            "url": "https://www.worldarchery.sport/sport/disciplines/target-archery",
+            "edition": "World Archery target archery discipline",
+            "locator": "Match formats, recurve set system"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-f0b88bf4eb706c16",
+            "toCandidateId": "WIKI-7da047f961abbb3e",
+            "readerUse": "For a viewer who likes seeing short scoring sequences reset between sets, explain how a recurve set awards points.",
+            "transferLimit": "The example is recurve matchplay. Compound totals use a different format."
+          },
+          {
+            "fromCandidateId": "WIKI-7da047f961abbb3e",
+            "toCandidateId": "WIKI-f0b88bf4eb706c16",
+            "readerUse": "For a recurve viewer asking about set play elsewhere, show how darts awards a set through completed legs.",
+            "transferLimit": "Darts leg and set outcomes follow the named PDC event rules."
+          }
+        ]
+      }
+    },
+    {
+      "id": "petanque-and-nz-indoor-bowls-jack-placement",
+      "subjects": [
+        "WIKI-a6ea1ac1957cba57",
+        "WIKI-d519ae1371477ea1"
+      ],
+      "sharedTrait": "Both games score a point for each ball closer to the jack than the closest opponent ball.",
+      "difference": "Pétanque players throw boules from a circle. NZ Indoor Bowls uses biased bowls delivered along a mat.",
+      "evidenceRefs": [
+        "atlas-dossier-petanque.md",
+        "atlas-dossier-new-zealand-indoor-bowls.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-29",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "petanque-and-nz-indoor-bowls-jack-placement/bounded-factual-overlay-20261229",
+        "sources": [
+          {
+            "url": "https://fipjp.org/images/2021/reglements/Official_Rules_Petanque-En.pdf",
+            "edition": "FIPJP standard rules through December 2026",
+            "locator": "Scoring and the throwing circle"
+          },
+          {
+            "url": "https://www.nzindoorbowls.co.nz/get-involved/how-to-play",
+            "edition": "New Zealand Indoor Bowls public rules guide",
+            "locator": "The Rules of the Game"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-a6ea1ac1957cba57",
+            "toCandidateId": "WIKI-d519ae1371477ea1",
+            "readerUse": "For a pétanque fan who likes reading the head, explain the nearest-jack scoring and watch the biased bowl curve across the mat.",
+            "transferLimit": "Delivery, equipment and venue differ from standard pétanque."
+          },
+          {
+            "fromCandidateId": "WIKI-d519ae1371477ea1",
+            "toCandidateId": "WIKI-a6ea1ac1957cba57",
+            "readerUse": "For an indoor bowls fan who likes placement, compare keeping several boules near the jack and protecting a scoring position.",
+            "transferLimit": "Target-station precision shooting uses its own scoring and is outside the nearest-jack comparison."
+          }
+        ]
+      }
+    },
+    {
+      "id": "kabaddi-and-rugby-union-defending-space",
+      "subjects": [
+        "WIKI-82854aad3a9476be",
+        "WIKI-07aa74b318236cdb"
+      ],
+      "sharedTrait": "Kabaddi and rugby union both reward coordination across contested space and make crossing a scoring line relevant to a successful attacking phase.",
+      "difference": "A Kabaddi raid is scored through touches and a return to the raider’s half. Rugby union tries require grounding the ball in the opposition in-goal, and play can continue after a tackle.",
+      "evidenceRefs": [
+        "atlas-dossier-kabaddi.md",
+        "atlas-dossier-rugby-union.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-29",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "kabaddi-and-rugby-union-defending-space/bounded-factual-overlay-20261229",
+        "sources": [
+          {
+            "url": "https://www.prokabaddi.com/features/understanding-the-game-of-kabaddi",
+            "edition": "Pro Kabaddi standard mat game guide",
+            "locator": "Basic Gameplay and Team Formations"
+          },
+          {
+            "url": "https://passport.world.rugby/laws-of-the-game/laws-by-number/8-scoring",
+            "edition": "World Rugby Laws of the Game",
+            "locator": "Law 8 scoring"
+          },
+          {
+            "url": "https://passport.world.rugby/laws-of-the-game/laws-by-number/14-tackle/?overridelang=1",
+            "edition": "World Rugby Laws of the Game",
+            "locator": "Law 14 tackle and continuity"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-07aa74b318236cdb",
+            "toCandidateId": "WIKI-82854aad3a9476be",
+            "readerUse": "For rugby viewers who follow defensive spacing, show how a standard Kabaddi raid gives defenders a short window to stop the raider returning across the midline.",
+            "transferLimit": "Kabaddi uses alternating timed raids. Rugby uses a ball and continued phases."
+          },
+          {
+            "fromCandidateId": "WIKI-82854aad3a9476be",
+            "toCandidateId": "WIKI-07aa74b318236cdb",
+            "readerUse": "For Kabaddi viewers who follow the team’s defensive shape, show how stopping territorial progress in rugby can begin a new contest for possession.",
+            "transferLimit": "Rugby tries depend on grounding the ball. A stopped Kabaddi raid can produce a defensive point."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cue-ball-position-and-safety",
+      "subjects": [
+        "WIKI-e532b090cd9ff094",
+        "WIKI-54f3d1e60fbfe60a"
+      ],
+      "sharedTrait": "Eight-ball and snooker reward cue-ball placement, leaving angles for the next shot and using safety play.",
+      "difference": "WPA eight-ball clears an assigned object-ball group before the eight. Snooker scores alternating reds and colours before the final ordered colours.",
+      "evidenceRefs": [
+        "atlas-dossier-eight-ball.md",
+        "atlas-dossier-snooker.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-29",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "cue-ball-position-and-safety/primary-rules-20261229",
+        "sources": [
+          {
+            "url": "https://wpapool.com/wp-content/uploads/2025/09/2025.09.15-WPA-Rules.pdf",
+            "edition": "WPA Rules of Play",
+            "locator": "Eight-Ball section"
+          },
+          {
+            "url": "https://www.wpbsa.com/wp-content/uploads/2198_WPBSA-Rulebook-2024-25.pdf",
+            "edition": "WPBSA September 2024",
+            "locator": "Section 3, Game of Snooker"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-e532b090cd9ff094",
+            "toCandidateId": "WIKI-54f3d1e60fbfe60a",
+            "readerUse": "Start with cue-ball position and explain the red-and-colour scoring sequence.",
+            "transferLimit": "The comparison supports an editorial explanation. Audience affinity and current broadcast access remain open."
+          },
+          {
+            "fromCandidateId": "WIKI-54f3d1e60fbfe60a",
+            "toCandidateId": "WIKI-e532b090cd9ff094",
+            "readerUse": "Start with leaving an angle for the next pot and explain the assigned-group clearance.",
+            "transferLimit": "The comparison supports an editorial explanation. Audience affinity and current broadcast access remain open."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "technical-lap-handling",
+      "subjects": [
+        "WIKI-4e9be4d3f6840e9e",
+        "WIKI-4805e221e7d26b13"
+      ],
+      "sharedTrait": "Cyclo-cross and cross-country Olympic mountain biking both use mass starts, repeated off-road laps and technical handling.",
+      "difference": "The cyclo-cross guide emphasizes course obstacles and run-ups. The XCO guide emphasizes technical climbs, descents and a separate world championship format.",
+      "evidenceRefs": [
+        "atlas-dossier-mountain-biking.md",
+        "atlas-dossier-cyclo-cross.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-29",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "technical-lap-handling/primary-rules-20261229",
+        "sources": [
+          {
+            "url": "https://www.uci.org/article/about-cyclo-cross/CI8sJ5b2dPCpHZ2pjDK4d",
+            "edition": "UCI Cyclo-cross discipline guide",
+            "locator": "Discipline and racecourse description"
+          },
+          {
+            "url": "https://www.uci.org/article/about-mountain-bike/63zj9qQf0JiGHwXwee13uz",
+            "edition": "UCI Mountain Bike discipline guide",
+            "locator": "Cross-country Olympic format"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-4e9be4d3f6840e9e",
+            "toCandidateId": "WIKI-4805e221e7d26b13",
+            "readerUse": "Follow the lead group into muddy corners and notice when a cyclo-cross rider chooses to run.",
+            "transferLimit": "The comparison supports an editorial explanation. Audience affinity and current broadcast access remain open."
+          },
+          {
+            "fromCandidateId": "WIKI-4805e221e7d26b13",
+            "toCandidateId": "WIKI-4e9be4d3f6840e9e",
+            "readerUse": "Follow the lap gaps and watch how XCO riders gain time on technical climbs and descents.",
+            "transferLimit": "The comparison supports an editorial explanation. Audience affinity and current broadcast access remain open."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "snooker-nine-ball-competition-format",
+      "subjects": [
+        "WIKI-54f3d1e60fbfe60a",
+        "WIKI-41e6b3cf92e23b86"
+      ],
+      "sharedTrait": "Matchroom adapted its Championship League Snooker format for the 2021 Championship League Pool, using groups and short matches.",
+      "difference": "The shared format concerns those two competitions. Snooker scores red and coloured balls. In WPA nine-ball, players contact the lowest-numbered ball first and win the rack by legally pocketing the nine.",
+      "evidenceRefs": [
+        "atlas-dossier-snooker.md",
+        "atlas-dossier-nine-ball.md"
+      ]
+    },
+    {
+      "id": "rallying-rally-raid-timed-specials",
+      "subjects": [
+        "WIKI-d115795a28fbed36",
+        "WIKI-dfeecb9f5e5dfbe2"
+      ],
+      "sharedTrait": "World Rally Championship and Dakar formats time crews over special stages and connect them through liaison sections.",
+      "difference": "WRC crews write pace notes during recce. Dakar rules specify organizer roadbook navigation and separate route controls.",
+      "evidenceRefs": [
+        "atlas-dossier-rallying.md",
+        "atlas-dossier-rally-raid.md"
+      ]
+    },
+    {
+      "id": "road-running-pacing-and-relay-handoffs",
+      "subjects": [
+        "WIKI-c922fc991009c52e",
+        "WIKI-6efc677e905247a8"
+      ],
+      "sharedTrait": "The World Athletics road marathon and Hakone Ekiden both reward pacing over long road sections and use elapsed time to establish the result.",
+      "difference": "A marathon runner covers 42.195 km individually. A Hakone team assigns one runner to each of ten legs, relays a sash and adds both days' times.",
+      "evidenceRefs": [
+        "atlas-dossier-marathon.md",
+        "atlas-dossier-ekiden.md",
+        "atlas-hakone-ekiden-2027-bundle.json"
+      ]
+    },
+    {
+      "id": "distance-running-individual-and-team-classifications",
+      "subjects": [
+        "WIKI-2d793dc46680a4aa",
+        "WIKI-6efc677e905247a8"
+      ],
+      "sharedTrait": "The sampled World Athletics senior cross-country race and Hakone Ekiden both publish individual performances and team standings.",
+      "difference": "Senior championship cross-country competitors finish the same course, and four scoring places contribute to the team total. Hakone runners take successive legs and the team standings use the combined clock.",
+      "evidenceRefs": [
+        "atlas-dossier-cross-country-running.md",
+        "atlas-dossier-ekiden.md",
+        "atlas-hakone-ekiden-2027-bundle.json"
+      ]
+    },
+    {
+      "id": "doubles-position-and-scoring",
+      "subjects": [
+        "WIKI-1c84d0a8afe07d0a",
+        "WIKI-4b43e6739b35a3ec"
+      ],
+      "sharedTrait": "Standard tennis doubles and padel share a net, paired court positioning and point-to-game scoring.",
+      "difference": "Padel uses an underarm serve and permits rebounds from its glass after the ball hits the court. Tennis uses the open court boundary.",
+      "evidenceRefs": [
+        "atlas-dossier-tennis.md",
+        "atlas-dossier-padel.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "doubles-position-and-scoring/bounded-factual-overlay-20261230",
+        "sources": [
+          {
+            "url": "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf#page=1",
+            "edition": "Publisher material linked in dossier",
+            "locator": "Governing rules, organizer scorecard or comparison section"
+          },
+          {
+            "url": "https://www.lta.org.uk/play/ways-to-play/padel/padel-vs-tennis",
+            "edition": "Publisher material linked in dossier",
+            "locator": "Governing rules, organizer scorecard or comparison section"
+          },
+          {
+            "url": "https://essonne.fft.fr/padel",
+            "edition": "Publisher material linked in dossier",
+            "locator": "Governing rules, organizer scorecard or comparison section"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-1c84d0a8afe07d0a",
+            "toCandidateId": "WIKI-4b43e6739b35a3ec",
+            "readerUse": "Start with paired net movement and the score. Show when the padel ball can rebound from the glass.",
+            "transferLimit": "Keep the recommendation tied to the compared rules and example."
+          },
+          {
+            "fromCandidateId": "WIKI-4b43e6739b35a3ec",
+            "toCandidateId": "WIKI-1c84d0a8afe07d0a",
+            "readerUse": "Show familiar doubles scoring in tennis and introduce serving and court boundaries.",
+            "transferLimit": "Keep competition format and current viewing rights scoped to the selected event."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "rugby-league-sets-and-tries",
+      "subjects": [
+        "WIKI-bd61a78c7ccdff1a",
+        "WIKI-0b8dd01c1a9d5ae5"
+      ],
+      "sharedTrait": "The two rugby league codes retain sets of tackles, backward passing and four-point tries.",
+      "difference": "Wheelchair rugby league uses five players per side, tag tackles and adapted restarts in the indoor international code.",
+      "evidenceRefs": [
+        "atlas-dossier-rugby-league.md",
+        "atlas-dossier-wheelchair-rugby-league.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "rugby-league-sets-and-tries/bounded-factual-overlay-20261230",
+        "sources": [
+          {
+            "url": "https://www.nrl.com/operations/the-game/laws-of-the-game/",
+            "edition": "Publisher material linked in dossier",
+            "locator": "Governing rules, organizer scorecard or comparison section"
+          },
+          {
+            "url": "https://www.nrl.com/news/2026/11/16/wheelaroos-out-to-keep-on-rolling-after-successful-world-cup/",
+            "edition": "Publisher material linked in dossier",
+            "locator": "Governing rules, organizer scorecard or comparison section"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-bd61a78c7ccdff1a",
+            "toCandidateId": "WIKI-0b8dd01c1a9d5ae5",
+            "readerUse": "Use a completed set and the try to introduce wheelchair tag tackles and indoor spacing.",
+            "transferLimit": "Keep the recommendation tied to the compared rules and example."
+          },
+          {
+            "fromCandidateId": "WIKI-0b8dd01c1a9d5ae5",
+            "toCandidateId": "WIKI-bd61a78c7ccdff1a",
+            "readerUse": "Use the set and try count to introduce running rugby league and explain contact tackles and team size.",
+            "transferLimit": "Keep competition format and current viewing rights scoped to the selected event."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "audible-ball-and-innings",
+      "subjects": [
+        "WIKI-19cf6ecd6aedee8a",
+        "WIKI-0322c2d0db40cd2e"
+      ],
+      "sharedTrait": "Cricket and blind cricket share teams alternating batting and fielding, with overs and runs.",
+      "difference": "Blind cricket uses an audible ball, underarm delivery and competition-specific classifications.",
+      "evidenceRefs": [
+        "atlas-dossier-cricket.md",
+        "atlas-dossier-blind-cricket.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "audible-ball-and-innings/bounded-factual-overlay-20261230",
+        "sources": [
+          {
+            "url": "https://www.lords.org/mcc/the-laws-of-cricket",
+            "edition": "Publisher material linked in dossier",
+            "locator": "Governing rules, organizer scorecard or comparison section"
+          },
+          {
+            "url": "https://blindsportsaustralia.com.au/wp-content/uploads/2024/03/Blind-Cricket-A-beginners-guide-to-coaching.pdf",
+            "edition": "Publisher material linked in dossier",
+            "locator": "Governing rules, organizer scorecard or comparison section"
+          },
+          {
+            "url": "https://www.playhq.com/cricket-australia/org/cricket-australia-state-competitions/summer-202526/ncic-blind-and-low-vision-mixed/game-centre/953b68ac",
+            "edition": "Publisher material linked in dossier",
+            "locator": "Governing rules, organizer scorecard or comparison section"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-19cf6ecd6aedee8a",
+            "toCandidateId": "WIKI-0322c2d0db40cd2e",
+            "readerUse": "Use the scoreline to explain how listening and player communication apply through the blind cricket innings.",
+            "transferLimit": "Keep the recommendation tied to the compared rules and example."
+          },
+          {
+            "fromCandidateId": "WIKI-0322c2d0db40cd2e",
+            "toCandidateId": "WIKI-19cf6ecd6aedee8a",
+            "readerUse": "Explain the same runs-and-wickets vocabulary in standard cricket before comparing the selected formats.",
+            "transferLimit": "Keep competition format and current viewing rights scoped to the selected event."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "visual-communication-and-a-t20-chase",
+      "subjects": [
+        "WIKI-19cf6ecd6aedee8a",
+        "WIKI-6ccfb5cf3764482c"
+      ],
+      "sharedTrait": "The NCIC deaf final and standard T20 cricket use a limited-overs chase with runs and wickets.",
+      "difference": "Deaf cricket adds competition-specific hearing eligibility and players can communicate through visual signals.",
+      "evidenceRefs": [
+        "atlas-dossier-cricket.md",
+        "atlas-dossier-deaf-cricket.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "visual-communication-and-a-t20-chase/bounded-factual-overlay-20261230",
+        "sources": [
+          {
+            "url": "https://www.lords.org/mcc/the-laws-of-cricket",
+            "edition": "Publisher material linked in dossier",
+            "locator": "Governing rules, organizer scorecard or comparison section"
+          },
+          {
+            "url": "https://www.playhq.com/cricket-australia/org/cricket-australia-state-competitions/summer-202526/ncic-deaf-and-hard-of-hearing-men/game-centre/42c7f27c",
+            "edition": "Publisher material linked in dossier",
+            "locator": "Governing rules, organizer scorecard or comparison section"
+          },
+          {
+            "url": "https://www.playhq.com/cricket-australia/org/cricket-australia-state-competitions/national-cricket-inclusion-championships-summer-202627/5a8dbf47",
+            "edition": "Publisher material linked in dossier",
+            "locator": "Governing rules, organizer scorecard or comparison section"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-19cf6ecd6aedee8a",
+            "toCandidateId": "WIKI-6ccfb5cf3764482c",
+            "readerUse": "Use the chase and wickets to introduce the deaf cricket match. Link to sport-specific eligibility only where published.",
+            "transferLimit": "Keep the recommendation tied to the compared rules and example."
+          },
+          {
+            "fromCandidateId": "WIKI-6ccfb5cf3764482c",
+            "toCandidateId": "WIKI-19cf6ecd6aedee8a",
+            "readerUse": "Use the same chase calculation as an introduction to T20. Keep the NCIC classifications tied to the original match.",
+            "transferLimit": "Keep competition format and current viewing rights scoped to the selected event."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "ski-and-foot-orienteering-route-choice",
+      "subjects": [
+        "WIKI-202894bf76b297d9",
+        "WIKI-da259f987adb7acd"
+      ],
+      "sharedTrait": "Ski and foot orienteers choose a route between prescribed controls using information about the terrain.",
+      "difference": "Ski orienteers weigh snow-track quality and gradient while foot orienteers move through permitted foot terrain.",
+      "evidenceRefs": [
+        "atlas-dossier-ski-orienteering.md",
+        "atlas-dossier-foot-orienteering.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "ski-and-foot-orienteering-route-choice/governing-rules-20261230",
+        "sources": [
+          {
+            "url": "https://orienteering.sport/skio/",
+            "edition": "Current governing-body rules or discipline guide",
+            "locator": "Ski navigation and track network"
+          },
+          {
+            "url": "https://orienteering.sport/orienteering/",
+            "edition": "Current governing-body rules or discipline guide",
+            "locator": "Navigating a course using a detailed map"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-202894bf76b297d9",
+            "toCandidateId": "WIKI-da259f987adb7acd",
+            "readerUse": "Compare two paths to the next control in a foot race and read how terrain affects the split.",
+            "transferLimit": "Show which routes are allowed for each discipline and check the event bulletin."
+          },
+          {
+            "fromCandidateId": "WIKI-da259f987adb7acd",
+            "toCandidateId": "WIKI-202894bf76b297d9",
+            "readerUse": "Compare route choices on a ski map, with particular attention to track quality and climb.",
+            "transferLimit": "Show which routes are allowed for each discipline and check the event bulletin."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "cross-country-and-ski-orienteering-technique",
+      "subjects": [
+        "WIKI-202894bf76b297d9",
+        "WIKI-e4465a6e0087775c"
+      ],
+      "sharedTrait": "Ski orienteering and cross-country racing use ski technique, pacing and efficient movement over climbs and descents.",
+      "difference": "Ski orienteering adds a navigational choice between controls. The cross-country competition follows its marked course.",
+      "evidenceRefs": [
+        "atlas-dossier-ski-orienteering.md",
+        "atlas-dossier-cross-country-skiing.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "cross-country-and-ski-orienteering-technique/governing-rules-20261230",
+        "sources": [
+          {
+            "url": "https://orienteering.sport/skio/",
+            "edition": "Current governing-body rules or discipline guide",
+            "locator": "Track routes, skills and step selection"
+          },
+          {
+            "url": "https://www.fis-ski.com/cross-country/documents",
+            "edition": "Current governing-body rules or discipline guide",
+            "locator": "Cross-country competition rules and course specifications"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-202894bf76b297d9",
+            "toCandidateId": "WIKI-e4465a6e0087775c",
+            "readerUse": "Follow a marked cross-country course and compare how pacing and technique change on climbs and descents.",
+            "transferLimit": "Competition formats, technique restrictions and distances depend on the event and ruleset."
+          },
+          {
+            "fromCandidateId": "WIKI-e4465a6e0087775c",
+            "toCandidateId": "WIKI-202894bf76b297d9",
+            "readerUse": "Start with a familiar ski technique, then see how the map changes which tracks make sense for the next control.",
+            "transferLimit": "Competition formats, technique restrictions and distances depend on the event and ruleset."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "hurling-and-gaelic-football-scorekeeping",
+      "subjects": [
+        "WIKI-1323837aa06b0f39",
+        "WIKI-41403dedb5d7b400"
+      ],
+      "sharedTrait": "The GAA’s hurling and Gaelic football codes use county competitions and attacks on a goal with uprights and a crossbar.",
+      "difference": "Hurling uses the hurley and sliotar. Gaelic football moves a larger round ball by foot and hand and has a specific two-point arc rule.",
+      "evidenceRefs": [
+        "atlas-dossier-hurling.md",
+        "atlas-dossier-gaelic-football.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "hurling-and-gaelic-football-scorekeeping/governing-rules-20261230",
+        "sources": [
+          {
+            "url": "https://www.gaa.ie/the-gaa/games",
+            "edition": "GAA sports overview",
+            "locator": "Hurling and Gaelic football"
+          },
+          {
+            "url": "https://learning.gaa.ie/sites/default/files/2026-04/GAA%20Rule%20Book%20April%202026.pdf",
+            "edition": "April 2026 GAA rulebook",
+            "locator": "Hurling and football scoring and playing rules"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-41403dedb5d7b400",
+            "toCandidateId": "WIKI-1323837aa06b0f39",
+            "readerUse": "Use familiar county teams, goalmouth spacing and the goal-and-points scoreboard to follow a hurling match.",
+            "transferLimit": "Hurling’s hurley and sliotar change how teams move the ball. Football’s two-point arc does not transfer."
+          },
+          {
+            "fromCandidateId": "WIKI-1323837aa06b0f39",
+            "toCandidateId": "WIKI-41403dedb5d7b400",
+            "readerUse": "Start with county competition and look for the positioning around the crossbar and the football two-point arc.",
+            "transferLimit": "The Gaelic football code has different handling and scoring rules. Hurling skills cannot be assumed."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "indoor-bike-control",
+      "subjects": [
+        "WIKI-66e2124f6577aefc",
+        "WIKI-f9a4e0ba30cedd51"
+      ],
+      "sharedTrait": "The UCI indoor disciplines use specialized bicycles and reward precise slow-speed control, balance and changes of direction.",
+      "difference": "Artistic cycling judges an announced routine. Cycle-ball scores goals against opposing riders.",
+      "evidenceRefs": [
+        "atlas-dossier-artistic-cycling.md",
+        "atlas-dossier-cycleball.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "indoor-bike-control/uci-indoor-rules-20261230",
+        "sources": [
+          {
+            "url": "https://assets.ctfassets.net/761l7gh5x5an/5sjOY2mlHAD9cuaRr1KrKd/c0aee1234992a5eca3846e477ae9256c/PART_8_E_-_As_of_01.02.2026.pdf#page=18",
+            "edition": "UCI Part VIII, February 2026",
+            "locator": "Artistic cycling figures and routine timing"
+          },
+          {
+            "url": "https://www.uci.org/article/cycle-ball-at-the-uci-indoor-cycling-world-championships-a-brief-history-and-explainer/3z4hGju4f6xZCzrgnaMyw8",
+            "edition": "UCI October 2026 discipline guide",
+            "locator": "Cycle-ball control and match mechanics"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-66e2124f6577aefc",
+            "toCandidateId": "WIKI-f9a4e0ba30cedd51",
+            "readerUse": "Watch a rider balance nearly in place before accelerating into a shot alongside a teammate.",
+            "transferLimit": "Goals, legal contact and possession decide the match. Artistic cycling deductions have no equivalent here."
+          },
+          {
+            "fromCandidateId": "WIKI-f9a4e0ba30cedd51",
+            "toCandidateId": "WIKI-66e2124f6577aefc",
+            "readerUse": "Recognize the slow turns and balance, then watch four riders synchronize a figure.",
+            "transferLimit": "The difficulty and execution score comes from judges. The routine has no opposing riders or goal."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "broomball-and-ice-hockey-rink-positioning",
+      "subjects": [
+        "WIKI-52e0986f502d9a9f",
+        "WIKI-e9bf4f98fc5069be"
+      ],
+      "sharedTrait": "Both use an ice rink, a goal at each end and a goaltender. Stick position and passing lanes help prevent shots.",
+      "difference": "Broomball uses traction shoes and a broom-shaped stick with a ball. Ice hockey players skate and use sticks with a puck.",
+      "evidenceRefs": [
+        "atlas-dossier-broomball.md",
+        "atlas-dossier-ice-hockey.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "broomball-and-ice-hockey-rink-positioning/governing-rules-20261230",
+        "sources": [
+          {
+            "url": "https://cloud3.rampinteractive.com/broomballcanada/Broomball%20Initiation%20Guide.pdf#page=6",
+            "edition": "Broomball Canada initiation guide",
+            "locator": "Playing surface and basic equipment"
+          },
+          {
+            "url": "https://www.iihf.com/rules-regulations",
+            "edition": "IIHF rules directory",
+            "locator": "Official Ice Hockey Rule Book"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-e9bf4f98fc5069be",
+            "toCandidateId": "WIKI-52e0986f502d9a9f",
+            "readerUse": "Start with goalmouth spacing, then follow how the ball rolls and how players change direction in traction shoes.",
+            "transferLimit": "Equipment, gameplay and restart rules are specific to broomball."
+          },
+          {
+            "fromCandidateId": "WIKI-52e0986f502d9a9f",
+            "toCandidateId": "WIKI-e9bf4f98fc5069be",
+            "readerUse": "Watch the familiar passing lane and goalkeeper angle while getting used to a sliding puck and players on skates.",
+            "transferLimit": "Roles and rink instincts help. Use the hockey rulebook for substitutions and restarts."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "surfing-and-bodyboarding-wave-selection",
+      "subjects": [
+        "WIKI-8414f8def10d5d62",
+        "WIKI-bd9401adf91cd5b7"
+      ],
+      "sharedTrait": "Both score rides in ocean waves, with heat priority influencing who can take a wave.",
+      "difference": "Competitive bodyboard divisions include prone and drop-knee riding. Shortboard surfing uses its own equipment and scoring rules.",
+      "evidenceRefs": [
+        "atlas-dossier-surfing.md",
+        "atlas-dossier-bodyboarding.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "surfing-and-bodyboarding-wave-selection/governing-rules-20261230",
+        "sources": [
+          {
+            "url": "https://isasurf.org/about-isa/isa-rulebook/",
+            "edition": "ISA rulebook directory",
+            "locator": "Wave judging and contest administration"
+          },
+          {
+            "url": "https://ibcworldtour.com/wp-content/uploads/2024/04/IBC-RULE-BOOK-2024-FINAL.pdf",
+            "edition": "IBC World Tour rulebook",
+            "locator": "Judging, divisions and priority"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-8414f8def10d5d62",
+            "toCandidateId": "WIKI-bd9401adf91cd5b7",
+            "readerUse": "Watch how a rider selects a section and scores a roll or invert.",
+            "transferLimit": "Apply IBC criteria and bodyboard division definitions."
+          },
+          {
+            "fromCandidateId": "WIKI-bd9401adf91cd5b7",
+            "toCandidateId": "WIKI-8414f8def10d5d62",
+            "readerUse": "Follow priority and look for turns in the critical section of the wave.",
+            "transferLimit": "Shortboard scoring follows the relevant surf competition rulebook."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "surfing-and-para-surfing-wave-judging",
+      "subjects": [
+        "WIKI-8414f8def10d5d62",
+        "WIKI-32b381ee8e8fdbbb"
+      ],
+      "sharedTrait": "Judges score the individual rides. Wave direction and control help a reader follow the performance.",
+      "difference": "Para surfing has sport classes and event-specific assistance and competition formats.",
+      "evidenceRefs": [
+        "atlas-dossier-surfing.md",
+        "atlas-dossier-para-surfing.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "surfing-and-para-surfing-wave-judging/governing-rules-20261230",
+        "sources": [
+          {
+            "url": "https://isasurf.org/about-isa/isa-rulebook/",
+            "edition": "ISA rulebook directory",
+            "locator": "Wave judging and contest administration"
+          },
+          {
+            "url": "https://isasurf.org/isa-para-surfing-classification/",
+            "edition": "ISA Para Surfing classification",
+            "locator": "Sport class and eligibility"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-8414f8def10d5d62",
+            "toCandidateId": "WIKI-32b381ee8e8fdbbb",
+            "readerUse": "Find the sport class, then compare rides in the left and right blocks.",
+            "transferLimit": "The separate lagoon blocks describe the Palm Desert event."
+          },
+          {
+            "fromCandidateId": "WIKI-32b381ee8e8fdbbb",
+            "toCandidateId": "WIKI-8414f8def10d5d62",
+            "readerUse": "Use wave direction and the judges’ scoring as your entry point to a shortboard heat.",
+            "transferLimit": "Check the local ocean format and heat priorities."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "alpine-skiing-and-skibob-gates",
+      "subjects": [
+        "WIKI-c3d70cacd8981791",
+        "WIKI-2f9e2d37ff9c31ce"
+      ],
+      "sharedTrait": "Follow the gates and compare run times in races with a two-run total.",
+      "difference": "A skibob rider sits on a frame with front and rear runners, a handlebar and two foot skis.",
+      "evidenceRefs": [
+        "atlas-dossier-alpine-skiing.md",
+        "atlas-dossier-skibobbing.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "alpine-skiing-and-skibob-gates/governing-rules-20261230",
+        "sources": [
+          {
+            "url": "https://assets.fis-ski.com/f/252177/x/aaa441df78/icr-17-11-2026.pdf#page=105",
+            "edition": "FIS Alpine ICR November 2026",
+            "locator": "Slalom gates and two runs"
+          },
+          {
+            "url": "https://www.skibob.org/wp-content/uploads/2026/07/IWO-2026_2027_Stand11062026_Homepage.pdf",
+            "edition": "FISB 2026–27 IWO",
+            "locator": "Equipment and gate competition"
+          },
+          {
+            "url": "https://www.skibob.org/wp-content/uploads/2026/03/Ergebnisliste_SL_2026.pdf#page=1",
+            "edition": "2026 Bad Wiessee women’s final",
+            "locator": "Runs and combined classification"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-c3d70cacd8981791",
+            "toCandidateId": "WIKI-2f9e2d37ff9c31ce",
+            "readerUse": "Follow the gates and compare run totals in a two-run World Cup race.",
+            "transferLimit": "Verify the draw. The Lenggries FISB-A giant slalom has one run."
+          },
+          {
+            "fromCandidateId": "WIKI-2f9e2d37ff9c31ce",
+            "toCandidateId": "WIKI-c3d70cacd8981791",
+            "readerUse": "Follow the skier’s line and see where they gain or lose time.",
+            "transferLimit": "Alpine skiing uses separate equipment rules and a different turn without the frame."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "tennis-rubber-ball-and-doubles",
+      "subjects": [
+        "WIKI-1c84d0a8afe07d0a",
+        "WIKI-853fc481ca2f7794"
+      ],
+      "sharedTrait": "Both tennis and soft tennis reward partner coverage and net placement.",
+      "difference": "Soft tennis changes the rubber ball and scoring format.",
+      "evidenceRefs": [
+        "atlas-dossier-tennis.md",
+        "atlas-dossier-soft-tennis.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "tennis-rubber-ball-and-doubles/rules-20261230",
+        "sources": [
+          {
+            "url": "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf",
+            "edition": "ITF 2026 Rules of Tennis",
+            "locator": "Court, ball and point rules"
+          },
+          {
+            "url": "https://softtennis-istf.com/technical-rules/",
+            "edition": "ISTF technical rules",
+            "locator": "Ball specification and doubles match format"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-1c84d0a8afe07d0a",
+            "toCandidateId": "WIKI-853fc481ca2f7794",
+            "readerUse": "Watch where the net player moves after the serve.",
+            "transferLimit": "Look for the soft rubber ball and count games under the tournament format."
+          },
+          {
+            "fromCandidateId": "WIKI-853fc481ca2f7794",
+            "toCandidateId": "WIKI-1c84d0a8afe07d0a",
+            "readerUse": "Follow the receiving pair and their court coverage.",
+            "transferLimit": "Lawn tennis groups games into sets and uses a different ball."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "tennis-and-standing-class-bounce",
+      "subjects": [
+        "WIKI-1c84d0a8afe07d0a",
+        "WIKI-0590878887c599ea"
+      ],
+      "sharedTrait": "Tennis and para-standing tennis use familiar serve, return and rally patterns.",
+      "difference": "IPSTA applies different bounce allowances by class and draw.",
+      "evidenceRefs": [
+        "atlas-dossier-tennis.md",
+        "atlas-dossier-adaptive-standing-tennis.md"
+      ],
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "tennis-and-standing-class-bounce/rules-20261230",
+        "sources": [
+          {
+            "url": "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf",
+            "edition": "ITF 2026 Rules of Tennis",
+            "locator": "Court, ball and point rules"
+          },
+          {
+            "url": "https://static1.squarespace.com/static/646b8f528b89d60e35f61de8/t/6a072b89982441133f72bf6e/1778854793809/IPSTA%2BRulebook.pdf#page=4",
+            "edition": "IPSTA rulebook",
+            "locator": "Standing singles bounce table"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-1c84d0a8afe07d0a",
+            "toCandidateId": "WIKI-0590878887c599ea",
+            "readerUse": "Look for the same serve and recovery patterns and read the player class before counting bounces.",
+            "transferLimit": "Use the event’s class table for bounce allowances."
+          },
+          {
+            "fromCandidateId": "WIKI-0590878887c599ea",
+            "toCandidateId": "WIKI-1c84d0a8afe07d0a",
+            "readerUse": "Follow serve placement and baseline recovery.",
+            "transferLimit": "Ordinary singles does not use the IPSTA competition classification table."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "golf-to-disc-golf-stroke-play",
+      "subjects": [
+        "WIKI-d1112d414a10c30a",
+        "WIKI-04130accbda1c03e"
+      ],
+      "evidenceRefs": [
+        "atlas-dossier-golf.md",
+        "atlas-dossier-disc-golf.md"
+      ],
+      "sharedTrait": "Both stroke-play codes aggregate the shots or throws and penalties over holes.",
+      "difference": "Golf strikes a ball into a hole. Disc golf throws toward a basket or other defined target.",
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "golf-to-disc-golf-stroke-play/governing-rules-20261230",
+        "sources": [
+          {
+            "url": "https://www.randa.org/rog/the-rules-of-golf/rule-3",
+            "edition": "Rules of Golf",
+            "locator": "Rule 3.3 stroke play"
+          },
+          {
+            "url": "https://www.pdga.com/rules/official-rules-disc-golf/808",
+            "edition": "Official Rules of Disc Golf",
+            "locator": "Rule 808 scoring"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-d1112d414a10c30a",
+            "toCandidateId": "WIKI-04130accbda1c03e",
+            "readerUse": "Use par and a hole-by-hole card to follow the round.",
+            "transferLimit": "Read disc golf’s throw count, penalties and target rules."
+          },
+          {
+            "fromCandidateId": "WIKI-04130accbda1c03e",
+            "toCandidateId": "WIKI-d1112d414a10c30a",
+            "readerUse": "Transfer scorecard reading and course management to a stroke-play leaderboard.",
+            "transferLimit": "Use golf’s ball, stroke and hole rules."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "cornhole-horseshoes-cancellation-scoring",
+      "subjects": [
+        "WIKI-c83bf92526d58d24",
+        "WIKI-c783b22efa64b4a9"
+      ],
+      "evidenceRefs": [
+        "atlas-dossier-cornhole.md",
+        "atlas-dossier-horseshoes.md"
+      ],
+      "sharedTrait": "ACL cornhole and NHPA cancellation play both compare points across opposing attempts.",
+      "difference": "The cornhole bag, board and hole have different point values and cancellation details from horseshoes near a stake. NHPA also governs count-all.",
+      "directionalReview": {
+        "reviewedOn": "2026-12-30",
+        "status": "editorial_guide_evidence_only",
+        "researchClaimId": "cornhole-horseshoes-cancellation-scoring/governing-rules-20261230",
+        "sources": [
+          {
+            "url": "https://www.iplaycornhole.com/about/acl-information/rules-regulations",
+            "edition": "American Cornhole League rules",
+            "locator": "Scoring Method"
+          },
+          {
+            "url": "https://www.horseshoepitching.com/wp-content/uploads/2025/10/RGS2024revjan2024.pdf#page=15",
+            "edition": "NHPA RGS 2024",
+            "locator": "Rule 3, cancellation or count-all"
+          }
+        ],
+        "directions": [
+          {
+            "fromCandidateId": "WIKI-c83bf92526d58d24",
+            "toCandidateId": "WIKI-c783b22efa64b4a9",
+            "readerUse": "Identify the target and look for cancellation in the published match format.",
+            "transferLimit": "Ringers and shoe measurements have their own scoring rules."
+          },
+          {
+            "fromCandidateId": "WIKI-c783b22efa64b4a9",
+            "toCandidateId": "WIKI-c83bf92526d58d24",
+            "readerUse": "Watch alternate throws and read the net score for each round.",
+            "transferLimit": "A board and hole replace the stake and ringer."
+          }
+        ],
+        "recommendationApproved": false
+      }
+    },
+    {
+      "id": "ball-hockey-floating-blue-line",
+      "subjects": [
+        "WIKI-e9bf4f98fc5069be",
+        "WIKI-2260076b9b316f35"
+      ],
+      "sharedTrait": "IIHF ice hockey and ISBHF ball hockey both use a blue line to judge a team’s attacking-zone entry.",
+      "difference": "ISBHF ball hockey extends the attacking zone to the centre line after a legal entry. IIHF ice hockey keeps the blue line as the offside boundary.",
+      "evidenceRefs": [
+        "atlas-dossier-ball-hockey.md",
+        "atlas-dossier-ice-hockey.md"
+      ]
+    },
+    {
+      "id": "chess-go-reading-replies",
+      "subjects": [
+        "WIKI-58b1bfac7d83aa85",
+        "WIKI-15bb2ceaae0c3d51"
+      ],
+      "sharedTrait": "Both games reward reading a move and the opponent’s likely reply, especially when a local threat changes the rest of the board.",
+      "difference": "Chess play works toward checkmate. In Go, study whether another move saves a group in atari and how that decision changes territory.",
+      "evidenceRefs": [
+        "atlas-dossier-chess.md",
+        "atlas-dossier-go.md"
+      ]
+    },
+    {
+      "id": "international-draughts-go-capture-sequences",
+      "subjects": [
+        "WIKI-10340e76be0ca170",
+        "WIKI-15bb2ceaae0c3d51"
+      ],
+      "sharedTrait": "Long capture sequences in international draughts and a fight over liberties in Go both reward reading several moves ahead.",
+      "difference": "International draughts mandates the maximum available capture. Go takes a group when all its liberties are filled.",
+      "evidenceRefs": [
+        "atlas-dossier-international-draughts.md",
+        "atlas-dossier-go.md"
+      ]
+    },
+    {
+      "id": "association-football-to-amputee-football",
+      "subjects": [
+        "WIKI-69f692c2632633d2",
+        "WIKI-a895abecddb781c0"
+      ],
+      "sharedTrait": "Both reward opening a passing lane, protecting the goal and timing the movement that gives a teammate space to shoot.",
+      "difference": "WAFF uses six outfield players on crutches and a goalkeeper with separate eligibility rules. Start with how a defender uses body position to take away a passing option.",
+      "evidenceRefs": [
+        "atlas-dossier-association-football.md",
+        "atlas-dossier-amputee-football.md"
+      ]
+    }
+  ]
+}

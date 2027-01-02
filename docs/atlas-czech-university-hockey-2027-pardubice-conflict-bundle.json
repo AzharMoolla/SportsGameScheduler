@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "researchDate": "2026-12-30",
+  "researchOnly": true,
+  "publicationEligible": false,
+  "importEligible": false,
+  "playbackVerified": false,
+  "edition": {"key":"hockey:czech-university-league:2026-27:pardubice-clock-conflict","country":"CZ","timezone":"Europe/Prague"},
+  "state": "schedule_conflict",
+  "conflictingRecords": [
+    {
+      "leagueId": "2461", "federationId": "234058", "federationMatchNumber": "F0084",
+      "teams": ["ZČU Akademici Plzeň", "UPCE Riders Pardubice"],
+      "publishedLocal": "2027-01-25T20:00:00+01:00", "venueListed": "LOGSPEED CZ Aréna, training rink, Plzeň",
+      "leagueUrl": "https://www.univerzitnihokej.cz/zapas/2461-aka-rup",
+      "federationUrl": "https://www.czehockey.cz/game/detail/234058",
+      "venueSource": "https://www.zimnistadionplzen.cz/arena/arena/"
+    },
+    {
+      "leagueId": "2471", "federationId": "234068", "federationMatchNumber": "F0094",
+      "teams": ["UPCE Riders Pardubice", "BO Ostrava Vítkovice Steel"],
+      "publishedLocal": "2027-01-25T19:30:00+01:00", "venueListed": "enteria arena, Pardubice",
+      "leagueUrl": "https://www.univerzitnihokej.cz/zapas/2471-rup-boo",
+      "federationUrl": "https://moravskoslezsky.ceskyhokej.cz/game/detail/234068"
+    }
+  ],
+  "watch": {
+    "CZ": {"provider":"TV Tipsport","url":"https://www.tipsport.cz/streamy/univerzitni-liga","scope":"The match pages link the Czech bookmaker's league-wide destination. Exact player, legal eligibility and current access conditions remain unresolved."},
+    "termsEvidence": "https://minshara.tipsport.cz/datafiles/tipsportnet-as-vp-ucinnost-od-2102024-cz-1727820439.pdf#page=4",
+    "overseas": "The Czech service terms restrict access to Czech territory. Do not inherit the Czech route in other market cards. A separate Slovak platform or other non-wagering route requires its own match evidence."
+  },
+  "qa": "Same team, two separate cities, only 30 minutes between published starts. Both public calendars share the same conflict. Preserve the two exact identities and keep both clocks out of schedule publication until a revised official listing reconciles them."
+}

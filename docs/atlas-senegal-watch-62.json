@@ -1,0 +1,864 @@
+{
+  "schemaVersion": 1,
+  "batch": 62,
+  "proposalExecuted": "NEXT36-05",
+  "startedAtUtc": "2026-12-17T21:13:51Z",
+  "startedAtMeaning": "first measured UTC clock; preliminary local instruction reads precede this measurement",
+  "endedAtUtc": "2026-12-17T21:15:21.378Z",
+  "result": "partial_two_existing_future_event_announcements_corroborated_zero_market_entitlements",
+  "objectiveFullyResolved": false,
+  "independentReviewRequired": true,
+  "independentReviewStatus": "pending_parent_review",
+  "earnedPoints": 0,
+  "canonicalProviderId": null,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "currentPlaybackTested": false,
+  "budget": {
+    "maxPrimaryTextOpens": 12,
+    "actualPrimaryTextOpenAttempts": 7,
+    "uniquePrimaryPagesOpened": 3,
+    "readableTextResponses": 7,
+    "failedResponses": 0,
+    "maxQueries": 5,
+    "actualQueries": 5,
+    "textFindOperations": 0,
+    "media": 0,
+    "downloads": 0,
+    "streamPlayback": 0,
+    "logins": 0,
+    "accounts": 0,
+    "purchases": 0,
+    "geoSimulation": 0,
+    "jobs": 0,
+    "databaseWrites": 0,
+    "outreach": 0,
+    "spend": 0,
+    "underlyingHttpRequests": null
+  },
+  "queries": [
+    "site.canalplus.com lutte sénégalaise 3 janvier 2027 7 février 2027",
+    "site.supersport.com wrestling Senegal 2027 January February Canal",
+    "site.canalplus.com \"Sa Thiès\" \"2027\"",
+    "site.supersport.com \"Royal Clash\" \"January\" Senegal",
+    "site.canalplus-afrique.com \"lutte\" \"2027\""
+  ],
+  "openLog": [
+    "FR release initial",
+    "FR release line65",
+    "SuperSport release initial",
+    "EN release initial",
+    "SuperSport release line11",
+    "EN release line55",
+    "FR release line72"
+  ],
+  "sourceSnapshots": [
+    {
+      "file": "docs/data/atlas-sources-reconciled.json",
+      "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "c477e97acab131b7b69c38eb1ee44c2e5cc01095435495c6b8faeb0250cd6e30"
+    },
+    {
+      "file": "docs/data/atlas-market-inventory.json",
+      "sha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a"
+    },
+    {
+      "file": "docs/atlas-global-expansion-12a.json",
+      "sha256": "bd97891d4a5a6bfbeba9dcfb2258aab192a06c28104010ec4560b0698b548783"
+    },
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5"
+    }
+  ],
+  "sourceIndexSnapshotCounts": {
+    "originalUrlGroups": 457,
+    "totalUrlGroups": 1670,
+    "newResearchUrls": 1213,
+    "referencedExistingUrls": 56
+  },
+  "sourceMarketInventory": {
+    "file": "docs/data/atlas-market-inventory.json",
+    "sha256": "946413e0951c360031ead9507c4626ebf7f34c02060c3e29bce21dff6c360d4a",
+    "markets": 35,
+    "scope": "static supported routing catalogue; not territorial rights"
+  },
+  "sources": [
+    {
+      "key": "canal_fr",
+      "url": "https://www.canalplusgroup.com/fr/press/press-330",
+      "evidenceRef": "turn733view2",
+      "lines": "65–84",
+      "language": "fr",
+      "role": "rights_acquirer_public_release",
+      "fact": "23 October release covers six produced events in 2026–27. It names Le Combat Royal, Sa Thiès versus Siteu, 3 January 2027; Le Combat du Millénaire, Franc versus Reug Reug, 7 February 2027. Live CANAL+SPORT French/Wolof and SUPERSPORT English are announced for a more-than-40-country sub-Saharan agreement; no countries enumerated.",
+      "normalizedUrl": "https://www.canalplusgroup.com/fr/press/press-330",
+      "stagingSourceId": "atlas-url-315a17d18ce10d3a1daa",
+      "coreMatches": [],
+      "currentIndexMatches": [
+        "atlas-url-315a17d18ce10d3a1daa"
+      ],
+      "checkedAtUtc": "2026-12-17T21:14:30Z",
+      "sourcePublishedDate": "2026-10-23",
+      "access": "readable_public_text_only",
+      "quotedWords": 0,
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false
+    },
+    {
+      "key": "canal_en",
+      "url": "https://www.canalplusgroup.com/en/press/press-331",
+      "evidenceRef": "turn733view1",
+      "lines": "57–76",
+      "language": "en",
+      "role": "same_release_translation_not_independent_rights_deal",
+      "fact": "English translation repeats the six-event production agreement, the two selected future bouts and dates, and channel/language arrangement. Broad French-, English- and Portuguese-speaking sub-Saharan scope has no enumerated territories or consumer terms.",
+      "normalizedUrl": "https://www.canalplusgroup.com/en/press/press-331",
+      "stagingSourceId": "atlas-url-f1043ac6261737dbd277",
+      "coreMatches": [],
+      "currentIndexMatches": [],
+      "checkedAtUtc": "2026-12-17T21:14:30Z",
+      "sourcePublishedDate": "2026-10-23",
+      "access": "readable_public_text_only",
+      "quotedWords": 0,
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false
+    },
+    {
+      "key": "supersport",
+      "url": "https://campaigns.supersport.com/rugby/general/news/cf70febf-1a7a-4d4f-b508-cbfe82020f8a/canal-acquires-exclusive-rights-to-six-major-senegalese-wrestling-events",
+      "evidenceRef": "turn733view0",
+      "lines": "3,11–27",
+      "language": "en",
+      "role": "named_broadcaster_public_release_republication",
+      "fact": "SuperSport itself publishes the agreement on 23 October 2026 at displayed 15:52 without timezone. Its article repeats both future bouts and dates and announces English live coverage on SuperSport. It supplies no named-country availability, package, price, blackout, replay or rights-expiry detail. Rugby path/category is publisher navigation, not event ruleset evidence.",
+      "normalizedUrl": "https://campaigns.supersport.com/rugby/general/news/cf70febf-1a7a-4d4f-b508-cbfe82020f8a/canal-acquires-exclusive-rights-to-six-major-senegalese-wrestling-events",
+      "stagingSourceId": "atlas-url-6e6f4ed8fe47121dcd93",
+      "coreMatches": [],
+      "currentIndexMatches": [],
+      "checkedAtUtc": "2026-12-17T21:14:30Z",
+      "sourcePublishedDate": "2026-10-23",
+      "access": "readable_public_text_only",
+      "quotedWords": 0,
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false
+    }
+  ],
+  "observations": [
+    {
+      "id": "S62-ROYAL",
+      "priorObservationPointer": "/eventObservations/0",
+      "name": "Le Combat Royal / The Royal Clash",
+      "participants": [
+        "Sa Thiès",
+        "Siteu"
+      ],
+      "date": "2027-01-03",
+      "priorObservationFile": "docs/atlas-global-expansion-12a.json",
+      "scope": "named_2026_27_event_announcement",
+      "state": "announcement_future",
+      "eventCountry": null,
+      "venue": null,
+      "clock": null,
+      "timezone": null,
+      "sourceKeys": [
+        "canal_fr",
+        "canal_en",
+        "supersport"
+      ],
+      "liveAnnouncement": true,
+      "livePlaybackTested": false,
+      "channels": [
+        {
+          "name": "CANAL+SPORT",
+          "languages": [
+            "fr",
+            "wo"
+          ],
+          "channelNumber": null
+        },
+        {
+          "name": "SUPERSPORT",
+          "languages": [
+            "en"
+          ],
+          "channelNumber": null
+        }
+      ],
+      "destination": null,
+      "territory": {
+        "included": [],
+        "excluded": [],
+        "status": "unknown_for_each_supported_market",
+        "globalClaim": false,
+        "broadClaim": "more than 40 sub-Saharan countries; not enumerated"
+      },
+      "content": {
+        "live": "announced",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "sessionCoverage": "unknown"
+      },
+      "access": {
+        "kind": "unknown",
+        "account": "unknown",
+        "package": null,
+        "price": null,
+        "currency": null,
+        "blackouts": "unknown"
+      },
+      "validity": {
+        "eventStart": "2027-01-03",
+        "eventEnd": "2027-01-03",
+        "rightsStart": null,
+        "rightsEnd": null,
+        "replayExpiry": null
+      },
+      "review": {
+        "nextCheckDate": "2027-01-01",
+        "earlierTrigger": "official event-specific territorial, channel, package or date-change announcement",
+        "stopLiveAfter": "2027-01-03",
+        "semantics": "date-only editorial hold; no UTC expiry inferred; no live claim after local event day without fresh exact timing; replay requires separate evidence"
+      },
+      "marketAvailability": [
+        {
+          "market": "AE",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "AR",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "AT",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "AU",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "BE",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "BR",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "CA",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "CH",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "DE",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "DK",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "EG",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "ES",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "FI",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "FR",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "GB",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "GH",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "IE",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "IN",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "IT",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "JP",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "KE",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "LU",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "MA",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "MX",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "NG",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "NL",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "NO",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "NZ",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "PL",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "PT",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "QA",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "SA",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "SE",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "US",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "ZA",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        }
+      ],
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false
+    },
+    {
+      "id": "S62-MILLENNIUM",
+      "priorObservationPointer": "/eventObservations/1",
+      "name": "Le Combat du Millénaire / The Fight of the Millennium",
+      "participants": [
+        "Franc",
+        "Reug Reug"
+      ],
+      "date": "2027-02-07",
+      "priorObservationFile": "docs/atlas-global-expansion-12a.json",
+      "scope": "named_2026_27_event_announcement",
+      "state": "announcement_future",
+      "eventCountry": null,
+      "venue": null,
+      "clock": null,
+      "timezone": null,
+      "sourceKeys": [
+        "canal_fr",
+        "canal_en",
+        "supersport"
+      ],
+      "liveAnnouncement": true,
+      "livePlaybackTested": false,
+      "channels": [
+        {
+          "name": "CANAL+SPORT",
+          "languages": [
+            "fr",
+            "wo"
+          ],
+          "channelNumber": null
+        },
+        {
+          "name": "SUPERSPORT",
+          "languages": [
+            "en"
+          ],
+          "channelNumber": null
+        }
+      ],
+      "destination": null,
+      "territory": {
+        "included": [],
+        "excluded": [],
+        "status": "unknown_for_each_supported_market",
+        "globalClaim": false,
+        "broadClaim": "more than 40 sub-Saharan countries; not enumerated"
+      },
+      "content": {
+        "live": "announced",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "sessionCoverage": "unknown"
+      },
+      "access": {
+        "kind": "unknown",
+        "account": "unknown",
+        "package": null,
+        "price": null,
+        "currency": null,
+        "blackouts": "unknown"
+      },
+      "validity": {
+        "eventStart": "2027-02-07",
+        "eventEnd": "2027-02-07",
+        "rightsStart": null,
+        "rightsEnd": null,
+        "replayExpiry": null
+      },
+      "review": {
+        "nextCheckDate": "2027-02-05",
+        "earlierTrigger": "official event-specific territorial, channel, package or date-change announcement",
+        "stopLiveAfter": "2027-02-07",
+        "semantics": "date-only editorial hold; no UTC expiry inferred; no live claim after local event day without fresh exact timing; replay requires separate evidence"
+      },
+      "marketAvailability": [
+        {
+          "market": "AE",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "AR",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "AT",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "AU",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "BE",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "BR",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "CA",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "CH",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "DE",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "DK",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "EG",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "ES",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "FI",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "FR",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "GB",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "GH",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "IE",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "IN",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "IT",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "JP",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "KE",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "LU",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "MA",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "MX",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "NG",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "NL",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "NO",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "NZ",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "PL",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "PT",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "QA",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "SA",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "SE",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "US",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        },
+        {
+          "market": "ZA",
+          "state": "unknown",
+          "live": "unknown",
+          "replay": "unknown",
+          "reason": "No explicit territorial statement for this market; publisher domicile and broad sub-Saharan claim insufficient."
+        }
+      ],
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "promotionEligible": false
+    }
+  ],
+  "counts": {
+    "selectedPriorEventObservations": 2,
+    "newCanonicalEvents": 0,
+    "uniqueSourceUrls": 3,
+    "sourceUrlsAlreadyInCurrentIndex": 1,
+    "supportedMarketCells": 70,
+    "unknownCells": 70,
+    "verifiedTerritorialEntitlements": 0,
+    "verifiedDestinations": 0
+  },
+  "holds": [
+    "This corroborates existing 12a observations, not new events or a second rights agreement. Translation and broadcaster republication repeat one deal.",
+    "No primary event-specific consumer watch page or enumerated territorial statement was located within five queries. Search absence is not evidence of no broadcast.",
+    "CA/US/GB/AU/FR and every supported market remain unknown, never unavailable or worldwide. Senegalese subject identity does not locate event venue or prove Senegal consumer access.",
+    "No sport-wide exclusivity; only six produced events. April double bill remains one parent; June/July unnamed windows excluded from selected event rows.",
+    "Secondary search snippets claiming MyCanal subscriptions, replay within 24 hours, exact venue/start time or post-November results were not adopted. Social mirror snippet is not an inspected original announcement.",
+    "No event-specific account, price, package, blackout, replay, highlights or rights expiry established. No media reuse licence inferred.",
+    "Research only; independent QA and all further entity, rights and permission review required before any promotion."
+  ],
+  "measurement": {
+    "activeLabourHours": null,
+    "billedTokens": null,
+    "cost": null,
+    "elapsedWindowOnly": true
+  }
+}

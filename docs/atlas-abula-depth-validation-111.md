@@ -1,0 +1,9 @@
+# Independent Abula depth review111
+
+**Accepted as a bounded attributed partial capsule; current rule authority remains HOLD.** [Receipt](atlas-abula-depth-validation-111.json) records exact hashes and evidence limits. Eight fact hashes, three normalized URL hashes/IDs and all four prior pointers pass. Eleven of twelve input hashes match; the mutable source index has changed since the producer snapshot. That as-of drift does not falsify the source evidence or reconstruct historical index membership.
+
+Three initial public text opens and two text finds independently support the scoped capsule. The [administrative reproduction](https://afrotradosports.wordpress.com/administrative-rules-and-regulations/) and [specialist account](https://afrotradosports.wordpress.com/2022/02/08/abula-game-write-up-in-line-with/) retain different sanction scopes; the latter also differs internally on substitutions per set versus encounter/game. The [NOUN course](https://nou.edu.ng/coursewarecontent/KHE%20333%20.pdf) supports its educational description and differing school/job history. The broad antiquity inconsistency and copyright notice rely on saved QA40, with no fresh full reread. No precedence, current adoption or effective date is established.
+
+Abula remains distinct from Aarin/African Billiards, Ayo, Dambe, Kokawa/Kokowa, Langa and the food homonym. No canonical identity or dated event is accepted. All19 G20 markets retain unknown live/replay/highlights/audio/service conclusions and no approved destination; unknown does not mean unavailable. Editorial discovery is not viewing entitlement. The generic image slot remains uninspected, unlicensed metadata.
+
+All activation/import/publication gates remain false and earned credit zero. Only this QA pair was written; no Git, index, code, UI, database, media/download, account, job, contact or spending operation occurred.

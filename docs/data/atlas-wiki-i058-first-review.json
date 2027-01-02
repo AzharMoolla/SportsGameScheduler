@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I058",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:18:06.528Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "fie": "https://fie.org/documents/rules",
+    "acad": "https://blogs.helsinki.fi/illuminating-the-collections/2026/04/09/fencing-masters-and-duels-the-tradition-of-academic-fencing-in-finland-and-germany/",
+    "clas": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Academy_of_the_Sword_Illustrated_Fencing_Books_1500_1800.pdf",
+    "high": "https://www.usafencing.org/highschool",
+    "para": "https://worldabilitysport.org/sports/international-federation/wheelchair-fencing/",
+    "bat": "https://www.nipponbudokan.or.jp/en/about/nihonkobudo-association/",
+    "wu": "https://www.iwuf.org/en/sport-wushu/competitive-wushu/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-ddae7f58c37de333",
+      "sourceLabel": "Swords",
+      "sourceOccurrences": [
+        "WIKI-OCC-1400"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "fie",
+        "clas"
+      ],
+      "note": "Equipment grouping in the frozen inventory. Keep historic museum evidence and governed sporting disciplines distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8cfc586d0a926246",
+      "sourceLabel": "Academic fencing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1401"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "acad"
+      ],
+      "note": "University library records a named student tradition. Preserve historic location and documentary scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7fbe0df838471317",
+      "sourceLabel": "Classical fencing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1402"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "clas"
+      ],
+      "note": "Museum archive provides distinct historical fencing sources. Match exact school and competition terms by authority.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-864a901040c02888",
+      "sourceLabel": "Fencing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1403"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "fie"
+      ],
+      "note": "FIE publishes governing sport rules and discipline scope. Preserve separate match and eligibility codes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-df3ed551f1d3dba1",
+      "sourceLabel": "Epee",
+      "sourceOccurrences": [
+        "WIKI-OCC-1404"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fie"
+      ],
+      "note": "FIE defines an equipment-specific competitive discipline. Save current rule year and class per event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-271b568bc96b989c",
+      "sourceLabel": "Foil",
+      "sourceOccurrences": [
+        "WIKI-OCC-1405"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fie"
+      ],
+      "note": "Official rules distinguish foil from other fencing disciplines. Preserve eligibility and results by code.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6d2b21a83a14e2ad",
+      "sourceLabel": "Sabre",
+      "sourceOccurrences": [
+        "WIKI-OCC-1406"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fie"
+      ],
+      "note": "Official rules identify sabre as a distinct competitive event. Preserve association and edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d496f410fa496127",
+      "sourceLabel": "High school fencing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1407",
+        "WIKI-OCC-2516"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "high"
+      ],
+      "note": "National association documents a competition level. Rules and eligibility vary across school and state organizers.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bb6406756a1f38c8",
+      "sourceLabel": "Wheelchair fencing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1408",
+        "WIKI-OCC-2290"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0189"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "para"
+      ],
+      "note": "World Abilitysport confirms a distinct para competition code. Use its classification and event rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a9ad39420121b2d6",
+      "sourceLabel": "Battōjutsu",
+      "sourceOccurrences": [
+        "WIKI-OCC-1409"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "bat"
+      ],
+      "note": "Budokan traditional association provides broader context. Locate the exact named school or cultural reference for the entry.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c91a9b3d89f898b9",
+      "sourceLabel": "Wushu",
+      "sourceOccurrences": [
+        "WIKI-OCC-1412"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "wu"
+      ],
+      "note": "IWUF separates competitive taolu and sanda. Keep profiles and scoring distinct where practical.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Wheelchair fencing",
+      "pageUrl": "https://worldabilitysport.org/sports/international-federation/wheelchair-fencing/",
+      "creator": null,
+      "description": "World Abilitysport page can lead to a specific event photo for this discipline. Verify ownership and rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

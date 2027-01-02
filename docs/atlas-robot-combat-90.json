@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "batch": 90,
+  "scope": "Bounded primary-source authority/currentness validation for community seed Q1052229; homepage failure retained, two distinct official inner pages read after lead clarification",
+  "startedAt": null,
+  "asOf": "2026-12-20T09:14:24.716Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "status": "bounded_primary_text_packet_pending_qa",
+  "seed": {
+    "file": "docs/atlas-wikidata-seed-pilot-88.json",
+    "pointer": "/rows/24",
+    "knowledgeId": "Q1052229",
+    "englishLabel": "robot combat",
+    "sourceObservedAt": "2026-12-17T22:36:22.802Z",
+    "classification": "Community knowledge classification; no governing authority or sporting-validity evidence",
+    "rawResponseRetained": false
+  },
+  "priorReconciliation": {
+    "file": "docs/atlas-bulk-seed-reconciliation-89.json",
+    "pointer": "/rows/24",
+    "finding": "No exact normalized archive/alias/route/proposal label match; this establishes neither novelty nor absence",
+    "independentQA": "required; batch89 producer was available and read, QA not yet observed"
+  },
+  "localPreflight": {
+    "archiveRows": 745,
+    "aliasRows": 26,
+    "currentRoutes": 20,
+    "communityProposals": 9,
+    "priorSourceIndexRobotReferences": [],
+    "matchExpression": "robot combat|battlebots|robot fighting|robotic combat",
+    "sourceIndexMeaning": "References and provenance only, never fetch or rights approval",
+    "limitations": "No primary producer/QA robot-combat references existed in current source index or preserved Atlas text/CSV search; generic robots.txt references were excluded."
+  },
+  "inputs": [
+    {
+      "file": "docs/atlas-wikidata-seed-pilot-88.json",
+      "sha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e"
+    },
+    {
+      "file": "docs/atlas-wikidata-seed-validation-88.json",
+      "sha256": "09898cce3bdf2bba6769f27162ceaa663f17453aa6adbcb09c6d571a68d113e6"
+    },
+    {
+      "file": "docs/atlas-bulk-seed-reconciliation-89.json",
+      "sha256": "faa01af0f81a89119758de318452d9bd6c6e98ced01927bba57dad307e4b849c"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "7f800dc49891fa3aff41a84929003b7fb437996e4265155be9c43495297afdbe"
+    },
+    {
+      "file": "docs/data/atlas-taxonomy-review.json",
+      "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b"
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35"
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a"
+    }
+  ],
+  "sourceAttempts": [
+    {
+      "url": "https://battlebots.com/",
+      "role": "candidate official organizer homepage; identity not validated by inaccessible page",
+      "attemptedAt": null,
+      "tool": "web.run open",
+      "result": "Internal Error (); URL not accessible via this tool",
+      "originHttpStatus": null,
+      "originResponseBodySha256": null,
+      "rawResponseRetained": false,
+      "retried": false,
+      "claimBoundary": "Tool access failure does not establish source downtime, missing content, HTTP status, authority, dates or rights."
+    },
+    {
+      "url": "https://battlebots.com/events/list/page/28/?tribe-bar-date=2024-05-22",
+      "role": "official dated live-show calendar",
+      "locators": [
+        "lines92,175 year context",
+        "lines251-268 two selected windows",
+        "lines294-308 publisher identity"
+      ],
+      "cachedAgeReported": "5 months ago",
+      "attemptedAt": null,
+      "tool": "web.run open",
+      "result": "text/html parsed text returned",
+      "originHttpStatus": null,
+      "originResponseBodySha256": null,
+      "rawResponseRetained": false,
+      "retried": false
+    },
+    {
+      "url": "https://battlebots.com/event/battlebots-destruct-a-thon-sunday-10-18-2pm/",
+      "role": "official historical live-show detail and organizer",
+      "locators": [
+        "lines79-86 format",
+        "lines100-110 dated category and organizer",
+        "lines149-161 publisher identity"
+      ],
+      "cachedAgeReported": "2 months ago",
+      "attemptedAt": null,
+      "tool": "web.run open",
+      "result": "text/html parsed text returned",
+      "originHttpStatus": null,
+      "originResponseBodySha256": null,
+      "rawResponseRetained": false,
+      "retried": false
+    }
+  ],
+  "authority": {
+    "verifiedAtSourceTextLevel": true,
+    "organizer": "BattleBots",
+    "publisher": "BattleBots Inc.",
+    "governingBody": null,
+    "claimScope": "Accountable organizer of its own live shows; no universal robot-combat governing authority established",
+    "competitionFormat": "Live robot-combat show with purpose-created robots; some performances include rookie-team trials toward World Championship",
+    "robotClass": null,
+    "distinctions": {
+      "tvVersusLive": "Destruct-A-Thon described as live experience based on TV; navigation separates LIVE and TV",
+      "qualifiers": "Some performances may feature rookie trials; no particular listed show confirmed as a qualifier",
+      "independentLeagues": "Unreviewed; no umbrella identity inferred",
+      "robotClass": "Unverified; no technical rules opened"
+    },
+    "reviewQuestions": [
+      "Determine robot/animal/human taxonomy scope through review; do not infer exclusion from a combat label.",
+      "Verify competition rules, exact robot class and independent leagues separately before identity joins."
+    ]
+  },
+  "parentWindows": [
+    {
+      "label": "BattleBots Destruct-A-Thon: Sunday, 12/20 @ 2pm",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "publishedStartTime": "2:00 pm",
+      "publishedEndTime": "3:20 pm",
+      "publishedZone": "PST",
+      "ianaTimeZone": null,
+      "utcStart": null,
+      "precision": "published_local_window",
+      "venue": "BattleBots Arena",
+      "address": "4165 Koval Lane, Las Vegas, NV, United States",
+      "sourceAttemptIndex": 1,
+      "locator": "lines251-259; year lines92,175",
+      "eventType": "live_show_parent_observation",
+      "canonicalEventId": null
+    },
+    {
+      "label": "BattleBots Destruct-A-Thon: Monday, 12/21 @ 6pm",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-21",
+      "publishedStartTime": "6:00 pm",
+      "publishedEndTime": "7:20 pm",
+      "publishedZone": "PST",
+      "ianaTimeZone": null,
+      "utcStart": null,
+      "precision": "published_local_window",
+      "venue": "BattleBots Arena",
+      "address": "4165 Koval Lane, Las Vegas, NV, United States",
+      "sourceAttemptIndex": 1,
+      "locator": "lines261-268; year lines92,175",
+      "eventType": "live_show_parent_observation",
+      "canonicalEventId": null
+    }
+  ],
+  "editionCurrentness": {
+    "verified": false,
+    "datedParentsCaptured": 2,
+    "maximumParents": 2,
+    "recurrenceExpanded": false,
+    "limitation": "Returned calendar text carries explicit2026 dates, but web tool reports old cache and no source revision or raw response. This is bounded source-published evidence, not fresh live confirmation or World Championship edition evidence. URL query date and search snippet pagination differ from returned text; recorded windows follow opened page text only. Historical detail supplies organizer/format context, not a third parent."
+  },
+  "viewing": {
+    "officialPublicDestination": null,
+    "territoryText": null,
+    "playbackAccessed": false,
+    "encounteredReferences": [
+      {
+        "sourceAttemptIndex": 2,
+        "locator": "line91",
+        "type": "YouTube player link",
+        "targetUrl": null
+      },
+      {
+        "sourceAttemptIndex": 1,
+        "locator": "lines18-21",
+        "type": "international broadcasters navigation",
+        "targetUrl": null
+      }
+    ],
+    "limitation": "References not followed; neither proves a current full-event watch destination, free access or territory availability."
+  },
+  "photoReferences": [],
+  "rights": {
+    "scheduleReuse": "unreviewed",
+    "textReuse": "unreviewed",
+    "photoReuse": "unreviewed",
+    "watchRights": "unreviewed",
+    "cc0Scope": "Prior seed metadata only; no authority, fixture, text, media or permission transfer",
+    "termsOpened": 0,
+    "encountered": "Publisher trademark notice limits brand identification to official events/products; no schedule/media reuse license established. Image alt text on calendar is not a photo file-description license."
+  },
+  "budget": {
+    "primaryTextOpenCap": 6,
+    "primaryTextOpenAttempts": 3,
+    "successfulPrimaryTextOpens": 2,
+    "failedPrimaryTextOpens": 1,
+    "searchQueryCap": 2,
+    "searchQueries": 1,
+    "retries": 0,
+    "mediaRequests": 0,
+    "seedQueries": 0,
+    "apiRequests": 0,
+    "newPurchases": 0,
+    "actualTokens": null,
+    "actualMonetaryCost": null,
+    "costNote": "Unavailable; no zero-total-cost or efficiency claim."
+  },
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "gates": {
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "canonicalPromotionEligible": false,
+    "sportIdentityVerified": false,
+    "authorityVerified": false,
+    "fixtureVerified": false,
+    "rightsVerified": false,
+    "watchVerified": false,
+    "photoReady": false,
+    "mergeEligible": false
+  },
+  "earnedPoints": 0,
+  "newSportsCredited": 0,
+  "newEventsCredited": 0,
+  "independentQARequired": true,
+  "nextStep": "Independent QA; source revision/currentness, exact class, rights and taxonomy remain held. No further network in this producer batch.",
+  "ownedFiles": [
+    "docs/atlas-robot-combat-90.md",
+    "docs/atlas-robot-combat-90.json"
+  ],
+  "searchReceipt": {
+    "query": "site:battlebots.com Destruct A Thon Proving Grounds 2026 official",
+    "queries": 1,
+    "role": "Official inner-page discovery after tool error; search extracts not treated as current edition verification",
+    "homepageRetried": false,
+    "leadClarification": "Tool InternalError is not publisher denial; one query and two DIFFERENT official URLs within original budget authorized"
+  },
+  "timingNote": "Exact network-attempt timestamps unavailable; asOf is local receipt assembly time, not source revision time."
+}

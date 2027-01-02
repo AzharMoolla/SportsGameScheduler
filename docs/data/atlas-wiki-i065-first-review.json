@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I065",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:22:58.391Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "sfl": "https://honda.racing/ja/super-formula-lights/calendar/sfl-2026",
+    "frj": "https://motorsports.jaf.or.jp/-/media/1/3375/3379/3400/3462/3463/3479/2026_jaf_sport_reg_race_20260101.pdf",
+    "fb": "https://formula-beat.com/results/formula-beat/2026-results/",
+    "ax": "https://www.fia.com/system/files/documents/2027_fia_european_ax_and_xc_-_sporting_regulations_-_marked_-_final.pdf",
+    "grass": "https://www.national-autograss.com/about",
+    "banger": "https://orci.co.uk/news/national-banger-rules-2027",
+    "derby": "https://usademolitionderby.com/usa-rwd-stock-derby-rules/",
+    "des": "https://score-raceinfo.com/wp-content/uploads/2026/02/Class-Descriptions-2.04.26-Rev.pdf",
+    "dirt": "https://about.worldofoutlaws.com/series-overview",
+    "drag": "https://www.nhra.com/nhra-101",
+    "fia": "https://api.fia.com/sport",
+    "end": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+    "folk": "https://www.sbf.se/distrikt/stockholms-bilsportforbund/sportgrenar/sga-sportgren/folkrace",
+    "kart": "https://www.fiakarting.com/sites/default/files/2026-10/6.0%20TR%202026_Clean_Web_V2.4_20102026.pdf",
+    "land": "https://www.fia.com/regulation/land-speed-records",
+    "lawn": "https://www.blmra.co.uk/howdiditstart",
+    "leg": "https://www.uslegendcars.com/start-racing/legend-cars/",
+    "midget": "https://www.usacracing.com/rule-book",
+    "monster": "https://www.monsterjam.com/en-gb/monster-jam-101/",
+    "mud": "https://www.mudracersassociation.org/rules",
+    "truck": "https://www.nascar.com/standings/nascar-craftsman-truck-series/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-0478e08e15046b76",
+      "sourceLabel": "Super Formula Lights",
+      "sourceOccurrences": [
+        "WIKI-OCC-1533"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "sfl"
+      ],
+      "note": "Honda competition calendar identifies a distinct feeder series. Keep races separate from Super Formula.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7a29bd642a4c1bb5",
+      "sourceLabel": "Formula Regional Japanese Championship",
+      "sourceOccurrences": [
+        "WIKI-OCC-1534"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "frj"
+      ],
+      "note": "JAF championship regulations identify Japanese sanctioning. Verify the official series calendar and edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d3b2c169104ec3a3",
+      "sourceLabel": "Formula Beat",
+      "sourceOccurrences": [
+        "WIKI-OCC-1535"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fb"
+      ],
+      "note": "Organizer publishes 2026 named regional Formula Beat results. Keep calendar history separate from other Japanese formula series.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3aed2b81fb8cd9d7",
+      "sourceLabel": "Autocross",
+      "sourceOccurrences": [
+        "WIKI-OCC-1538"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0551"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "ax"
+      ],
+      "note": "FIA specifies a European autocross format. Other jurisdictions use the name for differently configured events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-157a653aef7babb2",
+      "sourceLabel": "Autograss",
+      "sourceOccurrences": [
+        "WIKI-OCC-1539"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "grass"
+      ],
+      "note": "UK national association defines the sport. Keep class and local fixture schedules individually scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9902c75f2bec1661",
+      "sourceLabel": "Banger racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1540"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "banger"
+      ],
+      "note": "ORCi publishes season rules. Keep affiliated tracks and code variants by organizer and date.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-498e1fbc4fe9d1d1",
+      "sourceLabel": "Board track racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1541",
+        "WIKI-OCC-1580"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Locate an authoritative museum or historical motorsport archive for the exact car or motorcycle variant.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c90c680a620804f5",
+      "sourceLabel": "Demolition derby",
+      "sourceOccurrences": [
+        "WIKI-OCC-1542"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "derby"
+      ],
+      "note": "Named promoter illustrates one regulated form. Preserve the venue, vehicle category and date.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e5a340c6aeea7d6e",
+      "sourceLabel": "Desert racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1543"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "des"
+      ],
+      "note": "SCORE class documentation provides one major scope. Keep course, classes and individual event series distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d7a678f44cd21a05",
+      "sourceLabel": "Dirt track racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1544"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0557"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "dirt"
+      ],
+      "note": "World of Outlaws documents example series. Track surface and classes separately by organization.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c8796e16b0b72ce5",
+      "sourceLabel": "Drag racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1545"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0555"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "drag"
+      ],
+      "note": "NHRA defines sanctioning and event structure. Preserve other authorities, tracks, classes and calendars.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6a70ed489600afed",
+      "sourceLabel": "Drifting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1546"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0554"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fia"
+      ],
+      "note": "FIA documents the governed sport family. Use competition-specific judging and venue documentation.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ff31464ac17c6580",
+      "sourceLabel": "Endurance racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1547",
+        "WIKI-OCC-1582"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "end"
+      ],
+      "note": "WEC publishes named races and dates. Other organizers and race durations require individual scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2aee007b196e61cb",
+      "sourceLabel": "Folkrace",
+      "sourceOccurrences": [
+        "WIKI-OCC-1548"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "folk"
+      ],
+      "note": "Swedish federation confirms the distinct organized discipline. Preserve local season and regulations.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d261ddbc0ab69ea8",
+      "sourceLabel": "Hillclimbing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1549",
+        "WIKI-OCC-1587"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fia"
+      ],
+      "note": "FIA provides championship context. Qualify event and category with the individual regulation.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ed33a196fe25f678",
+      "sourceLabel": "Baseball racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1550"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Unlinked list entry in automobile motorsport. An authoritative exact-name result or organizer is needed to establish any real-world variant.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5e3aed4ab3438f90",
+      "sourceLabel": "Kart racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1551"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "kart"
+      ],
+      "note": "FIA Karting governs classes and technical documents. Preserve exact kart and event identity by season.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-abeef1a533e2194a",
+      "sourceLabel": "Land speed records",
+      "sourceOccurrences": [
+        "WIKI-OCC-1552"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "land"
+      ],
+      "note": "FIA records approved categories and attempts. Keep timed attempts and competitive race listings separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c68a21e7518ad541",
+      "sourceLabel": "Lawn mower racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1553",
+        "WIKI-OCC-2571"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "lawn"
+      ],
+      "note": "British association documents a named competition origin. Verify classes, calendar and organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3560c697c2ed077d",
+      "sourceLabel": "Legends car racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1554"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0561"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "leg"
+      ],
+      "note": "Promoter and sanctioning context identify a specific vehicle class. Use exact series and race date.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-798226f96da63b85",
+      "sourceLabel": "Midget car racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1555"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0559"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "midget"
+      ],
+      "note": "USAC provides sanctioned code documents. Preserve regional variations and track class in results.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-14f3d09ebc5786d9",
+      "sourceLabel": "Monster truck",
+      "sourceOccurrences": [
+        "WIKI-OCC-1556"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "monster"
+      ],
+      "note": "Equipment and event family. Monster Jam provides one named producer with separately scored events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-99d650f842be3e6d",
+      "sourceLabel": "Mud bogging",
+      "sourceOccurrences": [
+        "WIKI-OCC-1557"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "mud"
+      ],
+      "note": "Association publishes a scoped racing code. Preserve local rules and individual event dates.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-de845e79fb226ec5",
+      "sourceLabel": "Off-road racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1558"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0566"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "des",
+        "fia"
+      ],
+      "note": "Umbrella for multiple regulated off-road roadbooks and courses. Preserve discipline and organizer boundaries.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0419a785008bfbcf",
+      "sourceLabel": "Pickup truck racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1559"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "truck"
+      ],
+      "note": "NASCAR publishes one named truck series. Separate other independent truck classes and surfaces.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Endurance racing",
+      "pageUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+      "creator": null,
+      "description": "WEC season coverage can identify a real race image. Confirm the specific media credit, license and reuse.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

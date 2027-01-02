@@ -1,0 +1,30 @@
+# Dragon boat racing research dossier
+
+Reviewed 27 December 2026. Candidate `WIKI-f97b90314dc3a14d` in
+[WIKI-I086](data/atlas-wiki-i086-first-review.json). Sampled competition: the
+announced 2027 IDBF World Dragon Boat Racing Championships in Hong Kong.
+
+| Facet | Evidence and coverage |
+| --- | --- |
+| Identity | Governed dragon boat racing is a crew paddling sport. Cultural dragon boat festivals can also contain local races with different rules. Keep national-team, club, festival and ParaDragon competition categories explicit. [IDBF competitions](https://www.dragonboat.sport/events/idbf-championships-ccwc-wdbrc/), [ParaDragon program](https://www.dragonboat.sport/paradragons/become-a-paradragon/) |
+| History | IDBF traces the practice to Chinese cultural traditions and describes Hong Kong's role in modern international racing. The 2027 edition returns to the 1997 world championship city. [History and culture](https://www.dragonboat.sport/about-us/history-culture/), [2027 invitation](https://www.dragonboat.sport/news/official-invitation-2027-18th-idbf-world-dragon-boat-racing-championships-hong-kong-china/) |
+| Rules | Edition 9 regulations distinguish classes and crew composition. Track standard and small boats, racing distance and mixed/open/women's or other eligibility in separate event fields. Check the specific bulletin and its correction notices before assigning divisions. [IDBF rules](https://www.dragonboat.sport/wp-content/uploads/2025/03/2025-IDBF-Competition-Regulations-Edition-9.pdf), [Bulletin 1](https://www.dragonboat.sport/news/bulletin-1-18th-idbf-world-dragon-boat-racing-championships-hong-kong-china/) |
+| Beginner guide | Paddlers propel the boat together, the drummer supports crew timing, and the steerer keeps the boat aligned. Compare crews in the same class and distance when reading heats or final results. [IDBF rules](https://www.dragonboat.sport/wp-content/uploads/2025/03/2025-IDBF-Competition-Regulations-Edition-9.pdf) |
+| Competitions | IDBF and the Hong Kong China Dragon Boat Association invite national teams for the 18th worlds. The Club Crew World Championships is a separate competition. Separate each nation, club, race and qualifying edition for event identity. [2027 invitation](https://www.dragonboat.sport/news/official-invitation-2027-18th-idbf-world-dragon-boat-racing-championships-hong-kong-china/), [Competition distinction](https://www.dragonboat.sport/events/idbf-championships-ccwc-wdbrc/) |
+| Calendar | Announced window 17–24 October 2027, Hong Kong local dates. Record the official competition page as the primary season lead. Heat dates, precise start times, lanes and participants require the later edition schedule. [Host event page](https://www.dragonboathk.com/en/component/k2/item/2525-the-18th-idbf-world-dragon-boat-racing-championships-17%E2%80%9324-october-2027-hong-kong), [IDBF invitation](https://www.dragonboat.sport/news/official-invitation-2027-18th-idbf-world-dragon-boat-racing-championships-hong-kong-china/) |
+| Venue | Kwun Tong Promenade, Hong Kong, is the named location. Start and finish markers, temporary course coordinates and access details remain open for the site map. [IDBF invitation](https://www.dragonboat.sport/news/official-invitation-2027-18th-idbf-world-dragon-boat-racing-championships-hong-kong-china/) |
+| Titles and athletes | Results, crew rosters and trophy attribution for the 2027 edition remain unknown. Record winners by distance, boat class and crew division when official results publish. [Championship archives](https://www.dragonboat.sport/events/idbf-championships-ccwc-wdbrc/) |
+| Viewing | IDBF maintains an organizer video directory. There is no confirmed 2027 event destination in the checked invitation and bulletin, and a prior championship upload cannot populate a future schedule. [Organizer video directory](https://www.youtube.com/channel/UC22_Oyz7wBsDzHj_PisQQ3A), [Bulletin 1](https://www.dragonboat.sport/news/bulletin-1-18th-idbf-world-dragon-boat-racing-championships-hong-kong-china/) |
+| Audience | Audience figures for the 2027 world championship remain unknown. National eligibility and crew size are competition descriptors and cannot support a popularity score. |
+| Photo | Brett Taylor, Wellington Dragon Boat Festival 2005, Wellington Harbour, New Zealand. The photograph documents the sport at a different event. Preserve source, creator and change notice. [Original record](https://commons.wikimedia.org/wiki/File:Wellington_Dragon_Boat_Festival_2005_3.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| Discovery and editorial | Canoe sprint has paddle propulsion and timed lanes in common. Outrigger canoeing adds crew timing and a different boat configuration. A short guide can show how steerer, drummer, paddlers and race distance shape what viewers see. Caption with the sport name. |
+
+Planned live coverage, replay and territory allocation remain unknown in all
+40 planning markets: AE AR AT AU BE BR CA CH CN DE DK EG ES FI FR GB GH ID IE IN IT JP KE KR LU MA MX NG NL NO NZ PL PT QA RU SA SE TR US ZA. Hong Kong is the
+host jurisdiction. A future local announcement should be stored separately from
+mainland China rights. Recheck the edition bulletin after schedule and broadcaster
+announcements, and retain the local date range until heat-level times are issued.
+
+## Release evidence follow-up
+
+The latest Hong Kong 2027 bulletin separates October 16–18 preparations from provisional racing on October 19–24. It lists 500, 200, 1,000 and 2,000 metres and uses Edition 10 rules. Earlier invitation ranges remain historical. The official 2025 primary result page was not accessible in this audit. Exact television or stream listings are open. [Hong Kong organizer bulletin](https://dragonboat.b-cdn.net/wp-content/uploads/2026/12/Bulletin-1-2027-18th-IDBF-WDBRC-Hong-Kong-22Dec26.pdf#page=7) · [Amendment](https://www.dragonboat.sport/news/correction-to-bulletin-1-2027-wdbrc-all-cancer-paddlers-acp-class/) · [Historic result locator](https://idbfchamps.org/2025bra)

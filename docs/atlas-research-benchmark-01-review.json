@@ -1,0 +1,21 @@
+{
+  "schemaVersion":1,
+  "reviewedOn":"2026-12-17",
+  "sampleSha256":"5c54ac8884f1492d41a610535129400db453e0eafe85a18a688015ab28b11dce",
+  "hashCanonicalization":"SHA256(JSON.stringify(sample.sample))",
+  "integrity":{"hashMatches":true,"uniqueIdsPerArm":10,"exactSourceUrlsPreserved":true,"frozenEnumsValid":true,"startsAfterFreeze":true,"publicationOrImportPromoted":false},
+  "measurements":{"leadWallSeconds":44.107,"agentWallSeconds":72,"pageOperationsPerArm":11,"webToolCallsPerArm":3,"reviewerAdditionalWebCalls":1,"reviewerAdditionalPageOperations":1,"billedTokenSavings":null,"activeHumanLabour":null},
+  "rawAgreement":{"sourceClass":{"agree":9,"total":10},"futureDateStatus":{"agree":6,"total":10},"permissionStatus":{"agree":10,"total":10}},
+  "adjudications":[
+    {"id":"P3-SRC-0007","field":"futureDateStatus","semanticFinding":"Readable parked content contains no sporting-event date evidence; authority remains unresolved","rawAnswersRewritten":false,"modelErrorAssigned":false},
+    {"id":"P3-SRC-0017","field":"futureDateStatus","semanticFinding":"2024 directory metadata is not a historic sporting fixture; event date evidence absent","rawAnswersRewritten":false,"modelErrorAssigned":false},
+    {"id":"P3-SRC-0034","field":"futureDateStatus","semanticFinding":"Dataset registration/revision dates are not fixtures; event date evidence absent","rawAnswersRewritten":false,"modelErrorAssigned":false},
+    {"id":"P3-SRC-0047","fields":["sourceClass","futureDateStatus"],"semanticFinding":"Root and reviewer inaccessible; agent readable self-presented demo; source variability unresolved","verifiedAuthority":false,"rawAnswersRewritten":false,"modelErrorAssigned":false}
+  ],
+  "independentCheck":{"url":"https://qazkokpar.kz/","result":"tool_inaccessible","retries":0,"consequence":"Does not invalidate the earlier worker response or establish source authority"},
+  "recommendation":"Deterministic URL registry, preserved evidence and replay first; bounded agents for currentness/role/permission triage; sharpen metadata-date versus event-date rubric before repeated held-out tests",
+  "winner":null,
+  "Q04HumanBaselineComplete":false,
+  "objectivePointsAwarded":0,
+  "productionWrites":0
+}

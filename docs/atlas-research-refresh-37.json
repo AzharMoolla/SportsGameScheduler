@@ -1,0 +1,766 @@
+{
+  "schemaVersion": 1,
+  "batch": "37",
+  "startedAt": "2026-12-17T11:52:24Z",
+  "completedAt": "2026-12-17T11:55:49.560Z",
+  "scope": "Fifteen worked manual-review policies over staged research, not scheduled requests or deployed refresh jobs",
+  "networkRequestsMade": 0,
+  "mediaRequestsMade": 0,
+  "timersChanged": 0,
+  "databaseWrites": 0,
+  "policies": [
+    {
+      "id": "R37-01",
+      "kind": "before_event_confirmation",
+      "producerFile": "docs/atlas-guide-novuss-29.json",
+      "entityPointer": "/eventObservation",
+      "sourcePointer": "/sources/1",
+      "entityRef": "EVENT34-LNF-CUP / N29 individual Cup observation",
+      "evidencePrecision": "2026-12-19;10:00source-local start,09:30registration deadline; timezone unknown",
+      "priority": "P0_near_event",
+      "why": "Confirm edition, cancellation and venue before treating a staged programme as upcoming; registration is not kickoff.",
+      "trigger": "Official organizer amendment or calendar-date pre-event review",
+      "estimatedReviewCadence": "One manual pre-event pass, then only material-change follow-up; same URL shared with R37-02",
+      "proposedDueDate": "2026-12-18",
+      "dueDateBasis": "Calendar planning proposal consistent with producer pre-event review; not an exact24hour or UTC deadline",
+      "blockers": [
+        "Timezone unverified",
+        "Working Latvian translation",
+        "Canonical edition/event identity unresolved"
+      ],
+      "sourceUrl": "https://novuss-lnf.lv/wp-content/uploads/2026/11/2026_Latvijas_individuala_kausa_nolikums.pdf",
+      "stagingSourceId": "atlas-url-3fbd0a1fe1bdbedfac4e",
+      "producerStagingSourceId": "atlas-url-3fbd0a1fe1bdbedfac4e",
+      "sourceIndexMatches": [
+        "atlas-url-3fbd0a1fe1bdbedfac4e"
+      ],
+      "producerSha256": "87d8135d798c616a69db88cbdaf277ed67856415b3de87083a41094f1dc41170",
+      "primaryLocator": "PDF index0 lines11–14",
+      "canonicalEntityId": null,
+      "sourcePermissionMinimumIntervalMinutes": null,
+      "sourcePermissionMinimumIntervalStatus": "unknown_not_reviewed",
+      "approvedRequestBudget": null,
+      "observedSourceChangeFrequency": null,
+      "observedSourceChangeFrequencyStatus": "unknown; proposed review opportunity is not measured volatility",
+      "automatedFetchingApproved": false,
+      "publicationApproved": false,
+      "productionImportApproved": false,
+      "proposedDueDatePrecision": "calendar_date_planning_only",
+      "proposedDueAtUtc": null,
+      "estimatedHumanReviewMinutes": {
+        "minimum": 5,
+        "maximum": 20,
+        "basis": "Planning estimate, not a benchmark or provider request allowance"
+      }
+    },
+    {
+      "id": "R37-02",
+      "kind": "post_event_result_archive",
+      "producerFile": "docs/atlas-event-research-34.json",
+      "entityPointer": "/observations/2",
+      "sourcePointer": "/sources/2",
+      "entityRef": "EVENT34-LNF-CUP",
+      "evidencePrecision": "Date and source-local start; completion/results not yet observed",
+      "priority": "P1_after_event",
+      "why": "Append organizer result, postponement or cancellation evidence without overwriting the scheduled observation or assuming occurrence from the date.",
+      "trigger": "Official result publication or post-event calendar-date review",
+      "estimatedReviewCadence": "One proposed post-event check; if results absent, leave pending and revisit on publication trigger rather than repeated daily polling",
+      "proposedDueDate": "2026-12-20",
+      "dueDateBasis": "Suggested calendar day after scheduled date, not a verified completion time or results-publication promise",
+      "blockers": [
+        "No result source observed yet",
+        "Same-source pre-event request may be coalesced only when tasks are jointly due",
+        "Do not collect athlete/private records unnecessarily"
+      ],
+      "sourceUrl": "https://novuss-lnf.lv/wp-content/uploads/2026/11/2026_Latvijas_individuala_kausa_nolikums.pdf",
+      "stagingSourceId": "atlas-url-3fbd0a1fe1bdbedfac4e",
+      "producerStagingSourceId": "atlas-url-3fbd0a1fe1bdbedfac4e",
+      "sourceIndexMatches": [
+        "atlas-url-3fbd0a1fe1bdbedfac4e"
+      ],
+      "producerSha256": "3ce4b7eb9733ded8d3cda2d7e1973781207defd73e0f7b67cd05fa9443623cbb",
+      "primaryLocator": "PDF page1 lines1–20",
+      "canonicalEntityId": null,
+      "sourcePermissionMinimumIntervalMinutes": null,
+      "sourcePermissionMinimumIntervalStatus": "unknown_not_reviewed",
+      "approvedRequestBudget": null,
+      "observedSourceChangeFrequency": null,
+      "observedSourceChangeFrequencyStatus": "unknown; proposed review opportunity is not measured volatility",
+      "automatedFetchingApproved": false,
+      "publicationApproved": false,
+      "productionImportApproved": false,
+      "proposedDueDatePrecision": "calendar_date_planning_only",
+      "proposedDueAtUtc": null,
+      "estimatedHumanReviewMinutes": {
+        "minimum": 5,
+        "maximum": 20,
+        "basis": "Planning estimate, not a benchmark or provider request allowance"
+      }
+    },
+    {
+      "id": "R37-03",
+      "kind": "session_programme_revision",
+      "producerFile": "docs/atlas-event-research-34.json",
+      "entityPointer": "/observations/0",
+      "sourcePointer": "/sources/1",
+      "entityRef": "EVENT34-TGF-GR-FINALS under parent57",
+      "evidencePrecision": "2026-12-22,18:00–20:30source-local; timezone unknown",
+      "priority": "P1_near_event",
+      "why": "Session PDF is collector-attributed after independent open failed; verify current programme, hall/complex wording and exact session scope before use.",
+      "trigger": "Programme replacement, technical bulletin or pre-session review",
+      "estimatedReviewCadence": "One manual check on proposed calendar date and at any announced revision; no fabricated bouts from six-class session",
+      "proposedDueDate": "2026-12-21",
+      "dueDateBasis": "Proposed day before session, no exact elapsed-hour or UTC assertion",
+      "blockers": [
+        "Independent PDF replay failed in validation34",
+        "Country/timezone and venue identity not canonicalized",
+        "Technical meeting is outside competition-session scope"
+      ],
+      "sourceUrl": "https://www.tgf.tr/public/storage/activity-attachments/01M9DE231JRST5N3G783H99YC3.pdf",
+      "stagingSourceId": "atlas-url-b67fece1fc10b2641582",
+      "producerStagingSourceId": "atlas-url-b67fece1fc10b2641582",
+      "sourceIndexMatches": [],
+      "producerSha256": "3ce4b7eb9733ded8d3cda2d7e1973781207defd73e0f7b67cd05fa9443623cbb",
+      "primaryLocator": "Programme PDF page1 lines8–14; parent lines92–100",
+      "canonicalEntityId": null,
+      "sourcePermissionMinimumIntervalMinutes": null,
+      "sourcePermissionMinimumIntervalStatus": "unknown_not_reviewed",
+      "approvedRequestBudget": null,
+      "observedSourceChangeFrequency": null,
+      "observedSourceChangeFrequencyStatus": "unknown; proposed review opportunity is not measured volatility",
+      "automatedFetchingApproved": false,
+      "publicationApproved": false,
+      "productionImportApproved": false,
+      "proposedDueDatePrecision": "calendar_date_planning_only",
+      "proposedDueAtUtc": null,
+      "estimatedHumanReviewMinutes": {
+        "minimum": 5,
+        "maximum": 20,
+        "basis": "Planning estimate, not a benchmark or provider request allowance"
+      }
+    },
+    {
+      "id": "R37-04",
+      "kind": "fixture_change",
+      "producerFile": "docs/atlas-country-fiji-33.json",
+      "entityPointer": "/eventObservations/0",
+      "sourcePointer": "/sources/6",
+      "entityRef": "competition2732577109 / Match2 / ordered Dreketi–Savusavu",
+      "evidencePrecision": "2027-02-13,11:00source-local; timezone unknown",
+      "priority": "P1_before_fixture",
+      "why": "Retain provider-scoped competition and match label; detect date, opponent or venue amendments without a date-only duplicate merge.",
+      "trigger": "Final season calendar announcement, organizer amendment or pre-fixture review",
+      "estimatedReviewCadence": "One preseason revision check when announced, then proposed day-before review; review sibling rows together at this exact URL",
+      "proposedDueDate": "2027-02-12",
+      "dueDateBasis": "Manual calendar-date proposal; not a source rate or verified kickoff timezone",
+      "blockers": [
+        "Country33b remains incomplete staged research",
+        "Venue identity/geography and timezone review",
+        "Existing canonical fixture reconciliation required"
+      ],
+      "sourceUrl": "https://www.fijifootball.com.fj/competition-list/extra-senior-league-2027-vanua-levu-zone-2732577109/",
+      "stagingSourceId": "atlas-url-cf4509b8aa708a9a5a94",
+      "producerStagingSourceId": "atlas-url-cf4509b8aa708a9a5a94",
+      "sourceIndexMatches": [],
+      "producerSha256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2",
+      "primaryLocator": "lines34–104",
+      "canonicalEntityId": null,
+      "sourcePermissionMinimumIntervalMinutes": null,
+      "sourcePermissionMinimumIntervalStatus": "unknown_not_reviewed",
+      "approvedRequestBudget": null,
+      "observedSourceChangeFrequency": null,
+      "observedSourceChangeFrequencyStatus": "unknown; proposed review opportunity is not measured volatility",
+      "automatedFetchingApproved": false,
+      "publicationApproved": false,
+      "productionImportApproved": false,
+      "proposedDueDatePrecision": "calendar_date_planning_only",
+      "proposedDueAtUtc": null,
+      "estimatedHumanReviewMinutes": {
+        "minimum": 5,
+        "maximum": 20,
+        "basis": "Planning estimate, not a benchmark or provider request allowance"
+      }
+    },
+    {
+      "id": "R37-05",
+      "kind": "date_only_meeting_confirmation",
+      "producerFile": "docs/atlas-event-research-34.json",
+      "entityPointer": "/observations/3",
+      "sourcePointer": "/sources/3",
+      "entityRef": "EVENT34-FIJI-SUMMER1 / reused18b parent",
+      "evidencePrecision": "2027-01-09day only; citySuva; no venue/session clocks",
+      "priority": "P1_before_meeting",
+      "why": "Calendar explicitly depends on venue availability. Office address must not become event venue; recheck is evidence about the same meeting, not another event.",
+      "trigger": "Calendar revision or meeting programme release",
+      "estimatedReviewCadence": "One proposed day-before review and after-event result/publication trigger; reuse existing calendar owner",
+      "proposedDueDate": "2027-01-08",
+      "dueDateBasis": "Proposed calendar planning date; no invented local midnight",
+      "blockers": [
+        "Venue and programme unknown",
+        "No age/gender eligibility verified",
+        "Keep international calendar rows separate from local meeting"
+      ],
+      "sourceUrl": "https://athleticsfiji.com/competition-calendar/",
+      "stagingSourceId": "atlas-url-65a4bcf0bd12e03d8930",
+      "producerStagingSourceId": "atlas-url-65a4bcf0bd12e03d8930",
+      "sourceIndexMatches": [
+        "atlas-url-65a4bcf0bd12e03d8930"
+      ],
+      "producerSha256": "3ce4b7eb9733ded8d3cda2d7e1973781207defd73e0f7b67cd05fa9443623cbb",
+      "primaryLocator": "HTML lines7,15; linkedPDF page1 lines5–6,14",
+      "canonicalEntityId": null,
+      "sourcePermissionMinimumIntervalMinutes": null,
+      "sourcePermissionMinimumIntervalStatus": "unknown_not_reviewed",
+      "approvedRequestBudget": null,
+      "observedSourceChangeFrequency": null,
+      "observedSourceChangeFrequencyStatus": "unknown; proposed review opportunity is not measured volatility",
+      "automatedFetchingApproved": false,
+      "publicationApproved": false,
+      "productionImportApproved": false,
+      "proposedDueDatePrecision": "calendar_date_planning_only",
+      "proposedDueAtUtc": null,
+      "estimatedHumanReviewMinutes": {
+        "minimum": 5,
+        "maximum": 20,
+        "basis": "Planning estimate, not a benchmark or provider request allowance"
+      }
+    },
+    {
+      "id": "R37-06",
+      "kind": "tentative_programme_component",
+      "producerFile": "docs/atlas-country-fiji-33.json",
+      "entityPointer": "/eventObservations/5",
+      "sourcePointer": "/sources/5",
+      "entityRef": "FJ33-E06 proposed Va'a regatta within FJ33-E05 programme",
+      "evidencePrecision": "Tentative10–11December2027race versus9–12Decemberprogramme; no clocks",
+      "priority": "P1_before_promotion",
+      "why": "Resolve tentative race confirmation, invalid31Aprilregistration date and inconsistentJ19age labels before eligibility or event promotion.",
+      "trigger": "Final technical regulations or revised organizer itinerary",
+      "estimatedReviewCadence": "Event-driven editorial review; at most a proposed quarterly discovery opportunity until concrete new regulations, not automatic requests",
+      "proposedDueDate": null,
+      "dueDateBasis": "No verified final-regulations release date",
+      "blockers": [
+        "Commercial organizer inNewZealand versus Fiji event location",
+        "Local technical-body corroboration missing",
+        "Unnamed broadcast claim not market entitlement"
+      ],
+      "sourceUrl": "https://fijiancup.com/va-a/faqs/",
+      "stagingSourceId": "atlas-url-15b8367f4dc4cc68197d",
+      "producerStagingSourceId": "atlas-url-15b8367f4dc4cc68197d",
+      "sourceIndexMatches": [],
+      "producerSha256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2",
+      "primaryLocator": "lines17–46,52",
+      "canonicalEntityId": null,
+      "sourcePermissionMinimumIntervalMinutes": null,
+      "sourcePermissionMinimumIntervalStatus": "unknown_not_reviewed",
+      "approvedRequestBudget": null,
+      "observedSourceChangeFrequency": null,
+      "observedSourceChangeFrequencyStatus": "unknown; proposed review opportunity is not measured volatility",
+      "automatedFetchingApproved": false,
+      "publicationApproved": false,
+      "productionImportApproved": false,
+      "proposedDueDatePrecision": "unknown",
+      "proposedDueAtUtc": null,
+      "estimatedHumanReviewMinutes": {
+        "minimum": 5,
+        "maximum": 20,
+        "basis": "Planning estimate, not a benchmark or provider request allowance"
+      }
+    },
+    {
+      "id": "R37-07",
+      "kind": "rules_current_edition",
+      "producerFile": "docs/atlas-guide-ringo-29.json",
+      "entityPointer": "/ruleAdoption",
+      "sourcePointer": "/sources/0",
+      "entityRef": "Ringo guide rules identity hold",
+      "evidencePrecision": "Rulepage created2007-09-01; effective edition unknown",
+      "priority": "P1_before_guide_use",
+      "why": "Creation timestamp cannot prove current rules. Polish/English age thresholds differ; secure event-selected rules and effective dates before detailed guidance.",
+      "trigger": "Federation rules revision or named competition regulations",
+      "estimatedReviewCadence": "Review before each substantive guide revision; optional annual inventory, not daily historical-page checks",
+      "proposedDueDate": null,
+      "dueDateBasis": "No reliable current-edition release schedule",
+      "blockers": [
+        "Effective edition unknown",
+        "Language review",
+        "No universal two-ring/doubles assignment"
+      ],
+      "sourceUrl": "https://ringo.org.pl/index.php/dla-zainteresowanych/przepisy-gry-w-ringo",
+      "stagingSourceId": "atlas-url-ce92019b0f02e17bc50b",
+      "producerStagingSourceId": "atlas-url-ce92019b0f02e17bc50b",
+      "sourceIndexMatches": [
+        "atlas-url-ce92019b0f02e17bc50b"
+      ],
+      "producerSha256": "b58ff7198daed0bda801ef359fadc602398ff4e996da6cc6aad0096d1bc98f96",
+      "primaryLocator": null,
+      "canonicalEntityId": null,
+      "sourcePermissionMinimumIntervalMinutes": null,
+      "sourcePermissionMinimumIntervalStatus": "unknown_not_reviewed",
+      "approvedRequestBudget": null,
+      "observedSourceChangeFrequency": null,
+      "observedSourceChangeFrequencyStatus": "unknown; proposed review opportunity is not measured volatility",
+      "automatedFetchingApproved": false,
+      "publicationApproved": false,
+      "productionImportApproved": false,
+      "proposedDueDatePrecision": "unknown",
+      "proposedDueAtUtc": null,
+      "estimatedHumanReviewMinutes": {
+        "minimum": 5,
+        "maximum": 20,
+        "basis": "Planning estimate, not a benchmark or provider request allowance"
+      }
+    },
+    {
+      "id": "R37-08",
+      "kind": "rules_version_and_historical_retirement",
+      "producerFile": "docs/atlas-korfball-variants-23.json",
+      "entityPointer": "/historicalException",
+      "sourcePointer": "/sources/0",
+      "entityRef": "2026standard rules versus historical2025WorldGames fact",
+      "evidencePrecision": "2026standard effective2026-09-01; historical2025competition context separate",
+      "priority": "P2_version_trigger",
+      "why": "A new standard must not rewrite an accurate historical adaptation; current competition adoption requires its own regulations.",
+      "trigger": "IKF rulechange, mutable document replacement or competition regulations",
+      "estimatedReviewCadence": "On publisher revision and before guide reuse; annual inventory retained from producer refresh proposal",
+      "proposedDueDate": "2027-12-17",
+      "dueDateBasis": "Existing producer nextReviewBy, a research inventory date rather than permission to fetch yearly",
+      "blockers": [
+        "2027competition adoption remainsnull",
+        "Historical source context must remain immutable",
+        "No automatic migration from format similarity"
+      ],
+      "sourceUrl": "https://korfball.sport/rules",
+      "stagingSourceId": "atlas-url-196232403f1ea71bc8c3",
+      "producerStagingSourceId": "atlas-url-196232403f1ea71bc8c3",
+      "sourceIndexMatches": [
+        "atlas-url-196232403f1ea71bc8c3"
+      ],
+      "producerSha256": "99780eaf433aa583d7a60d2665a61a959e1248ab57cfbda707d73138ed9c66e9",
+      "primaryLocator": "HTML §1.2,4.10,5.1,5.2,5.5,introduction",
+      "canonicalEntityId": null,
+      "sourcePermissionMinimumIntervalMinutes": null,
+      "sourcePermissionMinimumIntervalStatus": "unknown_not_reviewed",
+      "approvedRequestBudget": null,
+      "observedSourceChangeFrequency": null,
+      "observedSourceChangeFrequencyStatus": "unknown; proposed review opportunity is not measured volatility",
+      "automatedFetchingApproved": false,
+      "publicationApproved": false,
+      "productionImportApproved": false,
+      "proposedDueDatePrecision": "calendar_date_planning_only",
+      "proposedDueAtUtc": null,
+      "estimatedHumanReviewMinutes": {
+        "minimum": 5,
+        "maximum": 20,
+        "basis": "Planning estimate, not a benchmark or provider request allowance"
+      }
+    },
+    {
+      "id": "R37-09",
+      "kind": "stable_historical_identity",
+      "producerFile": "docs/atlas-shax-identity-31.json",
+      "entityPointer": "/findings/0",
+      "sourcePointer": "/sources/5",
+      "entityRef": "SHAX31-CONTEXT-ALIGNMENT / Davies account",
+      "evidencePrecision": "December1988preparation;2013formatting; rules describe a historical context",
+      "priority": "P2_new_evidence_only",
+      "why": "Historical mechanics are stable evidence; a new regional source may change classification confidence without making an older context false.",
+      "trigger": "Current community rulebook, PSU clarification or primary regional-variant evidence",
+      "estimatedReviewCadence": "Event-driven claim review; annual inventory only, no routine polling of unchanged archival text",
+      "proposedDueDate": "2027-12-17",
+      "dueDateBasis": "Producer31annual nextReviewBy",
+      "blockers": [
+        "PSU comparison remains held",
+        "Jar homonyms and variants",
+        "Somali community/language review incomplete"
+      ],
+      "sourceUrl": "https://mogadishuimages.wordpress.com/wp-content/uploads/2016/05/an-introduction-to-shax-a-somali-game2.pdf",
+      "stagingSourceId": "atlas-url-5b1f86043f7a904e4d81",
+      "producerStagingSourceId": null,
+      "sourceIndexMatches": [
+        "atlas-url-5b1f86043f7a904e4d81"
+      ],
+      "producerSha256": "81e5c7d63a5f80f7fb08862b654280f7d58691b0c8caa3f25bae76a830b40bdd",
+      "primaryLocator": "PDFpages1,3-4,8-9;1988text/2013formatting",
+      "canonicalEntityId": null,
+      "sourcePermissionMinimumIntervalMinutes": null,
+      "sourcePermissionMinimumIntervalStatus": "unknown_not_reviewed",
+      "approvedRequestBudget": null,
+      "observedSourceChangeFrequency": null,
+      "observedSourceChangeFrequencyStatus": "unknown; proposed review opportunity is not measured volatility",
+      "automatedFetchingApproved": false,
+      "publicationApproved": false,
+      "productionImportApproved": false,
+      "proposedDueDatePrecision": "calendar_date_planning_only",
+      "proposedDueAtUtc": null,
+      "estimatedHumanReviewMinutes": {
+        "minimum": 5,
+        "maximum": 20,
+        "basis": "Planning estimate, not a benchmark or provider request allowance"
+      }
+    },
+    {
+      "id": "R37-10",
+      "kind": "photo_permission_before_use",
+      "producerFile": "docs/atlas-media-references-26.json",
+      "entityPointer": "/references/3",
+      "sourcePointer": "/references/3",
+      "entityRef": "MEDIA26-04 Kiiking08",
+      "evidencePrecision": "File metadata/CCBY-SA3.0 and public VRTticket metadata; visual/action status unknown",
+      "priority": "P1_before_asset_use",
+      "why": "Confirm exact file/credit/license and intended adaptation; a public ticket label does not expose or independently clear private permission correspondence.",
+      "trigger": "Design selects this file, a file-page rights notice changes or a license/author dispute appears",
+      "estimatedReviewCadence": "Once before each materially different asset use; no periodic image fetching",
+      "proposedDueDate": null,
+      "dueDateBasis": "Design selection date unknown",
+      "blockers": [
+        "Not visually verified",
+        "Asset readinessfalse",
+        "VRTprivatecorrespondence not accessed",
+        "Attribution/ShareAlike/edit notice review"
+      ],
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiiking_08.JPG",
+      "stagingSourceId": "atlas-url-8d62b714da177493afae",
+      "producerStagingSourceId": "atlas-url-8d62b714da177493afae",
+      "sourceIndexMatches": [
+        "atlas-url-8d62b714da177493afae"
+      ],
+      "producerSha256": "091997dc56a8f969bbbfb04bcb1ee523832dbcbc7703cae76f283c4a04ee1583",
+      "primaryLocator": "summary123–135/licensing144–154",
+      "canonicalEntityId": null,
+      "sourcePermissionMinimumIntervalMinutes": null,
+      "sourcePermissionMinimumIntervalStatus": "unknown_not_reviewed",
+      "approvedRequestBudget": null,
+      "observedSourceChangeFrequency": null,
+      "observedSourceChangeFrequencyStatus": "unknown; proposed review opportunity is not measured volatility",
+      "automatedFetchingApproved": false,
+      "publicationApproved": false,
+      "productionImportApproved": false,
+      "proposedDueDatePrecision": "unknown",
+      "proposedDueAtUtc": null,
+      "estimatedHumanReviewMinutes": {
+        "minimum": 5,
+        "maximum": 20,
+        "basis": "Planning estimate, not a benchmark or provider request allowance"
+      }
+    },
+    {
+      "id": "R37-11",
+      "kind": "photo_license_provenance",
+      "producerFile": "docs/atlas-media-references-26.json",
+      "entityPointer": "/references/4",
+      "sourcePointer": "/references/4",
+      "entityRef": "MEDIA26-05 Moringue inRéunion",
+      "evidencePrecision": "2015-10-31summaryday;2023CommonsFlickrreview metadata; camera clock not timezone",
+      "priority": "P1_before_asset_use",
+      "why": "Recheck exact original/file license chain before intended reuse; CC0 metadata is not visual identification or permission for unrelated images.",
+      "trigger": "Design selects image, source removal or author/license conflict",
+      "estimatedReviewCadence": "Before asset acceptance and on dispute; archive earlier rights evidence instead of rewriting it",
+      "proposedDueDate": null,
+      "dueDateBasis": "No asset-use date authorized",
+      "blockers": [
+        "Original Flickr page uninspected in26",
+        "Visual identity/action not verified",
+        "Réunion context must not collapse distinct regional rulesets"
+      ],
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moringue_in_R%C3%A9union.jpg",
+      "stagingSourceId": "atlas-url-c6e04d6989ef4e392b17",
+      "producerStagingSourceId": "atlas-url-c6e04d6989ef4e392b17",
+      "sourceIndexMatches": [
+        "atlas-url-c6e04d6989ef4e392b17"
+      ],
+      "producerSha256": "091997dc56a8f969bbbfb04bcb1ee523832dbcbc7703cae76f283c4a04ee1583",
+      "primaryLocator": "summary120–123/licensing127–130",
+      "canonicalEntityId": null,
+      "sourcePermissionMinimumIntervalMinutes": null,
+      "sourcePermissionMinimumIntervalStatus": "unknown_not_reviewed",
+      "approvedRequestBudget": null,
+      "observedSourceChangeFrequency": null,
+      "observedSourceChangeFrequencyStatus": "unknown; proposed review opportunity is not measured volatility",
+      "automatedFetchingApproved": false,
+      "publicationApproved": false,
+      "productionImportApproved": false,
+      "proposedDueDatePrecision": "unknown",
+      "proposedDueAtUtc": null,
+      "estimatedHumanReviewMinutes": {
+        "minimum": 5,
+        "maximum": 20,
+        "basis": "Planning estimate, not a benchmark or provider request allowance"
+      }
+    },
+    {
+      "id": "R37-12",
+      "kind": "event_market_watch_review",
+      "producerFile": "docs/atlas-viewing-research-27.json",
+      "entityPointer": "/observations/2",
+      "sourcePointer": "/sources/5",
+      "entityRef": "V27-XTRIAL Pamplona2027season round on2026-12-27",
+      "evidencePrecision": "Event day known; series platform announcement, territorial rights/playback unknown",
+      "priority": "P1_near_event_watch",
+      "why": "Named series destination is not a verified market destination. Check exact edition, content kind, local exclusions, account and current product details.",
+      "trigger": "Event broadcast/territory statement or pre-event review",
+      "estimatedReviewCadence": "Manual review on existing proposed date and at specific announced rights changes; actual playback review separate and only within authorization",
+      "proposedDueDate": "2026-12-25",
+      "dueDateBasis": "Producer27nextCheckDate; no UTC deadline",
+      "blockers": [
+        "All35market entitlement rows unknown",
+        "No playback evidence",
+        "No2027price/language/replay-expiry confirmation",
+        "Platform terms do not grant Silbo republication"
+      ],
+      "sourceUrl": "https://fim-moto.tv/x_trial",
+      "stagingSourceId": "atlas-url-ad5140c3d87a37ad3df6",
+      "producerStagingSourceId": "atlas-url-ad5140c3d87a37ad3df6",
+      "sourceIndexMatches": [
+        "atlas-url-ad5140c3d87a37ad3df6"
+      ],
+      "producerSha256": "45af7f7ac4461e974fbb5d7fe25a0137ee39e6a75a5b37d4cf61a4d2fd082772",
+      "primaryLocator": null,
+      "canonicalEntityId": null,
+      "sourcePermissionMinimumIntervalMinutes": null,
+      "sourcePermissionMinimumIntervalStatus": "unknown_not_reviewed",
+      "approvedRequestBudget": null,
+      "observedSourceChangeFrequency": null,
+      "observedSourceChangeFrequencyStatus": "unknown; proposed review opportunity is not measured volatility",
+      "automatedFetchingApproved": false,
+      "publicationApproved": false,
+      "productionImportApproved": false,
+      "proposedDueDatePrecision": "calendar_date_planning_only",
+      "proposedDueAtUtc": null,
+      "estimatedHumanReviewMinutes": {
+        "minimum": 5,
+        "maximum": 20,
+        "basis": "Planning estimate, not a benchmark or provider request allowance"
+      }
+    },
+    {
+      "id": "R37-13",
+      "kind": "near_event_unknown_watch",
+      "producerFile": "docs/atlas-viewing-research-27.json",
+      "entityPointer": "/observations/3",
+      "sourcePointer": "/sources/3",
+      "entityRef": "V27-TGF275 women's wrestling preliminary",
+      "evidencePrecision": "18–20December2026date window; no verified destination",
+      "priority": "P0_near_event_unknown",
+      "why": "Keep availability unknown until a precise official announcement. A video-gallery menu cannot provide playback or worldwide rights.",
+      "trigger": "Edition-specific announcement or existing same-day manual review opportunity",
+      "estimatedReviewCadence": "One manual near-event check; after local event window, live state may expire but replay needs new evidence",
+      "proposedDueDate": "2026-12-17",
+      "dueDateBasis": "Producer27nextCheckDate, a same-day research proposal not evidence this new check occurred",
+      "blockers": [
+        "No named broadcaster/platform",
+        "No explicit territories or playback",
+        "Source country cannot establish viewer market"
+      ],
+      "sourceUrl": "https://www.tgf.tr/public/index.php/faaliyet-programi/275",
+      "stagingSourceId": "atlas-url-16653f754d00285e2e49",
+      "producerStagingSourceId": "atlas-url-16653f754d00285e2e49",
+      "sourceIndexMatches": [
+        "atlas-url-16653f754d00285e2e49"
+      ],
+      "producerSha256": "45af7f7ac4461e974fbb5d7fe25a0137ee39e6a75a5b37d4cf61a4d2fd082772",
+      "primaryLocator": null,
+      "canonicalEntityId": null,
+      "sourcePermissionMinimumIntervalMinutes": null,
+      "sourcePermissionMinimumIntervalStatus": "unknown_not_reviewed",
+      "approvedRequestBudget": null,
+      "observedSourceChangeFrequency": null,
+      "observedSourceChangeFrequencyStatus": "unknown; proposed review opportunity is not measured volatility",
+      "automatedFetchingApproved": false,
+      "publicationApproved": false,
+      "productionImportApproved": false,
+      "proposedDueDatePrecision": "calendar_date_planning_only",
+      "proposedDueAtUtc": null,
+      "estimatedHumanReviewMinutes": {
+        "minimum": 5,
+        "maximum": 20,
+        "basis": "Planning estimate, not a benchmark or provider request allowance"
+      }
+    },
+    {
+      "id": "R37-14",
+      "kind": "audience_new_wave",
+      "producerFile": "docs/atlas-audience-research-28.json",
+      "entityPointer": "/method",
+      "sourcePointer": "/source",
+      "entityRef": "AUD28UK2025screened-fans cohort / IBMdem3",
+      "evidencePrecision": "June23–30,2025fieldwork; August2025report; UKscreened-adultfans denominator2046",
+      "priority": "P2_comparable_wave",
+      "why": "Preserve historical wave; append a genuinely comparable question/population/weighting/market before trend or popularity ranking. Following is not viewership.",
+      "trigger": "Accessible2026primary tables or publisher rights clarification",
+      "estimatedReviewCadence": "Quarterly discovery opportunity retained from producer; no promise of a publisher annual wave",
+      "proposedDueDate": "2027-03-17",
+      "dueDateBasis": "Producer28nextReviewBy; not inferred next report-release date",
+      "blockers": [
+        "Commercial dataset reuse unknown",
+        "Screened fan cohort not general population/global audience",
+        "No cross-study scale join",
+        "New wave availability unknown"
+      ],
+      "sourceUrl": "https://newsroom.ibm.com/image/IBM_Sport_Survey_Report_2025.pdf",
+      "stagingSourceId": "atlas-url-852494fa0838410fecf6",
+      "producerStagingSourceId": "atlas-url-852494fa0838410fecf6",
+      "sourceIndexMatches": [
+        "atlas-url-852494fa0838410fecf6"
+      ],
+      "producerSha256": "8033b40e26a96c179feda66f310f5fcec7485f95d50f2bde25e7885b8e9ed198",
+      "primaryLocator": {
+        "methodology": "PDFpage3 /P2 lines12-47",
+        "numeric": "PDFpage60 /P59 lines3623-3638",
+        "rights": "coverP0line1"
+      },
+      "canonicalEntityId": null,
+      "sourcePermissionMinimumIntervalMinutes": null,
+      "sourcePermissionMinimumIntervalStatus": "unknown_not_reviewed",
+      "approvedRequestBudget": null,
+      "observedSourceChangeFrequency": null,
+      "observedSourceChangeFrequencyStatus": "unknown; proposed review opportunity is not measured volatility",
+      "automatedFetchingApproved": false,
+      "publicationApproved": false,
+      "productionImportApproved": false,
+      "proposedDueDatePrecision": "calendar_date_planning_only",
+      "proposedDueAtUtc": null,
+      "estimatedHumanReviewMinutes": {
+        "minimum": 5,
+        "maximum": 20,
+        "basis": "Planning estimate, not a benchmark or provider request allowance"
+      }
+    },
+    {
+      "id": "R37-15",
+      "kind": "failed_archival_page",
+      "producerFile": "docs/atlas-country-guernsey-33.json",
+      "entityPointer": "/leads/22",
+      "sourcePointer": "/leads/22",
+      "entityRef": "GG33-23 commission2024annual review",
+      "evidencePrecision": "2024report label; primary body failed; search excerpts only",
+      "priority": "P2_access_trigger",
+      "why": "A failed old report cannot prove current programme delivery or sport absence. Avoid repeated blind retries and retain last successful facts separately from attempts.",
+      "trigger": "Publisher supplies working replacement/body or a specific historical evidence need arises",
+      "estimatedReviewCadence": "Next bounded quarterly discovery opportunity if useful; stop repeated retries after same failure, no bypass of access controls",
+      "proposedDueDate": null,
+      "dueDateBasis": "No known repair/publication date; no invented retry-after",
+      "blockers": [
+        "Body inaccessible",
+        "Search snippet insufficient for2026programmes",
+        "No source minimum interval or acquisition budget reviewed"
+      ],
+      "sourceUrl": "https://guernseysports.com/media/2603/gsc-annual-review-2024-final.pdf",
+      "stagingSourceId": "atlas-url-6c21371553785c46bdb7",
+      "producerStagingSourceId": "atlas-url-6c21371553785c46bdb7",
+      "sourceIndexMatches": [],
+      "producerSha256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f",
+      "primaryLocator": null,
+      "canonicalEntityId": null,
+      "sourcePermissionMinimumIntervalMinutes": null,
+      "sourcePermissionMinimumIntervalStatus": "unknown_not_reviewed",
+      "approvedRequestBudget": null,
+      "observedSourceChangeFrequency": null,
+      "observedSourceChangeFrequencyStatus": "unknown; proposed review opportunity is not measured volatility",
+      "automatedFetchingApproved": false,
+      "publicationApproved": false,
+      "productionImportApproved": false,
+      "proposedDueDatePrecision": "unknown",
+      "proposedDueAtUtc": null,
+      "estimatedHumanReviewMinutes": {
+        "minimum": 5,
+        "maximum": 20,
+        "basis": "Planning estimate, not a benchmark or provider request allowance"
+      }
+    }
+  ],
+  "executionBoundary": {
+    "manualReviewOnly": true,
+    "automatedFetchingApproved": false,
+    "timerInstallationApproved": false,
+    "productionImportApproved": false,
+    "publicationApproved": false,
+    "networkRequestsMade": 0,
+    "notes": [
+      "These rows are not inputs granting permission to the existing planner. Source minimum intervals, access, rights and request budgets remain unknown.",
+      "The existing planner's synthetic defaults and watch resolver's freshness tests are contracts, not observed publisher change rates.",
+      "Calendar review dates carry no timezone, local-midnight conversion or guaranteed completion time.",
+      "Coalesce same exact URL only for jointly due manual tasks, preserving separate entity decisions; no source rights inherited across aliases.",
+      "A failed attempt does not advance successful-observation freshness. A source response does not itself validate facts."
+    ],
+    "canonicalCreationApproved": false,
+    "independentReviewComplete": false
+  },
+  "inputSnapshots": [
+    {
+      "file": "docs/atlas-audience-research-28.json",
+      "sha256": "8033b40e26a96c179feda66f310f5fcec7485f95d50f2bde25e7885b8e9ed198"
+    },
+    {
+      "file": "docs/atlas-country-fiji-33.json",
+      "sha256": "d2353094220f7c661b4885ad78a3d0f5037a9f898fdb7b3bb2b8afd11b1641f2"
+    },
+    {
+      "file": "docs/atlas-country-guernsey-33.json",
+      "sha256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f"
+    },
+    {
+      "file": "docs/atlas-event-research-34.json",
+      "sha256": "3ce4b7eb9733ded8d3cda2d7e1973781207defd73e0f7b67cd05fa9443623cbb"
+    },
+    {
+      "file": "docs/atlas-guide-novuss-29.json",
+      "sha256": "87d8135d798c616a69db88cbdaf277ed67856415b3de87083a41094f1dc41170"
+    },
+    {
+      "file": "docs/atlas-guide-ringo-29.json",
+      "sha256": "b58ff7198daed0bda801ef359fadc602398ff4e996da6cc6aad0096d1bc98f96"
+    },
+    {
+      "file": "docs/atlas-korfball-variants-23.json",
+      "sha256": "99780eaf433aa583d7a60d2665a61a959e1248ab57cfbda707d73138ed9c66e9"
+    },
+    {
+      "file": "docs/atlas-media-references-26.json",
+      "sha256": "091997dc56a8f969bbbfb04bcb1ee523832dbcbc7703cae76f283c4a04ee1583"
+    },
+    {
+      "file": "docs/atlas-refresh-policy.md",
+      "sha256": "be30563c442b6113493384cc8ee3ba3ba8ed32d9e626cd325eade3d82b50130f"
+    },
+    {
+      "file": "docs/atlas-shax-identity-31.json",
+      "sha256": "81e5c7d63a5f80f7fb08862b654280f7d58691b0c8caa3f25bae76a830b40bdd"
+    },
+    {
+      "file": "docs/atlas-viewing-research-27.json",
+      "sha256": "45af7f7ac4461e974fbb5d7fe25a0137ee39e6a75a5b37d4cf61a4d2fd082772"
+    },
+    {
+      "file": "docs/atlas-watch-evidence.md",
+      "sha256": "013bb330ac6c5890033dde868e2b762b46384878a55fa108069cc8a3a4d4b919"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "ad3495cb641cad71fdeb4ff3c3c772f97eeb34e632aca54d4ded1bbfc044a37e"
+    },
+    {
+      "file": "scripts/atlas/refresh-plan.mjs",
+      "sha256": "127c8427a0640374d8f0e166bd2439e07509b7e10526099162d340aaf93017ca"
+    },
+    {
+      "file": "scripts/atlas/watch-evidence.mjs",
+      "sha256": "65bce401d7488f556fd70eee69b68238d11a7efdad290c466b4eaea9e66479d1"
+    },
+    {
+      "file": "docs/atlas-korfball-notables-22.json",
+      "sha256": "f92368bfe284b8c84fa70bdb3dcc2c9bb71ba6bac7a7edd4257df6e50d2793a4"
+    }
+  ],
+  "validation": {
+    "policies": 15,
+    "uniquePolicyIds": 15,
+    "allPointersResolve": true,
+    "allSourceIdsConsistent": true,
+    "allAutomatedFetchingApprovedFalse": true,
+    "allMinimumIntervalsUnknown": true,
+    "allUtcDueDatesNull": true,
+    "sourceIndexRows": 1538,
+    "producerFilesEdited": false
+  }
+}

@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "batch": 92,
+  "scope": "Bounded exact three-QID public structured label remediation; no entity/classification query or claims fetch",
+  "asOfUtc": "2026-12-20T09:22:32.351Z",
+  "status": "metadata_received_held_for_language_review",
+  "independentQARequired": true,
+  "earnedPoints": 0,
+  "newSportsCredited": 0,
+  "budget": {
+    "publicReadOnlyRequestsCap": 2,
+    "attempted": 1,
+    "remainingUnused": 1,
+    "searchQueries": 0,
+    "classificationQueries": 0,
+    "retries": 0
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q10286812%7CQ10290448%7CQ10511221&props=labels%7Cdescriptions&format=json",
+    "startedAt": "2026-12-20T09:22:32.131Z",
+    "automaticRetries": false,
+    "requestedProps": [
+      "labels",
+      "descriptions"
+    ],
+    "requestedIds": [
+      "Q10286812",
+      "Q10290448",
+      "Q10511221"
+    ],
+    "languageFilter": null,
+    "rawBodyRetained": false,
+    "httpStatus": 200,
+    "finalUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q10286812%7CQ10290448%7CQ10511221&props=labels%7Cdescriptions&format=json",
+    "responseSha256": "4079729ea12090ec14c3619f2ea8a7c220deb2eced4d21f5525eadcd8bd4eb65",
+    "responseBytes": 509,
+    "status": "json_received",
+    "finishedAt": "2026-12-20T09:22:32.351Z"
+  },
+  "inputSnapshots": [
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a"
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35"
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "7f800dc49891fa3aff41a84929003b7fb437996e4265155be9c43495297afdbe"
+    },
+    {
+      "file": "docs/atlas-wikidata-seed-pilot-88.json",
+      "sha256": "1ed4170f60b39bc318c817572f94dff70b50c4cd59856314d16c92a7f425e16e"
+    },
+    {
+      "file": "docs/atlas-wikidata-seed-validation-88.json",
+      "sha256": "09898cce3bdf2bba6769f27162ceaa663f17453aa6adbcb09c6d571a68d113e6"
+    },
+    {
+      "file": "docs/atlas-bulk-seed-reconciliation-89.json",
+      "sha256": "faa01af0f81a89119758de318452d9bd6c6e98ced01927bba57dad307e4b849c"
+    },
+    {
+      "file": "docs/atlas-bulk-seed-reconciliation-validation-89.json",
+      "sha256": "85758b0f900780ef7054fc2f7d1caee9e50a78118bb0969e2d1f31208d59f1a0"
+    },
+    {
+      "file": "docs/atlas-wikidata-seed-pilot-validation-85.json",
+      "sha256": "aaf15d02372cbe96e56183c674c7226f51bbe50bc11109f1a4f51def167d24ee"
+    }
+  ],
+  "existingIndexReferenceChecks": [
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q10286812%7CQ10290448%7CQ10511221&props=labels%7Cdescriptions&format=json",
+      "existingIndexReferences": [],
+      "indexMutated": false
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Wikidata:Copyright",
+      "existingIndexReferences": [
+        {
+          "pointer": "/sources/1715",
+          "sourceId": "atlas-url-947cab80b60d4805457c",
+          "originalSourceIds": []
+        }
+      ],
+      "indexMutated": false
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q10286812",
+      "existingIndexReferences": [],
+      "indexMutated": false
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q10290448",
+      "existingIndexReferences": [],
+      "indexMutated": false
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q10511221",
+      "existingIndexReferences": [],
+      "indexMutated": false
+    }
+  ],
+  "comparisonInventory": {
+    "masterRows": 745,
+    "aliasRows": 26,
+    "aliasLabelFields": 52,
+    "currentRouteLabels": 20,
+    "communityLabels": 9,
+    "normalization": "Prior NFKD accent-stripped lowercase ASCII exact comparison only when nonempty; additional NFC lowercase whitespace exact comparison preserves script. Neither proves identity or novelty."
+  },
+  "sourcePolicy": {
+    "reuse": "docs/atlas-wikidata-seed-pilot-validation-85.json",
+    "structuredMetadataLicense": "CC0 per prior official policy receipt; no fresh copyright fetch",
+    "sourceClass": "Wikidata community structured metadata; no real-world/governing fact validation",
+    "mediaRights": false,
+    "claimsFetched": false,
+    "rawBodyRetained": false,
+    "imagesFetched": 0,
+    "originalScriptHandling": "Selected returned labels retained exactly with language tags; no invented translation/transliteration; API tags do not establish native authority."
+  },
+  "canonicalSportId": null,
+  "canonicalEventId": null,
+  "canonicalCompetitionId": null,
+  "gates": {
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "canonicalPromotionEligible": false,
+    "sportValidated": false,
+    "authorityValidated": false,
+    "fixtureValidated": false,
+    "popularityValidated": false,
+    "rightsTransferEligible": false,
+    "mergeEligible": false
+  },
+  "rows": [
+    {
+      "knowledgeId": "Q10286812",
+      "entityUrl": "https://www.wikidata.org/wiki/Q10286812",
+      "prior89Pointer": "/rows/9",
+      "priorEnglishLabel": null,
+      "producer88Pointer": "/rows/9",
+      "priorObservationEndedAt": "2026-12-17T22:36:22.802Z",
+      "canonicalSportId": null,
+      "canonicalEventId": null,
+      "canonicalCompetitionId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "canonicalPromotionEligible": false,
+      "sportValidated": false,
+      "authorityValidated": false,
+      "fixtureValidated": false,
+      "popularityValidated": false,
+      "rightsTransferEligible": false,
+      "mergeEligible": false,
+      "labels": [
+        {
+          "language": "pt",
+          "value": "Futetênis",
+          "responsePointer": "/entities/Q10286812/labels/pt",
+          "description": null,
+          "descriptionPointer": null,
+          "comparison": {
+            "asciiNormalized": "futetenis",
+            "asciiComparisonStatus": "compared_nonempty",
+            "unicodeNormalized": "futetênis",
+            "unicodeNormalizer": "NFC lowercase whitespace (casefold not claimed)",
+            "groups": {
+              "master": {
+                "exactNonemptyAsciiMatches": [],
+                "exactNonemptyUnicodeMatches": []
+              },
+              "aliases": {
+                "exactNonemptyAsciiMatches": [],
+                "exactNonemptyUnicodeMatches": []
+              },
+              "currentRoutes": {
+                "exactNonemptyAsciiMatches": [],
+                "exactNonemptyUnicodeMatches": []
+              },
+              "communityProposals": {
+                "exactNonemptyAsciiMatches": [],
+                "exactNonemptyUnicodeMatches": []
+              }
+            },
+            "novelty": "unassessed"
+          }
+        }
+      ],
+      "englishLabel": null,
+      "reviewRequired": "Qualified language and ruleset review; community labels establish no native authority, governance or real-world sport classification.",
+      "status": "labels_observed",
+      "responseEntityPointer": "/entities/Q10286812",
+      "availableLabelCount": 1,
+      "selectedLabelCount": 1,
+      "omittedLabelCount": 0,
+      "selectionRule": "en first when present; then language-tag lexical order, capped at three; returned scripts retained exactly, no claimed native/original authority",
+      "englishObservation": "still_missing_as_of_request",
+      "returnedEntityId": "Q10286812",
+      "redirectHandling": "Exact returned entity ID matches requested QID; no QID substitution or redirect follow performed."
+    },
+    {
+      "knowledgeId": "Q10290448",
+      "entityUrl": "https://www.wikidata.org/wiki/Q10290448",
+      "prior89Pointer": "/rows/10",
+      "priorEnglishLabel": null,
+      "producer88Pointer": "/rows/10",
+      "priorObservationEndedAt": "2026-12-17T22:36:22.802Z",
+      "canonicalSportId": null,
+      "canonicalEventId": null,
+      "canonicalCompetitionId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "canonicalPromotionEligible": false,
+      "sportValidated": false,
+      "authorityValidated": false,
+      "fixtureValidated": false,
+      "popularityValidated": false,
+      "rightsTransferEligible": false,
+      "mergeEligible": false,
+      "labels": [
+        {
+          "language": "pt",
+          "value": "futebol de 3",
+          "responsePointer": "/entities/Q10290448/labels/pt",
+          "description": null,
+          "descriptionPointer": null,
+          "comparison": {
+            "asciiNormalized": "futebol de 3",
+            "asciiComparisonStatus": "compared_nonempty",
+            "unicodeNormalized": "futebol de 3",
+            "unicodeNormalizer": "NFC lowercase whitespace (casefold not claimed)",
+            "groups": {
+              "master": {
+                "exactNonemptyAsciiMatches": [],
+                "exactNonemptyUnicodeMatches": []
+              },
+              "aliases": {
+                "exactNonemptyAsciiMatches": [],
+                "exactNonemptyUnicodeMatches": []
+              },
+              "currentRoutes": {
+                "exactNonemptyAsciiMatches": [],
+                "exactNonemptyUnicodeMatches": []
+              },
+              "communityProposals": {
+                "exactNonemptyAsciiMatches": [],
+                "exactNonemptyUnicodeMatches": []
+              }
+            },
+            "novelty": "unassessed"
+          }
+        },
+        {
+          "language": "pt-br",
+          "value": "golzinho",
+          "responsePointer": "/entities/Q10290448/labels/pt-br",
+          "description": null,
+          "descriptionPointer": null,
+          "comparison": {
+            "asciiNormalized": "golzinho",
+            "asciiComparisonStatus": "compared_nonempty",
+            "unicodeNormalized": "golzinho",
+            "unicodeNormalizer": "NFC lowercase whitespace (casefold not claimed)",
+            "groups": {
+              "master": {
+                "exactNonemptyAsciiMatches": [],
+                "exactNonemptyUnicodeMatches": []
+              },
+              "aliases": {
+                "exactNonemptyAsciiMatches": [],
+                "exactNonemptyUnicodeMatches": []
+              },
+              "currentRoutes": {
+                "exactNonemptyAsciiMatches": [],
+                "exactNonemptyUnicodeMatches": []
+              },
+              "communityProposals": {
+                "exactNonemptyAsciiMatches": [],
+                "exactNonemptyUnicodeMatches": []
+              }
+            },
+            "novelty": "unassessed"
+          }
+        }
+      ],
+      "englishLabel": null,
+      "reviewRequired": "Qualified language and ruleset review; community labels establish no native authority, governance or real-world sport classification.",
+      "status": "labels_observed",
+      "responseEntityPointer": "/entities/Q10290448",
+      "availableLabelCount": 2,
+      "selectedLabelCount": 2,
+      "omittedLabelCount": 0,
+      "selectionRule": "en first when present; then language-tag lexical order, capped at three; returned scripts retained exactly, no claimed native/original authority",
+      "englishObservation": "still_missing_as_of_request",
+      "returnedEntityId": "Q10290448",
+      "redirectHandling": "Exact returned entity ID matches requested QID; no QID substitution or redirect follow performed."
+    },
+    {
+      "knowledgeId": "Q10511221",
+      "entityUrl": "https://www.wikidata.org/wiki/Q10511221",
+      "prior89Pointer": "/rows/23",
+      "priorEnglishLabel": null,
+      "producer88Pointer": "/rows/23",
+      "priorObservationEndedAt": "2026-12-17T22:36:22.802Z",
+      "canonicalSportId": null,
+      "canonicalEventId": null,
+      "canonicalCompetitionId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "canonicalPromotionEligible": false,
+      "sportValidated": false,
+      "authorityValidated": false,
+      "fixtureValidated": false,
+      "popularityValidated": false,
+      "rightsTransferEligible": false,
+      "mergeEligible": false,
+      "labels": [
+        {
+          "language": "sv",
+          "value": "gutniska lekar",
+          "responsePointer": "/entities/Q10511221/labels/sv",
+          "description": {
+            "language": "sv",
+            "value": "traditionella idrotter på Gotland"
+          },
+          "descriptionPointer": "/entities/Q10511221/descriptions/sv",
+          "comparison": {
+            "asciiNormalized": "gutniska lekar",
+            "asciiComparisonStatus": "compared_nonempty",
+            "unicodeNormalized": "gutniska lekar",
+            "unicodeNormalizer": "NFC lowercase whitespace (casefold not claimed)",
+            "groups": {
+              "master": {
+                "exactNonemptyAsciiMatches": [],
+                "exactNonemptyUnicodeMatches": []
+              },
+              "aliases": {
+                "exactNonemptyAsciiMatches": [],
+                "exactNonemptyUnicodeMatches": []
+              },
+              "currentRoutes": {
+                "exactNonemptyAsciiMatches": [],
+                "exactNonemptyUnicodeMatches": []
+              },
+              "communityProposals": {
+                "exactNonemptyAsciiMatches": [],
+                "exactNonemptyUnicodeMatches": []
+              }
+            },
+            "novelty": "unassessed"
+          }
+        }
+      ],
+      "englishLabel": null,
+      "reviewRequired": "Qualified language and ruleset review; community labels establish no native authority, governance or real-world sport classification.",
+      "status": "labels_observed",
+      "responseEntityPointer": "/entities/Q10511221",
+      "availableLabelCount": 1,
+      "selectedLabelCount": 1,
+      "omittedLabelCount": 0,
+      "selectionRule": "en first when present; then language-tag lexical order, capped at three; returned scripts retained exactly, no claimed native/original authority",
+      "englishObservation": "still_missing_as_of_request",
+      "returnedEntityId": "Q10511221",
+      "redirectHandling": "Exact returned entity ID matches requested QID; no QID substitution or redirect follow performed."
+    }
+  ],
+  "constraints": {
+    "onlyAssignedTwoFilesWritten": true,
+    "producer88And89Immutable": true,
+    "indexMutated": false,
+    "noDbUiJobsGitAccountsSpendOutreach": true
+  },
+  "selfCheck": {
+    "independent": false,
+    "exactRequestedQids": true,
+    "maxThreeLabelsPerEntity": true,
+    "allCanonicalIdsNull": true,
+    "allGatesFalse": true
+  },
+  "limitations": [
+    "Response digest is a receipt, not an archived raw body; independent QA cannot reproduce bytes from this file.",
+    "No statement/claims/rank/revision fetch; prior P31 community classification is not revalidated and never establishes real-world or governing facts.",
+    "New labels are observed only at request time; earlier missing-English observations remain unchanged."
+  ],
+  "counts": {
+    "requestedEntities": 3,
+    "returnedExactEntities": 3,
+    "missingEntities": 0,
+    "differentReturnedIds": 0,
+    "englishLabels": 0,
+    "selectedLanguageLabels": 4,
+    "omittedLanguageLabels": 0,
+    "exactAsciiMatches": 0,
+    "exactUnicodeMatches": 0
+  }
+}

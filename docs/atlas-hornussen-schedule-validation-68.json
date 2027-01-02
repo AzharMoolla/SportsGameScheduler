@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "batch": 68,
+  "queueId": "NEXT36-23",
+  "reviewAsOfUtc": "2026-12-17T21:28:01.383Z",
+  "result": "accepted_bounded_partial_with_holds",
+  "completedWholeQuestion": false,
+  "earnedPoints": 0,
+  "producerImmutable": true,
+  "producerSha256": "8ec56faab6bd04f8fc553a1ee20af4fc69bb81509f7d4499a658520ffeef5c10",
+  "producerMarkdownSha256": "ad4964331724692fdc8f1781a9abefa9116037de546580bde300373e416f2df5",
+  "budget": {
+    "maxPrimaryTextOpens": 3,
+    "actualPrimaryTextOpenAttempts": 2,
+    "maxQueries": 1,
+    "actualQueries": 0,
+    "mediaFetches": 0,
+    "downloads": 0,
+    "accounts": 0,
+    "spend": 0,
+    "imports": 0,
+    "outreach": 0,
+    "productionWrites": 0,
+    "underlyingHttpRequests": null
+  },
+  "primaryEvidence": [
+    {
+      "url": "https://ehv.ch/spielplaner/",
+      "webRef": "turn767view0",
+      "locators": [
+        "154",
+        "186-192"
+      ],
+      "finding": "Five identity columns including separate Jahr, then eight strength-class columns. Six sampled rows and all 16 populated cells agree."
+    },
+    {
+      "url": "https://www.hornusserweg.ch/erleben/die-saison",
+      "webRef": "turn767view1",
+      "locators": [
+        "95-97",
+        "107-111",
+        "142"
+      ],
+      "finding": "EHV project attribution and three youth days plus Aeschi girls/women day agree; no clocks corroborated."
+    }
+  ],
+  "sampleChecks": [
+    {
+      "observationKey": "H68-federal-2027",
+      "edition": 2027,
+      "checkedCells": 8,
+      "result": "all_retained_class_positions_dates_and_clocks_match",
+      "rowLocator": "line 186"
+    },
+    {
+      "observationKey": "H68-veteran-2027",
+      "edition": 2027,
+      "checkedCells": 1,
+      "result": "all_retained_class_positions_dates_and_clocks_match",
+      "rowLocator": "line 187"
+    },
+    {
+      "observationKey": "H68-girls-2027",
+      "edition": 2027,
+      "checkedCells": 1,
+      "result": "all_retained_class_positions_dates_and_clocks_match",
+      "rowLocator": "line 188"
+    },
+    {
+      "observationKey": "H68-anniversary-2027",
+      "edition": 2027,
+      "checkedCells": 2,
+      "result": "all_retained_class_positions_dates_and_clocks_match",
+      "rowLocator": "line 189"
+    },
+    {
+      "observationKey": "H68-women-2027",
+      "edition": 2027,
+      "checkedCells": 1,
+      "result": "all_retained_class_positions_dates_and_clocks_match",
+      "rowLocator": "line 191"
+    },
+    {
+      "observationKey": "H68-youth-2027",
+      "edition": 2027,
+      "checkedCells": 3,
+      "result": "all_retained_class_positions_dates_and_clocks_match",
+      "rowLocator": "line 192"
+    }
+  ],
+  "checks": {
+    "headerAndYearAlignment": true,
+    "sixRowsSixteenCells": true,
+    "noncontinuousYouthDaysPreserved": true,
+    "duplicateFixturesNotCreated": true,
+    "repeatedCellsRemainClassAssociations": true,
+    "noDemographicEligibilityInferred": true,
+    "noNeighbourCategoryInheritance": true,
+    "noTimezoneInferred": true,
+    "noUtcConversion": true,
+    "noStableUidInvented": true,
+    "allCanonicalFieldsNull": true,
+    "allPromotionGatesClosed": true
+  },
+  "inputHashes": [
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "actualSha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-global-expansion-12b.json",
+      "sha256": "cf47cc4e09d2bc22569c11821cd5a18624eeaa3b556a07ef8a03ef31e6cc14f8",
+      "actualSha256": "cf47cc4e09d2bc22569c11821cd5a18624eeaa3b556a07ef8a03ef31e6cc14f8",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-global-validation-12.json",
+      "sha256": "6af94aaea422dfa9f35700e493311dfb0bc41dbf285a3230079f12c873f72504",
+      "actualSha256": "6af94aaea422dfa9f35700e493311dfb0bc41dbf285a3230079f12c873f72504",
+      "matches": true
+    },
+    {
+      "file": "docs/atlas-source-currentness-03.json",
+      "sha256": "e009e77fdc7272c3dcbc1ba28b3ae63a5c5b8cbe443ff6c13a07ca49255a736a",
+      "actualSha256": "e009e77fdc7272c3dcbc1ba28b3ae63a5c5b8cbe443ff6c13a07ca49255a736a",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "793d3adb048986b5828327ade73c43a7ebe41614ac1a0b7478a5da2576f5dd64",
+      "actualSha256": "793d3adb048986b5828327ade73c43a7ebe41614ac1a0b7478a5da2576f5dd64",
+      "matches": true
+    },
+    {
+      "file": "docs/data/atlas-sources-reconciled.json",
+      "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a",
+      "actualSha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a",
+      "matches": true
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "actualSha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "matches": true
+    }
+  ],
+  "sourceIdentityChecks": [
+    {
+      "sourceRef": "H68-S1",
+      "normalizedUrl": "https://ehv.ch/spielplaner/",
+      "normalizerMatches": true,
+      "stagingIdMatches": true
+    },
+    {
+      "sourceRef": "H68-S2",
+      "normalizedUrl": "https://ehv.ch/nachwuchs-anlaesse/",
+      "normalizerMatches": true,
+      "stagingIdMatches": true
+    },
+    {
+      "sourceRef": "H68-S3",
+      "normalizedUrl": "https://ehv.ch/feste-und-diverses/",
+      "normalizerMatches": true,
+      "stagingIdMatches": true
+    },
+    {
+      "sourceRef": "H68-S4",
+      "normalizedUrl": "https://hornusserfeste2027.ch/",
+      "normalizerMatches": true,
+      "stagingIdMatches": true
+    },
+    {
+      "sourceRef": "H68-S5",
+      "normalizedUrl": "https://www.hornusserweg.ch/erleben/die-saison",
+      "normalizerMatches": true,
+      "stagingIdMatches": true
+    },
+    {
+      "sourceRef": "H68-S6",
+      "normalizedUrl": "https://hornusserfeste2027.ch/pressemitteilung-1-jahr-vor-dem-fest/",
+      "normalizerMatches": true,
+      "stagingIdMatches": true
+    }
+  ],
+  "indexSnapshot": {
+    "file": "docs/data/atlas-research-source-index.json",
+    "sourceCount": 1707,
+    "sha256": "793d3adb048986b5828327ade73c43a7ebe41614ac1a0b7478a5da2576f5dd64",
+    "producerInputHashMatches": true,
+    "presentSourceRefs": [
+      "H68-S1",
+      "H68-S5"
+    ],
+    "absentSourceRefs": [
+      "H68-S2",
+      "H68-S3",
+      "H68-S4",
+      "H68-S6"
+    ],
+    "absenceMeaning": "No novelty, completeness or reuse permission conclusion"
+  },
+  "organizerChallenge": {
+    "independentlyReopened": false,
+    "retries": 0,
+    "status": "Producer challenge receipt retained; deliberately not retried or bypassed. Organizer category timetable remains unresolved."
+  },
+  "holds": [
+    "Organizer category-specific schedule and clock corroboration",
+    "Source revision dates and precedence",
+    "Calendar acquisition and redistribution permission",
+    "Timezone and UTC starts",
+    "Complete-calendar coverage and stable source event identities"
+  ],
+  "scope": "Independent sample QA only; no whole-question closure, new canonical IDs, novelty count, production parser, publication or import acceptance."
+}

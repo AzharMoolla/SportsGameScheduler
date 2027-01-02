@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "batch": 324,
+  "observedAtUtc": "2026-12-20T23:12:27.601Z",
+  "status": "root_corrected_two_aggregate_confidence_pointers_pending_QA325",
+  "file": "docs/atlas-affinity-claim-ledger-322.json",
+  "problem": "323correctly found two null aggregate confidences pointing to evidence arrays, not confidence fields.",
+  "change": "Set those two aggregate-confidence pointers to null. Per-source confidence/evidence, original facts, IDs, QA overlays and all other values unchanged.",
+  "beforeSha256": "4b7650e790bd0f009e359758a1a3a1a55a8517c8210224ba173172320d0a673f",
+  "beforeBytes": 87506,
+  "afterSha256": "960e27eb079724aff326f2df27447590f0bfd9e9f207dd08f71f39ff9e305bc2",
+  "afterBytes": 87362,
+  "reconstructionChanges": [
+    {
+      "claimId": "317-T1",
+      "newTokenOffsetUtf16": 42327,
+      "originalToken": "\"sourceEvidenceConfidencePointer\": \"docs/atlas-rugby-football-traits-317.json#/sharedTraitCandidates/0/evidence\"",
+      "newToken": "\"sourceEvidenceConfidencePointer\": null"
+    },
+    {
+      "claimId": "317-D1",
+      "newTokenOffsetUtf16": 54700,
+      "originalToken": "\"sourceEvidenceConfidencePointer\": \"docs/atlas-rugby-football-traits-317.json#/materialDifferences/0/evidence\"",
+      "newToken": "\"sourceEvidenceConfidencePointer\": null"
+    }
+  ],
+  "reconstruction": "Apply originalToken at each recorded new-token UTF16 offset in descending order; exact original UTF8 bytes verified before write. Tokens contain only owned metadata field/path text, not source bodies.",
+  "historicalQa": "323input hash describes pre-correction snapshot and remains unchanged;325mustverifycurrenthash/inverse/history.",
+  "allOtherValuesUnchanged": true,
+  "acceptedAffinityEdges": 0,
+  "databaseWrites": 0,
+  "sourceRequests": 0,
+  "earnedPoints": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false
+}

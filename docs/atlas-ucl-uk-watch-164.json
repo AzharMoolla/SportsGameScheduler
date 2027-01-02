@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "batch": 164,
+  "title": "GB-only UEFA Champions League2026/27 bounded watch overlay",
+  "asOf": "2026-12-20T12:48:20.141Z",
+  "status": "bounded_research_incomplete_pending_independent_QA",
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "completeCountryBaselines": 0,
+  "independentReviewRequired": true,
+  "independentReviewStatus": "pending",
+  "inputs": [
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "sha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    }
+  ],
+  "baselineReference": {
+    "path": "docs/atlas-uefa-g20-watch-104.json",
+    "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+    "immutableReference": true,
+    "marketCount": 19,
+    "marketReferences": [
+      {
+        "country": "AR",
+        "jsonPointer": "/markets/0",
+        "overlayApplied": false
+      },
+      {
+        "country": "AU",
+        "jsonPointer": "/markets/1",
+        "overlayApplied": false
+      },
+      {
+        "country": "BR",
+        "jsonPointer": "/markets/2",
+        "overlayApplied": false
+      },
+      {
+        "country": "CA",
+        "jsonPointer": "/markets/3",
+        "overlayApplied": false
+      },
+      {
+        "country": "CN",
+        "jsonPointer": "/markets/4",
+        "overlayApplied": false
+      },
+      {
+        "country": "FR",
+        "jsonPointer": "/markets/5",
+        "overlayApplied": false
+      },
+      {
+        "country": "DE",
+        "jsonPointer": "/markets/6",
+        "overlayApplied": false
+      },
+      {
+        "country": "IN",
+        "jsonPointer": "/markets/7",
+        "overlayApplied": false
+      },
+      {
+        "country": "ID",
+        "jsonPointer": "/markets/8",
+        "overlayApplied": false
+      },
+      {
+        "country": "IT",
+        "jsonPointer": "/markets/9",
+        "overlayApplied": false
+      },
+      {
+        "country": "JP",
+        "jsonPointer": "/markets/10",
+        "overlayApplied": false
+      },
+      {
+        "country": "MX",
+        "jsonPointer": "/markets/11",
+        "overlayApplied": false
+      },
+      {
+        "country": "KR",
+        "jsonPointer": "/markets/12",
+        "overlayApplied": false
+      },
+      {
+        "country": "RU",
+        "jsonPointer": "/markets/13",
+        "overlayApplied": false
+      },
+      {
+        "country": "SA",
+        "jsonPointer": "/markets/14",
+        "overlayApplied": false
+      },
+      {
+        "country": "ZA",
+        "jsonPointer": "/markets/15",
+        "overlayApplied": false
+      },
+      {
+        "country": "TR",
+        "jsonPointer": "/markets/16",
+        "overlayApplied": false
+      },
+      {
+        "country": "GB",
+        "jsonPointer": "/markets/17",
+        "overlayApplied": true
+      },
+      {
+        "country": "US",
+        "jsonPointer": "/markets/18",
+        "overlayApplied": false
+      }
+    ],
+    "overlayCountries": [
+      "GB"
+    ],
+    "other18Unchanged": true,
+    "other18Researched": false,
+    "copyAllProviderObjects": false
+  },
+  "subject": {
+    "researchRef": "UEFA-UCL-2026-27-104",
+    "sport": "association football",
+    "competition": "UEFA Champions League",
+    "edition": "2026/27",
+    "eventStart": null,
+    "eventEnd": null,
+    "legalRightsStart": null,
+    "legalRightsEnd": null,
+    "noFutureRollForward": true
+  },
+  "reusedEvidence": {
+    "sourceRef": "S104-GUIDE",
+    "baselinePointer": "/sources/0",
+    "baselineObservedAt": "2026-12-20T10:24:03.395Z",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "freshlyOpened": false,
+    "locator": "line64 GB providers and highlights marker",
+    "qaPath": "docs/atlas-uefa-g20-watch-validation-104.json"
+  },
+  "sources": [
+    {
+      "id": "S164-AMAZON-UK",
+      "url": "https://www.aboutamazon.co.uk/news/entertainment/how-to-watch-the-champions-league-on-prime-video",
+      "publisher": "Amazon UK",
+      "toolReceipt": "turn1092view0",
+      "status": "readable_exact_edition",
+      "locator": "lines8-10 dates;18-29 selection2026/27;89-98 membership",
+      "observedAt": "2026-12-20T12:48:20.141Z",
+      "rawPageSha256": null
+    },
+    {
+      "id": "S164-PRIME-HELP",
+      "url": "https://www.primevideo.com/salp/ucl-help/?content-id=amzn1.sym.a8ffe6ee-472e-4e21-9f17-7b18d6bfee6d",
+      "publisher": "Prime Video",
+      "toolReceipt": "turn1092view1",
+      "status": "javascript_shell_search_excerpt_excluded",
+      "locator": "lines182-184",
+      "observedAt": "2026-12-20T12:48:20.141Z",
+      "rawPageSha256": null
+    },
+    {
+      "id": "S164-DISCOVERY",
+      "url": "https://www.discoveryplus.com/gb/en/watch-football-on-discoveryplus",
+      "publisher": "discovery+",
+      "toolReceipt": "turn1092view2",
+      "status": "tool_access_failure_no_retry",
+      "locator": null,
+      "observedAt": "2026-12-20T12:48:20.141Z",
+      "rawPageSha256": null
+    },
+    {
+      "id": "S164-FORUM",
+      "url": "https://uk.amazonforum.com/s/question/0D5at00000selnVCAQ/watch-uefa-champions-league-on-prime-video-20262027",
+      "publisher": "Amazon-hosted community forum",
+      "toolReceipt": "turn1093view0",
+      "status": "CSS_shell_excluded_non_authoritative",
+      "locator": "lines0-6",
+      "observedAt": "2026-12-20T12:48:20.141Z",
+      "rawPageSha256": null
+    },
+    {
+      "id": "S164-RENEWAL",
+      "url": "https://www.aboutamazon.co.uk/news/entertainment/champions-league-prime-video-uk-renewal",
+      "publisher": "Amazon UK",
+      "toolReceipt": "turn1093view1",
+      "status": "future_renewal_excluded_from2026_27_proof",
+      "locator": "lines8;15-23",
+      "observedAt": "2026-12-20T12:48:20.141Z",
+      "rawPageSha256": null
+    }
+  ],
+  "gbOverlay": {
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "baselinePointer": "/markets/17",
+    "subnationalContext": {
+      "code": "GB-ENG",
+      "meaning": "England subnational context; not sovereign country or separate rights market",
+      "rightsInferred": false
+    },
+    "availabilityState": "UNKNOWN",
+    "countryServiceExclusions": "UNKNOWN; no conclusion for Northern Ireland, overseas access, Channel Islands or Isle of Man from inaccessible FAQ or search excerpt",
+    "providerAssertions": [
+      {
+        "availabilityState": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackObservedAt": null,
+        "exactLegalStart": null,
+        "exactLegalEnd": null,
+        "replayExpiry": null,
+        "highlightsExpiry": null,
+        "blackouts": "UNKNOWN",
+        "coverageCompleteness": "not_established",
+        "audio": "UNKNOWN",
+        "baselineProviderRef": "P104-GB-1",
+        "baselineDestinationRef": "D104-GB-1",
+        "name": "TNT Sports",
+        "rightsEvidenceRefs": [
+          "S104-GUIDE"
+        ],
+        "live": "UNKNOWN_exact2026_27_selection_not_deepened",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "serviceAvailableInCountry": "UNKNOWN",
+        "researchDestinationUrl": "https://www.discoveryplus.com/gb/en/watch-football-on-discoveryplus",
+        "package": {
+          "name": null,
+          "accountRequired": "UNKNOWN",
+          "costModel": "UNKNOWN",
+          "directStreamingService": "UNKNOWN",
+          "retailerPackages": "UNKNOWN"
+        },
+        "hold": "Failed package route. Search snippet and historical discovery+ naming do not prove current streaming service, selection, package or country eligibility."
+      },
+      {
+        "availabilityState": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackObservedAt": null,
+        "exactLegalStart": null,
+        "exactLegalEnd": null,
+        "replayExpiry": null,
+        "highlightsExpiry": null,
+        "blackouts": "UNKNOWN",
+        "coverageCompleteness": "not_established",
+        "audio": "UNKNOWN",
+        "baselineProviderRef": "P104-GB-2",
+        "baselineDestinationRef": "D104-GB-2",
+        "name": "Prime Video",
+        "rightsEvidenceRefs": [
+          "S104-GUIDE",
+          "S164-AMAZON-UK"
+        ],
+        "live": "announced_top_pick_Tuesday_match_included_with_Prime_2026_27",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "serviceAvailableInCountry": "official_UK_article_announces_service_not_account_or_playback_verification",
+        "researchDestinationUrl": "https://www.aboutamazon.co.uk/news/entertainment/how-to-watch-the-champions-league-on-prime-video",
+        "package": {
+          "name": "Prime membership for selected Tuesday match",
+          "membershipRequired": true,
+          "accountRequired": "UNKNOWN_not_independently_verified",
+          "costModel": "paid_membership_no_extra_match_fee_for_selected_pick",
+          "price": null,
+          "directService": "Prime Video selected Tuesday match",
+          "retailerPackages": "Remaining fixtures described as add-on; identity and current retail entitlement unresolved"
+        },
+        "inventory": "Two dated examples observed; no full season inventory reconciled or imported",
+        "hold": "UK/Ireland grouping does not add Ireland to GB. FAQ search excerpt excluded after shell open. Exact eligibility, account requirements, replay/highlights and add-on unresolved."
+      },
+      {
+        "availabilityState": "UNKNOWN",
+        "approvedDestinationUrl": null,
+        "playbackObservedAt": null,
+        "exactLegalStart": null,
+        "exactLegalEnd": null,
+        "replayExpiry": null,
+        "highlightsExpiry": null,
+        "blackouts": "UNKNOWN",
+        "coverageCompleteness": "not_established",
+        "audio": "UNKNOWN",
+        "baselineProviderRef": "P104-GB-3",
+        "baselineDestinationRef": "D104-GB-3",
+        "name": "BBC",
+        "rightsEvidenceRefs": [
+          "S104-GUIDE"
+        ],
+        "live": "not_granted_by_highlights_listing",
+        "replay": "UNKNOWN_full_match_replay_not_inferred",
+        "highlights": "official_guide_highlights_only_allocation",
+        "serviceAvailableInCountry": "UNKNOWN",
+        "researchDestinationUrl": null,
+        "package": {
+          "name": null,
+          "accountRequired": "UNKNOWN",
+          "costModel": "UNKNOWN",
+          "directService": "UNKNOWN",
+          "retailerPackages": "UNKNOWN"
+        },
+        "hold": "No new BBC destination/account/window proof; highlights allocation does not prove live rights."
+      }
+    ],
+    "countryGapResolved": false,
+    "consumerPlaybackApproved": false,
+    "noInheritedRightsFrom": [
+      "2027/28_to2030/31_renewal",
+      "Premier_League",
+      "Europa_League",
+      "Conference_League",
+      "other_Prime_sports",
+      "retailer_without_separate_package_entitlement"
+    ]
+  },
+  "publicGitPublicationEligible": true,
+  "productPublicationEligible": false,
+  "exportBoundary": {
+    "publicRepository": true,
+    "representation": "Original narrow attributed metadata and URLs only",
+    "fullSourceBodiesStored": false,
+    "restrictedMaterialStoredInGit": false,
+    "privateArchiveRequired": false,
+    "publicGitEligibilityIsNotProductApproval": true
+  },
+  "budget": {
+    "maximumSearchEntries": 2,
+    "searchEntriesUsed": 2,
+    "maximumOfficialTextOpens": 5,
+    "textOpenAttemptsUsed": 5,
+    "officialPublisherOpenAttempts": 4,
+    "officialHostCommunityOpenAttempts": 1,
+    "authoritativeReadableSources": 2,
+    "failedOpens": 1,
+    "shellOnlyOpens": 2,
+    "retries": 0,
+    "findCalls": 0,
+    "mediaOpens": 0,
+    "playerTests": 0,
+    "downloads": 0,
+    "loginActions": 0,
+    "spoofingActions": 0,
+    "contactActions": 0,
+    "spend": 0,
+    "totalTokenCost": "UNKNOWN"
+  },
+  "queries": [
+    "site.tntsports.co.uk 2026/27 Champions League Amazon Prime 2026 2027 watch discovery",
+    "site.amazon.co.uk Champions League 2026 2027 Prime Video Tuesday BBC highlights"
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "sourceRef": "S164-AMAZON-UK",
+      "outcome": "readable_exact_edition"
+    },
+    {
+      "attempt": 2,
+      "sourceRef": "S164-PRIME-HELP",
+      "outcome": "javascript_shell_search_excerpt_excluded"
+    },
+    {
+      "attempt": 3,
+      "sourceRef": "S164-DISCOVERY",
+      "outcome": "tool_access_failure_no_retry"
+    },
+    {
+      "attempt": 4,
+      "sourceRef": "S164-FORUM",
+      "outcome": "CSS_shell_excluded_non_authoritative"
+    },
+    {
+      "attempt": 5,
+      "sourceRef": "S164-RENEWAL",
+      "outcome": "future_renewal_excluded_from2026_27_proof"
+    }
+  ],
+  "nativeContractHolds": {
+    "fullPassportAdapterComplete": false,
+    "normalizedCanonicalProviderMapping": false,
+    "exactEventInventoryResolved": false,
+    "countryServiceEligibilityResolved": false,
+    "accountPackageRequirementsResolved": false,
+    "exactLegalWindowsResolved": false,
+    "playbackVerified": false,
+    "refreshAndCorrectionContractComplete": false,
+    "reason": "Research only; no native consumer watch-passport acceptance. Unknown does not mean unavailable."
+  },
+  "refreshTriggers": [
+    "Separate bounded TNT current2026/27 selection and direct/retail package/country eligibility pass; preserve failed observation.",
+    "Resolve Prime direct membership versus separate retailer add-on, account and country terms from readable official text.",
+    "Resolve BBC highlights destination/account/windows separately; never infer live or full-match replay.",
+    "Verify exact event inventory, legal windows, expiry, restrictions and playback before activation.",
+    "Refresh on guide/service revision; no future-cycle or other-competition rollover."
+  ],
+  "validation": {
+    "baselineMarketCount": 19,
+    "uniqueBaselineCountries": 19,
+    "overlayCountryCount": 1,
+    "other18Unchanged": true,
+    "completedCountryBaselines": 0,
+    "consumerApprovals": 0,
+    "approvedDestinations": 0,
+    "allActivationFalse": true,
+    "noGitCodeUiDbImportDeployJobsMutations": true
+  },
+  "ownedPaths": [
+    "docs/atlas-ucl-uk-watch-164.md",
+    "docs/atlas-ucl-uk-watch-164.json"
+  ],
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEditionId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "gates": {
+    "researchComplete": false,
+    "independentQaAccepted": false,
+    "rightsApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "promotionEligible": false,
+    "socialActivationEligible": false,
+    "newPollingJobsApproved": false
+  }
+}

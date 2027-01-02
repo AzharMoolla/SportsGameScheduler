@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-30",
+  "researchOnly": true,
+  "canonicalImportEligible": false,
+  "productionEligible": false,
+  "sportCandidateIds": ["WIKI-90a50f47a442f6b8", "WIKI-1ecb9113898c0907"],
+  "edition": {
+    "key": "waipu-highland-games:nz:154",
+    "name": "154th Waipu Highland Games",
+    "country": "NZ",
+    "location": "Waipū, Northland",
+    "timeZone": "Pacific/Auckland",
+    "localStartDate": "2026-12-31",
+    "localEndDate": "2026-12-31",
+    "datePrecision": "edition_date",
+    "publicHoursLocal": ["09:00", "16:00"],
+    "sources": [
+      "https://www.waipuhighlandgames.co.nz/",
+      "https://www.wdc.govt.nz/Events/Whats-On/Waipu-Highland-Games-2026",
+      "https://piping-dancing.org.nz/competition-events/competition-event-calendar/waipu-highland-games-9"
+    ]
+  },
+  "venue": {
+    "name": "Waipu Caledonian Park",
+    "address": "37 The Centre, Waipu 0510",
+    "placePrecision": "venue",
+    "latitude": -35.9856552,
+    "longitude": 174.4455531,
+    "coordinateEvidence": "https://www.wdc.govt.nz/Events/Whats-On/Waipu-Highland-Games-2026",
+    "scope": "Public park reference point. Individual activity areas come from the programme and have no separate verified coordinates."
+  },
+  "programme": {
+    "source": "https://www.waipuhighlandgames.co.nz/programme",
+    "datedProgramme": "https://www.waipuhighlandgames.co.nz/_files/ugd/208ddf_b2b0e87e770042979c8de965039c0064.pdf#page=5",
+    "localStartDate": "2026-12-31",
+    "clockBasis": "Pacific/Auckland (NZDT, UTC+13 on the event date). The printed and HTML programmes are two organizer publications from the same source.",
+    "sessionObservations": [
+      { "name": "NZ Open Heavyweight Competition", "localTime": "09:00", "startsAt": "2026-12-30T20:00:00Z", "state": "published_session_start", "area": "Main Arena" },
+      { "name": "Mini Highland Games", "localTime": "13:30", "startsAt": "2026-12-31T00:30:00Z", "state": "published_session_start", "area": "Running Track", "scope": "Junior rotation includes a caber toss. The session start supplies no separate toss clock." },
+      { "name": "Kids Tug of War", "localTime": "14:10", "startsAt": "2026-12-31T01:10:00Z", "state": "published_html_slot", "area": "Running Track", "scope": "Printed programme lists it after Junior Games without a separate start." },
+      { "name": "Kilted Wife Carrying Race", "localTime": "14:15", "startsAt": "2026-12-31T01:15:00Z", "state": "published_session_start", "area": "Running Track", "wikiCandidateId": "WIKI-1ecb9113898c0907" },
+      { "name": "Adult Tug of War", "localTime": null, "startsAt": null, "state": "conflicting_organizer_clocks", "area": "Next to the Running Track", "wikiCandidateId": "WIKI-90a50f47a442f6b8", "conflictingLocalTimes": ["13:30", "15:00"], "conflictSource": "https://www.waipuhighlandgames.co.nz/tug-o-war" },
+      { "name": "160 lb Farmer’s Walk record attempt", "localTime": "15:45", "startsAt": "2026-12-31T02:45:00Z", "state": "published_attempt_slot", "area": null, "scope": "HTML places it in the Main Arena and the print programme places it by the Running Track. Outcome and precise sub-venue are open." }
+    ],
+    "heavyweightRulesSource": "https://www.waipuhighlandgames.co.nz/heavyweights",
+    "scope": "Highland heavy athletics include caber, hammer, stone, sheaf, and weight events. Each is an event format here. Keep these separate from generic track and field and avoid minting sport or provider fixture IDs from the schedule.",
+    "juniorProgramme": "https://www.waipuhighlandgames.co.nz/_files/ugd/208ddf_b2b0e87e770042979c8de965039c0064.pdf#page=6",
+    "juniorProgrammeScope": "Twelve numbered running heats at 10:00–11:00 plus a separately numbered novelty programme. The source is retained together. This batch does not create child athlete records."
+  },
+  "viewing": {
+    "state": "onsite_confirmed_remote_unverified",
+    "country": "NZ",
+    "onsite": "https://www.trybooking.com/nz/event/21383",
+    "onsitePrice": { "currency": "NZD", "adult": 20, "freeThroughAge": 17, "note": "Organizer tug rules and local tourism say 17 and under. The council says under 17. Confirm gate treatment for age 17." },
+    "checked": "Organizer, municipality, ticketing and dated stream or broadcaster search.",
+    "historicalContextOnly": "https://www.youtube.com/watch?v=gmxkihtOwig",
+    "notes": "The All Blacks clip illustrates caber in Waipu historically. No event-specific 2026 video player, broadcast clock or territory was verified. Other countries remain unresearched for this edition."
+  },
+  "images": [
+    { "subject": "Caber toss at the Scotland County Highland Games", "credit": "Cory Hughes", "license": "Public domain dedication", "source": "https://commons.wikimedia.org/wiki/File:Caber_toss.jpg", "scope": "Historic sport illustration from a different edition and country." },
+    { "subject": "Highland Games tug of war in Scotland", "credit": "L E X commons", "license": "CC0-1.0", "source": "https://commons.wikimedia.org/wiki/File:Highland_games_tug_of_war_1.JPG", "scope": "Historic sport illustration from a different edition and country." }
+  ],
+  "followUp": "Check organizer results once after the event. Keep the adult tug clock open until the organizer resolves the conflicting sources. Clear current media reuse, acquisition and individual event identity before publication."
+}

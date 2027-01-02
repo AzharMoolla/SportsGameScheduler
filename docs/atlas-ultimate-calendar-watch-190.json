@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "batch": 190,
+  "observedAt": "2026-12-20T13:48:12.746Z",
+  "status": "bounded_research_pending_independent_qa",
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "objectivesCompleted": 0,
+  "countryBaselinesCompleted": 0,
+  "publicOriginalMetadataGitEligible": true,
+  "publicationEligible": false,
+  "productEligible": false,
+  "productionEligible": false,
+  "importEligible": false,
+  "canonicalIds": null,
+  "preflight": {
+    "sourceIndexFile": "docs/data/atlas-research-source-index.json",
+    "sourceIndexPins": {
+      "schemaVersion": 1,
+      "sourceIndexSha256": "ef6340d5ce073c0144551c38eb51789b64bc0d4b10b0b62c59ec47be12465a9f",
+      "references": [
+        {
+          "sourceId": "atlas-url-93fb2d01651f0c6c3227",
+          "pointer": "/sources/38"
+        },
+        {
+          "sourceId": "atlas-url-fab64dde5a0100b971e8",
+          "pointer": "/sources/1093"
+        },
+        {
+          "sourceId": "atlas-url-822656c37ee8ec975cda",
+          "pointer": "/sources/1094"
+        }
+      ]
+    },
+    "inputSnapshots": [
+      {
+        "path": "docs/data/atlas-taxonomy-review.json",
+        "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+        "ultimateOrFlyingDiscLiteralMentions": 0
+      },
+      {
+        "path": "docs/atlas-taxonomy-rules-review-02.json",
+        "sha256": "b496377bcb0140864459b3d34aa01017e3024dc8806ce24316f26b3c14f21077",
+        "ultimateOrFlyingDiscLiteralMentions": 0
+      },
+      {
+        "path": "docs/atlas-guide-research-02.json",
+        "sha256": "e7736a3ad503d7a16187a7e4324203bf92066e3719798966a397e23cd84a4dd2",
+        "ultimateOrFlyingDiscLiteralMentions": 0
+      },
+      {
+        "path": "docs/data/atlas-coverage-2026-12-17.json",
+        "sha256": "e569a140a2be4db87e2c0cfcc9cd00a537eb5da87e37bc3bbd55930b5a04ec3a",
+        "ultimateOrFlyingDiscLiteralMentions": 0
+      },
+      {
+        "path": "docs/data/atlas-media-watch-coverage-2026-12-17.json",
+        "sha256": "21732c6d09694ab1bcdc6e8edbd632595e4682581c86f5e3ed020a9ec033d9b0",
+        "ultimateOrFlyingDiscLiteralMentions": 0
+      },
+      {
+        "path": "docs/data/schedule-sources.json",
+        "sha256": "cca934a386dea3739dd63adbc9f03ebbfd701d49cbf804f0036a7e91b9c076ed",
+        "ultimateOrFlyingDiscLiteralMentions": 0
+      },
+      {
+        "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+        "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+        "ultimateOrFlyingDiscLiteralMentions": 0
+      },
+      {
+        "path": "docs/atlas-watch-rollout-methodology-167.json",
+        "sha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+        "ultimateOrFlyingDiscLiteralMentions": 0
+      },
+      {
+        "path": "docs/data/atlas-sources-reconciled.json",
+        "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a",
+        "ultimateOrFlyingDiscLiteralMentions": 10
+      }
+    ],
+    "retainedSourceIdentities": [
+      {
+        "sourceId": "atlas-url-93fb2d01651f0c6c3227",
+        "originalSourceIds": [
+          "AFR-SRC-006"
+        ]
+      },
+      {
+        "sourceId": "atlas-url-fab64dde5a0100b971e8",
+        "originalSourceIds": [
+          "P3-SRC-0106"
+        ]
+      },
+      {
+        "sourceId": "atlas-url-822656c37ee8ec975cda",
+        "originalSourceIds": [
+          "P3-SRC-0107"
+        ]
+      }
+    ],
+    "retainedSportCandidate": null,
+    "retainedGuideId": null,
+    "identityFinding": "Selected taxonomy, guide, schedule and watch coverage inputs contain no Ultimate/Flying Disc literal; source registry already contains African flying-disc and USA Ultimate source identities. This is a bounded local lookup, not production absence. Retain these identities; no new sport, source, event or provider ID registered."
+  },
+  "researchBudget": {
+    "maximumSearchEntries": 2,
+    "searchEntriesUsed": 2,
+    "maximumOfficialTextOpenAttempts": 5,
+    "officialTextOpenAttemptsUsed": 5,
+    "queries": [
+      "site.wfdf.sport 2027 calendar ultimate championships",
+      "site.rules.wfdf.sport 2025 2028 Creative Commons"
+    ]
+  },
+  "observations": [
+    {
+      "url": "https://wfdf.sport/events/",
+      "status": "tool_inaccessible",
+      "acceptedCalendar": false
+    },
+    {
+      "url": "https://rules.wfdf.sport/",
+      "status": "tool_inaccessible"
+    },
+    {
+      "status": "verification_barrier_source_parked",
+      "privateDiagnosticSha256": "27e180da69a3f46664f155194f2af30c0115ac662a389213000be46ec0c26f21",
+      "retainedSourceBody": false,
+      "bypassed": false
+    },
+    {
+      "url": "https://rules.wfdf.sport/wp-content/uploads/2024/12/WFDF-Rules-of-Ultimate-2025-2028-Track-Changes.pdf",
+      "status": "readable_official_pdf",
+      "locator": "Page1 header/introduction; page17 Legal License (license also surfaced in official-host indexed search)",
+      "version": "WFDF Rules of Ultimate 2025–2028; FINAL track-changes representation",
+      "effectiveFrom": "2025-01-01",
+      "producer": "WFDF Ultimate Rules Sub-Committee",
+      "licensor": "World Flying Disc Federation",
+      "license": "Creative Commons Attribution 4.0",
+      "licenseEvidence": "Official PDF search representation identifies CC Attribution4.0 and page17; no claim that event media, unrelated webpages or calendars inherit it.",
+      "applicability": "Ultimate core rules; introduction permits competition/player/age/space variations and directs specific WFDF events to relevant Appendix. Exact2027 event adoption, appendices and amendments unverified.",
+      "fullRuleBodyRetained": false
+    },
+    {
+      "url": "https://wfdf.sport/calendar/",
+      "status": "tool_inaccessible",
+      "acceptedCalendar": false
+    }
+  ],
+  "calendar": {
+    "verified2027EventWindows": [],
+    "acceptedEventCount": 0,
+    "conclusion": "No readable official2027 calendar window accepted within budget. Search discovery of Under24 championship is not calendar acceptance; no dates or host location promoted from snippets. Do not infer annual recurrence."
+  },
+  "viewing": {
+    "requiredTargetSetRef": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase",
+    "requirementRef": "WATCH100-REQUIRED",
+    "targetCountryCount": 19,
+    "sharedUnknownDefaults": {
+      "rights": "unknown",
+      "exactEventGuide": "unknown",
+      "officialBroadcaster": "unknown",
+      "destinationUrl": null,
+      "territory": "unknown",
+      "serviceAvailability": "unknown",
+      "package": "unknown",
+      "account": "unknown",
+      "inventory": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "legalValidityWindow": "unknown",
+      "destinationValidityWindow": "unknown",
+      "playbackObservedAt": null
+    },
+    "evidencedCountryOverrides": [],
+    "countryBaselineCompletion": 0,
+    "rightsAccessPlaybackSeparated": true
+  },
+  "exclusions": [
+    "Ultimate is not disc golf, freestyle or overall flying-disc competitions.",
+    "Beach, Under24 and other age categories, club and national-team events remain distinct scopes.",
+    "No universal adoption of core rules or automatic event Appendix applicability.",
+    "Ultiworld or YouTube brand presence is not exact-event inventory, country service availability or entitlement.",
+    "An inaccessible source is not cancellation or unavailable viewing."
+  ],
+  "exportBoundary": {
+    "publicReceipt": "Minimal original metadata and sanitized gaps only; no source bodies, tables, media or barrier payload.",
+    "restrictedDiagnostic": "Outside Git ultimate190; opaque hash only in public receipt.",
+    "calendarReuse": "unknown",
+    "rulesLicenseScope": "Verified rule work only; event media and calendar redistribution not cleared"
+  },
+  "nextMeaningfulTriggers": [
+    "Official calendar becomes readable or a dated official event bulletin supplies one exact2027 Ultimate window.",
+    "Verification barrier is legitimately resolved or source permission changes; do not bypass or repeat unchanged failure.",
+    "Official exact-event watch guide supplies territory/service/account/package/content and legal validity.",
+    "Event-specific rules/Appendix amendment establishes applicability."
+  ],
+  "stopConditions": "Two search entries and five official text-open attempts consumed. Failed and challenge pages parked; no further fetches or browser attempts by implementer. Root may assess fresh authorized browser evidence separately.",
+  "sideEffects": {
+    "code": false,
+    "ui": false,
+    "git": false,
+    "database": false,
+    "import": false,
+    "deploy": false,
+    "canonicalIdCreation": false,
+    "media": false,
+    "download": false,
+    "login": false,
+    "spoof": false,
+    "contact": false,
+    "spend": false,
+    "posts": false,
+    "jobs": false
+  },
+  "localAuthorChecks": {
+    "jsonParsed": true,
+    "sourcePointersPinnedFromSameBytes": true,
+    "atMostOneAcceptedEvent": true,
+    "noEarnedCredit": true,
+    "independentQaRequired": true
+  }
+}

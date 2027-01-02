@@ -1,0 +1,519 @@
+{
+  "schemaVersion": 1,
+  "packetId": "atlas-limalama-depth-128",
+  "batch": 128,
+  "queueId": "NEXT36-20",
+  "sizeEstimate": 3,
+  "asOfUtc": "2026-12-20T11:20:04.352Z",
+  "timestampMeaning": "Assembly/snapshot time only; no measured labour or billed-token claim",
+  "status": "bounded_partial_ruleset_unresolved_pending_independent_QA",
+  "completed": false,
+  "wholeQuestionClosed": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "canonicalEntityIds": null,
+  "canonicalSportId": null,
+  "canonicalProviderId": null,
+  "canonicalRulesetId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "promotionEligible": false,
+  "inputs": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "observedAtUtc": "2026-12-20T11:20:04.352Z"
+    },
+    {
+      "file": "AGENT_PROJECT_PLAYBOOK.md",
+      "sha256": "4c6b339fbe12e416c4db4e16b37c1c4a17e10abfc01317729cf74d3ac9513aae",
+      "observedAtUtc": "2026-12-20T11:20:04.352Z"
+    },
+    {
+      "file": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4",
+      "observedAtUtc": "2026-12-20T11:20:04.352Z"
+    },
+    {
+      "file": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "7ff93ca08ac05786185c26ff36c01f922ccdc524c3ebe1b2bab8aee907df08f5",
+      "observedAtUtc": "2026-12-20T11:20:04.352Z"
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "observedAtUtc": "2026-12-20T11:20:04.352Z"
+    },
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "observedAtUtc": "2026-12-20T11:20:04.352Z"
+    },
+    {
+      "file": "docs/atlas-global-expansion-09b.json",
+      "sha256": "5f3dadcc66a3cfea69bcaa22bc2c764296853e19b14f229875ede8a3ba272552",
+      "observedAtUtc": "2026-12-20T11:20:04.352Z"
+    },
+    {
+      "file": "docs/atlas-global-validation-08-09.json",
+      "sha256": "2f1ba2128135389eee090c10dec58fd3d2b7908cafeb1e62919fb1da48e5420a",
+      "observedAtUtc": "2026-12-20T11:20:04.352Z"
+    },
+    {
+      "file": "docs/atlas-limalama-research-61.json",
+      "sha256": "62f5d9332e3f4cb91462bcd38a733ccac6d99c53cb3836366880968984442300",
+      "observedAtUtc": "2026-12-20T11:20:04.352Z"
+    },
+    {
+      "file": "docs/atlas-limalama-validation-61.json",
+      "sha256": "07ef43adca1bdba5114aa13d197513ed06e3816da3a5431c508b634ee74f8816",
+      "observedAtUtc": "2026-12-20T11:20:04.352Z"
+    },
+    {
+      "file": "docs/data/atlas-sources-reconciled.json",
+      "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a",
+      "observedAtUtc": "2026-12-20T11:20:04.352Z"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07",
+      "observedAtUtc": "2026-12-20T11:20:04.352Z"
+    }
+  ],
+  "lineage": [
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "pointer": "/definitions/19",
+      "id": "NEXT36-20"
+    },
+    {
+      "file": "docs/atlas-global-expansion-09b.json",
+      "pointer": "/leads/2",
+      "id": "EXP09B-003"
+    },
+    {
+      "file": "docs/atlas-global-validation-08-09.json",
+      "locator": "row id EXP09B-003 index2; stored/expected source hash match"
+    },
+    {
+      "file": "docs/atlas-limalama-research-61.json",
+      "pointer": "/authority"
+    },
+    {
+      "file": "docs/atlas-limalama-validation-61.json",
+      "pointer": "/failuresAndLimits"
+    }
+  ],
+  "snapshots": {
+    "indexCounts": {
+      "originalUrlGroups": 457,
+      "totalUrlGroups": 1913,
+      "newResearchUrls": 1456,
+      "referencedExistingUrls": 72
+    },
+    "note": "Mutable input as-of hashes only; no index written."
+  },
+  "budget": {
+    "queryLimit": 2,
+    "queries": 2,
+    "officialCulturalTextOpenLimit": 5,
+    "officialTextOpens": 4,
+    "readableTextOpens": 4,
+    "failedOpens": 0,
+    "retries": 0,
+    "mediaFetches": 0,
+    "downloads": 0,
+    "login": 0,
+    "contact": 0,
+    "spend": 0
+  },
+  "queries": [
+    "site.indes.gob.sv \"Lima Lama\" reglamento 2025 2026",
+    "\"Federación Salvadoreña de Lima Lama\" reglamento técnico"
+  ],
+  "queryNote": "Third-party mirrors, media and search-only legal/PDF results not opened or accepted as rules evidence.",
+  "sources": [
+    {
+      "id": "LIMA128-01",
+      "url": "https://web.indes.gob.sv/?p=17769",
+      "normalizedUrl": "https://web.indes.gob.sv/?p=17769",
+      "stagingSourceId": "atlas-url-c73e07507a9a86ade94b",
+      "publisher": "INDES",
+      "title": "El 94 por ciento de federaciones y asociaciones deportivas cumple con la nueva Ley General de los Deportes",
+      "publicationDate": "2020-10-31",
+      "observedAtUtc": "2026-12-20T11:20:04.352Z",
+      "language": "es",
+      "locator": "lines39-40,52-61",
+      "toolReceipt": "turn950view0",
+      "evidenceMode": "official_text_open",
+      "narrowFacts": "The report includes lima lama among federations holding assemblies in a statutory and disciplinary-regulation compliance process. It provides no technical match rules, edition or foreign-rules adoption.",
+      "priorSourceId": null,
+      "currentIndexMembershipAtSnapshot": false,
+      "originalRegistryMembershipAtSnapshot": false,
+      "originalSourceIds": [],
+      "canonicalEntityIds": null,
+      "publicationEligible": false,
+      "importEligible": false,
+      "quoteWords": 0,
+      "reusePermission": "Unknown; narrow factual provenance only. No source text or media copied."
+    },
+    {
+      "id": "LIMA128-02",
+      "url": "https://web.indes.gob.sv/?page_id=198",
+      "normalizedUrl": "https://web.indes.gob.sv/?page_id=198",
+      "stagingSourceId": "atlas-url-9abc50d275e921192f29",
+      "publisher": "INDES",
+      "title": "Preguntas frecuentes",
+      "publicationDate": null,
+      "observedAtUtc": "2026-12-20T11:20:04.352Z",
+      "language": "es",
+      "locator": "line70; lines98-104",
+      "toolReceipt": "turn950view1",
+      "evidenceMode": "official_text_open",
+      "narrowFacts": "Lima lama is a separate directory entry from BOCCIA, GOALBALL (ADESGO), COPESA and Olimpiadas Especiales. No adapted Lima Lama classification or technical rules are supplied.",
+      "priorSourceId": "LIMA61-01",
+      "currentIndexMembershipAtSnapshot": true,
+      "originalRegistryMembershipAtSnapshot": false,
+      "originalSourceIds": [],
+      "canonicalEntityIds": null,
+      "publicationEligible": false,
+      "importEligible": false,
+      "quoteWords": 0,
+      "reusePermission": "Unknown; narrow factual provenance only. No source text or media copied."
+    },
+    {
+      "id": "LIMA128-03",
+      "url": "https://web.indes.gob.sv/?p=82713",
+      "normalizedUrl": "https://web.indes.gob.sv/?p=82713",
+      "stagingSourceId": "atlas-url-baec038a571fe2e7c8d5",
+      "publisher": "INDES",
+      "title": "Lima Lama cierra 2023 con el ascenso de grados y el Campeonato Nacional",
+      "publicationDate": "2023-12-19",
+      "observedAtUtc": "2026-12-20T11:20:04.352Z",
+      "language": "es",
+      "locator": "lines39,41-47,55-66,69",
+      "toolReceipt": "turn950view2",
+      "evidenceMode": "official_text_open",
+      "narrowFacts": "The federation organized the 2023 open national championship. Formas and Combates a puntos are distinct labels. Mayor, juvenil and infantil have no age boundaries specified. Combat A-I and forms A-H remain undefined category labels. Grade advancement is separate. Point values, judging and rule edition are absent.",
+      "priorSourceId": "LIMA61-05",
+      "currentIndexMembershipAtSnapshot": true,
+      "originalRegistryMembershipAtSnapshot": false,
+      "originalSourceIds": [],
+      "canonicalEntityIds": null,
+      "publicationEligible": false,
+      "importEligible": false,
+      "quoteWords": 0,
+      "reusePermission": "Unknown; narrow factual provenance only. No source text or media copied."
+    },
+    {
+      "id": "LIMA128-04",
+      "url": "https://web.indes.gob.sv/?p=23431",
+      "normalizedUrl": "https://web.indes.gob.sv/?p=23431",
+      "stagingSourceId": "atlas-url-37c56e1446ee992790df",
+      "publisher": "INDES",
+      "title": "Lima Lama inauguró nueva escuela",
+      "publicationDate": "2021-03-28",
+      "observedAtUtc": "2026-12-20T11:20:04.352Z",
+      "language": "es",
+      "locator": "lines37,44-45,51-52,57-63",
+      "toolReceipt": "turn950view3",
+      "evidenceMode": "official_text_open",
+      "narrowFacts": "The 2021 report identifies the federation as a technical and sporting-guidance pathway. Mentioning regulations in a programme does not publish them or establish a current edition.",
+      "priorSourceId": "LIMA61-06",
+      "currentIndexMembershipAtSnapshot": true,
+      "originalRegistryMembershipAtSnapshot": false,
+      "originalSourceIds": [],
+      "canonicalEntityIds": null,
+      "publicationEligible": false,
+      "importEligible": false,
+      "quoteWords": 0,
+      "reusePermission": "Unknown; narrow factual provenance only. No source text or media copied."
+    }
+  ],
+  "authority": {
+    "localOrganizer": "Federación Salvadoreña de Lima Lama",
+    "source": "LIMA128-03",
+    "authorityMeaning": "Historical 2023 organizer; 2021 technical-guidance role. Present officeholder/current status unknown.",
+    "currentOfficeHolderVerified": false,
+    "technicalRulesetUrl": null,
+    "ruleEdition": null,
+    "effectiveAdoptionDate": null,
+    "governanceVersusTechnical": "2020 statutes/disciplinary regulation do not establish a technical match rulebook.",
+    "newRulesetsAccepted": 0
+  },
+  "guideCapsule": {
+    "status": "partial_historical_local_labels_only",
+    "formats": [
+      "Formas",
+      "Combates a puntos"
+    ],
+    "categoryScope": "2023 local report only; no age, weight or gender mapping inferred from letters.",
+    "missing": [
+      "current rule authority/edition",
+      "scoring actions and point values",
+      "2023 bout duration",
+      "penalties and tie-breaks",
+      "category eligibility definitions",
+      "adapted Lima Lama classification"
+    ],
+    "priorComparatorHold": "LIMA61-08 Mexican 2018 annex remains a foreign comparator; not reopened; no Salvadoran adoption inferred."
+  },
+  "identityDistinctions": [
+    {
+      "labels": [
+        "Lima lama",
+        "Lima Lama"
+      ],
+      "decision": "Source spelling candidates only; no canonical merge."
+    },
+    {
+      "labels": [
+        "Federación Salvadoreña de Lima Lama"
+      ],
+      "decision": "Organization name, not a sport alias."
+    },
+    {
+      "labels": [
+        "Formas",
+        "Combates a puntos"
+      ],
+      "decision": "Separate local format labels, not interchangeable sport synonyms."
+    },
+    {
+      "labels": [
+        "Lima Imua",
+        "Imua Lama",
+        "Lamakai",
+        "Lama Kolu"
+      ],
+      "decision": "Grade context in source; no competition class or sport inferred."
+    },
+    {
+      "labels": [
+        "BOCCIA",
+        "GOALBALL (ADESGO)",
+        "COPESA",
+        "Olimpiadas Especiales"
+      ],
+      "decision": "Separate directory entries/organizations; no adapted Lima Lama category inferred."
+    },
+    {
+      "labels": [
+        "Samoan martial form",
+        "Lima place name",
+        "Lama place/person/religious homonyms"
+      ],
+      "decision": "No semantic merge. These sources establish no cultural origin, etymology or universal Samoan rules."
+    }
+  ],
+  "eventHandling": {
+    "newDatedParents": 0,
+    "existingHistoricalSubject": {
+      "label": "Campeonato Nacional Abierto de Lima Lama 2023",
+      "priorPointer": "docs/atlas-limalama-research-61.json#/sources/4",
+      "source": "LIMA128-03",
+      "publicationDate": "2023-12-19",
+      "exactEventDates": null,
+      "canonicalEventId": null
+    },
+    "note": "Reuse existing historical subject. Relative weekend wording does not establish exact dates, league or 2026/2027 rollforward."
+  },
+  "viewingPassport": {
+    "subject": "Lima Lama research candidate; existing historical 2023 national report only",
+    "markets": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "countryCount": 19,
+    "countryRows": [
+      {
+        "market": "AR",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "AU",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "BR",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "CA",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "CN",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "FR",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "DE",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "IN",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "ID",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "IT",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "JP",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "MX",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "KR",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "RU",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "SA",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "ZA",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "TR",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "GB",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      },
+      {
+        "market": "US",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown"
+      }
+    ],
+    "provider": null,
+    "destinationUrl": null,
+    "coveredCountries": null,
+    "exceptions": null,
+    "regionalContext": null,
+    "serviceAvailability": "unknown",
+    "accountRequirement": "unknown",
+    "packageRequirement": "unknown",
+    "validity": null,
+    "currentness": "No exact official viewing proof found in this bounded rules/authority pass.",
+    "proof": null,
+    "completedConsumerRightsConclusions": 0,
+    "unknownDoesNotMeanUnavailable": true,
+    "refreshTrigger": "Exact official edition/provider territorial announcement plus separate service evidence."
+  },
+  "photoMetadata": {
+    "candidateCount": 0,
+    "status": "No title/license page inspected; article image links do not establish creator, license, scene or reuse.",
+    "mediaFetched": 0
+  },
+  "publicExport": {
+    "classification": "narrow factual provenance and URLs only",
+    "rawPayloadSaved": false,
+    "restrictedPayloadInGit": false,
+    "privateArchivePath": null,
+    "note": "No raw pages, contact fields, financial-audit payload, result tables or media copied; no restricted packet needed."
+  },
+  "refreshTriggers": [
+    "Readable public Salvadoran technical regulations with authority, edition and adoption evidence.",
+    "Local organizer publishes category definitions/current edition regulations.",
+    "Applicable authority publishes explicit adapted Lima Lama classification.",
+    "Exact official edition viewing and service announcement.",
+    "Cultural primary authority supports attributed origin/homonym distinction."
+  ],
+  "limits": [
+    "Two-query budget exhausted; fifth text open unused.",
+    "Prior failed training/municipal/downloads sources not retried.",
+    "No cultural primary source or universal adoption accepted.",
+    "Prior 61 partial finding retained; NEXT36-20 remains unresolved."
+  ],
+  "qa": {
+    "independentReviewRequired": true,
+    "status": "pending"
+  },
+  "operations": {
+    "codeChanges": 0,
+    "indexChanges": 0,
+    "gitOperations": 0,
+    "uiChanges": 0,
+    "databaseWrites": 0,
+    "newJobs": 0,
+    "imports": 0,
+    "spend": 0
+  }
+}

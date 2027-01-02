@@ -1,0 +1,15 @@
+# World Athletics source contract reconnaissance 75
+
+Partial hold; zero earned points and no whole-question closure. [Machine receipt](atlas-athletics-source-contract-75.json). Only these two documentation files are owned by this task.
+
+The 16 December indoor failure is historical. Local commit `76b28d4cee59156528ebd117b1755e091c1572f4` already added Next Flight `initialData` support to the Worker and two minutes of grace for daily ICS due checks. This reconnaissance neither verifies deployment nor reproduces a current parser failure. Preserve existing services and jobs.
+
+The separate Supabase provider still expects `__NEXT_DATA__` and `props.pageProps.initialEvents.results`, with `hits` for advertised totals. Its expected row fields include `id`, `name`, `startDate`, `endDate`, `venue`, `area`, `disciplines`, `competitionGroup`, `rankingCategory` and result/startlist flags. It accepts date-only or parseable timestamps and currently converts date-only starts to noon UTC; this describes existing behavior, not a recommendation. Its ID fallback uses name/date/venue; stability is unverified. Despite dry-run metadata the handler writes staging rows and sync metadata; it was never invoked.
+
+The Worker uses a different indoor URL and contract: legacy `props.pageProps.calendarEvents.parameters/results`, or Flight `initialData.requestParameters/items`. Its local guards require season `2026/27`, competition group 3677, 70–150 rows, unique safe-integer IDs, `name`, `ISOStartDate`, `ISOEndDate`, and `venue.displayName` for Flight rows. Dates represent meetings, with no individual sessions or clocks established. Existing synthetic tests exercise 75 Flight rows and wrong-season/short-array rejection; this task did not execute tests.
+
+Current official payload remains unknown. One [official global calendar](https://worldathletics.org/competition/calendar-results) web open failed with an internal access error. The one permitted in-memory HTTP GET failed on an unexpected redirect with redirect following disabled. No body, status, redirect destination, root, row keys, dates, ID counts or payload hash was obtained. These are acquisition limits, without evidence of an upstream outage or parser root cause. No further requests were made; no payload/media was saved.
+
+Next staged work should separately validate global and indoor roots, pagination/count meaning, native ID uniqueness, season/group and date granularity against an authorized response. Minimal offline contract fixtures should cover both containers, escaping/truncation, absent roots, wrong season/group, duplicate/missing IDs, partial/empty pages and invalid date ranges. Daily-cadence boundary and four-target fairness checks remain distinct from real scheduled-job acceptance. No events, clock conversions or canonical IDs were created here.
+
+Public access confers no reuse grant. Terms, commercial reuse, automated collection, source currentness and media rights remain held. Every import, publication, production and promotion gate is false. Independent QA is pending.

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "batch": 205,
+  "title": "Formula 1 four-country gap follow-up",
+  "status": "producer_complete_independent_QA_required",
+  "asOfUtc": "2026-12-20T20:00:34Z",
+  "observationWindowUtc": {"from": "2026-12-20T20:00:15Z", "through": "2026-12-20T20:00:34Z"},
+  "clockMeaning": "Bounded research window, not individual HTTP completion, publication, rights validity or playback clock",
+  "estimatedSizePoints": 3,
+  "earnedPoints": 0,
+  "researchOnly": true,
+  "researchIdentity": "formula-1",
+  "parent": "docs/atlas-f1-g20-watch-201.json",
+  "parentQa": "docs/atlas-f1-g20-watch-validation-202.json",
+  "countryPolicy": "docs/data/atlas-watch-coverage-policy-20261220.json",
+  "scope": ["AR", "SA", "ZA", "RU"],
+  "sources": [
+    {"id": "espn-award", "url": "https://corp.formula1.com/formula-1-extends-its-partnership-with-espn-to-broadcast-f1-in-latin-america-and-the-caribbean/", "authority": "official rights holder", "publishedDate": "2026-02-24", "locator": "heading/date and paragraphs1-3, browser lines25-32", "observation": "readable", "reusePermission": "unknown", "bodyStored": false},
+    {"id": "bein-award", "url": "https://www.beinmediagroup.com/article/bein-media-group-secures-exclusive-10-year-broadcast-parnership-with-formula-1-across-25-countries-spanning-mena-and-turkiye/", "authority": "official broadcaster", "publishedDate": null, "locator": "agreement paragraphs, browser lines20-24", "observation": "readable", "reusePermission": "unknown", "bodyStored": false},
+    {"id": "supersport-season", "url": "https://supersport.com/hereforher/news/f803a2b1-fc84-4d64-aba9-0d9217b137d2/f1-2026-all-you-need-to-know", "authority": "official broadcaster", "publishedDate": "2026-07-10", "locator": "date/intro, browser lines15-20", "observation": "readable", "reusePermission": "unknown", "bodyStored": false},
+    {"id": "tod-route", "url": "https://www.tod.tv/en", "authority": "service homepage candidate", "observation": "tool inaccessible; no retry", "reusePermission": "unknown", "bodyStored": false},
+    {"id": "dstv-package", "url": "https://www.dstv.com/en-za/news/149548/a-complete-guide-to-dstv-premium/", "authority": "official country service", "publishedDate": "2026-09-17", "locator": "Premium scope lines24-30, streaming relation lines41-53 and172-174", "observation": "readable", "reusePermission": "unknown", "bodyStored": false},
+    {"id": "dstv-channel", "url": "https://www.dstv.com/en-za/explore/dstv-channels/", "authority": "official country service", "publishedDate": null, "locator": "SS Motorsport215, lines755-762; Watch Now href", "observation": "readable", "reusePermission": "unknown", "bodyStored": false},
+    {"id": "ru-historical", "url": "https://corp.formula1.com/formula-1-announces-match-tv-rights-extension-until-2023/", "authority": "official rights holder", "publishedDate": "2020-07-08", "locator": "date/scope lines25-32", "observation": "readable; excluded from current rights", "reusePermission": "unknown", "bodyStored": false}
+  ],
+  "countryObservations": [
+    {"country": "AR", "status": "named_country_award_evidence", "providers": ["ESPN", "Fox Sports networks", "Disney+"], "sourceRefs": ["espn-award"], "rights": "Renewal announced ahead of 2026 opener through end2028. Argentina expressly identified with Fox Sports carriage; regional ESPN linear/digital offering includes Disney+.", "regionalExceptions": ["Mexico and Brazil excluded from this agreement", "Chile ESPN Premium is separate country wording, not inherited by Argentina"], "announcedInventory": ["practice", "qualifying", "Sprint", "Grand Prix"], "legalExactUtcBounds": null, "season2027": "within announced multiyear award only; no event/package acceptance", "destinationUrl": null, "package": "unknown for Argentina", "accountRequirement": "unknown", "replay": "unknown", "highlights": "unknown", "playbackVerified": false, "remainingQuestion": "Verify actual Argentine service destination, package and country access, exact live inventory and revision/cancellation state.", "refreshTrigger": "Before a2027 recommendation or if provider/award changes"},
+    {"country": "SA", "status": "regional_award_candidate_country_binding_held", "providers": ["beIN SPORTS", "TOD"], "sourceRefs": ["bein-award", "tod-route"], "rights": "Broadcaster announces MENA and Türkiye exclusive agreement from2024 through2033, with live practice/qualifying/Sprint/races. Opened release does not enumerate Saudi Arabia as a viewer territory; mentioning its Grand Prix is event geography, not entitlement.", "countryInclusionVerified": false, "season2027": "inside regional announced interval only; Saudi country binding unknown", "destinationUrl": "https://www.tod.tv/en", "destinationStatus": "inaccessible tool result; unverified candidate only", "package": "unknown", "accountRequirement": "release refers to subscribers; Saudi-specific terms unknown", "replay": "unknown", "highlights": "unknown", "playbackVerified": false, "remainingQuestion": "Obtain enumerated territorial coverage plus Saudi service/package eligibility from an authorized readable source; do not retry barrier in this batch.", "refreshTrigger": "New independently readable country policy or rights source"},
+    {"country": "ZA", "status": "country_service_and_package_evidence_not_playback", "providers": ["DStv", "SuperSport"], "sourceRefs": ["supersport-season", "dstv-package", "dstv-channel"], "countryBinding": "Country-specific en-za DStv pages state Premium carries every F1 race and channels page identifies SuperSport Motorsport215 with F1 content.", "package": "DStv Premium / Stream Premium as described by country service; exact purchase eligibility and current offer not validated", "accountRequirement": "subscription indicated; no account creation or authentication tested", "destinationUrl": "https://dstv.stream/", "destinationStatus": "href from country Motorsport Watch Now link; target not opened, no exact event link", "season2026": "SuperSport season article claims every race live", "season2027": "unknown; package page does not establish2027 rights interval", "rightsLegalInterval": null, "replay": "unknown for F1", "highlights": "unknown for F1", "playbackVerified": false, "remainingQuestion": "Check2027 award/current inventory and exact player route with country package eligibility; no regional country expansion inferred.", "refreshTrigger": "2027 season launch, package revision or before recommendation"},
+    {"country": "RU", "status": "current_rights_unknown", "providers": [], "sourceRefs": ["ru-historical"], "excludedHistoricalLead": "2020 announcement's stated Match TV term ends2023, so establishes no2026/2027 entitlement. Secondary2022 termination results were surfaced but not accepted as primary current evidence.", "destinationUrl": null, "package": "unknown", "accountRequirement": "unknown", "season2026": "unknown", "season2027": "unknown", "replay": "unknown", "highlights": "unknown", "playbackVerified": false, "remainingQuestion": "Find a current official territorial/service statement; absence and historical sanctions reports do not prove current unavailability.", "refreshTrigger": "New official country rights/service statement"}
+  ],
+  "requestLedger": {
+    "searchQueries": ["site.formula1.com Argentina ESPN 2026 broadcast", "site.formula1.com beIN Saudi Arabia 2026 broadcast", "site.formula1.com SuperSport South Africa 2026 broadcast", "site.formula1.com Russia broadcast 2026 rights", "site.dstv.com en-za Formula 1 2026 SuperSport", "site.formula1.com Russia broadcast agreement terminated Match TV"],
+    "openAttemptsInOrder": ["espn-award", "bein-award", "supersport-season", "tod-route", "dstv-package", "dstv-channel", "ru-historical"],
+    "declaredSearchQueryCount": 6,
+    "declaredOpenAttemptCount": 7,
+    "readableOpenResults": 6,
+    "failedOpenResults": 1,
+    "caps": {"searchQueries": 6, "openAttempts": 8},
+    "meaning": "Declared tool operations; not HTTP requests, unique-source count, tokens or cost. Search result bodies were not archived. No failed-page retry."
+  },
+  "summary": {"countryCases": 4, "namedCountryEvidenceAdvances": 2, "regionalCountryBindingHeld": 1, "currentRightsUnknown": 1, "completeCountryBaselines": 0, "verifiedConsumerWatchLinks": 0, "canonicalImports": 0, "newCanonicalIdentities": 0},
+  "limits": ["No existing identity split or merge; use parent Formula1 research identity", "Existing Terms/account-shell barrier from201 remains unknown reuse permission, not clearance; no Terms retries or source representations retained", "Minimal factual paraphrases and proof locators only; no audience claims copied", "No paid access, media, accounts, outreach, UI, DB writes, jobs, deploy, commit or push", "Independent QA and source-policy/import/publication gates remain required"],
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "newPollingJobsApproved": false
+}

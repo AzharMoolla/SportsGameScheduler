@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "batch": 296,
+  "observedAtUtc": "2026-12-20T22:26:04Z",
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "newSourceOrEventCredit": 0,
+  "status": "held_no_future_2027_competition_found_in_bounded_review",
+  "scope": "Uganda Woodball Federation current/future calendar; minimal 2027 parent competitions only",
+  "inputHashes": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "sha256": "825e7825d422f53a0f5c052d9711a4005ee6b9495bd185eb37bf4e334494fad4"
+    },
+    {
+      "path": "docs/data/atlas-source-permissions-01.json",
+      "sha256": "3f872f69ee70f6f806cf5a824f98635fa9a37ec36412d86cfb9d0951944c8762"
+    }
+  ],
+  "overlap": {
+    "newToOriginalRegistry": false,
+    "sourceIndexReferencesAtLeadSnapshot": 0,
+    "targetedParentOverlap": "Lead reports no exact current parent already ingested; no exhaustive novelty claim",
+    "url": "https://ugandawoodball.org/events/",
+    "separatePriorReview": "Global15a NCS association profile failed; separate from this calendar review",
+    "priorPolicyReceipt": "docs/data/atlas-source-permissions-01.json#/records/0",
+    "sourceId": "atlas-url-f24a515220c3032fd9a0",
+    "originalSourceId": "P3-SRC-0001",
+    "snapshotProvenance": "Lead preflight supplied in task; not re-counted in this batch"
+  },
+  "retrieval": {
+    "textOpens": 2,
+    "stopReason": "Useful bounded negative: official event page only exposes dated 2026 or older entries; targeted 2027 official-domain search returned no results. Remaining quota not filled.",
+    "queries": 1,
+    "capQueries": 2,
+    "capTextOpens": 4,
+    "fullBodyOrTableArchived": false,
+    "pdfOrMediaAcquired": false
+  },
+  "attemptLedger": [
+    {
+      "kind": "text_open",
+      "url": "https://ugandawoodball.org/events/",
+      "nativeLocator": "Upcoming Events, rendered lines 35-83",
+      "outcome": "Entries under Upcoming Events date from October-November 2026, already past at review; no 2027 parent observed. Older past entries excluded.",
+      "attempt": 1,
+      "result": "success",
+      "reference": "turn1342view0"
+    },
+    {
+      "kind": "text_open_policy",
+      "url": "https://ugandawoodball.org/privacy-policy/",
+      "nativeLocator": "Privacy Policy lines 28-75; copyright footer line 127",
+      "outcome": "Visitor-data policy and copyright reservation; no schedule reuse grant or specific commercial/database/extraction ban observed in reviewed text.",
+      "attempt": 2,
+      "result": "success",
+      "reference": "turn1343view0"
+    },
+    {
+      "outcome": "No indexed official-domain 2027 candidate returned; not proof that no future competition exists.",
+      "kind": "search",
+      "attempt": 3,
+      "result": "empty_results",
+      "query": "site:ugandawoodball.org \"2027\" woodball calendar championship"
+    }
+  ],
+  "rights": {
+    "reuseClearance": false,
+    "specificRetrievalCommercialOrDatabaseBanObserved": false,
+    "copyrightStatus": "copyright_reserved_no_schedule_grant",
+    "allowedUses": [],
+    "restrictionStopRule": "A specific commercial/database/extraction ban requires stop, retaining URL/status only, zero payload, with no alternative acquisition.",
+    "permissionStatus": "unknown",
+    "decision": "held"
+  },
+  "observations": [],
+  "futureCompetitionCount": 0,
+  "exclusions": [
+    "2026 and older competition entries are past as of review, regardless of Upcoming Events heading.",
+    "Retreats, training, outreach, meetings, results and news are not future competition observations.",
+    "No embedded calendar download, PDF, media or alternative acquisition attempted."
+  ],
+  "viewing": {
+    "status": "all_unknown",
+    "unknownFields": 19,
+    "rightsOrTerritoryInferred": false,
+    "verifiedFields": 0,
+    "fieldsAssessed": 19
+  },
+  "importEligible": false,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "consumerEligible": false,
+  "operations": {
+    "databaseWrites": false,
+    "gitOperations": false,
+    "tests": false,
+    "uiChanges": false,
+    "outreach": false,
+    "jobs": false,
+    "spend": false,
+    "indexMutation": false
+  },
+  "limits": "Bounded source review only. No comprehensive absence, freshness, novelty, reuse clearance, admission or broadcast claim."
+}

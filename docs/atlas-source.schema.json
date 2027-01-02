@@ -1,0 +1,21 @@
+{
+ "$schema":"http://json-schema.org/draft-07/schema#",
+ "title":"Atlas source v1",
+ "type":"object",
+ "required":["source_id","source_url","canonical_url","organizer_ref","competition_refs","source_kind","jurisdiction","language","ruleset_refs","rights_status","permission_evidence","allowed_uses","robots_evidence","access_status","parser_version","format","cadence_policy","last_attempt_at","last_successful_observation_at","next_review_at","source_document_refs"],
+ "properties":{
+  "source_id":{"type":"string","minLength":1},"prior_source_ids":{"type":"array","items":{"type":"string"},"uniqueItems":true},
+  "source_url":{"type":"string","format":"uri"},"canonical_url":{"type":["string","null"],"format":"uri"},
+  "organizer_ref":{"type":["string","null"]},"competition_refs":{"type":"array","items":{"type":"string"}},"ruleset_refs":{"type":"array","items":{"type":"string"}},
+  "source_kind":{"enum":["official_schedule","official_event","historic_archive","directory","rules_reference","secondary_lead","unknown"]},
+  "jurisdiction":{"type":"string","minLength":1},"language":{"type":["string","null"]},
+  "terms_url":{"type":["string","null"],"format":"uri"},"rights_status":{"enum":["permitted","restricted","unclear","unreviewed","denied"]},
+  "permission_evidence":{"type":"string"},"rights_checked_at":{"type":["string","null"],"format":"date-time"},
+  "allowed_uses":{"type":"array","items":{"enum":["research","schedule_publication","social_publication","media_publication","caching","retention"]},"uniqueItems":true},
+  "robots_evidence":{"type":"string","minLength":1},"access_status":{"type":"string","minLength":1},
+  "parser_version":{"type":["string","null"]},"format":{"enum":["html","ics","json","pdf","other","unknown"]},"cadence_policy":{"type":"string","minLength":1},
+  "last_attempt_at":{"type":["string","null"],"format":"date-time"},"last_successful_observation_at":{"type":["string","null"],"format":"date-time"},"next_review_at":{"type":["string","null"],"format":"date-time"},
+  "source_document_refs":{"type":"array","items":{"type":"object","required":["document_id","source_url","content_hash","evidence_pointer"],"properties":{"document_id":{"type":"string","minLength":1},"source_url":{"type":"string","format":"uri"},"content_hash":{"type":"string","pattern":"^[a-f0-9]{64}$"},"evidence_pointer":{"type":"string","minLength":1},"etag":{"type":["string","null"]},"last_modified":{"type":["string","null"]}}}}
+ },
+ "additionalProperties":false
+}

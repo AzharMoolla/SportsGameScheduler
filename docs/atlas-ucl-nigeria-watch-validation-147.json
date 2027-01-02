@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "batch": 147,
+  "role": "independent_qa",
+  "asOf": "2026-12-20T12:07:37.186Z",
+  "verdict": "PASS_bounded_research_only",
+  "activationVerdict": "HOLD",
+  "subjectRef": "UEFA-UCL-2026-27-104",
+  "scope": "2026/27 Nigeria supplemental country case; 19 G20 baseline unchanged; no complete country baseline",
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEditionId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "activationGates": {
+    "researchComplete": false,
+    "independentQaAccepted": false,
+    "rightsApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "socialActivationEligible": false
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "producerAsOfSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "qaObservedSha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "match": true,
+      "interpretation": "match"
+    },
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "producerAsOfSha256": "93cfc2d062bfc9ba106586987143d0ddcb59e06fdeb6987542392234614f4585",
+      "qaObservedSha256": "d1dfce086800790673de12ab382f32e6fe2504e3043f60ae2950ce47c84f86c3",
+      "match": false,
+      "interpretation": "mutable run ledger as-of drift; not producer falsity"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "producerAsOfSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "qaObservedSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "match": true,
+      "interpretation": "match"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.md",
+      "producerAsOfSha256": "4feed793c49d72b12c88c064438d95f59a968f84d09d74cbe367f1640e6b6eac",
+      "qaObservedSha256": "4feed793c49d72b12c88c064438d95f59a968f84d09d74cbe367f1640e6b6eac",
+      "match": true,
+      "interpretation": "match"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "producerAsOfSha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "qaObservedSha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "match": true,
+      "interpretation": "match"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.md",
+      "producerAsOfSha256": "7bcaaa135f214a18521144113d417d23199514cd95aec5efd78380644874ca36",
+      "qaObservedSha256": "7bcaaa135f214a18521144113d417d23199514cd95aec5efd78380644874ca36",
+      "match": true,
+      "interpretation": "match"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "producerAsOfSha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "qaObservedSha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "match": true,
+      "interpretation": "match"
+    },
+    {
+      "path": "docs/atlas-ucl-nigeria-watch-147.md",
+      "qaObservedSha256": "e70a174dc547cd4c4ea5cf167e05392f218fac0fde92166581a0e84b553a6106"
+    },
+    {
+      "path": "docs/atlas-ucl-nigeria-watch-147.json",
+      "qaObservedSha256": "3dbff7557dbfcae3ad85203c9725d835e16a92cb3ec921b90f7aca5d98c1ca35"
+    }
+  ],
+  "baselineComparisons": [
+    {
+      "field": "markets",
+      "baselineCount": 19,
+      "retainedCount": 19,
+      "identicalParsedObjects": true
+    },
+    {
+      "field": "inheritedSources",
+      "baselineCount": 6,
+      "retainedCount": 6,
+      "identicalParsedObjects": true
+    },
+    {
+      "field": "providers",
+      "baselineCount": 33,
+      "retainedCount": 33,
+      "identicalParsedObjects": true
+    },
+    {
+      "field": "destinations",
+      "baselineCount": 33,
+      "retainedCount": 33,
+      "identicalParsedObjects": true
+    },
+    {
+      "field": "agreements",
+      "baselineCount": 4,
+      "retainedCount": 4,
+      "identicalParsedObjects": true
+    }
+  ],
+  "checks": {
+    "baselineObjectsUnchanged": true,
+    "nineteenUniqueBaselineMarkets": true,
+    "allBaselineConsumerStatesUnknown": true,
+    "oneSupplementalNigeriaOutsideBaseline": true,
+    "nigeriaConsumerModesUnknown": true,
+    "noExactPackagePriceOrChannels": true,
+    "noLegalWindowPlaybackOrApprovedDestination": true,
+    "promotionSeparateFromEventLegalWindow": true,
+    "allReferencesResolve": true,
+    "uniqueIds": true,
+    "allCanonicalIdsNull": true,
+    "allEligibilityFalse": true,
+    "allActivationGatesFalse": true,
+    "zeroCredit": true,
+    "producerCountersConsistent": true,
+    "noCompleteCountryOrPlaybackClaim": true,
+    "publicExportNarrowNoRawCorpus": true,
+    "sourcePermissionUnknownNotApproved": true
+  },
+  "referenceAudit": {
+    "checkedOccurrences": 170,
+    "unresolved": [],
+    "idCount": 86,
+    "newSourceIds": [
+      "S147-UEFA",
+      "S147-NG-ARTICLE",
+      "S147-NG-COMPARE",
+      "S147-NG-FAQ"
+    ],
+    "newProviderIds": [
+      "P147-SUPERSPORT",
+      "P147-DSTV-NG"
+    ],
+    "newDestinationIds": [
+      "D147-SUPERSPORT",
+      "D147-DSTV-NG-ARTICLE",
+      "D147-DSTV-NG-COMPARE"
+    ],
+    "canonicalFieldsChecked": 45,
+    "eligibilityFieldsChecked": 66
+  },
+  "officialTextRechecks": [
+    {
+      "sourceRef": "S147-UEFA",
+      "url": "https://www.uefa.com/uefachampionsleague/news/0253-0d82037aaedd-f371c464f919-1000--where-to-watch-the-uefa-champions-league-tv-broadcast-partners-streams/",
+      "receipt": "turn1021view0",
+      "locator": "lines7-14,70,73,119",
+      "finding": "9 December 2026 guide names exact 2026/27 and explicitly Nigeria: SuperSport, separately from sub-Saharan Africa. No country allocation inference needed; no match inventory or playback established."
+    },
+    {
+      "sourceRef": "S147-NG-ARTICLE",
+      "url": "https://www.dstv.com/en-ng/news/149693/premier-league-and-champions-league-matches-on-dstv-nigeria-this-december-2026/",
+      "receipt": "turn1021view1",
+      "locator": "lines13,55-79",
+      "finding": "9 December Nigeria article names four packages and selected SuperSport channels; package and TV Guide determine match access. No all-match, exact channel, replay or exact event package conclusion."
+    },
+    {
+      "sourceRef": "S147-NG-FAQ",
+      "url": "https://www.dstv.com/en-ng/news/152527/dstv-free-upgrade-faq/",
+      "receipt": "turn1021view2",
+      "locator": "lines13,18-58,94-123",
+      "finding": "6 December FAQ describes eligible active new Starter/Select/Sports subscriptions and Premium linear channels for 7 December 2026 through 31 January 2027. Full Premium Catch Up/VoD excluded; return to paid-package channels from 1 February. These dates are not legal event-rights validity."
+    }
+  ],
+  "notIndependentlyReopened": [
+    "S147-NG-COMPARE: producer describes unlabeled extracted tiles. QA checks conservative null mapping only; tile identities, prices and package assignments are not independently validated."
+  ],
+  "producerBudgetReported": {
+    "maxQueries": 2,
+    "queriesUsed": 2,
+    "maxPublicTextOpens": 5,
+    "publicTextOpensUsed": 4,
+    "failedOpens": 0,
+    "retries": 0,
+    "mediaDownloads": 0,
+    "playerActions": 0,
+    "loginActions": 0,
+    "contactActions": 0,
+    "spendingActions": 0,
+    "totalTokenCost": "unknown"
+  },
+  "qaBudget": {
+    "queriesUsed": 0,
+    "maxOfficialTextOpens": 3,
+    "officialTextOpensUsed": 3,
+    "failedOpens": 0,
+    "retries": 0,
+    "mediaDownloads": 0,
+    "playerActions": 0,
+    "loginActions": 0,
+    "contactActions": 0,
+    "spendingActions": 0
+  },
+  "publicExport": {
+    "narrowParaphrasesAndOfficialUrlsOnly": true,
+    "rawPagesStored": false,
+    "privateCorpusStored": false,
+    "republicationLicense": "unknown",
+    "automatedCollectionPermission": "not_established",
+    "mediaUseApproved": false
+  },
+  "holds": [
+    "Exact Nigeria match/channel/package inventory and decoder-versus-streaming entitlement remain UNKNOWN.",
+    "All-match, replay, highlights, audio, subnational restrictions, blackouts and playback remain UNKNOWN.",
+    "Source publication dates and package promotion do not establish legal rights start/end; no season roll-forward.",
+    "19 baseline plus one supplemental NG case is not 20 G20 markets or an all-country baseline.",
+    "Full source conditions and reuse permission remain unestablished; no policy pages or media fetched."
+  ],
+  "validation": {
+    "baselineTargets": 19,
+    "baselineUnknowns": 19,
+    "supplementalCountries": 1,
+    "supplementalCountry": "NG",
+    "supplementalAvailability": "UNKNOWN",
+    "completeCountryBaselines": 0,
+    "verifiedPlaybackDestinations": 0,
+    "approvedDestinations": 0,
+    "canonicalImports": 0,
+    "fullSuiteOrProductionAcceptanceClaimed": false
+  },
+  "mutations": {
+    "onlyValidationPairWritten": true,
+    "producerIndexCodeGitUiDbJobsModified": false,
+    "htmlRegenerated": false,
+    "lintRun": false,
+    "ownedPaths": [
+      "docs/atlas-ucl-nigeria-watch-validation-147.md",
+      "docs/atlas-ucl-nigeria-watch-validation-147.json"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "batch": "281",
+  "asOf": "2026-12-20T22:01:51Z",
+  "estimatedSizePoints": 3,
+  "earnedPoints": 0,
+  "status": "bounded_negative_specific_source_policy_hold",
+  "scope": "One official current-edition men's Big Bash viewing guide; no historical rollforward, WBBL or ICC evidence.",
+  "localOverlap": {
+    "sourceIndex": "docs/data/atlas-research-source-index.json",
+    "holdsRegistry": "docs/atlas-acquisition-holds-177.json",
+    "result": "Targeted local text checks found no Big Bash/Cricket Australia match in source index or atlas research packets. Registry177 controls were read; no parked source was reopened."
+  },
+  "sourceAttempt": {
+    "url": "https://www.cricket.com.au/news/4621339/global-tv-guide-where-and-how-to-watch-bbl16-big-bash-seven-7plus-fox-kayo-eurosport-fancode-india-australia-uk-new-zealand-united-states",
+    "observedRepresentationUrl": "https://web.cricket-australia.pulselive.com/news/4621339/global-tv-guide-where-and-how-to-watch-bbl16-big-bash-seven-7plus-fox-kayo-eurosport-fancode-india-australia-uk-new-zealand-united-states",
+    "status": "Readable official guide identified; stopped after specific policy restriction was confirmed.",
+    "editionMetadata": "BBL|16; current 2026/27 edition, not 2025/26. Guide dated 2026-12-08.",
+    "acceptedAsCountryRightsEvidence": false,
+    "sourceSuccessProofAt": null,
+    "playbackProofAt": null
+  },
+  "policy": {
+    "url": "https://web.cricket-australia.pulselive.com/terms-conditions",
+    "status": "Read section 1; permission required for commercial reproduction/copying/redistribution and systematic retrieval into a compilation/database/directory. This is a specific restriction, beyond ordinary copyright reservation.",
+    "permissionEstablished": false,
+    "action": "Stop source acquisition and retain URL/status metadata only. No alternative route or downstream provider request.",
+    "resumeTrigger": "Documented permission or qualified source-policy clearance for the intended retention and use; then separately authorized bounded current-edition review."
+  },
+  "retainedCountryBindings": [],
+  "retainedProviders": [],
+  "retainedDestinationHrefs": [],
+  "retainedRightsValues": 0,
+  "countryCases": {
+    "g20CountryBaselineCount": 19,
+    "acceptedCountryBindings": 0,
+    "remainingUnknown": 19,
+    "completeCountryBaselines": 0,
+    "note": "No country absence or unavailability is inferred. Country allocation would not establish service, player, package, account, exact inventory, live/replay or playback."
+  },
+  "requestYield": {
+    "searchQueries": 2,
+    "pageOpensIncludingPolicy": 3,
+    "limits": { "searchQueries": 3, "pageOpensIncludingPolicy": 5 },
+    "officialCurrentEditionGuideLocated": true,
+    "acceptedRightsDelta": false,
+    "newSourceOrEventCredit": 0,
+    "bodyTablesOrMediaRetained": false,
+    "note": "Search snippets and readable guide body were encountered before the policy check. No body, table, country/provider values or destination links were copied into the research packet."
+  },
+  "gates": {
+    "production": false,
+    "import": false,
+    "consumerPromotion": false,
+    "publication": false,
+    "database": false,
+    "schema": false,
+    "code": false,
+    "ui": false,
+    "git": false,
+    "outreach": false,
+    "spend": false,
+    "jobs": false,
+    "media": false
+  },
+  "validation": "JSON parse and zero-value/gate/budget assertions only; independent QA required. Only this batch's JSON/Markdown pair written."
+}

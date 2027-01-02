@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I033",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:51:08.371Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "ifaf": "https://www.americanfootball.sport/ifaf-rules/",
+    "college": "https://www.ncaa.org/championships/playing-rules/football-playing-rules/",
+    "nfhs": "https://nfhs.org/stories/changes-in-basic-spot-for-penalty-enforcement-headline-2023-high-school-football-rules-changes",
+    "nfhsHist": "https://assets.nfhs.org/umbraco/media/9711/high-school-today-jan-09.pdf#page=27",
+    "flag": "https://www.ncaa.org/championships/emerging-sports-for-women/flag-football/",
+    "seven": "https://assets.usafootball.com/7on7/RulesandScoring.pdf#page=1",
+    "arena": "https://www.theaf1.com/p/rules",
+    "sprint": "https://cornellbigred.com/sports/2023/6/23/sprint-football-record-book.aspx",
+    "wheel": "https://moveunitedsport.org/usa-wheelchair-football-league/training-resources/",
+    "wheelHist": "https://moveunitedsport.org/usa-wheelchair-football-league/2024tournaments/",
+    "ufl": "https://www.theufl.com/news/united-football-league-rules-for-2024-announced",
+    "cfl": "https://cfl.prod.s.cfl.ca/cfl-rulebook?modalType=ticket-selector",
+    "water": "https://www.uwfootball.ca/about",
+    "wfa": "https://wfaprofootball.com/teams/",
+    "afl": "https://www.afl.com.au/news/55/laws-of-the-game",
+    "aflx": "https://www.afl.com.au/news/134947/everything-you-need-to-know-about-aflx",
+    "kick": "https://play.afl/play/auskick",
+    "afl9": "https://www.aflinternational.com/world9s/regulations/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-53ba5df26442115b",
+      "sourceLabel": "Gridiron football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0761"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "ifaf",
+        "cfl"
+      ],
+      "note": "Family linking related North American codes under distinct authorities. Keep American and Canadian fixture and ruleset scopes separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c889e06a36c540ce",
+      "sourceLabel": "American football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0762"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0026"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ifaf",
+        "college"
+      ],
+      "note": "Use the existing American football route identity. Preserve governing and league differences.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-83103bc3d1bd752d",
+      "sourceLabel": "Non tackle variants",
+      "sourceOccurrences": [
+        "WIKI-OCC-0763"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "ifaf",
+        "seven"
+      ],
+      "note": "Branch under American football. Preserve named flag codes, contact definitions and classifications.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-93aba7be3c79b3c5",
+      "sourceLabel": "Flag football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0764"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0029"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ifaf"
+      ],
+      "note": "International federation maintains rules. Use event and class scope separately from NFL tackle fixtures.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-26a39233e61dc040",
+      "sourceLabel": "College flag football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0765",
+        "WIKI-OCC-2521"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "flag"
+      ],
+      "note": "NCAA documents a collegiate programme. Preserve NCAA versus NAIA and tournament-level distinctions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-15ab245ec86ef8bf",
+      "sourceLabel": "Touch american football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0766"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "seven"
+      ],
+      "note": "USA Football provides one touch/pass-focused 7-on-7 rules source. Preserve recreational versions independently.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f2b948b01343e634",
+      "sourceLabel": "Reduced variants",
+      "sourceOccurrences": [
+        "WIKI-OCC-0767"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "nfhsHist",
+        "arena"
+      ],
+      "note": "Editorial grouping. Distinguish tackle, touch, arena and local playing counts.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-80c7bd5e0d97bbad",
+      "sourceLabel": "Eight-man football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0768"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "nfhsHist"
+      ],
+      "note": "NFHS historical context supports a named high-school format. Store specific state association rules by season.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-aa77f9f4bb95dad4",
+      "sourceLabel": "Arena football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0769"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0028"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "arena"
+      ],
+      "note": "An active league publishes a particular arena code. Keep separate from historical arena football leagues and other indoor formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ef1a5f00a946b84d",
+      "sourceLabel": "Nine-man football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0770"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "nfhsHist"
+      ],
+      "note": "NFHS historical context provides a regional high-school scope lead. Confirm state rules and edition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b766db860d587188",
+      "sourceLabel": "Six-man football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0771"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "nfhsHist"
+      ],
+      "note": "NFHS historical context provides a named small-school format lead. Check current regional rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-60feb8104534d48d",
+      "sourceLabel": "College american football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0772",
+        "WIKI-OCC-2520"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "college"
+      ],
+      "note": "Competition-level grouping, with governing rules from NCAA or relevant alternatives.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3ebd9fc2c8cb437e",
+      "sourceLabel": "High school American football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0773",
+        "WIKI-OCC-2515"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "nfhs"
+      ],
+      "note": "High-school rules and many state organizations. Do not infer same playing conditions for every state or team size.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d14c061da3371665",
+      "sourceLabel": "Sprint football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0774"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "sprint"
+      ],
+      "note": "University record book verifies the collegiate discipline and competition history. Verify weight eligibility with the appropriate conference.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e29bb13fa5cd7151",
+      "sourceLabel": "Street football (American)",
+      "sourceOccurrences": [
+        "WIKI-OCC-0775",
+        "WIKI-OCC-2362"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Require a named gridiron street ruleset or credible source for exact localized scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5fc8b9ba46229a73",
+      "sourceLabel": "Unicycle football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0776"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Need a named organizer and precise dates or rules that place this in gridiron rather than unicycle team sports generally.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-44e2430d7fbd5ae1",
+      "sourceLabel": "Wheelchair american football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0777",
+        "WIKI-OCC-2285"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wheel",
+        "wheelHist"
+      ],
+      "note": "Move United publishes a code and historical tournaments. Keep it distinct from wheelchair rugby and football codes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c8c90e545df3b385",
+      "sourceLabel": "2024",
+      "sourceOccurrences": [
+        "WIKI-OCC-0778"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "ufl"
+      ],
+      "note": "Full source occurrence is UFL rules football (2024). The leading source link is a scoped league rules edition, not a sport or a year record.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f9acdaf74a6f892e",
+      "sourceLabel": "Canadian football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0779"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0027"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "cfl"
+      ],
+      "note": "Reuse the existing Canadian route identity. Keep CFL and amateur rules scoped as appropriate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c26a3864ead85966",
+      "sourceLabel": "Underwater football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0780",
+        "WIKI-OCC-1896"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "water"
+      ],
+      "note": "Canadian organizer identifies this separate underwater game. Preserve pool rules and verified competitions independently.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-473f6f55bbef5117",
+      "sourceLabel": "Women's gridiron football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0781"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "wfa",
+        "flag"
+      ],
+      "note": "Participation grouping that includes tackle and flag variants. Store their competition records and rules separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-823b6229dcedb93b",
+      "sourceLabel": "Australian football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0782"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "afl"
+      ],
+      "note": "Australian Football League laws identify the distinct code. Preserve competition and development variants.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2aea8fde8ef2483c",
+      "sourceLabel": "AFLX",
+      "sourceOccurrences": [
+        "WIKI-OCC-0783"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "aflx"
+      ],
+      "note": "AFL describes a specific promotional edition and format. Any future edition must be verified separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-75d1e7abc4194003",
+      "sourceLabel": "Auskick",
+      "sourceOccurrences": [
+        "WIKI-OCC-0784"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "kick"
+      ],
+      "note": "AFL defines a youth development programme. Its activities are separate from senior match competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7eb47e5db39ab337",
+      "sourceLabel": "Footy 9s",
+      "sourceOccurrences": [
+        "WIKI-OCC-0785"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "afl9"
+      ],
+      "note": "AFL International publishes a named format and World 9s regulations. Check exact overlap with other nine-a-side codes.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Wheelchair american football",
+      "pageUrl": "https://moveunitedsport.org/usa-wheelchair-football-league/2024tournaments/",
+      "creator": null,
+      "description": "Competition series coverage is a lead for a real game photo. Confirm the chosen asset, creator and reuse rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

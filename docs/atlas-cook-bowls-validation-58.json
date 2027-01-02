@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-12-17T21:10:33.387Z",
+  "producerFile": "docs/atlas-cook-bowls-58.json",
+  "producerSha256": "1c3962bd146c0d34a784a84bf7d941ee3d72238e7265dfe74931bb769cc5d1ee",
+  "disposition": "accept_partial_staged_research_only",
+  "objectiveFullyResolved": false,
+  "earnedPoints": 0,
+  "countryBaselineComplete": false,
+  "budget": {
+    "maxPrimaryTextOpens": 3,
+    "actualPrimaryTextOpenAttempts": 3,
+    "readableTextResponses": 2,
+    "failedResponses": 1,
+    "maxQueries": 1,
+    "actualQueries": 0,
+    "media": 0,
+    "downloads": 0,
+    "outreach": 0,
+    "spend": 0
+  },
+  "freshEvidence": [
+    {
+      "url": "https://www.cookislandssports.org/federation",
+      "evidenceRef": "turn714view0",
+      "lines": "47-53",
+      "finding": "CISNOC names Cook Islands Bowls and links exact https://www.cookislandsbowls.com/ endpoint. No contact details retained."
+    },
+    {
+      "url": "https://www.worldbowls.com/members-list/cook-islands/",
+      "evidenceRef": "turn714view1",
+      "lines": "106-115,145",
+      "finding": "World Bowls member record names Cook Islands Bowls (Inc). Listed organizational location does not establish event venue."
+    },
+    {
+      "url": "https://kindredbowls.squarespace.com/event-overview",
+      "evidenceRef": "turn714view2",
+      "finding": "Fresh independent replay failed with Internal Error; no body reconstructed."
+    }
+  ],
+  "collectorOnlyEvidence": [
+    {
+      "keys": [
+        "national_site",
+        "club_branch",
+        "organizer_about"
+      ],
+      "scope": "Producer recorded access failures. National site was not independently reopened; current calendar remains unknown, not zero."
+    },
+    {
+      "keys": [
+        "kindred_edition"
+      ],
+      "scope": "Producer reports self-published 13-20 September 2026 Kindred week at Rarotonga Bowling Club, Avarua with four playing-day labels and leisure/travel. This is a past advertised week, not a 2027 fixture or verified completion. National endorsement, spectator access and recurrence unverified. Aitutaki is optional tourism, not a playing venue. Fresh reviewer replay failed."
+    },
+    {
+      "keys": [
+        "development_report",
+        "historical_outer_island_plan"
+      ],
+      "scope": "Not independently replayed. Producer describes club development/training report and March 2024 bulletin discussing prospective short-mat opportunities for unnamed outer islands and schools. Planning cannot establish present implementation, current venue or fixtures."
+    }
+  ],
+  "identityAudit": {
+    "method": "Imported existing normalizeUrl; SHA256 first20 staging IDs. Conservative exact URL grouping, no entity identity promotion.",
+    "coreGroups": 457,
+    "currentIndexGroups": 1630,
+    "sourceUrls": 8,
+    "coreMatches": 0,
+    "currentIndexReuse": 2,
+    "indexAbsent": 6,
+    "newProviders": null,
+    "sources": [
+      {
+        "key": "national_site",
+        "normalizedUrl": "https://www.cookislandsbowls.com/",
+        "stagingSourceId": "atlas-url-4d9de0b8d35475bbcfb1",
+        "normalizedUrlMatched": true,
+        "sourceIdMatched": true,
+        "coreMatches": [],
+        "currentIndexMatches": [
+          "atlas-url-4d9de0b8d35475bbcfb1"
+        ],
+        "recordedMatchesAgree": true
+      },
+      {
+        "key": "world_bowls_member",
+        "normalizedUrl": "https://www.worldbowls.com/members-list/cook-islands/",
+        "stagingSourceId": "atlas-url-bd042de212f01e8fe1c3",
+        "normalizedUrlMatched": true,
+        "sourceIdMatched": true,
+        "coreMatches": [],
+        "currentIndexMatches": [],
+        "recordedMatchesAgree": true
+      },
+      {
+        "key": "cisnoc_directory",
+        "normalizedUrl": "https://www.cookislandssports.org/federation",
+        "stagingSourceId": "atlas-url-d6c4305c9df423dc21d3",
+        "normalizedUrlMatched": true,
+        "sourceIdMatched": true,
+        "coreMatches": [],
+        "currentIndexMatches": [
+          "atlas-url-d6c4305c9df423dc21d3"
+        ],
+        "recordedMatchesAgree": true
+      },
+      {
+        "key": "development_report",
+        "normalizedUrl": "https://www.worldbowls.com/world-bowls-supports-bowls-development-in-the-cook-islands/",
+        "stagingSourceId": "atlas-url-6620f6587f8dd483b348",
+        "normalizedUrlMatched": true,
+        "sourceIdMatched": true,
+        "coreMatches": [],
+        "currentIndexMatches": [],
+        "recordedMatchesAgree": true
+      },
+      {
+        "key": "kindred_edition",
+        "normalizedUrl": "https://kindredbowls.squarespace.com/event-overview",
+        "stagingSourceId": "atlas-url-0cc295f0d5698fcdcee5",
+        "normalizedUrlMatched": true,
+        "sourceIdMatched": true,
+        "coreMatches": [],
+        "currentIndexMatches": [],
+        "recordedMatchesAgree": true
+      },
+      {
+        "key": "club_branch",
+        "normalizedUrl": "https://kindredbowls.squarespace.com/rarotonga-bowling-club",
+        "stagingSourceId": "atlas-url-d7b304789dc298013e7b",
+        "normalizedUrlMatched": true,
+        "sourceIdMatched": true,
+        "coreMatches": [],
+        "currentIndexMatches": [],
+        "recordedMatchesAgree": true
+      },
+      {
+        "key": "organizer_about",
+        "normalizedUrl": "https://kindredbowls.squarespace.com/the-kindred-way",
+        "stagingSourceId": "atlas-url-7b5145f3742a86c6baff",
+        "normalizedUrlMatched": true,
+        "sourceIdMatched": true,
+        "coreMatches": [],
+        "currentIndexMatches": [],
+        "recordedMatchesAgree": true
+      },
+      {
+        "key": "historical_outer_island_plan",
+        "normalizedUrl": "https://www.worldbowls.com/wp-content/uploads/2024/05/World-Bowls-Board-Meeting-5-March-2024-Bulletin.pdf",
+        "stagingSourceId": "atlas-url-dfd80e520822acbf6323",
+        "normalizedUrlMatched": true,
+        "sourceIdMatched": true,
+        "coreMatches": [],
+        "currentIndexMatches": [],
+        "recordedMatchesAgree": true
+      }
+    ]
+  },
+  "inputHashes": [
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "actualSha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "matched": true
+    },
+    {
+      "file": "docs/atlas-global-expansion-06b.json",
+      "sha256": "a27e9396b92b20b7f9c14ae2734469087a6ba2c9f8827f5ab851f53478627296",
+      "actualSha256": "a27e9396b92b20b7f9c14ae2734469087a6ba2c9f8827f5ab851f53478627296",
+      "matched": true
+    },
+    {
+      "file": "docs/atlas-global-expansion-04a.json",
+      "sha256": "272e3517f5df99ffbe4492c85da9de3565320534248816fcf19dbc05c2bd5bee",
+      "actualSha256": "272e3517f5df99ffbe4492c85da9de3565320534248816fcf19dbc05c2bd5bee",
+      "matched": true
+    },
+    {
+      "file": "docs/atlas-global-expansion-04b.json",
+      "sha256": "3a53fd0bcc3b90a9b87d65213a65f9667de6625d3712fdf1f2e6715a6783af82",
+      "actualSha256": "3a53fd0bcc3b90a9b87d65213a65f9667de6625d3712fdf1f2e6715a6783af82",
+      "matched": true
+    },
+    {
+      "file": "docs/atlas-global-expansion-04c.json",
+      "sha256": "cff12396c4b3af3ed9dacdb6e1148d334c8273fb216ef39daddb1b0ed9e934d8",
+      "actualSha256": "cff12396c4b3af3ed9dacdb6e1148d334c8273fb216ef39daddb1b0ed9e934d8",
+      "matched": true
+    },
+    {
+      "file": "docs/data/atlas-sources-reconciled.json",
+      "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a",
+      "actualSha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a",
+      "matched": true
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "83a7bd2d582ef99d1754ac56292caea2107da382aa12cb578935db4919a8bf54",
+      "actualSha256": "83a7bd2d582ef99d1754ac56292caea2107da382aa12cb578935db4919a8bf54",
+      "matched": true
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "actualSha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "matched": true
+    }
+  ],
+  "pointerAudit": {
+    "proposal": "docs/atlas-next-research-batches-36.json#/definitions/15",
+    "proposalId": "NEXT36-16",
+    "lead": "docs/atlas-global-expansion-06b.json#/leads/2",
+    "leadUrl": "https://www.cookislandsbowls.com/",
+    "matched": true,
+    "regional04Scope": "Producer notes 04b unsearched; actual proposal points to06b. No upgrade to country baseline."
+  },
+  "recursiveAudit": {
+    "eligibilityFlagsChecked": 40,
+    "eligibilityViolations": [],
+    "canonicalIdFieldsChecked": 37,
+    "canonicalViolations": []
+  },
+  "holds": [
+    "Current national calendar unknown",
+    "Past self-published edition only; no 2027/completed/national endorsement inference",
+    "Aitutaki tourism and 2024 development plans do not establish competition coverage",
+    "No rights clearance, universal variant merge, country completion, new provider or earned milestone"
+  ],
+  "canonicalProviderId": null,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "sideEffects": {
+    "producerEdits": 0,
+    "database": 0,
+    "jobs": 0,
+    "media": 0,
+    "outreach": 0,
+    "spend": 0
+  }
+}

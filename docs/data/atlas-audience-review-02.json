@@ -1,0 +1,84 @@
+{
+  "schemaVersion":1,
+  "asOf":"2026-12-17",
+  "productionActivation":false,
+  "cohorts":[
+    {
+      "id":"sports360-ca-2025-following-candidate",
+      "market":"CA",
+      "wave":"spring 2025; secondary reports March 15-22",
+      "population":"Canadian adults 18+",
+      "sample":3240,
+      "method":"online interviews in English and French; age/gender/region weighted",
+      "primaryMethod":"https://www.thestrategiccounsel.com/experience/segment-intelligence-reports/",
+      "numericSource":"https://vancouver.citynews.ca/2025/09/05/canada-hockey-sports-survey/",
+      "numericSourceQuality":"Canadian Press secondary reporting",
+      "metric":"reported_league_following_percent",
+      "values":[["NHL",58],["NFL",37],["MLB",34],["CFL",32],["NBA",29]],
+      "usage":"candidate_primary_question_and_tables_pending",
+      "automatedIngestionApproved":false,
+      "confidenceInterval":null
+    },
+    {
+      "id":"roymorgan-au-2024-tv-recall",
+      "market":"AU",
+      "wave":"2024-01-01/2024-12-31",
+      "population":"Australians age 14+",
+      "sample":64823,
+      "source":"https://www.roymorgan.com/findings/9842-afl-vs-nrl-2023-24",
+      "publishedAt":"2025-03-18",
+      "method":"Roy Morgan Single Source survey",
+      "metric":"recalled_occasional_or_regular_tv_viewing_percent",
+      "values":[
+        {"entity":"AFL products including AFLW and pre-season","sportCandidate":"Australian rules football","canonicalSportKey":null,"value":40,"estimatedPeople":9102000},
+        {"entity":"NRL","sportCandidate":"Rugby league","canonicalSportKey":"rugby","value":32,"estimatedPeople":7315000}
+      ],
+      "usage":"dated_survey_research_only",
+      "automatedIngestionApproved":false
+    },
+    {
+      "id":"ces-england-2025-26-live-tv",
+      "market":"GB",
+      "geographyScope":"England only",
+      "wave":"2025-04/2026-03",
+      "population":"people age 16+; online respondents for TV question",
+      "unweightedBase":29638,
+      "source":"https://assets.publishing.service.gov.uk/media/6a7c8f63764399f224d83239/community_and_engagement_2025_26_live_sports_and_gambling_data_tables.ods",
+      "table":"N1",
+      "method":"continuous push-to-web survey; Participation Survey then Community and Engagement Survey",
+      "metric":"past_12_month_live_tv_viewing_percent",
+      "values":[
+        {"entity":"Football men or women","canonicalSportKey":"soccer","value":54,"overlaps":["Men's football","Women's football"]},
+        {"entity":"Men's football","canonicalSportKey":"soccer","value":49},
+        {"entity":"Women's football","canonicalSportKey":"soccer","value":28},
+        {"entity":"Tennis","canonicalSportKey":"tennis","value":28},
+        {"entity":"Rugby","canonicalSportKey":"rugby","value":25,"ruleset":"unspecified"},
+        {"entity":"Athletics","canonicalSportKey":"athletics","value":18},
+        {"entity":"Cricket","canonicalSportKey":"cricket","value":17},
+        {"entity":"Snooker","canonicalSportKey":"snooker","value":15},
+        {"entity":"Golf","canonicalSportKey":"golf","value":12}
+      ],
+      "denominatorAudit":"N1 shares 29638 base with any-live-TV row; prose conditional phrasing rejected in favor of table",
+      "license":"Open Government Licence v3.0 per publication; third-party exceptions still apply",
+      "usage":"research_baseline_no_uk_wide_inference"
+    }
+  ],
+  "sourceAudit01":[
+    {"cohort":"ipsos-us-2025-fandom-adults","matchedValues":10,"result":"pass","sourcePages":"Q3, PDF pages 7-10"},
+    {"cohort":"ipsos-us-2026-full-game-recall-adults","matchedValues":5,"result":"pass","sourceSection":"Detailed findings 2"},
+    {"cohort":"researchco-ca-2024-league-fandom-adults","matchedValues":6,"result":"values_pass_method_caveat","correction":"3.1pp is source-reported nominal margin; do not represent as valid probability-sample CI without recruitment/design evidence"}
+  ],
+  "restrictedLeads":[
+    {"provider":"YouGov","url":"https://yougov.com/en-gb/about/terms/public-data-license","decision":"no_commercial_dataset_or_automated_extraction_without_permission","numericRowsAdded":0}
+  ],
+  "newerCanadaSingleSportLead":{
+    "source":"https://researchco.ca/wp-content/uploads/2026/07/Release_Soccer_CAN_09Jul2026.pdf",
+    "fieldwork":"2026-06-29/2026-07-01",
+    "sample":1001,
+    "scope":"soccer engagement intensity; not all-league replacement",
+    "method":"online census-weighted; nominal source margin not treated as probability CI"
+  },
+  "nextReviewAt":"2027-03-17",
+  "globalRankReady":false,
+  "productionCompetitionUuidJoinsVerified":false
+}

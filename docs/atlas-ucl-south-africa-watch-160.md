@@ -1,0 +1,11 @@
+# UEFA Champions League South Africa research160
+
+ZA-only2026/27 deepening; zero points, zero source/event credit, zero complete country baselines. Independent QA pending; all activation gates false. SA means Saudi Arabia.
+
+Same-day [UEFA guide and independent QA](atlas-uefa-g20-watch-validation-104.md) already establish South Africa → SuperSport for2026/27 (S104-GUIDE line72). No repeat guide fetch. The JSON binds all19 /markets/i references to immutable104 SHA256 00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731 and adds only a ZA patch; the other18 remain unresearched and unchanged.
+
+[DStv South Africa's package explanation](https://www.dstv.com/en-za/news/149042/complete-guide-to-new-dstv-packages/) advertises all Champions League matches on Sports, includes that offering in Premium, and names Football Plus206. Its South Africa migration is not a regional entitlement. [Sports guide](https://www.dstv.com/en-za/news/149607/sports-a-complete-guide/) separately advertises decoder and Stream subscriptions. Exact match/channel and legal-window evidence remain incomplete. Local prices are recorded as advertised observations only; no purchase or account was used.
+
+[Comparison](https://www.dstv.com/en-za/buy/compare-packages/) has absent extracted tile names, a2025footer and conflicting Decoder/price labels, so it is held from current package conclusions. [KICKOFF](https://www.dstv.com/en-za/news/148967/what-to-expect-on-supersport-kickoff/) describes mixed football replay/highlight/live content without assigning exact UCL inventory. The [SuperSport competition catalogue](https://supersport.com/football/tour/uefa-champions-league) lists short match-highlight titles; its cached freshness is uncertain and ZA playability is unproven. Full-match replay, CatchUp/VoD, retention, exact live fixtures and blackouts remain UNKNOWN. Nigeria's promotional linear-channel conditions are not inherited.
+
+Used2 search entries and5 official text opens, plus6 cached-text finds; no failures or retries. No media/player, login, downloads, accounts, contact or spending; no raw source payload retained. All19 consumer availability states remain UNKNOWN. JSON includes attempts, locators, holds and refresh triggers. Only this160pair was written; no code, source-index, Git, DB, jobs, UI, import or deployment work.

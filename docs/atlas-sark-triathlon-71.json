@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "batch": "71",
+  "proposalId": "NEXT36-24",
+  "status": "partial_reobservation_awaiting_independent_qa",
+  "outcome": "unchanged_island_only_current_edition; historical course detail separated",
+  "completed": false,
+  "independentQaRequired": true,
+  "canonicalEntityIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "newEventsClaimed": 0,
+  "canonicalNovelty": null,
+  "budget": {
+    "primaryTextOpenAttempts": 7,
+    "uniqueTextUrls": 6,
+    "queries": 3,
+    "mediaFetches": 0,
+    "downloads": 0,
+    "spend": 0,
+    "note": "One initial current-detail open failed; organiser calendar link subsequently returned readable text. No other network operations."
+  },
+  "priorEvidence": {
+    "proposal": "docs/atlas-next-research-batches-36.json /definitions/23",
+    "producer": "docs/atlas-country-guernsey-33.json /leads/29; /events/1 (GG33-E02)",
+    "qa": "docs/atlas-country-guernsey-validation-33.json /claimChecks/0 and /claimChecks/1; calendar supported, detail failed during prior QA",
+    "identityDecision": "Known parent event and known 2027 edition reobserved. New-to-index URLs below do not establish new providers, events or sports."
+  },
+  "sources": [
+    {
+      "id": "S71-01",
+      "url": "https://www.guernseytriathlon.com/events-1/sark-triathlon-4",
+      "role": "organiser current edition",
+      "access": "readable_after_initial_failure_via_calendar_link",
+      "locator": "Time & Location lines28–32; ticket notice20",
+      "finding": "Current edition remains 10 April 2027, source-local 10:00–14:00, Sark only; tickets not on sale. No course or participant classes visible.",
+      "displayedPublicationDate": null,
+      "normalizedUrl": "https://www.guernseytriathlon.com/events-1/sark-triathlon-4",
+      "stagingSourceId": "atlas-url-0a6cb8a3907bbb7c4b10",
+      "currentIndexMatch": true,
+      "indexSourceId": "atlas-url-0a6cb8a3907bbb7c4b10",
+      "originalSourceIds": [],
+      "priorReferences": [
+        {
+          "file": "docs/atlas-country-guernsey-33.json",
+          "pointer": "/leads/29/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-country-guernsey-33.json",
+          "pointer": "/leads/29/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-country-guernsey-validation-33.json",
+          "pointer": "/operations/3/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-next-research-batches-36.json",
+          "pointer": "/definitions/23/evidence/sourceUrl",
+          "role": "research_reference"
+        }
+      ],
+      "indexAbsenceMeaning": "Not a novelty decision",
+      "canonicalEntityIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "id": "S71-02",
+      "url": "https://www.guernseytriathlon.com/events",
+      "role": "organiser calendar",
+      "access": "readable",
+      "locator": "Sark card lines40–46; heading21",
+      "finding": "Calendar corroborates current date/window and island; 2026 heading is stale beside explicit 2027 rows.",
+      "displayedPublicationDate": null,
+      "normalizedUrl": "https://www.guernseytriathlon.com/events",
+      "stagingSourceId": "atlas-url-47a58bc18b30aea6dbf8",
+      "currentIndexMatch": true,
+      "indexSourceId": "atlas-url-47a58bc18b30aea6dbf8",
+      "originalSourceIds": [],
+      "priorReferences": [
+        {
+          "file": "docs/atlas-country-guernsey-33.json",
+          "pointer": "/leads/15/url",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-country-guernsey-33.json",
+          "pointer": "/leads/15/normalizedUrl",
+          "role": "research_reference"
+        },
+        {
+          "file": "docs/atlas-country-guernsey-validation-33.json",
+          "pointer": "/operations/2/url",
+          "role": "research_reference"
+        }
+      ],
+      "indexAbsenceMeaning": "Not a novelty decision",
+      "canonicalEntityIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "id": "S71-03",
+      "url": "https://www.guernseytriathlon.com/",
+      "role": "organiser home calendar",
+      "access": "readable",
+      "locator": "Sark card lines50–59",
+      "finding": "Same current date/window/island; general inclusive club welcome is not edition-specific eligibility.",
+      "displayedPublicationDate": null,
+      "normalizedUrl": "https://www.guernseytriathlon.com/",
+      "stagingSourceId": "atlas-url-bc912b6dc6f862360a81",
+      "currentIndexMatch": false,
+      "indexSourceId": null,
+      "originalSourceIds": [],
+      "priorReferences": [],
+      "indexAbsenceMeaning": "Not a novelty decision",
+      "canonicalEntityIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "id": "S71-04",
+      "url": "https://simplysark.co.uk/en/sark-triathlon",
+      "role": "community prior-edition notice linking organiser",
+      "access": "readable",
+      "locator": "lines5–12; More Info link",
+      "finding": "2026 notice supplies 11 April 08:00–12:00 and harbour description; its More Info links S71-06. Window differs from organiser 2026 page. Short/normal and relay/duathlon descriptions remain prior-edition context.",
+      "displayedPublicationDate": null,
+      "normalizedUrl": "https://simplysark.co.uk/en/sark-triathlon",
+      "stagingSourceId": "atlas-url-6b6c3e062b1d88f585e0",
+      "currentIndexMatch": false,
+      "indexSourceId": null,
+      "originalSourceIds": [],
+      "priorReferences": [],
+      "indexAbsenceMeaning": "Not a novelty decision",
+      "canonicalEntityIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "id": "S71-05",
+      "url": "https://www.visitguernsey.com/articles/2025/your-guide-to-running-in-sark/",
+      "role": "tourism historical guide linking organiser",
+      "access": "readable",
+      "locator": "dated27May2025 line149; triathlon lines197–206",
+      "finding": "Historical guide gives 250m harbour swim, 8km cliff run and 14km bike; relay/tandem/duathlon and wetsuit statements. Not a 2027 course or eligibility authority.",
+      "displayedPublicationDate": "2025-05-27",
+      "normalizedUrl": "https://www.visitguernsey.com/articles/2025/your-guide-to-running-in-sark/",
+      "stagingSourceId": "atlas-url-b2c70adbe6328a572f08",
+      "currentIndexMatch": false,
+      "indexSourceId": null,
+      "originalSourceIds": [],
+      "priorReferences": [],
+      "indexAbsenceMeaning": "Not a novelty decision",
+      "canonicalEntityIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    },
+    {
+      "id": "S71-06",
+      "url": "https://www.guernseytriathlon.com/events-1/sark-triathlon-2026",
+      "role": "organiser prior edition reached through S71-04",
+      "access": "readable_partial_read_more_collapsed",
+      "locator": "Time & Location29–33; About34–47",
+      "finding": "2026 edition lists 11 April 11:30–14:30, Maseline Harbour, Sark. Visible options: 16+ standard triathlon and team relay 200m swim +4.2mile run +8.2mile bike; 16+ standard duathlon 4.2mile run +8.2mile bike. Registration closed; Read More remains collapsed.",
+      "displayedPublicationDate": null,
+      "normalizedUrl": "https://www.guernseytriathlon.com/events-1/sark-triathlon-2026",
+      "stagingSourceId": "atlas-url-afacc98a901318377dc3",
+      "currentIndexMatch": false,
+      "indexSourceId": null,
+      "originalSourceIds": [],
+      "priorReferences": [],
+      "indexAbsenceMeaning": "Not a novelty decision",
+      "canonicalEntityIds": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false
+    }
+  ],
+  "currentEdition": {
+    "existingResearchEventId": "GG33-E02",
+    "name": "Sark Triathlon",
+    "date": "2027-04-10",
+    "sourceLocalStart": "10:00",
+    "sourceLocalEnd": "14:00",
+    "clockMeaning": "event-card time/location window; individual race start, finish and programme unverified",
+    "timezone": null,
+    "utcStart": null,
+    "utcEnd": null,
+    "eventLocation": {
+      "island": "Sark",
+      "rawOrganizerLocation": "Sark, Sark, Guernsey",
+      "precision": "island only",
+      "venue": null,
+      "coordinates": null,
+      "countryCode": null
+    },
+    "sourceJurisdiction": "Guernsey club publisher; not used as a country/venue join",
+    "course": null,
+    "participantClasses": null,
+    "ageLimits": null,
+    "registrationState": "tickets not on sale as observed; no cancellation inferred",
+    "canonicalEventId": null,
+    "canonicalCompetitionId": null,
+    "canonicalVenueId": null,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "socialActivationEligible": false
+  },
+  "editionComparison": {
+    "historical2026": "Maseline Harbour and 16+ standard options apply only to visible 2026 text; not transferred to 2027.",
+    "historical2025": "Tourism guide distances differ from organiser2026. They do not demonstrate a new 2027 route or prove a route change between editions.",
+    "currentRouteChange": null,
+    "unresolved": [
+      "2027 start venue and course",
+      "Whether 10:00 is any race start or 14:00 a finish",
+      "2027 disciplines, distances, age/gender/para/relay eligibility",
+      "Full 2026 options hidden by collapsed Read More; no completeness claim",
+      "Current registration notice and official programme"
+    ]
+  },
+  "rightsAndViewing": {
+    "text": "Public text observation only; no open reuse or automated acquisition permission established.",
+    "media": "Image link labels encountered; no image opened, downloaded or rights cleared. No photo candidate promoted.",
+    "viewing": "No event-specific broadcaster, stream, territory, entitlement or spectator-access claim verified; all unknown.",
+    "holds": [
+      "No text/media republication permission inferred",
+      "No stream playback/account access",
+      "No ticket purchase, contact, production import or social activation"
+    ]
+  },
+  "taxonomy": {
+    "masterReference": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+    "crossReferences": [
+      {
+        "id": "SP-0333",
+        "label": "Triathlon standard",
+        "locator": "line433",
+        "scope": "master candidate only; organiser standard-distance wording does not establish Olympic-standard equivalence"
+      },
+      {
+        "id": "SP-0336",
+        "label": "Cross triathlon",
+        "locator": "line436",
+        "scope": "master candidate only; historical off-road description does not establish governing ruleset"
+      },
+      {
+        "id": "SP-0338",
+        "label": "Duathlon",
+        "locator": "line438",
+        "scope": "master candidate compatible with historical option label only"
+      }
+    ],
+    "canonicalSportId": null,
+    "newSportClaim": false,
+    "aliasClaim": false
+  },
+  "refreshTrigger": "Fresh organiser2027 course/registration publication; recheck near event. No scheduled job created.",
+  "limitations": "Bounded public text sample, not exhaustive discovery. Missing details do not establish absence; URLs absent from current index do not establish novelty. Independent QA must verify claims before any acceptance or promotion.",
+  "observedAtUtc": "2026-12-17T21:33:52.983Z",
+  "clockNote": "Receipt-generation timestamp; no instrumented start or elapsed-effort claim.",
+  "normalizer": {
+    "file": "scripts/atlas/reconcile-sources.mjs",
+    "export": "normalizeUrl",
+    "algorithm": "atlas-url- plus first20hex SHA256(normalizedUrl)",
+    "indexSnapshotAtUtc": "2026-12-17T21:33:52.983Z"
+  },
+  "inputInventory": [
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "snapshotAtUtc": "2026-12-17T21:33:52.983Z"
+    },
+    {
+      "file": "docs/atlas-country-guernsey-33.json",
+      "sha256": "22b0d430dbe9093d4ba053402bd52dfe26b9d8d1c9edb1c0c7cc215fb0753a4f",
+      "snapshotAtUtc": "2026-12-17T21:33:52.983Z"
+    },
+    {
+      "file": "docs/atlas-country-guernsey-validation-33.json",
+      "sha256": "ce5b6beacea7d94316903003e8aff7be6778737c8fb27b2292b433b1113dd19a",
+      "snapshotAtUtc": "2026-12-17T21:33:52.983Z"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "884518a932742a8a0e6cf105e74c8a9526c7b9ca106963a143799a6721d16cdc",
+      "snapshotAtUtc": "2026-12-17T21:33:52.983Z"
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "snapshotAtUtc": "2026-12-17T21:33:52.983Z"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f",
+      "snapshotAtUtc": "2026-12-17T21:33:52.983Z"
+    }
+  ]
+}

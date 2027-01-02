@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I045",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:05:02.568Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "rondo": "https://www.englandfootball.com/articles/2023/Jan/17/what-is-rondo-england-players-20230117",
+    "kolf": "https://kolfbond.nl/spelregels/",
+    "rit": "https://ritinis.lt/?page_id=14",
+    "ritH": "https://savadas.lnkc.lt/en/elements/element-list/lithuanian-ritinis/",
+    "yuki": "https://www.yukigassen.jp/",
+    "yuki38": "https://www.yukigassen.jp/wp-content/uploads/38th_showashinzan_yukigassen_yoko_v3.pdf",
+    "kloot": "https://kloatscheetbond.nl/wp-content/uploads/2024/04/Reglement-Nederlandse-Klootschiet-Bond-versie2018_02.pdf",
+    "road": "https://www.irishroadbowling.ie/rules-of-play"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-aff2410e57544693",
+      "sourceLabel": "Rondo",
+      "sourceOccurrences": [
+        "WIKI-OCC-1125"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "rondo"
+      ],
+      "note": "England Football explains a ball retention practice. Store as training context rather than a competition identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a8e4bd4f2bb52c0a",
+      "sourceLabel": "Kolf",
+      "sourceOccurrences": [
+        "WIKI-OCC-1126"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "kolf"
+      ],
+      "note": "The Dutch association publishes a governed game. Preserve separate historic ice kolf and club variants.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6b6b1dfc65c3db1d",
+      "sourceLabel": "Ritinis",
+      "sourceOccurrences": [
+        "WIKI-OCC-1127"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "rit",
+        "ritH"
+      ],
+      "note": "Lithuanian federation and national heritage source identify a named sport. Preserve version and actual fixture evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1afdaed474893eb9",
+      "sourceLabel": "Snookball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1128"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find a specific promoter or governing rules and verify the exact format before connecting similar brands.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c93e63bdcf48b3ad",
+      "sourceLabel": "Yukigassen",
+      "sourceOccurrences": [
+        "WIKI-OCC-1129",
+        "WIKI-OCC-2353",
+        "WIKI-OCC-2487"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0516"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "yuki",
+        "yuki38"
+      ],
+      "note": "Japanese event organizer publishes rules and edition documents. Scope precise season, venue and weather-dependent scheduling with that organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3ceb7968ea5b39f7",
+      "sourceLabel": "Klootschieten",
+      "sourceOccurrences": [
+        "WIKI-OCC-1130"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0276"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "kloot"
+      ],
+      "note": "Dutch association publishes competition rules. Preserve local, regional and international contexts independently.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c572097e7b00c338",
+      "sourceLabel": "Irish road bowling",
+      "sourceOccurrences": [
+        "WIKI-OCC-1131",
+        "WIKI-OCC-2593"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0275"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "road"
+      ],
+      "note": "Irish association publishes its sport rules. Keep local road conditions and dates at edition level.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Yukigassen",
+      "pageUrl": "https://www.yukigassen.jp/",
+      "creator": null,
+      "description": "Tournament organizer pages are a lead for an authentic team photograph. Find a specific match image and clear rights.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

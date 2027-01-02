@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I002",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-26T08:43:41.174Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "quad": "https://www.schoolofquadrobics.com/education/articles/2301-what-is-quadrobics",
+    "circus": "https://ecolenationaledecirque.ca/wp-content/uploads/2025/12/Circus-Training-Space-8-GO.pdf#page=63",
+    "isa": "https://www.slacklineinternational.org/sport/competitions/",
+    "figTrampoline": "https://www.gymnastics.sport/site/pages/disciplines/app-tra.php",
+    "figTrampolineWorlds": "https://live.gymnastics.sport/news_display.php?idevent=17772&keyword=&urlnews=4644945",
+    "artOfMotion": "https://www.redbull.com/int-en/red-bull-art-of-motion-event-format-and-location",
+    "hooked": "https://hookedtournament.com/",
+    "ninja": "https://www.anwcasting.com/",
+    "worldObstacle": "https://worldobstacle.org/about",
+    "uipmWorlds": "https://www.uipmworld.org/news/race-across-china-begins-registration-opens-uipm-2026-obstacle-world-championships",
+    "figParkour": "https://www.worldgymnastics.sport/publicdir/rules/files/en_1.1%20-%20Technical%20Regulations%202026%20%28Mark-up%29.pdf#page=130",
+    "chaseTag": "https://www.worldchasetag.com/the-rulebook"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-704df97bdf1126fb",
+      "sourceLabel": "Quadrobics",
+      "sourceOccurrences": [
+        "WIKI-OCC-0026"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "quad"
+      ],
+      "note": "Community sources identify the movement and report competitions. A named organizer, verifiable rules and an edition calendar are still needed for a competitive identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-98576f9066933adb",
+      "sourceLabel": "Slackwire",
+      "sourceOccurrences": [
+        "WIKI-OCC-0027"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "circus"
+      ],
+      "note": "The circus school describes slack wire or rope as its own apparatus practice. Preserve it separately from the webbing discipline and the high-tension wire.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5fca6462c9a75b53",
+      "sourceLabel": "Slacklining",
+      "sourceOccurrences": [
+        "WIKI-OCC-0028",
+        "WIKI-OCC-1483"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "isa",
+        "circus"
+      ],
+      "note": "ISA publishes a multi-level competition structure. Keep both source occurrences together and track trickline, highline and other formats only when their rules are confirmed.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9e917acda99c73a8",
+      "sourceLabel": "Tightrope walking",
+      "sourceOccurrences": [
+        "WIKI-OCC-0029"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "circus"
+      ],
+      "note": "The circus school distinguishes tensioned wire from slack wire and webbing. A separate organizer and scored competition source still need verification.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bc46b78d7ecdc452",
+      "sourceLabel": "Trampolining",
+      "sourceOccurrences": [
+        "WIKI-OCC-0030",
+        "WIKI-OCC-1464"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "figTrampoline",
+        "figTrampolineWorlds"
+      ],
+      "note": "Use Trampoline Gymnastics as the organized competition family and distinguish individual, synchronized, double-mini and tumbling events. Preserve recreational trampolining as broader context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5c8a6f3c52ce4ad5",
+      "sourceLabel": "Freerunning",
+      "sourceOccurrences": [
+        "WIKI-OCC-0031",
+        "WIKI-OCC-1478"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "artOfMotion",
+        "figParkour"
+      ],
+      "note": "Art of Motion documents promoter-specific freerunning competition. Link it to parkour through movement and format overlap while preserving distinct rules and identities until governed scope is resolved.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f1539690d0e0e92e",
+      "sourceLabel": "Martial Arts Tricking",
+      "sourceOccurrences": [
+        "WIKI-OCC-0032",
+        "WIKI-OCC-1489"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "hooked"
+      ],
+      "note": "The tournament organizer documents battles and a named venue. Preserve Tricking as a source alias; keep competitive tricking distinct from general martial arts or gymnastics.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-feebb86abdbd2ac8",
+      "sourceLabel": "Ninja Warrior",
+      "sourceOccurrences": [
+        "WIKI-OCC-0033"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "ninja",
+        "worldObstacle"
+      ],
+      "note": "The top-level Wiki label can refer to a branded television competition. Record the show as an event format and relate it to the independently governed Ninja competition discipline. Preserve the source label and verify edition rights by territory.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b45508ca51cf9751",
+      "sourceLabel": "Obstacle racing",
+      "sourceOccurrences": [
+        "WIKI-OCC-0034"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0244"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "worldObstacle",
+        "uipmWorlds"
+      ],
+      "note": "Reuse existing SP-0244 and retain the OCR abbreviation. Distinguish field formats and events run by UIPM and independent organizers.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ed08c1fbf72b653b",
+      "sourceLabel": "Parkour",
+      "sourceOccurrences": [
+        "WIKI-OCC-0035",
+        "WIKI-OCC-1477",
+        "WIKI-OCC-2358"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0448"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "figParkour",
+        "artOfMotion"
+      ],
+      "note": "Reuse existing SP-0448 across all three occurrences. World Gymnastics defines Speed and Freestyle formats and promoters document other competition rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b974a179ee04bdb1",
+      "sourceLabel": "World Chase Tag",
+      "sourceOccurrences": [
+        "WIKI-OCC-0036",
+        "WIKI-OCC-1879"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "chaseTag"
+      ],
+      "note": "The organizer documents a ruleset and title circuit for competitive chase tag. Preserve the brand as organizer and format metadata while keeping the generic sport identity available for independent rulesets.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Freerunning",
+      "pageUrl": "https://www.redbull.com/int-en/red-bull-art-of-motion-event-format-and-location",
+      "creator": null,
+      "description": "Organizer event feature with competitive freerunning photographs. Confirm photographer and reuse rights on the chosen asset.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

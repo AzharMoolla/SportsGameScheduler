@@ -1,0 +1,39 @@
+{
+  "schemaVersion":1,
+  "batch":218,
+  "producerBatch":215,
+  "status":"partial_QA_landing_metadata_confirmed_fixture_and_rules_bodies_unavailable",
+  "reviewedAtUtc":"2026-12-20T20:10:40Z",
+  "estimatedSizePoints":2,
+  "earnedPoints":0,
+  "productionEligible":false,
+  "producerImmutable":true,
+  "inputs":[
+    {"path":"docs/atlas-traditional-calendar-delta-215.json","sha256":"33e401c628c393396aeacaaaa3936b66217965a59d3cd0cf1591a72d8d91d636"},
+    {"path":"docs/atlas-traditional-calendar-delta-215.md","sha256":"aebb354b0286b7dc20464494d48c8808e29d2b37ac219c76b8b2667b6a3af282"}
+  ],
+  "checks":[
+    {"area":"landing_identity","result":"Direct official landing body confirms Trento provincial organizer, Indoor2027 heading, six named youth category links and provincial youth regulations link. Separate categories and provincial scope remain distinct."},
+    {"area":"fixture_examples","result":"Direct calendar PDF open failed. Two producer fixture examples, calendar-grid alignment, participant selection, venue and original wall times could not be independently reconfirmed. No factual error established; these remain producer observations with QA verification held."},
+    {"area":"rules","result":"Landing confirms2027provincial youth rules link only. Direct rules PDF open failed; three-player and duration/game-limit claims and provincial exception wording were not independently reconfirmed. Actual competition adoption and national scope remain held."},
+    {"area":"precision","result":"Producer leaves timezone, UTC and native IDs unknown; no guessed conversion or canonical identity. Future event state and blank result cells are not live evidence."},
+    {"area":"policy","result":"Landing footer reserves copyright. No bulk extraction or consumer publication permission established; selected packet contains minimal factual notes and two examples, not a full table. This is bounded selected-file review, not legal clearance or repository-wide DLP."},
+    {"area":"viewing","result":"Tele Tamburello sidebar exists but does not bind the selected fixtures to a viewing destination. All19G20country cases remain unknown; zero tested consumer links."},
+    {"area":"budget","result":"Producer declared3queries/4opens matches ledger arithmetic. QA used3officialopens:1readable,2failed,0searches,0retries. No alternate acquisition or PDF file/media retrieval."}
+  ],
+  "qaRequests":[
+    {"url":"https://www.tamburellotrentino.it/indoor-2027/","result":"readable","locators":"54–65,67–73,95"},
+    {"url":"https://www.tamburellotrentino.it/wp-content/uploads/2026/12/CALENDARIO-GIOVANISSIMI-M.pdf","result":"inaccessible_no_retry"},
+    {"url":"https://www.tamburellotrentino.it/wp-content/uploads/2026/11/Regolamento-provinciale-giovanile-indoor-2027.pdf","result":"inaccessible_no_retry"}
+  ],
+  "qaOpenAttempts":3,
+  "qaReadableOpens":1,
+  "qaFailedOpens":2,
+  "qaSearchQueries":0,
+  "remainingHolds":["Independent calendar-grid/participant/time verification","Independent rule-body and provincial-exception verification","Timezone and native identity","Bulk reuse permission","Fixture-specific viewing and19country access"],
+  "canonicalImports":0,
+  "verifiedConsumerWatchLinks":0,
+  "completeCountryBaselines":0,
+  "mediaFetches":0,
+  "wholeQuestionClosure":false
+}

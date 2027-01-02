@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "batch": 64,
+  "queueId": "NEXT36-10",
+  "startedAtUtc": "2026-12-17T21:19:21Z",
+  "startedAtMeaning": "first measured UTC clock after local reads; not total task start",
+  "finishedAtUtc": "2026-12-17T21:20:59.273Z",
+  "result": "partial_one_dated_official_maritime_edition_report_desert_current_edition_unresolved",
+  "completedWholeQuestion": false,
+  "earnedPoints": 0,
+  "independentReviewRequired": true,
+  "independentReviewStatus": "pending_independent_QA",
+  "canonicalProviderId": null,
+  "canonicalSportId": null,
+  "canonicalRulesetId": null,
+  "canonicalCompetitionId": null,
+  "canonicalEventId": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "promotionEligible": false,
+  "budget": {
+    "maxPrimaryTextOpens": 10,
+    "actualPrimaryTextOpenAttempts": 10,
+    "readableResponses": 8,
+    "failedResponses": 2,
+    "uniqueDestinations": 6,
+    "maxQueries": 4,
+    "actualQueries": 4,
+    "mediaFetches": 0,
+    "downloads": 0,
+    "outreach": 0,
+    "accounts": 0,
+    "spend": 0,
+    "productionWrites": 0,
+    "jobs": 0,
+    "underlyingHttpRequests": null
+  },
+  "queries": [
+    "site.bna.bh \"شديد العرب\" \"2026\"",
+    "site.bna.bh \"الموروث البحري\" \"2026\"",
+    "site.almawrooth.org \"شديد\" \"2026\"",
+    "site.nasser.bh \"شديد العرب\""
+  ],
+  "openLog": [
+    "committee root",
+    "sea registration click",
+    "palm registration click",
+    "historical news click",
+    "sea registration reread failed",
+    "palm registration reread",
+    "historical news reread",
+    "official patron closing report",
+    "sea registration retry failed",
+    "committee about"
+  ],
+  "inputHashes": [
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_1/SILBO_ATLAS_PART_00_MASTER_TAXONOMY.md",
+      "sha256": "86e98990983e5d063ab96cea0ce167deb969112ff0dd72444bede74dceaa880f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_TAXONOMY_ADDITIONS.csv",
+      "sha256": "0195d8537a7977c9af3cac1a578119ff601ca284890daf83a9fc075b4977f90f"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ADDITIONS.csv",
+      "sha256": "868ff8d0852f24b970023ba9659232d6786c61f4da078084227dd9a20e0d4500"
+    },
+    {
+      "file": "C:/Users/azhar/.codex/handoffs/silbo-2026-12-17/master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_TAXONOMY_ALIAS_REVIEW.csv",
+      "sha256": "9d0321271cab0f91ab3610bf2f380a8b12712963c2a2c159c01600743e6b0c7a"
+    },
+    {
+      "file": "docs/data/atlas-taxonomy-review.json",
+      "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "f3a939dbb5bda5b090166533e7cbfb9f21f38f390b207f82abe6e88303ce0d52"
+    },
+    {
+      "file": "src/domain/sports.ts",
+      "sha256": "cbd64442b44902ef50d0a9c29c57dbe63282d13d87650b6688a30c9114ebdf35"
+    },
+    {
+      "file": "src/pages/OtherSports.tsx",
+      "sha256": "01fd01fca81f8d81b7a6c7b7539d3b96930e571a39744f228cebfdd14462e3dc"
+    },
+    {
+      "file": "docs/data/atlas-sources-reconciled.json",
+      "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a"
+    },
+    {
+      "file": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e"
+    },
+    {
+      "file": "docs/atlas-global-expansion-18a.json",
+      "sha256": "e9791542e2a03b679f67b00e33cd645947dfe9e4ad0d69aa18731dd2cc647633"
+    },
+    {
+      "file": "docs/atlas-global-validation-18.json",
+      "sha256": "2abbb62d94c5fb087bfec7e60e540a0ba3af7588bd502740257ff817ba0e9a81"
+    },
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5"
+    },
+    {
+      "file": "docs/data/atlas-research-corrections.json",
+      "sha256": "553ee4b91a314c2bf992b0034dcacd3a6b2247e0c7004c956ee2a2dc5f4f86d6"
+    }
+  ],
+  "comparison": {
+    "archiveLabels": 745,
+    "aliasRows": 26,
+    "currentRoutes": 20,
+    "currentProposals": 9,
+    "currentIndexCounts": {
+      "originalUrlGroups": 457,
+      "totalUrlGroups": 1695,
+      "newResearchUrls": 1238,
+      "referencedExistingUrls": 56
+    },
+    "method": "Unicode-letter-preserving exact equality of source-native parent/competition forms. No transliteration-as-alias or component sport merge.",
+    "observations": [
+      {
+        "label": "موسم ناصر بن حمد لرياضات الموروث البحري",
+        "masterExactMatches": [],
+        "aliasExactMatches": [],
+        "routeExactMatches": [],
+        "proposalExactMatches": []
+      },
+      {
+        "label": "سباق التجديف الشعبي على كأس جلالة الملك المعظم",
+        "masterExactMatches": [],
+        "aliasExactMatches": [],
+        "routeExactMatches": [],
+        "proposalExactMatches": []
+      },
+      {
+        "label": "مسابقة ناصر بن حمد للصقور والصيد",
+        "masterExactMatches": [],
+        "aliasExactMatches": [],
+        "routeExactMatches": [],
+        "proposalExactMatches": []
+      },
+      {
+        "label": "شديد العرب",
+        "masterExactMatches": [],
+        "aliasExactMatches": [],
+        "routeExactMatches": [],
+        "proposalExactMatches": []
+      }
+    ],
+    "absenceIsNovelty": false,
+    "indexRegenerated": false
+  },
+  "sources": [
+    {
+      "key": "committee",
+      "url": "https://almawrooth.org/",
+      "evidenceRef": "turn741view0",
+      "lines": "4–40,98–108",
+      "sourceDate": null,
+      "version": "undated homepage, inspected 17 December 2026",
+      "authority": "Committee self-description; primary organizer website. Bahrain identity explicitly stated, not inferred from domain.",
+      "fact": "Homepage advertises maritime season and palm competition registration as 2025. Undated programme descriptions distinguish heritage obstacle challenge, falcon/hunting season, Ramadan TV programme, desert challenge and maritime season. Homepage supplies no current competition calendar.",
+      "rights": "No explicit reusable data or media licence cleared.",
+      "normalizedUrl": "https://almawrooth.org/",
+      "stagingSourceId": "atlas-url-d3514a7a9efff0514c75",
+      "currentIndexMatches": [
+        "atlas-url-d3514a7a9efff0514c75"
+      ],
+      "originalLedgerMatches": [],
+      "sourceIdOrigin": "current_index_reuse",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false,
+      "checkedWithinWindow": true
+    },
+    {
+      "key": "sea_registration",
+      "url": "https://almawrooth.org/registration-sea/",
+      "evidenceRef": "turn742view0;turn744view0;turn747view0",
+      "lines": null,
+      "sourceDate": null,
+      "version": "first response title/49-line metadata only; two later retrieval failures",
+      "authority": "Committee-linked registration destination",
+      "fact": "Existing indexed reference reused. No competition dates or classes adopted from unreadable response.",
+      "rights": "Unknown; no form entered.",
+      "normalizedUrl": "https://almawrooth.org/registration-sea/",
+      "stagingSourceId": "atlas-url-58c485d9f51ab65245fe",
+      "currentIndexMatches": [
+        "atlas-url-58c485d9f51ab65245fe"
+      ],
+      "originalLedgerMatches": [],
+      "sourceIdOrigin": "current_index_reuse",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false,
+      "checkedWithinWindow": true
+    },
+    {
+      "key": "palm_registration",
+      "url": "https://almawrooth.org/registration-palm/",
+      "evidenceRef": "turn742view1;turn744view1",
+      "lines": "4–12",
+      "sourceDate": null,
+      "version": "undated registration landing page",
+      "authority": "Committee-linked registration destination",
+      "fact": "Two separate labels: best palm farm and palm trimming/offshoot separation. No event date or edition year on the destination. Homepage 2025 banner is registration context only.",
+      "rights": "No reusable data/media licence cleared; registration links not followed.",
+      "normalizedUrl": "https://almawrooth.org/registration-palm/",
+      "stagingSourceId": "atlas-url-bf22799875d7fef1c798",
+      "currentIndexMatches": [],
+      "originalLedgerMatches": [],
+      "sourceIdOrigin": "shared_normalizer_sha256_proposal",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false,
+      "checkedWithinWindow": true
+    },
+    {
+      "key": "historical_news",
+      "url": "https://almawrooth.org/2015/11/19/welcome-to-flatsome/",
+      "evidenceRef": "turn742view2;turn744view2",
+      "lines": "7–13",
+      "sourceDate": null,
+      "version": "URL and displayed metadata contain 19 November 2015 plus 4 October 2021; date applicability unresolved",
+      "authority": "Organizer news article, metadata conflicted",
+      "fact": "Body describes fourth maritime season; separate combined fishing/oyster challenge and traditional rowing. Relative next Thursday and until next November cannot establish an event date; no Gregorian date assigned.",
+      "rights": "No reusable data/media licence cleared.",
+      "normalizedUrl": "https://almawrooth.org/2015/11/19/welcome-to-flatsome/",
+      "stagingSourceId": "atlas-url-03592459c134e32cdfe7",
+      "currentIndexMatches": [],
+      "originalLedgerMatches": [],
+      "sourceIdOrigin": "shared_normalizer_sha256_proposal",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false,
+      "checkedWithinWindow": true
+    },
+    {
+      "key": "official_close",
+      "url": "https://nasser.bh/article/awxaGxIAACkAYGNP",
+      "evidenceRef": "turn744view3",
+      "lines": "10–36,68",
+      "sourceDate": "2026-11-29",
+      "version": "dated official public report; no revision marker",
+      "authority": "Official website of Nasser bin Hamad; primary patron/attendee report, not competition rulebook",
+      "fact": "Reports ninth maritime season closing ceremony and King cup traditional rowing race. Describes 3000m route from Khalifa bin Salman bridge in Hidd to water beside Bahrain National Museum between Manama and Muharraq. Three preceding races are stated. Report date is explicit; race day itself is not independently printed. Historical season diversity is not ninth-edition class specification.",
+      "rights": "Footer all rights reserved 2026; no extraction, republication or media reuse permission.",
+      "normalizedUrl": "https://nasser.bh/article/awxaGxIAACkAYGNP",
+      "stagingSourceId": "atlas-url-465a0aa8370f405728f4",
+      "currentIndexMatches": [],
+      "originalLedgerMatches": [],
+      "sourceIdOrigin": "shared_normalizer_sha256_proposal",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false,
+      "checkedWithinWindow": true
+    },
+    {
+      "key": "about",
+      "url": "https://almawrooth.org/about/",
+      "evidenceRef": "turn747view1",
+      "lines": "4–40",
+      "sourceDate": null,
+      "version": "undated committee board and remit page",
+      "authority": "Organizer self-description, not independent proof of statutory delegation",
+      "fact": "Committee says founded in 2018 and responsible for participation conditions and monitoring heritage activities in Bahrain. Lists separate camel, falcon and maritime committees; this does not establish competition-specific current regulations.",
+      "rights": "No explicit reusable data/media licence cleared.",
+      "normalizedUrl": "https://almawrooth.org/about/",
+      "stagingSourceId": "atlas-url-b3261fe039d874e81381",
+      "currentIndexMatches": [],
+      "originalLedgerMatches": [],
+      "sourceIdOrigin": "shared_normalizer_sha256_proposal",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false,
+      "checkedWithinWindow": true
+    }
+  ],
+  "records": [
+    {
+      "key": "maritime",
+      "nativeProgramme": "موسم ناصر بن حمد لرياضات الموروث البحري",
+      "nativeCompetition": "سباق التجديف الشعبي على كأس جلالة الملك المعظم",
+      "edition": "ninth maritime season",
+      "sourceKeys": [
+        "committee",
+        "official_close",
+        "historical_news",
+        "sea_registration"
+      ],
+      "observationDate": "2026-11-29",
+      "eventDate": null,
+      "eventDateBasis": "Official report dated 29 November 2026 describes completed closing race; no independently explicit race date. Do not substitute publication date.",
+      "country": "Bahrain",
+      "countryBasis": "Explicit Hidd / Bahrain National Museum / Manama–Muharraq route in report; not publisher domicile.",
+      "granularity": "season parent / named rowing competition / ceremonial theatrical presentation separate",
+      "competitionSpecificEvidence": {
+        "distanceMetres": 3000,
+        "ageClasses": null,
+        "sexClasses": null,
+        "boatClasses": null,
+        "entryConditions": null,
+        "startTime": null,
+        "timezone": null
+      },
+      "status": "partial_named_edition_and_report_date_only",
+      "nativeCalendar": "No public calendar/ICS/API encountered in inspected navigation. Scoped observation, not proof none exists.",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false
+    },
+    {
+      "key": "desert",
+      "nativeProgramme": "مسابقة ناصر بن حمد للصقور والصيد",
+      "nativeCompetition": "شديد العرب",
+      "edition": null,
+      "sourceKeys": [
+        "committee",
+        "about"
+      ],
+      "observationDate": null,
+      "eventDate": null,
+      "eventDateBasis": "Undated programme description; no current named edition or date verified.",
+      "country": "Bahrain",
+      "countryBasis": "Committee page explicitly describes Bahraini heritage remit and local programme context; no venue established.",
+      "granularity": "composite desert heritage competition, not one sport or interchangeable animal-sport rules",
+      "disciplineLabels": [
+        "سباقات الهجن",
+        "الخيل",
+        "الصقور",
+        "الرماية",
+        "طرح القعدان"
+      ],
+      "competitionSpecificEvidence": {
+        "camelRules": null,
+        "horseRules": null,
+        "falconRules": null,
+        "shootingRules": null,
+        "ageClasses": null,
+        "sexClasses": null,
+        "entryConditions": null,
+        "venue": null
+      },
+      "status": "documented_unresolved_current_edition_dates_and_classes",
+      "nativeCalendar": "No current competition calendar encountered within bounded primary pages.",
+      "canonicalProviderId": null,
+      "canonicalSportId": null,
+      "canonicalRulesetId": null,
+      "canonicalCompetitionId": null,
+      "canonicalEventId": null,
+      "productionEligible": false,
+      "importEligible": false,
+      "publicationEligible": false,
+      "socialActivationEligible": false,
+      "promotionEligible": false
+    }
+  ],
+  "searchOnlyNotAdopted": [
+    "Secondary 2022 شديد العرب registration/event report and 2026 maritime newspaper reports were search results only. No old team sizes, stages, dates or current classes adopted."
+  ],
+  "holds": [
+    "Arabic semantic/cultural review and independent QA required before promotion.",
+    "No current desert edition/date/classes verified; do not upgrade 2025 registration to a 2027 event.",
+    "Fourth-season metadata unresolved; copyright 2026 is not an event year.",
+    "Ramadan 1–20 without year is neither a Gregorian schedule nor a single sport.",
+    "No event-by-market viewing, entitlement, playback, broadcaster, account, package or rights-expiry verified; all unknown.",
+    "No photo or video opened. Image and YouTube links encountered only as text references; no reference asset or reuse rights acquired.",
+    "No public native calendar observed in inspected pages; not exhaustive site/API discovery.",
+    "No new canonical events, sports, aliases, providers or country coverage completion."
+  ],
+  "measurement": {
+    "elapsedWindowOnly": true,
+    "activeLabourHours": null,
+    "billedTokens": null,
+    "cost": null
+  },
+  "researchResponseWindow": {
+    "startUtc": "2026-12-17T21:19:21Z",
+    "endUtc": "2026-12-17T21:20:59.273Z",
+    "meaning": "bounds only; per-response UTC timestamps unavailable"
+  }
+}

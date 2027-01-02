@@ -1,0 +1,667 @@
+{
+  "schemaVersion": 1,
+  "batch": "125",
+  "proposalExecuted": "NEXT36-18",
+  "sizePoints": 3,
+  "startedAtUtc": "2026-12-20T11:12:31Z",
+  "timestampNote": "First instrumented clock at network stage; offline intake earlier, no elapsed-effort claim.",
+  "endedAtUtc": "2026-12-20T11:14:48.1231455Z",
+  "status": "partial_refresh_current_adoption_and_calendar_held",
+  "objectiveFullyResolved": false,
+  "independentReviewRequired": true,
+  "scope": "Follow-up53, no rediscovery or new sports/events. Narrow public factual summaries only.",
+  "budget": {
+    "failedOpenResponses": 3,
+    "primaryTextOpenAttempts": 5,
+    "retries": 0,
+    "jobChanges": 0,
+    "searchResultReceipts": 1,
+    "downloads": 0,
+    "maximumPrimaryTextOpens": 5,
+    "dbWrites": 0,
+    "outreach": 0,
+    "readableOpenResponses": 2,
+    "searchQueries": 1,
+    "spend": 0,
+    "mediaFetches": 0,
+    "maximumQueries": 2
+  },
+  "counterMethod": "Every requested open counts including failures. Search receipt is not successful page open. HTTP totals unknown.",
+  "queries": [
+    {
+      "evidenceRef": "turn938search0",
+      "finding": "Retains older season heading beside2027 Tour/December2026 launch announcement. Search-level corroboration only; direct homepage failed.",
+      "query": "site:federationdesyolesrondes.org \"2026\" \"2027\" règlement yoles",
+      "locator": "Search result homepage heading and embedded federation account text",
+      "url": "https://www.federationdesyolesrondes.org/"
+    }
+  ],
+  "sources": [
+    {
+      "priorPointer": "docs/atlas-yoles-research-53.json#/sources/9",
+      "productionEligible": false,
+      "socialActivationEligible": false,
+      "url": "https://www.federationdesyolesrondes.org/",
+      "status": "failed_internal_error",
+      "stagingSourceId": "atlas-url-29f5128e465b79cee34e",
+      "id": "YO125-S1",
+      "indexPointersAsOf": [
+        "/sources/1272"
+      ],
+      "finding": "Direct homepage failed; no retry. Separate official-domain search result recorded.",
+      "importEligible": false,
+      "evidenceRef": "turn938view0",
+      "locator": null,
+      "canonicalEntityIds": null,
+      "publicationEligible": false
+    },
+    {
+      "priorPointer": "docs/atlas-yoles-research-53.json#/sources/0",
+      "productionEligible": false,
+      "socialActivationEligible": false,
+      "url": "https://www.federationdesyolesrondes.org/calendrier/",
+      "status": "failed_internal_error",
+      "stagingSourceId": "atlas-url-551609653f55b0830a1c",
+      "id": "YO125-S2",
+      "indexPointersAsOf": [
+        "/sources/1274"
+      ],
+      "finding": "Calendar failed; no new calendar verification.",
+      "importEligible": false,
+      "evidenceRef": "turn938view1",
+      "locator": null,
+      "canonicalEntityIds": null,
+      "publicationEligible": false
+    },
+    {
+      "priorPointer": "docs/atlas-yoles-research-53.json#/sources/1",
+      "productionEligible": false,
+      "socialActivationEligible": false,
+      "url": "https://www.federationdesyolesrondes.org/documents/",
+      "status": "readable",
+      "stagingSourceId": "atlas-url-3d15bece06de4453105e",
+      "id": "YO125-S3",
+      "indexPointersAsOf": [
+        "/sources/1276"
+      ],
+      "finding": "Documents index links race rules/amendment and labels points2025–2026. No2026–27 adoption established.",
+      "importEligible": false,
+      "evidenceRef": "turn938view2",
+      "locator": "HTML34–59,63–76",
+      "canonicalEntityIds": null,
+      "publicationEligible": false
+    },
+    {
+      "priorPointer": "docs/atlas-yoles-research-53.json#/sources/2",
+      "productionEligible": false,
+      "socialActivationEligible": false,
+      "url": "https://www.federationdesyolesrondes.org/grandes-yoles/",
+      "status": "readable",
+      "stagingSourceId": "atlas-url-50eb3a3b0999c5edcf11",
+      "id": "YO125-S4",
+      "indexPointersAsOf": [
+        "/sources/1277"
+      ],
+      "finding": "Grandes Yoles category page retains2025 Mapipis context and2025–26 calendar. No current adoption established.",
+      "importEligible": false,
+      "evidenceRef": "turn938view3",
+      "locator": "HTML42–49,69–149,151–162",
+      "canonicalEntityIds": null,
+      "publicationEligible": false
+    },
+    {
+      "priorPointer": "docs/atlas-yoles-research-53.json#/sources/3",
+      "productionEligible": false,
+      "socialActivationEligible": false,
+      "url": "https://www.federationdesyolesrondes.org/bebe-yoles/",
+      "status": "failed_internal_error",
+      "stagingSourceId": "atlas-url-8926dae71cc3fa0c8624",
+      "id": "YO125-S5",
+      "indexPointersAsOf": [
+        "/sources/1273"
+      ],
+      "finding": "Bébé Yoles failed; prior class observations remain attributed without new verification.",
+      "importEligible": false,
+      "evidenceRef": "turn938view4",
+      "locator": null,
+      "canonicalEntityIds": null,
+      "publicationEligible": false
+    }
+  ],
+  "classEditionMapping": [
+    {
+      "rulesetIdentity": "2013 general rules/2014 amendment previously observed53. Separate class rules referenced but unresolved.",
+      "sourcePointers": [
+        "/sources/2",
+        "/sources/3"
+      ],
+      "canonicalEntityIds": null,
+      "kind": "federation_category_not_new_sport",
+      "seasonPointsEdition": "2025–2026 index label freshly observed; body not reopened",
+      "current2026_27Adoption": "unknown",
+      "label": "Grandes Yoles"
+    },
+    {
+      "rulesetIdentity": "Prior53 attributed category/points association only. No age, dimensions, crew count or complete class rules inferred.",
+      "kind": "federation_category_not_new_sport",
+      "canonicalEntityIds": null,
+      "priorSourceLabels": [
+        "Bébés Yoles",
+        "BBYOLE"
+      ],
+      "seasonPointsEdition": "2025–2026 index label; prior body not reopened",
+      "label": "Bébé Yoles",
+      "sourcePointers": [
+        "/sources/2",
+        "/sources/4"
+      ],
+      "current2026_27Adoption": "unknown"
+    }
+  ],
+  "parentObservation": {
+    "datePrecision": "date_range",
+    "subject": "Tour des Yoles",
+    "status": "existing_official_hosted_embedded_announcement_retained_search_corrob_only",
+    "timezone": null,
+    "location": null,
+    "endDate": "2027-08-01",
+    "publishedAt": null,
+    "individualRaceCount": null,
+    "canonicalEntityIds": null,
+    "classScope": null,
+    "startDate": "2027-07-25",
+    "endTime": null,
+    "newParentCount": 0,
+    "startTime": null,
+    "lineage": [
+      "docs/atlas-yoles-research-53.json#/parentObservations/0",
+      "docs/atlas-yoles-validation-53.json#/webChecks/0"
+    ],
+    "editionYear": 2027
+  },
+  "guideCapsule": [
+    {
+      "currentness": "Grandes freshly readable; Bébé inherited53-only.",
+      "fact": "Preserve two federation category labels; no separate canonical sport or age division established.",
+      "topic": "classes",
+      "sourcePointers": [
+        "/sources/3",
+        "/sources/4"
+      ]
+    },
+    {
+      "sourcePointer": "docs/atlas-yoles-research-53.json#/beginnerFacts/0",
+      "fact": "Previously observed2013 general rules require completing the whole course.",
+      "topic": "objective",
+      "currentness": "Inherited historical observation, not reopened or accepted current adoption.",
+      "locator": "rule37.2.a"
+    },
+    {
+      "sourcePointer": "docs/atlas-yoles-research-53.json#/beginnerFacts/1",
+      "fact": "Prior53 observed licensed listed crew and attendance signed by patron or representative.",
+      "topic": "roles",
+      "currentness": "Inherited2013 only; full roles/current class application unresolved.",
+      "locator": "rules25.2.a,32.3"
+    }
+  ],
+  "watchPassport": {
+    "subject": "Yole ronde / Grandes Yoles and Bébé Yoles current season; retained Tour des Yoles2027 parent announcement",
+    "unknownDoesNotMeanUnavailable": true,
+    "territoryGuard": "Martinique event/cultural context does not prove France-wide viewer rights. FR routing must retain Martinique/overseas exceptions; other French overseas territories not inferred covered.",
+    "countryCount": 19,
+    "markets": [
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "AR",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "AU",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "BR",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "CA",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "CN",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "FR",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "DE",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "IN",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "ID",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "IT",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "JP",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "MX",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "KR",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "RU",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "SA",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "ZA",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "TR",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "GB",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      },
+      {
+        "provider": null,
+        "live": "unknown",
+        "highlights": "unknown",
+        "refreshTrigger": "Official named-edition broadcast announcement with explicit territory/destination/service/account terms",
+        "officialBroadcastProof": null,
+        "accountRequirement": "unknown",
+        "destinationUrl": null,
+        "replay": "unknown",
+        "exceptions": null,
+        "serviceAvailability": "unknown",
+        "regionalContext": null,
+        "rightsValidity": null,
+        "coveredCountries": null,
+        "consumerEntitlementEstablished": false,
+        "country": "US",
+        "destinationValidity": null,
+        "packageRequirement": "unknown"
+      }
+    ],
+    "evidenceScope": "Class/document pages and one official-domain query; no broadcast proof surfaced. Not exhaustive broadcaster audit.",
+    "parentPointer": "/parentObservation"
+  },
+  "photoMetadata": {
+    "status": "no_candidate_examined",
+    "titlePageUrl": null,
+    "imageFetches": 0,
+    "license": null
+  },
+  "unresolved": [
+    "Complete current2026–27 class calendar and individual2027 programme not acquired.",
+    "Current adoption, amendments, technical rules, eligibility, full roles and complete scoring unresolved.",
+    "No annual rollforward; failure is not evidence of absent calendar.",
+    "Search result is not direct-body revalidation or original social-post inspection.",
+    "Public reading does not confer full-body/image/dataset republication license."
+  ],
+  "refreshTriggers": [
+    "New federation current-season rules/points adoption or class technical rules.",
+    "Readable current calendar or dated2027 Tour programme.",
+    "Official named-event broadcast announcement with territories/exceptions/access terms."
+  ],
+  "lineagePointers": [
+    {
+      "id": "NEXT36-18",
+      "file": "docs/atlas-next-research-batches-36.json",
+      "pointer": "/definitions/17"
+    },
+    {
+      "id": "EXP14B-004",
+      "file": "docs/atlas-global-expansion-14b.json",
+      "pointer": "/leads/3"
+    },
+    {
+      "pointer": "/",
+      "file": "docs/atlas-yoles-research-53.json"
+    },
+    {
+      "pointer": "/",
+      "file": "docs/atlas-yoles-validation-53.json"
+    }
+  ],
+  "inputs": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1"
+    },
+    {
+      "file": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "61ecbc486928487f4c8a30848d4fed6a6761a2e695c765c83c9fab974e0833b7"
+    },
+    {
+      "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "file": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5"
+    },
+    {
+      "file": "docs/atlas-global-expansion-14b.json",
+      "sha256": "a3bb81a3868609ff953b9a09322db6d593ea01c6f88f8c9e92df5919c91ba187"
+    },
+    {
+      "file": "docs/atlas-global-validation-14.json",
+      "sha256": "f28e1dc4083cb29d4ad1cb54d5be02a70ad190f121dda38d838ea804c18f51a7"
+    },
+    {
+      "file": "docs/atlas-yoles-research-53.json",
+      "sha256": "f9d85c5c64d734dea643b275121c99618f49bd157e39ce75b5275c538947ce23"
+    },
+    {
+      "file": "docs/atlas-yoles-validation-53.json",
+      "sha256": "c76ea8aa0518e35da3931df9dca439ecca91640114b06e6455168f6a575f8c69"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "sha256": "ef621f5fb228b25542778db3d5a99a25fa432b8a72a116ff4b0e35f5f1753c07"
+    }
+  ],
+  "inputHashesNote": "Exact captured bytes; mutable run/index may advance concurrently. No prior53 findings overwritten.",
+  "canonicalEntityIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "promotionEligible": false,
+  "completed": false,
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "newCanonicalSports": 0,
+  "newCanonicalEvents": 0,
+  "imports": 0
+}

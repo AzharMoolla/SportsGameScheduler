@@ -1,0 +1,1719 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "reviewedAt": "2026-12-28",
+  "stage": "days_2_and_3_fixtures_and_territory_research",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "publicGitPublicationEligible": true,
+  "edition": {
+    "key": "ice-hockey:world-junior-championship:2027:top-division",
+    "sportCandidateId": "WIKI-e9bf4f98fc5069be",
+    "ageGroup": "men-u20",
+    "localFrom": "2026-12-26",
+    "localThrough": "2027-01-05",
+    "timeBasis": {
+      "label": "Alberta Time",
+      "offset": "-06:00",
+      "source": "clock"
+    },
+    "venues": {
+      "edmonton": {
+        "name": "Rogers Place",
+        "city": "Edmonton",
+        "countryCode": "CA"
+      },
+      "redDeer": {
+        "name": "Marchant Crane Centrium",
+        "city": "Red Deer",
+        "countryCode": "CA"
+      }
+    }
+  },
+  "sources": {
+    "clock": "https://www.alberta.ca/albertas-new-time-system-abt",
+    "schedule": "https://wjra.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/schedule/tournament?tournament=true",
+    "day2": "https://www.nhl.com/news/world-junior-championship-2027-schedule-results-television-tv",
+    "hostGuide": "https://cdn.hockeycanada.ca/hockey-canada/Team-Canada/Men/Junior/2027/downloads/2027-wjc-can-media-guide.pdf#page=3",
+    "hostBroadcast": "https://www.hockeycanada.ca/en-ca/news/165887-nr055-en",
+    "hostTerms": "https://www.iihf.com/terms-and-conditions",
+    "streamTerms": "https://iihftv.helpscoutdocs.com/article/179-territory-terms",
+    "streamHome": "https://iihf.tv/",
+    "usSchedule": "https://www.nhl.com/news/nhl-network-to-exclusively-air-2027-iihf-world-junior-championship",
+    "caApp": "https://apps.apple.com/ca/iphone/story/id6822793966",
+    "czExact": "https://www.ceskatelevize.cz/porady/17976092461-ms-v-lednim-hokeji-u20-muzu-2027-kanada/226471291161309/",
+    "seExact": "https://www.svtplay.se/video/KBww2xb/ishockey-junior-vm/slovakien-sverige",
+    "seGuide": "https://www.svt.se/sport/ishockey/guide-junior-vm-i-ishockey-20262027?lokalmeny=1",
+    "fiNotice": "https://www.telia.fi/kauppa/tv-ja-viihde/artikkeli/nuorten-jaakiekon-mm-kisat-2027-nakyvat-hbo-maxilla",
+    "fiCatalogue": "https://www.hbomax.com/fi/en/sports/ice-hockey",
+    "deNotice": "https://www.presseportal.de/pm/147981/6415020",
+    "deCatalogue": "https://sporteurope.tv/en/u20-eishockey-wm-2027/deutschland-vs-finnland-magentasport",
+    "skNotice": "https://jojsport.joj.sk/clanok/hokej/ms-v-hokeji-u20/1305069-ms-v-hokeji-do-20-rokov-2027-na-joj-sport-kompletny-program-vysledky-a-tabulky",
+    "skPregame": "https://jojsport.joj.sk/clanok/hokej/1305024-hokej-je-na-jojke-aj-pocas-sviatkov-joj-sport-startuje-ms-hracov-do-20-rokov",
+    "lvTv6": "https://tv3.lv/tv6/programma/2026-12-27/",
+    "lvTeamCoverage": "https://tv3.lv/sports/hokejs/latvijas-u20-hokeja-izlase-pasaules-cempionata-visas-speles-tiesraide-tv6-un-tv3-lv/",
+    "lvCanadaExact": "https://play.tv3.lv/tiesraides/tv6-lv-2838695/hokejs-u20-pc-kanada---latvija-13086116/",
+    "noFederation": "https://www.hockey.no/nyheter/2026/her-er-norges-tropp-til-u20-vm-i-canada/",
+    "noSchedule": "https://sportsbasen.no/ishockey-junior-vm-2027/",
+    "noOtherGame": "https://tv.vg.no/video/421169/tsjekkia-norge",
+    "czSlovakiaUsa": "https://www.ceskatelevize.cz/porady/17976092461-ms-v-lednim-hokeji-u20-muzu-2027-kanada/226471291161314/",
+    "czDec28Guide": "https://www.ceskatelevize.cz/tv-program/28.12.2026/?radit=sestupne",
+    "czCanadaLatvia": "https://sport.ceskatelevize.cz/videostream/ms-v-lednim-hokeji-u20-muzu-2027-kanada-kanada-lotyssko-3718",
+    "seSlovakiaUsa": "https://www.svtplay.se/video/8MyywBp/ishockey-junior-vm/slovakien-usa",
+    "seExpressenRights": "https://api.via.tt.se/pressmeddelande/4686498/expressen-i-stor-hockeysatsning-sander-jvm-och-tre-kronor?lang=sv&publisherId=3236152",
+    "seLatviaSchedule": "https://jvmhockey.se/jvm-spelschema/",
+    "fiEditionRights": "https://press.warnerbrosdiscovery.fi/post/nuorten-mm-kisat-kruunaavat-tv5-n-ja-hbo-maxin-joulu-tammikuun-j",
+    "fiSlovakiaUsaSchedule": "https://www.telsu.fi/jaakiekko-slovakia-yhdysvallat",
+    "fiCanadaLatviaSchedule": "https://www.telsu.fi/latvia",
+    "deTelekom": "https://www.presseportal.de/pm/147981/6415020",
+    "deSportEurope": "https://sporteurope.tv/u20-eishockey-wm-2027/deutschland-vs-slowakei-magentasport",
+    "lvTV3RightsAndProgramme": "https://tv3.lv/sports/hokejs/latvijas-u20-hokeja-izlase-pasaules-cempionata-visas-speles-tiesraide-tv6-un-tv3-lv/",
+    "lvTV6ExactGuide": "https://tv3.lv/tv6/programma/2026-12-30/",
+    "skJOJMatchGuide": "https://jojsport.joj.sk/clanok/hokej/ms-v-hokeji-u20/1305069-ms-v-hokeji-do-20-rokov-2027-na-joj-sport-kompletny-program-vysledky-a-tabulky",
+    "skJOJStudio": "https://jojsport.joj.sk/clanok/hokej/1299704-ms-u20-na-joj-sport-od-26-12-2026-program-slovenskej-reprezentacie",
+    "iihfTerritory": "https://iihftv.helpscoutdocs.com/article/179-territory-terms",
+    "noCanada": "https://vglive.vg.no/hockey/event/norge-canada/775897",
+    "dec28NoFederation": "https://www.hockey.no/landslag/u20-landslaget-menn/2026-2027/aktivitet/vm-2027/",
+    "noLatvia": "https://vglive.vg.no/hockey/event/norge-latvia/775893",
+    "seNorwayLatvia": "https://www.svtplay.se/video/KrQQxR5/ishockey-junior-vm/norge-lettland",
+    "czCzechSwiss": "https://www.ceskatelevize.cz/porady/17976092461-ms-v-lednim-hokeji-u20-muzu-2027-kanada/226471391161310/",
+    "czDailyGuide": "https://www.ceskatelevize.cz/tv-program/29.12.2026/?radit=vzestupne",
+    "czFinlandUsa": "https://www.ceskatelevize.cz/porady/17976092461-ms-v-lednim-hokeji-u20-muzu-2027-kanada/226471291161320/",
+    "czNorwayCanada": "https://www.ceskatelevize.cz/porady/17976092461-ms-v-lednim-hokeji-u20-muzu-2027-kanada/226471291161321/",
+    "czLatviaSwiss": "https://www.ceskatelevize.cz/porady/17976092461-ms-v-lednim-hokeji-u20-muzu-2027-kanada/226471291161325/",
+    "chFederation": "https://www.sihf.ch/de/news/u20/20262027/u20-wm-das-definitive-schweizer-kader-ist-nominiert",
+    "chSeniorScope": "https://www.srgd.ch/aktuelles/news/eishockey-schweizer-nationalteams-bis-2028-bei-der-srg/",
+    "noSwissCatalogue": "https://tv.vg.no/video/421173/sveits-norge"
+  },
+  "acquisition": {
+    "status": "IIHF_site_acquisition_hold",
+    "source": "hostTerms",
+    "scope": "Use the separately published broadcast policy as evidence of its stated scope. Keep IIHF schedule, statistics, marks and media acquisition on hold pending reuse approval. Fixture facts here are cross-checked with Hockey Canada and NHL. No feeds, media, playback tests or source bodies retained."
+  },
+  "eventSlice": [
+    {
+      "key": "2026-12-27-group-b-cz-lv",
+      "pair": [
+        "CZ",
+        "LV"
+      ],
+      "round": "group-b",
+      "venue": "edmonton",
+      "scheduledLocal": "2026-12-27T12:00:00-06:00",
+      "scheduledUtc": "2026-12-27T18:00:00Z",
+      "actualUtc": null
+    },
+    {
+      "key": "2026-12-27-group-a-sk-se",
+      "pair": [
+        "SK",
+        "SE"
+      ],
+      "round": "group-a",
+      "venue": "redDeer",
+      "scheduledLocal": "2026-12-27T14:30:00-06:00",
+      "scheduledUtc": "2026-12-27T20:30:00Z",
+      "actualUtc": null
+    },
+    {
+      "key": "2026-12-27-group-b-ch-no",
+      "pair": [
+        "CH",
+        "NO"
+      ],
+      "round": "group-b",
+      "venue": "edmonton",
+      "scheduledLocal": "2026-12-27T17:00:00-06:00",
+      "scheduledUtc": "2026-12-27T23:00:00Z",
+      "actualUtc": null
+    },
+    {
+      "key": "2026-12-27-group-a-de-fi",
+      "pair": [
+        "DE",
+        "FI"
+      ],
+      "round": "group-a",
+      "venue": "redDeer",
+      "scheduledLocal": "2026-12-27T19:30:00-06:00",
+      "scheduledUtc": "2026-12-28T01:30:00Z",
+      "actualUtc": null
+    },
+    {
+      "key": "2026-12-28-group-a-sk-us",
+      "pair": [
+        "SK",
+        "US"
+      ],
+      "round": "group-a",
+      "venue": "redDeer",
+      "scheduledLocal": "2026-12-28T14:30:00-06:00",
+      "scheduledUtc": "2026-12-28T20:30:00Z",
+      "actualUtc": null
+    },
+    {
+      "key": "2026-12-28-group-b-ca-lv",
+      "pair": [
+        "CA",
+        "LV"
+      ],
+      "round": "group-b",
+      "venue": "edmonton",
+      "scheduledLocal": "2026-12-28T17:00:00-06:00",
+      "scheduledUtc": "2026-12-28T23:00:00Z",
+      "actualUtc": null
+    }
+  ],
+  "existingFixtureMatches": {
+    "checkedOn": "2026-12-28",
+    "basis": "Read-only match on canonical public WCH U20 fixtures, teams, date and exact UTC. All six already exist.",
+    "provider": "apisports",
+    "byGameKey": {
+      "2026-12-27-group-b-cz-lv": [
+        "bbd38035-774d-43af-a78c-eb287e98956e",
+        "hockey:449715"
+      ],
+      "2026-12-27-group-a-sk-se": [
+        "2416da7e-7c4f-4ae9-aacc-cfe906c4a472",
+        "hockey:449716"
+      ],
+      "2026-12-27-group-b-ch-no": [
+        "2074d13e-53f7-4b8d-b89c-4b3173078456",
+        "hockey:449717"
+      ],
+      "2026-12-27-group-a-de-fi": [
+        "30e5801f-ecd9-4724-9ddf-3774ce7b9fa4",
+        "hockey:449718"
+      ],
+      "2026-12-28-group-a-sk-us": [
+        "f7cff6a0-1720-4e70-b701-d097b481e591",
+        "hockey:449719"
+      ],
+      "2026-12-28-group-b-ca-lv": [
+        "841cb06e-cd39-46a3-8f9a-6e13ee39007d",
+        "hockey:449720"
+      ]
+    }
+  },
+  "territoryPolicy": {
+    "provider": "IIHF.tv",
+    "source": "streamTerms",
+    "home": "streamHome",
+    "section": "2026/2027 Season / World Junior Championship 2027 Canada / Top Division",
+    "blockedCountryCodes": [
+      "CA",
+      "CZ",
+      "DE",
+      "FI",
+      "LV",
+      "NO",
+      "SE",
+      "SK",
+      "US"
+    ],
+    "initialPanelBlocked": [
+      "CA",
+      "DE",
+      "FI",
+      "NO",
+      "SE",
+      "US"
+    ],
+    "initialPanelPolicyCovered": [
+      "AE",
+      "AR",
+      "AT",
+      "AU",
+      "BE",
+      "BR",
+      "CH",
+      "CN",
+      "DK",
+      "EG",
+      "ES",
+      "FR",
+      "GB",
+      "GH",
+      "ID",
+      "IE",
+      "IN",
+      "IT",
+      "JP",
+      "KE",
+      "KR",
+      "LU",
+      "MA",
+      "MX",
+      "NG",
+      "NL",
+      "NZ",
+      "PL",
+      "PT",
+      "QA",
+      "RU",
+      "SA",
+      "TR",
+      "ZA"
+    ],
+    "scope": "Edition policy allows other markets. Policy alone leaves local player, package, payment, inventory and current playback unverified. No local carve-out for GB or NG is named in this edition row."
+  },
+  "localProviderEvidence": {
+    "CA": [
+      {
+        "provider": "TSN / RDS",
+        "scope": "Hockey Canada confirms TSN and RDS television coverage for all 29 games.",
+        "source": "hostBroadcast",
+        "productLead": "caApp",
+        "exactPlayer": null
+      }
+    ],
+    "CZ": [
+      {
+        "provider": "ČT sport / ČT sport Plus",
+        "scope": "exact Czechia–Latvia public video listing",
+        "source": "czExact",
+        "gameKey": "2026-12-27-group-b-cz-lv",
+        "listedStartLocal": "2026-12-27T19:00:00+01:00",
+        "playbackVerified": false
+      },
+      {
+        "provider": "ČT sport / iVysílání",
+        "scope": "Exact event programme. Studio begins 30 minutes before the scheduled game.",
+        "source": "czSlovakiaUsa",
+        "contextSource": "czDec28Guide",
+        "gameKey": "2026-12-28-group-a-sk-us",
+        "broadcastBeginsLocal": "2026-12-28T21:00:00+01:00",
+        "listedStartLocal": "2026-12-28T21:30:00+01:00",
+        "playbackVerified": false
+      },
+      {
+        "provider": "ČT sport Plus",
+        "scope": "Exact broadcaster live listing. Czech viewer date rolls to December 29.",
+        "source": "czCanadaLatvia",
+        "gameKey": "2026-12-28-group-b-ca-lv",
+        "listedStartLocal": "2026-12-29T00:00:00+01:00",
+        "playbackVerified": false
+      }
+    ],
+    "DE": [
+      {
+        "provider": "MagentaSport",
+        "scope": "provider notice offers German preliminaries and selected later games live free",
+        "source": "deNotice",
+        "exactPlayer": null
+      },
+      {
+        "provider": "SportEurope",
+        "scope": "exact Germany–Finland listing shows paid catalogue pricing. Separate MagentaSport access must be attributed to the correct surface.",
+        "source": "deCatalogue",
+        "gameKey": "2026-12-27-group-a-de-fi",
+        "playbackVerified": false
+      }
+    ],
+    "FI": [
+      {
+        "provider": "HBO Max / TV5",
+        "scope": "Finnish reseller describes sports subscription for the complete edition and free-to-air TV5 for Finland games and selected other games",
+        "source": "fiNotice",
+        "productLead": "fiCatalogue",
+        "exactPlayer": null
+      },
+      {
+        "provider": "HBO Max Finland",
+        "scope": "WBD confirms all games on HBO Max. Secondary Finnish programme supplies the time. TV5 and exact first-party playback are open.",
+        "source": "fiSlovakiaUsaSchedule",
+        "contextSource": "fiEditionRights",
+        "gameKey": "2026-12-28-group-a-sk-us",
+        "listedStartLocal": "2026-12-28T22:30:00+02:00",
+        "playbackVerified": false
+      },
+      {
+        "provider": "HBO Max Finland",
+        "scope": "WBD confirms all games on HBO Max. Secondary Finnish programme supplies the time. TV5 and exact first-party playback are open.",
+        "source": "fiCanadaLatviaSchedule",
+        "contextSource": "fiEditionRights",
+        "gameKey": "2026-12-28-group-b-ca-lv",
+        "listedStartLocal": "2026-12-29T01:00:00+02:00",
+        "playbackVerified": false
+      }
+    ],
+    "LV": [
+      {
+        "provider": "TV6",
+        "scope": "Dated Latvian channel guide lists Czechia–Latvia live at 20:00. The next morning listing is a separate repeat. Streaming and replay access are open.",
+        "source": "lvTv6",
+        "gameKey": "2026-12-27-group-b-cz-lv",
+        "listedStartLocal": "2026-12-27T20:00:00+02:00",
+        "playbackVerified": false
+      },
+      {
+        "provider": "TV6 / TV3 Play",
+        "scope": "Latvian broadcaster’s exact Canada–Latvia stream listing. The Riga viewer date is December 29.",
+        "source": "lvCanadaExact",
+        "contextSource": "lvTeamCoverage",
+        "gameKey": "2026-12-28-group-b-ca-lv",
+        "listedStartLocal": "2026-12-29T01:00:00+02:00",
+        "playbackVerified": false
+      }
+    ],
+    "NO": [
+      {
+        "provider": "VG+ Sport",
+        "scope": "Norwegian schedule names the subscription sports service for Switzerland–Norway and cites the federation. VG's public video catalogue independently confirms the previous Czechia–Norway telecast. Exact day-two player is open.",
+        "source": "noSchedule",
+        "contextSource": "noFederation",
+        "otherGameSource": "noOtherGame",
+        "gameKey": "2026-12-27-group-b-ch-no",
+        "listedStartLocal": "2026-12-28T00:00:00+01:00",
+        "playbackVerified": false
+      }
+    ],
+    "SE": [
+      {
+        "provider": "SVT Play / SVT2",
+        "scope": "exact Slovakia–Sweden public listing",
+        "source": "seExact",
+        "contextSource": "seGuide",
+        "gameKey": "2026-12-27-group-a-sk-se",
+        "broadcastBeginsLocal": "2026-12-27T21:00:00+01:00",
+        "playbackVerified": false
+      },
+      {
+        "provider": "SVT Play / SVT2",
+        "scope": "Exact Swedish event listing. Catalogue states Sweden-only access and a listed availability limit of December 27, 2028.",
+        "source": "seSlovakiaUsa",
+        "gameKey": "2026-12-28-group-a-sk-us",
+        "listedStartLocal": "2026-12-28T21:30:00+01:00",
+        "playbackVerified": false
+      },
+      {
+        "provider": "Expressen / Bonnier News +Allt",
+        "scope": "The published edition deal covers all games. A secondary schedule lists this game. Exact first-party player remains open.",
+        "source": "seLatviaSchedule",
+        "contextSource": "seExpressenRights",
+        "gameKey": "2026-12-28-group-b-ca-lv",
+        "listedStartLocal": "2026-12-29T00:00:00+01:00",
+        "playbackVerified": false
+      }
+    ],
+    "SK": [
+      {
+        "provider": "JOJ Šport",
+        "scope": "dated broadcaster edition guide",
+        "source": "skNotice",
+        "exactPlayer": null
+      },
+      {
+        "provider": "JOJ Šport",
+        "scope": "Slovak broadcaster lists the USA game and its separate pregame studio interval.",
+        "source": "skNotice",
+        "contextSource": "skPregame",
+        "gameKey": "2026-12-28-group-a-sk-us",
+        "broadcastBeginsLocal": "2026-12-28T21:00:00+01:00",
+        "listedStartLocal": "2026-12-28T21:30:00+01:00",
+        "playbackVerified": false
+      }
+    ],
+    "US": [
+      {
+        "provider": "NHL Network",
+        "scope": "exclusive US announcement lists all six December 27 and 28 fixtures with Eastern telecast times",
+        "source": "usSchedule",
+        "exactPlayer": null
+      }
+    ]
+  },
+  "gates": {
+    "playbackVerifiedCountryCount": 0,
+    "fixtureStartKind": "scheduled",
+    "unknownLocalReplacementFor": [],
+    "rightsRecheck": "Refresh the policy before use and check the same edition, country and exact fixture after puck drop. Existing other-season tables may have different blackout markets. Verify every player and access requirement in its intended market before exposing a watch link.",
+    "joinGate": "Reuse the recorded existing fixture IDs for any accepted attachment. Authenticate data and viewing evidence before publication. Other dates require the same duplicate check."
+  },
+  "additionalProgrammeEvidence": {
+    "checkedAtUtc": "2026-12-28T05:45:43Z",
+    "scheduleSource": "day2",
+    "records": [
+      {
+        "iihfGameNumber": 11,
+        "group": "B",
+        "teams": [
+          "SUI",
+          "CZE"
+        ],
+        "scheduledVenueLocal": "2026-12-29T12:00:00-06:00",
+        "scheduledUtc": "2026-12-29T18:00:00Z",
+        "arena": "Rogers Place, Edmonton",
+        "publicEventId": "ab4443d3-2bab-48fc-8ef8-d5365033b21a",
+        "fixtureMatchStatus": "existing_public_exact",
+        "providerEventId": "hockey:449721"
+      },
+      {
+        "iihfGameNumber": 12,
+        "group": "A",
+        "teams": [
+          "FIN",
+          "USA"
+        ],
+        "scheduledVenueLocal": "2026-12-29T14:30:00-06:00",
+        "scheduledUtc": "2026-12-29T20:30:00Z",
+        "arena": "Marchant Crane Centrium, Red Deer",
+        "publicEventId": "15d757ae-be6b-4172-a778-e935ba8288f4",
+        "providerEventId": "hockey:449722",
+        "fixtureMatchStatus": "existing_public_exact"
+      },
+      {
+        "iihfGameNumber": 13,
+        "group": "B",
+        "teams": [
+          "NOR",
+          "CAN"
+        ],
+        "scheduledVenueLocal": "2026-12-29T17:00:00-06:00",
+        "scheduledUtc": "2026-12-29T23:00:00Z",
+        "arena": "Rogers Place, Edmonton",
+        "publicEventId": "8923139f-c197-4668-a911-50149af466b6",
+        "providerEventId": "hockey:449723",
+        "fixtureMatchStatus": "existing_public_exact"
+      },
+      {
+        "iihfGameNumber": 14,
+        "group": "A",
+        "teams": [
+          "SWE",
+          "GER"
+        ],
+        "scheduledVenueLocal": "2026-12-29T19:30:00-06:00",
+        "scheduledUtc": "2026-12-30T01:30:00Z",
+        "arena": "Marchant Crane Centrium, Red Deer",
+        "publicEventId": "123086db-5817-411d-9cff-3e3431520dcf",
+        "providerEventId": "hockey:449724",
+        "fixtureMatchStatus": "existing_public_exact"
+      },
+      {
+        "iihfGameNumber": 15,
+        "group": "B",
+        "teams": [
+          "NOR",
+          "LAT"
+        ],
+        "scheduledVenueLocal": "2026-12-30T13:00:00-06:00",
+        "scheduledUtc": "2026-12-30T19:00:00Z",
+        "arena": "Rogers Place, Edmonton",
+        "publicEventId": "50e7a24f-c803-48ae-b049-b82b09ba5c76",
+        "fixtureMatchStatus": "existing_public_exact",
+        "providerEventId": "hockey:449725"
+      },
+      {
+        "iihfGameNumber": 16,
+        "group": "A",
+        "teams": [
+          "GER",
+          "SVK"
+        ],
+        "scheduledVenueLocal": "2026-12-30T16:30:00-06:00",
+        "scheduledUtc": "2026-12-30T22:30:00Z",
+        "arena": "Marchant Crane Centrium, Red Deer",
+        "publicEventId": "d194a021-b8f3-4797-a98c-95d1331e3345",
+        "fixtureMatchStatus": "existing_public_exact",
+        "providerEventId": "hockey:449726"
+      },
+      {
+        "iihfGameNumber": 17,
+        "group": "B",
+        "teams": [
+          "LAT",
+          "SUI"
+        ],
+        "scheduledVenueLocal": "2026-12-31T12:00:00-06:00",
+        "scheduledUtc": "2026-12-31T18:00:00Z",
+        "arena": "Rogers Place, Edmonton",
+        "publicEventId": null,
+        "providerEventId": null,
+        "fixtureMatchStatus": "no_matching_public_fixture_at_review"
+      },
+      {
+        "iihfGameNumber": 18,
+        "group": "A",
+        "teams": [
+          "FIN",
+          "SVK"
+        ],
+        "scheduledVenueLocal": "2026-12-31T14:30:00-06:00",
+        "scheduledUtc": "2026-12-31T20:30:00Z",
+        "arena": "Marchant Crane Centrium, Red Deer",
+        "publicEventId": null,
+        "providerEventId": null,
+        "fixtureMatchStatus": "no_matching_public_fixture_at_review"
+      }
+    ],
+    "markets": [
+      {
+        "market": "DE",
+        "timeZone": "Europe/Berlin",
+        "gameNumber": 16,
+        "selection": "new_exact_primary_programme",
+        "puckLocal": "2026-12-30T23:30:00+01:00",
+        "localRights": {
+          "provider": "MagentaSport / MagentaTV",
+          "status": "official German event rights with exact match named",
+          "source": "deTelekom",
+          "scope": "All German preliminary games, selected knockout games, possible German relegation game, live free on named service."
+        },
+        "programme": {
+          "channel": "MagentaSport",
+          "startLocal": "2026-12-30T23:30:00+01:00",
+          "startUtc": "2026-12-30T22:30:00Z",
+          "mode": "announced live",
+          "source": "deTelekom",
+          "sourceAccess": "Publisher release readable",
+          "accessCommercialTerms": "Free per announcement. Exact MagentaSport player, required account and local playback open."
+        },
+        "otherOffer": {
+          "channel": "SportEurope",
+          "mode": "exact upcoming paid catalogue item",
+          "priceShown": "EUR 6.90 pay per view",
+          "source": "deSportEurope",
+          "clockHeld": "21:30 displayed without a verified timezone. Use organizer/Telekom match clock. Local sales eligibility not verified."
+        },
+        "holds": [
+          "The browsed MagentaSport tournament landing page describes 2025/26 in Minnesota. It cannot supply a 2027 player.",
+          "German IIHF.tv Top Division playback is blacked out. Exact MagentaSport player and replay remain open."
+        ],
+        "playbackVerified": false
+      },
+      {
+        "market": "LV",
+        "timeZone": "Europe/Riga",
+        "gameNumber": 15,
+        "selection": "new_exact_primary_programme",
+        "puckLocal": "2026-12-30T21:00:00+02:00",
+        "localRights": {
+          "provider": "TV6 / tv3.lv",
+          "status": "official Latvian team broadcast announcement naming exact matchup",
+          "source": "lvTV3RightsAndProgramme",
+          "scope": "All Latvia games announced live on TV6 and tv3.lv."
+        },
+        "programme": {
+          "channel": "TV6",
+          "startLocal": "2026-12-30T21:00:00+02:00",
+          "startUtc": "2026-12-30T19:00:00Z",
+          "mode": "linear live listing, online live announced for Latvia games",
+          "source": "lvTV6ExactGuide",
+          "sourceAccess": "Indexed text from first-party daily guide and news release. Direct unauthenticated detail fetch from this environment was blocked.",
+          "accessCommercialTerms": "Package and geo unverified. No exact live-player URL enrolled for this game."
+        },
+        "holds": [
+          "Exact player, current Latvia playback and full replay expiry open.",
+          "Latvian IIHF.tv Top Division playback is blacked out."
+        ],
+        "playbackVerified": false
+      },
+      {
+        "market": "SK",
+        "timeZone": "Europe/Bratislava",
+        "gameNumber": 16,
+        "selection": "supplemental_exact_programme",
+        "puckLocal": "2026-12-30T23:30:00+01:00",
+        "localRights": {
+          "provider": "JOJ Šport",
+          "status": "official dated tournament broadcaster programme names this game",
+          "source": "skJOJMatchGuide",
+          "scope": "Exact German game listed live on JOJ Šport."
+        },
+        "programme": {
+          "channel": "JOJ Šport",
+          "startLocal": "2026-12-30T23:00:00+01:00",
+          "startUtc": "2026-12-30T22:00:00Z",
+          "mode": "live studio, puck scheduled 30 minutes later",
+          "source": "skJOJStudio",
+          "sourceAccess": "Direct schedule article readable.",
+          "accessCommercialTerms": "Exact JOJ Play item, package, replay and current playback open."
+        },
+        "holds": [
+          "IIHF.tv Top Division blackout applies to Slovakia."
+        ],
+        "playbackVerified": false
+      },
+      {
+        "market": "CH",
+        "timeZone": "Europe/Zurich",
+        "gameNumber": 11,
+        "selection": "hold_exact_first_party_programme",
+        "puckLocal": "2026-12-29T19:00:00+01:00",
+        "localRights": {
+          "provider": "IIHF.tv",
+          "status": "edition policy only",
+          "source": "streamTerms",
+          "scope": "Switzerland is outside the specific top-division blackout list. Exact Swiss access for this game remains open."
+        },
+        "programme": null,
+        "holds": [
+          "Swiss federation confirms the puck time. Current local station, exact player, entitlement and playback remain open. The SRG rights release covers senior teams."
+        ],
+        "playbackVerified": false,
+        "localFixtureSource": "chFederation",
+        "inapplicableRightsSource": "chSeniorScope"
+      },
+      {
+        "market": "NO",
+        "timeZone": "Europe/Oslo",
+        "gameNumber": 13,
+        "selection": "supplemental_exact_programme",
+        "puckLocal": "2026-12-30T00:00:00+01:00",
+        "localRights": {
+          "provider": "VG+ Sport / VG Live",
+          "status": "tier_named_exact_upcoming",
+          "source": "dec28NoFederation",
+          "scope": "Norwegian Ice Hockey Federation names VG+ Sport for all Norway games in this edition. Exact VG public pages show subscription prompts for the two future games."
+        },
+        "programme": {
+          "channel": "VG+ Sport / VG Live",
+          "startLocal": "2026-12-30T00:00:00+01:00",
+          "startUtc": "2026-12-29T23:00:00Z",
+          "mode": "exact_upcoming_paid_event_listing",
+          "source": "noCanada",
+          "accessCommercialTerms": "VG+ Sport. Event page names account login and subscription.",
+          "clockBasis": "Provider listing shows the scheduled puck time. Separate on-air time remains open."
+        },
+        "holds": [
+          "Norway's local date is December 30. Venue date remains December 29."
+        ],
+        "playbackVerified": false
+      },
+      {
+        "market": "NO",
+        "timeZone": "Europe/Oslo",
+        "gameNumber": 15,
+        "selection": "supplemental_exact_programme",
+        "puckLocal": "2026-12-30T20:00:00+01:00",
+        "localRights": {
+          "provider": "VG+ Sport / VG Live",
+          "status": "tier_named_exact_upcoming",
+          "source": "dec28NoFederation",
+          "scope": "Norwegian Ice Hockey Federation names VG+ Sport for all Norway games in this edition. Exact VG public pages show subscription prompts for the two future games."
+        },
+        "programme": {
+          "channel": "VG+ Sport / VG Live",
+          "startLocal": "2026-12-30T20:00:00+01:00",
+          "startUtc": "2026-12-30T19:00:00Z",
+          "mode": "exact_upcoming_paid_event_listing",
+          "source": "noLatvia",
+          "accessCommercialTerms": "VG+ Sport. Event page names account login and subscription.",
+          "clockBasis": "Provider listing shows the scheduled puck time. Separate on-air time remains open."
+        },
+        "holds": [],
+        "playbackVerified": false
+      },
+      {
+        "market": "SK",
+        "timeZone": "Europe/Bratislava",
+        "gameNumber": 18,
+        "selection": "supplemental_exact_programme",
+        "puckLocal": "2026-12-31T21:30:00+01:00",
+        "localRights": {
+          "provider": "JOJ Šport",
+          "status": "exact_announced_linear",
+          "source": "skNotice",
+          "scope": "JOJ Šport confirms live Slovakia games and separately lists the Finland match. Other already catalogued Slovakia–United States and Germany–Slovakia programmes are excluded from this delta."
+        },
+        "programme": {
+          "channel": "JOJ Šport",
+          "startLocal": "2026-12-31T21:30:00+01:00",
+          "startUtc": "2026-12-31T20:30:00Z",
+          "mode": "exact_announced_live_linear_and_studio",
+          "source": "skNotice",
+          "accessCommercialTerms": "JOJ Šport local cable/linear service. JOJ Play programme, account tier and replay duration unverified.",
+          "studio": {
+            "local": "2026-12-31T21:00:00+01:00",
+            "utc": "2026-12-31T20:00:00Z",
+            "source": "skJOJStudio"
+          }
+        },
+        "holds": [],
+        "playbackVerified": false
+      },
+      {
+        "market": "SE",
+        "timeZone": "Europe/Stockholm",
+        "gameNumber": 15,
+        "selection": "supplemental_exact_programme",
+        "puckLocal": "2026-12-30T20:00:00+01:00",
+        "localRights": {
+          "provider": "SVT Play / SVT24",
+          "status": "exact_announced_live",
+          "source": "seGuide",
+          "scope": "SVT exact regional broadcast proof for Norway–Latvia. The edition-wide Expressen lead remains separate."
+        },
+        "programme": {
+          "channel": "SVT Play / SVT24",
+          "startLocal": "2026-12-30T20:00:00+01:00",
+          "startUtc": "2026-12-30T19:00:00Z",
+          "mode": "exact_scheduled_live_linear_and_online",
+          "source": "seNorwayLatvia",
+          "accessCommercialTerms": "Public catalogue. Account, device and full replay status unverified.",
+          "through": {
+            "local": "2026-12-30T22:40:00+01:00",
+            "utc": "2026-12-30T21:40:00Z"
+          }
+        },
+        "holds": [
+          "Programme states Sweden-only."
+        ],
+        "playbackVerified": false
+      },
+      {
+        "market": "CZ",
+        "timeZone": "Europe/Prague",
+        "gameNumber": 11,
+        "selection": "supplemental_exact_programme",
+        "puckLocal": "2026-12-29T19:00:00+01:00",
+        "localRights": {
+          "provider": "ČT sport Plus",
+          "status": "exact_public_provider_listings",
+          "source": "czDailyGuide",
+          "scope": "Česká televize corroborates these four fixture-specific online schedules. For Switzerland–Czechia, digital and linear windows differ."
+        },
+        "programme": {
+          "channel": "ČT sport Plus",
+          "startLocal": "2026-12-29T19:00:00+01:00",
+          "startUtc": "2026-12-29T18:00:00Z",
+          "mode": "exact_online_full_broadcast_listing",
+          "source": "czCzechSwiss",
+          "accessCommercialTerms": "Local package, replay and playback remain open.",
+          "alternateLinear": {
+            "provider": "ČT sport",
+            "listedStart": {
+              "local": "2026-12-29T19:15:00+01:00",
+              "utc": "2026-12-29T18:15:00Z"
+            },
+            "source": "czDailyGuide",
+            "note": "Linear schedule lists coverage 15 minutes after the scheduled puck time and digital full broadcast start."
+          }
+        },
+        "holds": [],
+        "playbackVerified": false
+      },
+      {
+        "market": "CZ",
+        "timeZone": "Europe/Prague",
+        "gameNumber": 12,
+        "selection": "supplemental_exact_programme",
+        "puckLocal": "2026-12-29T21:30:00+01:00",
+        "localRights": {
+          "provider": "ČT sport Plus",
+          "status": "exact_public_provider_listings",
+          "source": "czDailyGuide",
+          "scope": "Česká televize corroborates these four fixture-specific online schedules. For Switzerland–Czechia, digital and linear windows differ."
+        },
+        "programme": {
+          "channel": "ČT sport Plus",
+          "startLocal": "2026-12-29T21:30:00+01:00",
+          "startUtc": "2026-12-29T20:30:00Z",
+          "mode": "exact_online_broadcast_listing",
+          "source": "czFinlandUsa",
+          "accessCommercialTerms": "Local package, replay and playback remain open."
+        },
+        "holds": [],
+        "playbackVerified": false
+      },
+      {
+        "market": "CZ",
+        "timeZone": "Europe/Prague",
+        "gameNumber": 13,
+        "selection": "supplemental_exact_programme",
+        "puckLocal": "2026-12-30T00:00:00+01:00",
+        "localRights": {
+          "provider": "ČT sport Plus",
+          "status": "exact_public_provider_listings",
+          "source": "czDailyGuide",
+          "scope": "Česká televize corroborates these four fixture-specific online schedules. For Switzerland–Czechia, digital and linear windows differ."
+        },
+        "programme": {
+          "channel": "ČT sport Plus",
+          "startLocal": "2026-12-30T00:00:00+01:00",
+          "startUtc": "2026-12-29T23:00:00Z",
+          "mode": "exact_online_broadcast_listing",
+          "source": "czNorwayCanada",
+          "accessCommercialTerms": "Local package, replay and playback remain open."
+        },
+        "holds": [
+          "Dec29 TV guide includes overnight programme. Exact asset says Dec30 at 00:00 local."
+        ],
+        "playbackVerified": false
+      },
+      {
+        "market": "CZ",
+        "timeZone": "Europe/Prague",
+        "gameNumber": 17,
+        "selection": "supplemental_exact_programme",
+        "puckLocal": "2026-12-31T19:00:00+01:00",
+        "localRights": {
+          "provider": "Česká televize",
+          "status": "exact_public_provider_listings",
+          "source": "czDailyGuide",
+          "scope": "Česká televize corroborates these four fixture-specific online schedules. For Switzerland–Czechia, digital and linear windows differ."
+        },
+        "programme": {
+          "channel": "Česká televize",
+          "startLocal": "2026-12-31T19:00:00+01:00",
+          "startUtc": "2026-12-31T18:00:00Z",
+          "mode": "exact_online_catalogue_listing",
+          "source": "czLatviaSwiss",
+          "accessCommercialTerms": "Exact first-party online catalogue listing. Linear TV channel and local subscriber/replay state open."
+        },
+        "holds": [],
+        "playbackVerified": false
+      },
+      {
+        "market": "CH",
+        "timeZone": "Europe/Zurich",
+        "gameNumber": 17,
+        "selection": "hold_exact_first_party_programme",
+        "puckLocal": "2026-12-31T19:00:00+01:00",
+        "programme": null,
+        "playbackVerified": false,
+        "localRights": {
+          "provider": "IIHF.tv",
+          "status": "edition policy only",
+          "source": "streamTerms",
+          "scope": "Switzerland is outside the specific top-division blackout list. Exact Swiss access for this game remains open."
+        },
+        "holds": [
+          "Swiss federation confirms the puck time. Current local station, exact player, entitlement and playback remain open. The SRG rights release covers senior teams."
+        ],
+        "localFixtureSource": "chFederation",
+        "inapplicableRightsSource": "chSeniorScope"
+      }
+    ],
+    "productionEligible": false,
+    "playbackVerified": false,
+    "relatedPastCatalogue": [
+      {
+        "market": "NO",
+        "gameNumber": 7,
+        "publicEventId": "2074d13e-53f7-4b8d-b89c-4b3173078456",
+        "provider": "VGTV",
+        "source": "noSwissCatalogue",
+        "mode": "exact_catalogue_item",
+        "replayAvailability": "unverified",
+        "playbackVerified": false
+      }
+    ],
+    "canonicalJoinRefreshedAt": "2026-12-29T13:39:00Z",
+    "canonicalJoinNotes": "Current public WCH U20 rows cover Dec 29 and Dec 30. The December 31 fixtures remain open in the checked production league, which refreshes one UTC day ahead."
+  },
+  "latestPublicScheduleCheck": {
+    "source": "Scheduled API-Sports window and exact public tournament league",
+    "competitionProviderId": "hockey:153",
+    "localClockBasis": "Alberta time UTC−06:00",
+    "dates": [
+      {
+        "localDate": "2026-12-28",
+        "publicFixtures": 2,
+        "venueLinks": 2
+      },
+      {
+        "localDate": "2026-12-29",
+        "publicFixtures": 3,
+        "venueLinks": 3
+      }
+    ],
+    "limits": "December 30 and 31 sit beyond this provider window. Use the published IIHF schedule for later group games until public canonical IDs can be independently matched.",
+    "checkedApproxUtc": "2026-12-28T13:00Z"
+  },
+  "playoffViewingEvidence": {
+    "observedOn": "2026-12-30",
+    "productionEligible": false,
+    "playbackVerified": false,
+    "competitionSchedule": "schedule",
+    "competitionCrossCheck": "playoffIihfSchedule",
+    "clockBasis": {
+      "competition": "Published Alberta time UTC−06:00",
+      "broadcast": "Eastern Standard Time UTC−05:00",
+      "dateKey": "Venue-local competition day. Evening play can roll over on the UTC calendar."
+    },
+    "identifierBasis": "gameNumber and hostGameSummaryId identify Hockey Canada bracket slots. DIRECTV programmeId identifies the carrier episode. These are separate from any canonical fixture ID.",
+    "bracketRule": "Hockey Canada reserves QF4 and SF2 for Canada if it qualifies. Team pairings are pending. Gold and bronze bracket positions follow the two numbered semifinals.",
+    "sources": {
+      "caTsnPlayoffSchedule": "https://www.tsn.ca/hockey-canada/article/canadian-hockey-on-tsn-national-broadcast-schedule-2/",
+      "playoffIihfSchedule": "https://www.iihf.com/tournaments/2027/iihf-world-junior-championship-2027/games",
+      "fiElisaPlayoffs": "https://elisaviihde.fi/haku/tulevat?q=J%C3%A4%C3%A4kiekon%20nuorten%20MM",
+      "fiTv5Bronze": "https://www.telsu.fi/tiistai/viisi",
+      "fiWbdScheduleScope": "https://press.warnerbrosdiscovery.fi/post/nuorten-mm-kisat-kruunaavat-tv5-n-ja-hbo-maxin-joulu-tammikuun-j",
+      "deMagentaClock": "https://www.presseportal.de/pm/147981/6415020",
+      "caRdsEditionContext": "https://www.bellmedia.ca/advertising-sales/opportunities/iihf-world-junior-championship/",
+      "caRdsHostConfirmation": "https://www.hockeycanada.ca/fr-ca/news/roster-set-for-world-juniors-2027-wjc",
+      "caRdsProgrammeIndex": "https://mapletvguide.com/fr/emission/championnat-mondial-de-hockey-junior-de-l-iihf-2027/",
+      "caRdsQfLiveGuide": "https://mapletvguide.com/fr/chaine/rds-reseau-des-sports/saturday/",
+      "caRdsSfLiveGuide": "https://mapletvguide.com/fr/chaine/rds-reseau-des-sports/monday/",
+      "caRdsMedalLiveGuide": "https://mapletvguide.com/fr/chaine/rds-reseau-des-sports/tuesday/",
+      "caRdsQfDateGuide": "https://www.tvpassport.com/tv-listings/stations/rds-reseau-des-sports-hd/5582/2027-01-02",
+      "caRdsSfDateGuide": "https://www.tvpassport.com/tv-listings/stations/rds-reseau-des-sports-hd/5582/2027-01-04",
+      "caRdsMedalDateGuide": "https://www.tvpassport.com/tv-listings/stations/rds-reseau-des-sports-hd/5582/2027-01-05",
+      "caRdsInfoQfDateGuide": "https://www.tvpassport.com/tv-listings/stations/rds-info-hd/10849/2027-01-02",
+      "usDirectvNhlNetwork": "https://www.directv.com/guide/channels/NHL-Network-HD-ch215-028e8e6c-3ecd-4248-a436-1f3284a3f955",
+      "usDirectvChannelPackages": "https://www.directv.com/sports/nhl-hockey/",
+      "usDirectvSportsPack": "https://www.directv.com/support/article/000077270",
+      "caTsnWatch": "https://www.tsn.ca/live/schedule",
+      "czechGuide02": "https://www.ceskatelevize.cz/tv-program/02.01.2027/",
+      "czechGuide04": "https://www.ceskatelevize.cz/tv-program/04.01.2027/",
+      "czechGuide05": "https://www.ceskatelevize.cz/tv-program/05.01.2027/",
+      "czechGuide06": "https://www.ceskatelevize.cz/tv-program/06.01.2027/"
+    },
+    "territoryNotes": {
+      "FI": "The rights holder assigns Finland games, semifinals and medal games to TV5 and names Max for the full edition. Exact TV5 linear windows are recorded separately. A Finland quarterfinal slot join remains provisional pending the confirmed bracket.",
+      "DE": "Germany-only paid SportEurope listings are distinct from Telekom’s separate free MagentaSport routes. Unlabelled display clocks are retained without assigning a local time to the cards.",
+      "CA": "TSN national broadcast schedule supplies nine dated game windows. Three TSN evening programmes start 30 minutes before puck time. Two public Canadian guides list eight French RDS playoff windows, including the three corresponding evening windows at puck time. The guide joins use the unique puck clocks. The RDS relegation window and full-game playback remain open.",
+      "US": "NHL Network publishes eight live playoff windows. DIRECTV's public NHL Network carrier catalogue corroborates the same eight clocks and supplies native IDs. DIRECTV identifies channel 215 and published package options. The January 2 relegation game does not appear in NHL Network's published live list. Subscriber playback remains open.",
+      "GB": "IIHF.tv edition policy lists no UK blackout. No separately verified local programme link, playback or package.",
+      "NG": "IIHF.tv edition policy lists no Nigerian blackout. No separately verified local programme link, playback or package.",
+      "CZ": "ČT sport Plus lists four quarterfinals, both semifinals and bronze. ČT sport lists the gold final live and a morning game-only recording. Game numbers use the stage and their unique matching clock; teams remain TBD."
+    },
+    "slots": [
+      {
+        "gameNumber": 21,
+        "hostGameSummaryId": "5823",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5823",
+        "round": "relegation",
+        "ordinal": null,
+        "venue": "edmonton",
+        "bracketPositions": [
+          "5A",
+          "5B"
+        ],
+        "teams": null,
+        "scheduledLocal": "2027-01-02T10:00:00-06:00",
+        "scheduledUtc": "2027-01-02T16:00:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN4"
+            ],
+            "localFrom": "2027-01-02T11:00:00-05:00",
+            "programmeStartUtc": "2027-01-02T16:00:00Z",
+            "offsetFromPuckTimeMinutes": 0,
+            "programmeId": null
+          },
+          "US": null
+        }
+      },
+      {
+        "gameNumber": 22,
+        "hostGameSummaryId": "5824",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5824",
+        "round": "quarterfinal",
+        "ordinal": 1,
+        "venue": "redDeer",
+        "bracketPositions": null,
+        "teams": null,
+        "scheduledLocal": "2027-01-02T12:00:00-06:00",
+        "scheduledUtc": "2027-01-02T18:00:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN1",
+              "TSN5"
+            ],
+            "localFrom": "2027-01-02T13:00:00-05:00",
+            "programmeStartUtc": "2027-01-02T18:00:00Z",
+            "offsetFromPuckTimeMinutes": 0,
+            "programmeId": null
+          },
+          "US": {
+            "source": "usSchedule",
+            "network": "NHL Network",
+            "localFrom": "2027-01-02T13:00:00-05:00",
+            "programmeStartUtc": "2027-01-02T18:00:00Z",
+            "carrier": {
+              "provider": "DIRECTV",
+              "programmeId": "EP066952280025",
+              "programmeEndUtc": "2027-01-02T20:30:00Z",
+              "catalogueUrl": "https://www.directv.com/guide/SPORT/2027-IIHF-World-Junior-Championship-Quarterfinal-Teams-TBA-318ae92b-156c-e87b-8743-a8a12f8d4c03"
+            }
+          },
+          "CZ": {
+            "live": {
+              "provider": "ČT sport Plus",
+              "mode": "listed_live_online",
+              "programmeId": "227471291161301",
+              "programmeUrl": "https://www.ceskatelevize.cz/porady/17976092461-ms-v-lednim-hokeji-u20-muzu-2027-kanada/227471291161301/",
+              "source": "czechGuide02",
+              "startLocal": "2027-01-02T19:00:00+01:00",
+              "startUtc": "2027-01-02T18:00:00Z",
+              "zone": "Europe/Prague",
+              "durationMinutes": 195,
+              "playbackVerified": false
+            }
+          }
+        }
+      },
+      {
+        "gameNumber": 23,
+        "hostGameSummaryId": "5825",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5825",
+        "round": "quarterfinal",
+        "ordinal": 2,
+        "venue": "edmonton",
+        "bracketPositions": null,
+        "teams": null,
+        "scheduledLocal": "2027-01-02T14:30:00-06:00",
+        "scheduledUtc": "2027-01-02T20:30:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN4",
+              "TSN5"
+            ],
+            "localFrom": "2027-01-02T15:30:00-05:00",
+            "programmeStartUtc": "2027-01-02T20:30:00Z",
+            "offsetFromPuckTimeMinutes": 0,
+            "programmeId": null
+          },
+          "US": {
+            "source": "usSchedule",
+            "network": "NHL Network",
+            "localFrom": "2027-01-02T15:30:00-05:00",
+            "programmeStartUtc": "2027-01-02T20:30:00Z",
+            "carrier": {
+              "provider": "DIRECTV",
+              "programmeId": "EP066952280026",
+              "programmeEndUtc": "2027-01-02T23:00:00Z",
+              "catalogueUrl": "https://www.directv.com/guide/SPORT/2027-IIHF-World-Junior-Championship-Quarterfinal-Teams-TBA-ad720aa6-fdba-a5fd-d7d7-8aecad9b63fc"
+            }
+          },
+          "CZ": {
+            "live": {
+              "provider": "ČT sport Plus",
+              "mode": "listed_live_online",
+              "programmeId": "227471291161306",
+              "programmeUrl": "https://www.ceskatelevize.cz/porady/17976092461-ms-v-lednim-hokeji-u20-muzu-2027-kanada/227471291161306/",
+              "source": "czechGuide02",
+              "startLocal": "2027-01-02T21:30:00+01:00",
+              "startUtc": "2027-01-02T20:30:00Z",
+              "zone": "Europe/Prague",
+              "durationMinutes": 195,
+              "playbackVerified": false
+            }
+          }
+        }
+      },
+      {
+        "gameNumber": 24,
+        "hostGameSummaryId": "5826",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5826",
+        "round": "quarterfinal",
+        "ordinal": 3,
+        "venue": "redDeer",
+        "bracketPositions": null,
+        "teams": null,
+        "scheduledLocal": "2027-01-02T17:00:00-06:00",
+        "scheduledUtc": "2027-01-02T23:00:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN1",
+              "TSN5"
+            ],
+            "localFrom": "2027-01-02T18:00:00-05:00",
+            "programmeStartUtc": "2027-01-02T23:00:00Z",
+            "offsetFromPuckTimeMinutes": 0,
+            "programmeId": null
+          },
+          "US": {
+            "source": "usSchedule",
+            "network": "NHL Network",
+            "localFrom": "2027-01-02T18:00:00-05:00",
+            "programmeStartUtc": "2027-01-02T23:00:00Z",
+            "carrier": {
+              "provider": "DIRECTV",
+              "programmeId": "EP066952280027",
+              "programmeEndUtc": "2027-01-03T01:30:00Z",
+              "catalogueUrl": "https://www.directv.com/guide/SPORT/2027-IIHF-World-Junior-Championship-Quarterfinal-Teams-TBA-9976fdd1-a415-a395-8db0-abcf2e7a011b"
+            }
+          },
+          "CZ": {
+            "live": {
+              "provider": "ČT sport Plus",
+              "mode": "listed_live_online",
+              "programmeId": "227471291161307",
+              "programmeUrl": "https://www.ceskatelevize.cz/porady/17976092461-ms-v-lednim-hokeji-u20-muzu-2027-kanada/227471291161307/",
+              "source": "czechGuide02",
+              "startLocal": "2027-01-03T00:00:00+01:00",
+              "startUtc": "2027-01-02T23:00:00Z",
+              "zone": "Europe/Prague",
+              "durationMinutes": 195,
+              "playbackVerified": false
+            }
+          }
+        }
+      },
+      {
+        "gameNumber": 25,
+        "hostGameSummaryId": "5827",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5827",
+        "round": "quarterfinal",
+        "ordinal": 4,
+        "venue": "edmonton",
+        "bracketPositions": null,
+        "teams": null,
+        "scheduledLocal": "2027-01-02T19:30:00-06:00",
+        "scheduledUtc": "2027-01-03T01:30:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN1",
+              "TSN4",
+              "TSN5"
+            ],
+            "localFrom": "2027-01-02T20:00:00-05:00",
+            "programmeStartUtc": "2027-01-03T01:00:00Z",
+            "offsetFromPuckTimeMinutes": -30,
+            "programmeId": null
+          },
+          "US": {
+            "source": "usSchedule",
+            "network": "NHL Network",
+            "localFrom": "2027-01-02T20:30:00-05:00",
+            "programmeStartUtc": "2027-01-03T01:30:00Z",
+            "carrier": {
+              "provider": "DIRECTV",
+              "programmeId": "EP066952280028",
+              "programmeEndUtc": "2027-01-03T04:00:00Z",
+              "catalogueUrl": "https://www.directv.com/guide/SPORT/2027-IIHF-World-Junior-Championship-Quarterfinal-Teams-TBA-fce2fd5f-b659-4157-428d-a8d094696dad"
+            }
+          },
+          "CZ": {
+            "live": {
+              "provider": "ČT sport Plus",
+              "mode": "listed_live_online",
+              "programmeId": "227471291161308",
+              "programmeUrl": "https://www.ceskatelevize.cz/porady/17976092461-ms-v-lednim-hokeji-u20-muzu-2027-kanada/227471291161308/",
+              "source": "czechGuide02",
+              "startLocal": "2027-01-03T02:30:00+01:00",
+              "startUtc": "2027-01-03T01:30:00Z",
+              "zone": "Europe/Prague",
+              "durationMinutes": 195,
+              "playbackVerified": false
+            }
+          }
+        }
+      },
+      {
+        "gameNumber": 26,
+        "hostGameSummaryId": "5828",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5828",
+        "round": "semifinal",
+        "ordinal": 1,
+        "venue": "edmonton",
+        "bracketPositions": null,
+        "teams": null,
+        "scheduledLocal": "2027-01-04T15:30:00-06:00",
+        "scheduledUtc": "2027-01-04T21:30:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN1",
+              "TSN3",
+              "TSN4"
+            ],
+            "localFrom": "2027-01-04T16:30:00-05:00",
+            "programmeStartUtc": "2027-01-04T21:30:00Z",
+            "offsetFromPuckTimeMinutes": 0,
+            "programmeId": null
+          },
+          "US": {
+            "source": "usSchedule",
+            "network": "NHL Network",
+            "localFrom": "2027-01-04T16:30:00-05:00",
+            "programmeStartUtc": "2027-01-04T21:30:00Z",
+            "carrier": {
+              "provider": "DIRECTV",
+              "programmeId": "EP066952280029",
+              "programmeEndUtc": "2027-01-05T00:00:00Z",
+              "catalogueUrl": "https://www.directv.com/guide/SPORT/2027-IIHF-World-Junior-Championship-Semifinal-Teams-TBA-263e7b3e-27d2-6d13-20a1-529cd3077076"
+            }
+          },
+          "CZ": {
+            "live": {
+              "provider": "ČT sport Plus",
+              "mode": "listed_live_online",
+              "programmeId": "227471291161302",
+              "programmeUrl": "https://www.ceskatelevize.cz/porady/17976092461-ms-v-lednim-hokeji-u20-muzu-2027-kanada/227471291161302/",
+              "source": "czechGuide04",
+              "startLocal": "2027-01-04T22:30:00+01:00",
+              "startUtc": "2027-01-04T21:30:00Z",
+              "zone": "Europe/Prague",
+              "durationMinutes": 195,
+              "playbackVerified": false
+            }
+          }
+        }
+      },
+      {
+        "gameNumber": 27,
+        "hostGameSummaryId": "5829",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5829",
+        "round": "semifinal",
+        "ordinal": 2,
+        "venue": "edmonton",
+        "bracketPositions": null,
+        "teams": null,
+        "scheduledLocal": "2027-01-04T19:30:00-06:00",
+        "scheduledUtc": "2027-01-05T01:30:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN1",
+              "TSN3",
+              "TSN4"
+            ],
+            "localFrom": "2027-01-04T20:00:00-05:00",
+            "programmeStartUtc": "2027-01-05T01:00:00Z",
+            "offsetFromPuckTimeMinutes": -30,
+            "programmeId": null
+          },
+          "US": {
+            "source": "usSchedule",
+            "network": "NHL Network",
+            "localFrom": "2027-01-04T20:30:00-05:00",
+            "programmeStartUtc": "2027-01-05T01:30:00Z",
+            "carrier": {
+              "provider": "DIRECTV",
+              "programmeId": "EP066952280030",
+              "programmeEndUtc": "2027-01-05T04:00:00Z",
+              "catalogueUrl": "https://www.directv.com/guide/SPORT/2027-IIHF-World-Junior-Championship-Semifinal-Teams-TBA-420c2ddc-bfa7-da2b-c926-611cbc851f0d"
+            }
+          },
+          "CZ": {
+            "live": {
+              "provider": "ČT sport Plus",
+              "mode": "listed_live_online",
+              "programmeId": "227471291161303",
+              "programmeUrl": "https://www.ceskatelevize.cz/porady/17976092461-ms-v-lednim-hokeji-u20-muzu-2027-kanada/227471291161303/",
+              "source": "czechGuide04",
+              "startLocal": "2027-01-05T02:30:00+01:00",
+              "startUtc": "2027-01-05T01:30:00Z",
+              "zone": "Europe/Prague",
+              "durationMinutes": 195,
+              "playbackVerified": false
+            }
+          }
+        }
+      },
+      {
+        "gameNumber": 28,
+        "hostGameSummaryId": "5830",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5830",
+        "round": "bronze medal",
+        "ordinal": null,
+        "venue": "edmonton",
+        "bracketPositions": [
+          "L26",
+          "L27"
+        ],
+        "teams": null,
+        "scheduledLocal": "2027-01-05T15:30:00-06:00",
+        "scheduledUtc": "2027-01-05T21:30:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN1",
+              "TSN4",
+              "TSN5"
+            ],
+            "localFrom": "2027-01-05T16:30:00-05:00",
+            "programmeStartUtc": "2027-01-05T21:30:00Z",
+            "offsetFromPuckTimeMinutes": 0,
+            "programmeId": null
+          },
+          "US": {
+            "source": "usSchedule",
+            "network": "NHL Network",
+            "localFrom": "2027-01-05T16:30:00-05:00",
+            "programmeStartUtc": "2027-01-05T21:30:00Z",
+            "carrier": {
+              "provider": "DIRECTV",
+              "programmeId": "EP066952280031",
+              "programmeEndUtc": "2027-01-06T00:00:00Z",
+              "catalogueUrl": "https://www.directv.com/guide/SPORT/2027-IIHF-World-Junior-Championship-Bronze-Medal-Match-Teams-TBA-697eacbc-a894-c5ef-c067-ea185800f026"
+            }
+          },
+          "CZ": {
+            "live": {
+              "provider": "ČT sport Plus",
+              "mode": "listed_live_online",
+              "programmeId": "227471291161304",
+              "programmeUrl": "https://www.ceskatelevize.cz/porady/17976092461-ms-v-lednim-hokeji-u20-muzu-2027-kanada/227471291161304/",
+              "source": "czechGuide05",
+              "startLocal": "2027-01-05T22:30:00+01:00",
+              "startUtc": "2027-01-05T21:30:00Z",
+              "zone": "Europe/Prague",
+              "durationMinutes": 195,
+              "playbackVerified": false
+            }
+          }
+        }
+      },
+      {
+        "gameNumber": 29,
+        "hostGameSummaryId": "5831",
+        "hostGameSummaryUrl": "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/game-summary/5831",
+        "round": "gold medal",
+        "ordinal": null,
+        "venue": "edmonton",
+        "bracketPositions": [
+          "W26",
+          "W27"
+        ],
+        "teams": null,
+        "scheduledLocal": "2027-01-05T19:30:00-06:00",
+        "scheduledUtc": "2027-01-06T01:30:00Z",
+        "actualStartUtc": null,
+        "programmes": {
+          "CA": {
+            "source": "caTsnPlayoffSchedule",
+            "networks": [
+              "TSN1",
+              "TSN4"
+            ],
+            "localFrom": "2027-01-05T20:00:00-05:00",
+            "programmeStartUtc": "2027-01-06T01:00:00Z",
+            "offsetFromPuckTimeMinutes": -30,
+            "programmeId": null
+          },
+          "US": {
+            "source": "usSchedule",
+            "network": "NHL Network",
+            "localFrom": "2027-01-05T20:30:00-05:00",
+            "programmeStartUtc": "2027-01-06T01:30:00Z",
+            "carrier": {
+              "provider": "DIRECTV",
+              "programmeId": "EP066952280032",
+              "programmeEndUtc": "2027-01-06T04:30:00Z",
+              "catalogueUrl": "https://www.directv.com/guide/SPORT/2027-IIHF-World-Junior-Championship-Gold-Medal-Match-Teams-TBA-da9ba8f2-184b-f6bf-4f78-757cbef75f53"
+            }
+          },
+          "CZ": {
+            "live": {
+              "provider": "ČT sport",
+              "mode": "listed_live_linear",
+              "programmeId": "227471291161305",
+              "programmeUrl": "https://www.ceskatelevize.cz/porady/17976092461-ms-v-lednim-hokeji-u20-muzu-2027-kanada/227471291161305/",
+              "source": "czechGuide05",
+              "startLocal": "2027-01-06T02:30:00+01:00",
+              "startUtc": "2027-01-06T01:30:00Z",
+              "zone": "Europe/Prague",
+              "durationMinutes": 190,
+              "playbackVerified": false
+            },
+            "recording": {
+              "provider": "ČT sport",
+              "mode": "listed_game_only_recording",
+              "programmeId": "227471291162802",
+              "programmeUrl": "https://www.ceskatelevize.cz/porady/17976092461-ms-v-lednim-hokeji-u20-muzu-2027-kanada/227471291162802/",
+              "source": "czechGuide06",
+              "startLocal": "2027-01-06T10:10:00+01:00",
+              "startUtc": "2027-01-06T09:10:00Z",
+              "zone": "Europe/Prague",
+              "durationMinutes": 115,
+              "playbackVerified": false
+            }
+          }
+        }
+      }
+    ],
+    "platformFollowup": {
+      "canadaFrench": {
+        "provider": "RDS",
+        "spokenLanguage": "fr",
+        "territory": [
+          "CA"
+        ],
+        "timeZone": "America/Toronto",
+        "rightsSource": "caRdsHostConfirmation",
+        "programmeIndexSource": "caRdsProgrammeIndex",
+        "mode": "listed_live_linear",
+        "joinStatus": "provisional_by_unique_start_clock",
+        "scope": "Generic tournament entries matched by unique puck time and venue where listed. The RDS Info simulcast is one additional feed for QF3. The 16:00 ET QF2 guide segment belongs to the same game. Weekday guide links roll forward. TV Passport URLs preserve the dates.",
+        "nextCheck": "After the bracket is published, recheck named RDS entries and the January 2 relegation listing. Subscriber playback and event-specific player URLs remain open.",
+        "playbackVerified": false,
+        "programmes": [
+          {
+            "gameNumber": 22,
+            "networks": [
+              "RDS"
+            ],
+            "source": "caRdsQfLiveGuide",
+            "corroboratingSource": "caRdsQfDateGuide",
+            "programmeLocal": "2027-01-02T13:00:00-05:00",
+            "programmeUtc": "2027-01-02T18:00:00Z",
+            "programmeId": null
+          },
+          {
+            "gameNumber": 23,
+            "networks": [
+              "RDS"
+            ],
+            "source": "caRdsQfLiveGuide",
+            "corroboratingSource": "caRdsQfDateGuide",
+            "programmeLocal": "2027-01-02T15:30:00-05:00",
+            "programmeUtc": "2027-01-02T20:30:00Z",
+            "programmeId": null
+          },
+          {
+            "gameNumber": 24,
+            "networks": [
+              "RDS",
+              "RDS Info"
+            ],
+            "source": "caRdsQfLiveGuide",
+            "corroboratingSource": "caRdsQfDateGuide",
+            "programmeLocal": "2027-01-02T18:00:00-05:00",
+            "programmeUtc": "2027-01-02T23:00:00Z",
+            "programmeId": null,
+            "alternateNetworkSource": "caRdsInfoQfDateGuide"
+          },
+          {
+            "gameNumber": 25,
+            "networks": [
+              "RDS"
+            ],
+            "source": "caRdsQfLiveGuide",
+            "corroboratingSource": "caRdsQfDateGuide",
+            "programmeLocal": "2027-01-02T20:30:00-05:00",
+            "programmeUtc": "2027-01-03T01:30:00Z",
+            "programmeId": null
+          },
+          {
+            "gameNumber": 26,
+            "networks": [
+              "RDS"
+            ],
+            "source": "caRdsSfLiveGuide",
+            "corroboratingSource": "caRdsSfDateGuide",
+            "programmeLocal": "2027-01-04T16:30:00-05:00",
+            "programmeUtc": "2027-01-04T21:30:00Z",
+            "programmeId": null
+          },
+          {
+            "gameNumber": 27,
+            "networks": [
+              "RDS"
+            ],
+            "source": "caRdsSfLiveGuide",
+            "corroboratingSource": "caRdsSfDateGuide",
+            "programmeLocal": "2027-01-04T20:30:00-05:00",
+            "programmeUtc": "2027-01-05T01:30:00Z",
+            "programmeId": null
+          },
+          {
+            "gameNumber": 28,
+            "networks": [
+              "RDS"
+            ],
+            "source": "caRdsMedalLiveGuide",
+            "corroboratingSource": "caRdsMedalDateGuide",
+            "programmeLocal": "2027-01-05T16:30:00-05:00",
+            "programmeUtc": "2027-01-05T21:30:00Z",
+            "programmeId": null
+          },
+          {
+            "gameNumber": 29,
+            "networks": [
+              "RDS"
+            ],
+            "source": "caRdsMedalLiveGuide",
+            "corroboratingSource": "caRdsMedalDateGuide",
+            "programmeLocal": "2027-01-05T20:30:00-05:00",
+            "programmeUtc": "2027-01-06T01:30:00Z",
+            "programmeId": null
+          }
+        ]
+      },
+      "unitedStatesCarrier": {
+        "provider": "DIRECTV",
+        "territory": [
+          "US"
+        ],
+        "network": "NHL Network",
+        "channelNumber": "215",
+        "catalogueSource": "usDirectvNhlNetwork",
+        "packagesSource": "usDirectvChannelPackages",
+        "addOnSource": "usDirectvSportsPack",
+        "includedOptions": [
+          "MySports Genre Pack",
+          "Ultimate Signature",
+          "Premier Signature"
+        ],
+        "addOn": "Sports Pack",
+        "scope": "Published channel availability with a compatible US plan. Sports Pack is available on satellite and streaming Signature packages. Local subscriber entitlement and full-game playback remain open.",
+        "playbackVerified": false
+      },
+      "guestCatalogueReview": {
+        "editionCatalogue": "https://iihf.tv/pages/u9VLw1ZDxh",
+        "territoryTerms": "https://iihftv.helpscoutdocs.com/article/179-territory-terms",
+        "category": "2027 World Juniors top division",
+        "visibleThreeMinuteHighlights": 10,
+        "visibleCondensedGames": 10,
+        "fullGameCardsObservedFromResearchConnection": 0,
+        "scope": "The logged-out catalogue from the research connection showed short and condensed videos. The 2027 edition policy excludes nine named countries. Great Britain and Nigeria are outside that exclusion list. In-country full-game catalogue, price, availability and player URLs remain open.",
+        "knownBlackouts": [
+          "CA",
+          "CZ",
+          "FI",
+          "DE",
+          "LV",
+          "NO",
+          "SK",
+          "SE",
+          "US"
+        ]
+      },
+      "sweden": {
+        "provider": "SVT Play",
+        "scope": "Sweden-only playoff catalogue cards. Team names are pending, and programme clocks may change after group play.",
+        "spokenLanguage": "sv",
+        "territory": [
+          "SE"
+        ],
+        "federationSource": "https://www.swehockey.se/toppnyheter/saa-foeljer-du-juniorkronorna-i-jakten-paa-nytt-guld/",
+        "alternatives": {
+          "provider": "Expressen Livesport",
+          "scope": "Swedish federation reports all 29 games. Exact programme card remains open.",
+          "url": "https://livesport.expressen.se/sv"
+        },
+        "offers": [
+          {
+            "stage": "quarterfinal",
+            "alignedGameNumber": 25,
+            "joinStatus": "provisional_by_current_clock",
+            "localFrom": "2027-01-03T02:30:00+01:00",
+            "programmeId": "eb33xx1",
+            "programmeUtc": "2027-01-03T01:30:00Z",
+            "url": "https://www.svtplay.se/video/eb33xx1/ishockey-junior-vm/kvartsfinal",
+            "minutesBeforeScheduledPuck": 0
+          },
+          {
+            "stage": "semifinal",
+            "alignedGameNumber": 26,
+            "joinStatus": "provisional_by_current_clock",
+            "localFrom": "2027-01-04T22:30:00+01:00",
+            "programmeId": "8orrxxw",
+            "programmeUtc": "2027-01-04T21:30:00Z",
+            "url": "https://www.svtplay.se/video/8orrxxw/ishockey-junior-vm/semifinal",
+            "minutesBeforeScheduledPuck": 0
+          },
+          {
+            "stage": "bronze medal",
+            "alignedGameNumber": 28,
+            "joinStatus": "exact_named_stage",
+            "localFrom": "2027-01-05T22:30:00+01:00",
+            "programmeId": "j1qqMMQ",
+            "programmeUtc": "2027-01-05T21:30:00Z",
+            "url": "https://www.svtplay.se/video/j1qqMMQ/ishockey-junior-vm/bronsmatch",
+            "minutesBeforeScheduledPuck": 0
+          },
+          {
+            "stage": "gold medal",
+            "alignedGameNumber": 29,
+            "joinStatus": "exact_named_stage",
+            "localFrom": "2027-01-06T02:15:00+01:00",
+            "programmeId": "j7dxZ4E",
+            "programmeUtc": "2027-01-06T01:15:00Z",
+            "url": "https://www.svtplay.se/video/j7dxZ4E/ishockey-junior-vm/final",
+            "minutesBeforeScheduledPuck": 15
+          }
+        ]
+      },
+      "finland": {
+        "provider": "TV5 via Elisa Viihde",
+        "timeZone": "Europe/Helsinki",
+        "source": "fiElisaPlayoffs",
+        "rightsSource": "fiWbdScheduleScope",
+        "scope": "Local TV5 programme windows. Dates follow Finnish time. Subscriber playback and a Max-specific programme card are open.",
+        "programmes": [
+          {"gameNumber": 23, "joinStatus": "pending_bracket_confirmation", "programmeId": "49979517", "programmeLocal": "2027-01-02T22:30:00+02:00", "programmeUtc": "2027-01-02T20:30:00Z", "endsLocal": "2027-01-03T01:00:00+02:00"},
+          {"gameNumber": 26, "programmeId": "49991820", "programmeLocal": "2027-01-04T23:30:00+02:00", "programmeUtc": "2027-01-04T21:30:00Z", "endsLocal": "2027-01-05T02:00:00+02:00"},
+          {"gameNumber": 27, "programmeId": "49996373", "programmeLocal": "2027-01-05T03:30:00+02:00", "programmeUtc": "2027-01-05T01:30:00Z", "endsLocal": "2027-01-05T06:00:00+02:00"},
+          {"gameNumber": 28, "programmeId": "49996429", "programmeLocal": "2027-01-05T23:30:00+02:00", "programmeUtc": "2027-01-05T21:30:00Z", "endsLocal": "2027-01-06T02:00:00+02:00", "corroboratingSource": "fiTv5Bronze", "note": "The dated TV5 guide explicitly specifies Edmonton. Hold the stale Göteborg and matchup text in the carrier catalogue."},
+          {"gameNumber": 29, "programmeId": "50001034", "programmeLocal": "2027-01-06T03:30:00+02:00", "programmeUtc": "2027-01-06T01:30:00Z", "endsLocal": "2027-01-06T06:00:00+02:00"}
+        ]
+      },
+      "germany": {
+        "provider": "SportEurope catalogue tagged MagentaSport",
+        "scope": "Dated German-language catalogue, tournament and bracket ordinal. The offer itself is paid and guest playback remains unverified. Telekom’s separate free MagentaSport policy cannot be applied to these cards.",
+        "territoryEvidence": "The newer catalogue cards explicitly say Germany-only. Actual in-market entitlement and playback remain open.",
+        "rounds": [
+          {
+            "ord": 1,
+            "gameNumber": 22,
+            "displayedAt": "2027-01-02 18:00",
+            "url": "https://sporteurope.tv/u20-eishockey-wm-2027/xxx-vs-yyy-magentasport-2"
+          },
+          {
+            "ord": 2,
+            "gameNumber": 23,
+            "displayedAt": "2027-01-02 20:30",
+            "url": "https://sporteurope.tv/u20-eishockey-wm-2027/xxx-vs-yyy-magentasport-0"
+          },
+          {
+            "ord": 3,
+            "gameNumber": 24,
+            "displayedAt": "2027-01-02 23:00",
+            "url": "https://sporteurope.tv/u20-eishockey-wm-2027/xxx-vs-yyy-magentasport-3"
+          },
+          {
+            "gameNumber": 25,
+            "stage": "QF4",
+            "displayedAt": "2027-01-03 01:30",
+            "url": "https://sporteurope.tv/u20-eishockey-wm-2027/xxx-vs-yyy-magentasport-1"
+          },
+          {
+            "gameNumber": 26,
+            "stage": "SF1",
+            "displayedAt": "2027-01-04 21:30",
+            "url": "https://sporteurope.tv/u20-eishockey-wm-2027/xxx-vs-yyy-magentasport-4"
+          },
+          {
+            "gameNumber": 27,
+            "stage": "SF2",
+            "displayedAt": "2027-01-05 01:30",
+            "url": "https://sporteurope.tv/u20-eishockey-wm-2027/xxx-vs-yyy-magentasport-5"
+          },
+          {
+            "gameNumber": 28,
+            "stage": "bronze",
+            "displayedAt": "2027-01-05 21:30",
+            "url": "https://sporteurope.tv/u20-eishockey-wm-2027/xxx-vs-yyy-magentasport-6"
+          },
+          {
+            "gameNumber": 29,
+            "stage": "gold",
+            "displayedAt": "2027-01-06 01:30",
+            "url": "https://sporteurope.tv/u20-eishockey-wm-2027/xxx-vs-yyy-magentasport-7"
+          }
+        ],
+        "clockBasis": "The displayed time zone is unverified. Retain official fixture times and do not convert these programme clocks.",
+        "access": "The catalogue shows pay-per-view from EUR 6.90, subject to actual location and current purchase terms."
+      }
+    }
+  }
+}

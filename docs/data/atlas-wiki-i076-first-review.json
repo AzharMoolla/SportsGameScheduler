@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I076",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:32:55.510Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "isu": "https://isu-skating.com/en/news/save-the-dates-isu-unveils-202627-season-calendar/",
+    "fig": "https://www.isu-skating.com/en/figure-skating/news/figure-skating-everything-you-need-to-know/",
+    "usf": "https://members.usfsaonline.org/skate/skating-opportunities/theatre-on-ice",
+    "iihf": "https://www.iihf.com/",
+    "marathon": "https://knsb.nl/nieuws/van-amsterdam-tot-lule%C3%A5-de-marathonkalender-is-bekend/",
+    "tour": "https://visitsweden.com/what-to-do/nature-outdoors/winter-activities/ice-skating-sweden/",
+    "ws": "https://www.worldskate.org/",
+    "inline": "https://www.worldskate.org/inline-freestyle/about/regulations.html",
+    "alpine": "https://www.worldskate.org/inline-slalom/about/regulations.html",
+    "derby": "https://wftda.com/tournament-central-2026/",
+    "usars": "https://www.usarollersports.org/usars-resources/about-us"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-c421e0b5745edc3b",
+      "sourceLabel": "Ice skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1751"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "isu"
+      ],
+      "note": "The surface-based umbrella contains multiple ISU disciplines and recreational contexts.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3314484620cda5f2",
+      "sourceLabel": "Freeskating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1753"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "split_required",
+      "evidenceIds": [
+        "fig",
+        "ws"
+      ],
+      "note": "The term can identify a figure competition phase or a roller skating format. Resolve by context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c9a25e8a807bb8c7",
+      "sourceLabel": "Ice dancing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1754",
+        "WIKI-OCC-2238"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0506"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fig"
+      ],
+      "note": "ISU identifies ice dance independently of pairs and singles.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-109bdaf9f8bfb5c8",
+      "sourceLabel": "Single skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1755",
+        "WIKI-OCC-2241"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fig"
+      ],
+      "note": "ISU identifies distinct singles competition scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9acb81add9250840",
+      "sourceLabel": "Pair skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1756",
+        "WIKI-OCC-2240"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "fig"
+      ],
+      "note": "ISU identifies pairs separately from ice dance.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9f82b01e53ea47c7",
+      "sourceLabel": "Synchronized skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1757",
+        "WIKI-OCC-2242"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0507"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "isu"
+      ],
+      "note": "ISU publishes separate championship and calendar entries for synchronized skating.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-597c02cb50ec44e8",
+      "sourceLabel": "Four skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1758",
+        "WIKI-OCC-2237"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "fig"
+      ],
+      "note": "The current ISU reference supplies nearby figure disciplines. Governing historical and competition scope for fours remains open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e3964bf99eaf9930",
+      "sourceLabel": "Ice theatre",
+      "sourceOccurrences": [
+        "WIKI-OCC-1759",
+        "WIKI-OCC-2239"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "usf"
+      ],
+      "note": "U.S. Figure Skating documents Theatre on Ice as an organized form with event context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8deae3bb29fc33e2",
+      "sourceLabel": "Hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-1760"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "iihf"
+      ],
+      "note": "The ice skating heading points toward ice hockey. Retain the existing route comparison and avoid merging field or roller hockey.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ae3760007619038c",
+      "sourceLabel": "Ice skating marathon",
+      "sourceOccurrences": [
+        "WIKI-OCC-1768"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "marathon"
+      ],
+      "note": "KNSB publishes a marathon season calendar. Separate timed competitions from recreational tours.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-91acd03278d78862",
+      "sourceLabel": "Long-track speed skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1769",
+        "WIKI-OCC-2264"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "isu"
+      ],
+      "note": "ISU gives long-track speed skating a calendar separate from short track.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2f99beaeaf650492",
+      "sourceLabel": "Short-track speed skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1770",
+        "WIKI-OCC-2265"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "isu"
+      ],
+      "note": "ISU gives short track separate events and championships.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2675975550194e33",
+      "sourceLabel": "Tour skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1771"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "tour"
+      ],
+      "note": "Swedish tourism authority documents Nordic skating as a recreation lead. Individual timed events require separate evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7f7ad81142cace4e",
+      "sourceLabel": "Roller sports",
+      "sourceOccurrences": [
+        "WIKI-OCC-1772",
+        "WIKI-OCC-2492"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "ws"
+      ],
+      "note": "World Skate groups multiple discipline identities under roller sports.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-25879ef71766d79f",
+      "sourceLabel": "Roller skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1774"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "ws"
+      ],
+      "note": "The broad activity term covers distinct equipment and competition styles.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-06dd53c362178c8f",
+      "sourceLabel": "Artistic roller skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1775"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0443"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ws"
+      ],
+      "note": "World Skate recognizes artistic roller skating as a discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-89826affe89d1387",
+      "sourceLabel": "Inline skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1776"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "ws"
+      ],
+      "note": "Multiple events use inline equipment. Preserve the umbrella relationship.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b8fed80fd49cf354",
+      "sourceLabel": "Aggressive inline skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1777"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "ws"
+      ],
+      "note": "World Skate roller freestyle is a governing lead. Confirm format-level naming at contest review.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ff5238cdc949c32e",
+      "sourceLabel": "Vert skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1778"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "split_required",
+      "evidenceIds": [
+        "ws"
+      ],
+      "note": "The vert term can describe competitions with different equipment. Preserve separate inline and skateboard references.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-159e82acef80ad49",
+      "sourceLabel": "Freestyle slalom skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1779"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "inline"
+      ],
+      "note": "World Skate inline freestyle rules supply competition scope. Keep separate from inline alpine.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-fbd3377de3731cd2",
+      "sourceLabel": "Inline slalom/Alpine skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1780"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "alpine"
+      ],
+      "note": "World Skate governs inline slalom with dedicated seasonal competition rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-61295b23d6fcf433",
+      "sourceLabel": "Inline figure skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1781"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "ws"
+      ],
+      "note": "World Skate artistic competition supplies the discipline parent for inline divisions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d0943a68bbf51552",
+      "sourceLabel": "Quad",
+      "sourceOccurrences": [
+        "WIKI-OCC-1786"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "usars",
+        "ws"
+      ],
+      "note": "The label refers to an equipment configuration across multiple disciplines.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-35b11ffaff29a9c0",
+      "sourceLabel": "Jam skating",
+      "sourceOccurrences": [
+        "WIKI-OCC-1787"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "usars"
+      ],
+      "note": "National roller sports governance supplies a context lead. Direct contest sources for jam skating remain open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-682516e5199ac371",
+      "sourceLabel": "Roller derby",
+      "sourceOccurrences": [
+        "WIKI-OCC-1789",
+        "WIKI-OCC-2479"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0446"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "derby"
+      ],
+      "note": "WFTDA publishes named scheduled tournaments. Region and ruleset remain explicit.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

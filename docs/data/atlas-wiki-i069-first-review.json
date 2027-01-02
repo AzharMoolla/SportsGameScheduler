@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I069",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:27:29.021Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "iaru": "https://www.iaru-r1.org/wp-content/uploads/2026/11/2.-ARDF-RULES-PART-B-2026.pdf",
+    "iof": "https://orienteering.sport/iof/governance-and-organisation/",
+    "au": "https://orienteering.net.au/types-of-orienteering/canoe-orienteering/",
+    "motorsport": "https://streetcarmotorsportuk.com/rallying/",
+    "geo": "https://www.geocaching.com/blog/2018/03/what-is-geocaching/",
+    "hash": "https://geohashing.site/geohashing/Main_Page",
+    "letter": "https://www.atlasquest.com/about/wiki/browse.php?catId=3",
+    "nacmo": "https://www.nacmo.org/",
+    "rogaining": "https://new.rogaining.org/attachments/article/355/IRF%20Rules%20of%20Rogaining%202024.pdf",
+    "waymark": "https://www.waymarking.com/default.aspx"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-979d1b4bc8e5b742",
+      "sourceLabel": "Amateur radio direction finding (Radio Orienteering)",
+      "sourceOccurrences": [
+        "WIKI-OCC-1623"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "iaru"
+      ],
+      "note": "IARU championship rules define competitive radio direction finding as a subject with multiple event formats. Retain both names in identity review.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b0aad076cd1bbad5",
+      "sourceLabel": "Fox Oring",
+      "sourceOccurrences": [
+        "WIKI-OCC-1624"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "iaru"
+      ],
+      "note": "The IARU uses Foxoring for a championship format under amateur radio direction finding.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4822887b793809a5",
+      "sourceLabel": "Radio Orienteering in a Compact Area",
+      "sourceOccurrences": [
+        "WIKI-OCC-1625"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "iaru"
+      ],
+      "note": "The Part B championship source establishes related radio disciplines. The exact compact-area label needs a direct competition source before choosing its scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-45abe708914f8d30",
+      "sourceLabel": "Canoe orienteering",
+      "sourceOccurrences": [
+        "WIKI-OCC-1626"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "au"
+      ],
+      "note": "Australian orienteering source describes a paddle-based navigation format distinct from the standard IOF championship list.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1ae328c546e316a8",
+      "sourceLabel": "Car orienteering",
+      "sourceOccurrences": [
+        "WIKI-OCC-1627"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "motorsport"
+      ],
+      "note": "Road rally navigation offers a candidate relation. Exact identity and competition equivalence need direct evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-452e94cefb19a5d0",
+      "sourceLabel": "Geocaching",
+      "sourceOccurrences": [
+        "WIKI-OCC-1628"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "geo"
+      ],
+      "note": "Organizer describes a GPS-based cache hunt. Catalog as an activity context and require dated competition evidence for event ingestion.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7d9c746697379976",
+      "sourceLabel": "Geohashing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1629"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "hash"
+      ],
+      "note": "Community documentation describes using generated coordinates for an expedition. Hold organized sport status pending competition evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4a43104591ef2ba2",
+      "sourceLabel": "Letterboxing",
+      "sourceOccurrences": [
+        "WIKI-OCC-1630"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "letter"
+      ],
+      "note": "Community organizer supplies a clue-based location activity reference. Formal competition scope needs separate evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-315dfe184fde85ee",
+      "sourceLabel": "Mounted orienteering",
+      "sourceOccurrences": [
+        "WIKI-OCC-1631"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "nacmo"
+      ],
+      "note": "NACMO organizes competitive mounted orienteering. Preserve the equestrian navigation identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-82e040cbd97c8dec",
+      "sourceLabel": "Orienteering",
+      "sourceOccurrences": [
+        "WIKI-OCC-1632"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "iof"
+      ],
+      "note": "IOF governance groups several distinct disciplines under this family.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-da259f987adb7acd",
+      "sourceLabel": "Foot orienteering",
+      "sourceOccurrences": [
+        "WIKI-OCC-1633"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "iof"
+      ],
+      "note": "IOF recognizes foot orienteering as a discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3aaed49c8ed6b6da",
+      "sourceLabel": "Mountain bike orienteering",
+      "sourceOccurrences": [
+        "WIKI-OCC-1634"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0328"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "iof"
+      ],
+      "note": "IOF recognizes MTB orienteering as a discipline distinct from mountain bike races governed elsewhere.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-202894bf76b297d9",
+      "sourceLabel": "Ski orienteering",
+      "sourceOccurrences": [
+        "WIKI-OCC-1635",
+        "WIKI-OCC-2010"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0329"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "iof"
+      ],
+      "note": "IOF recognizes ski orienteering as a discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-504e152aa3a43c9f",
+      "sourceLabel": "Trail orienteering",
+      "sourceOccurrences": [
+        "WIKI-OCC-1636"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0330"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "iof"
+      ],
+      "note": "IOF recognizes trail orienteering as a discipline.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3e1283582b593860",
+      "sourceLabel": "Rogaining",
+      "sourceOccurrences": [
+        "WIKI-OCC-1637"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0331"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "rogaining"
+      ],
+      "note": "The IRF publishes a standalone competition ruleset for team navigation events.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ec256588a62223f9",
+      "sourceLabel": "Urban exploration",
+      "sourceOccurrences": [
+        "WIKI-OCC-1638"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "The general label needs organized competition and scope evidence. Preserve its baseline occurrence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5eb90fdba0dfe4c1",
+      "sourceLabel": "Waymarking",
+      "sourceOccurrences": [
+        "WIKI-OCC-1639"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "waymark"
+      ],
+      "note": "Service describes an online location-finding activity. Require dated organizer competition evidence before ingestion.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

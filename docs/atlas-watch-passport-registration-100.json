@@ -1,0 +1,1088 @@
+{
+  "schemaVersion": 1,
+  "batch": 100,
+  "title": "Mandatory watch-passport coverage registration sidecar",
+  "status": "STAGED_pending_independent_QA",
+  "asOf": "2026-12-20T09:50:45.621Z",
+  "asOfMeaning": "Offline local registration timestamp; no external source freshness verification",
+  "networkRequests": 0,
+  "earnedPoints": 0,
+  "newEventCredit": 0,
+  "newSourceCredit": 0,
+  "independentQARequired": true,
+  "independentQAStatus": "pending",
+  "scope": "Nine existing bounded parent observations only; does not amend typed42, original84 projector or any production contract",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "canonicalSportId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "targetSets": [
+    {
+      "id": "G20-SOVEREIGN-19",
+      "countries": [
+        "AR",
+        "AU",
+        "BR",
+        "CA",
+        "CN",
+        "FR",
+        "DE",
+        "IN",
+        "ID",
+        "IT",
+        "JP",
+        "MX",
+        "KR",
+        "RU",
+        "SA",
+        "ZA",
+        "TR",
+        "GB",
+        "US"
+      ],
+      "policyRef": "docs/data/atlas-watch-coverage-policy-20261220.json#",
+      "requiredForEveryParent": true,
+      "additionalMajorMarketsRemainOpen": true,
+      "perParentCountryDefaults": {
+        "appliesTo": "Every listed country for every parent referencing this target set; no implicit exclusions",
+        "registrationState": "registered",
+        "countryResearchCompleted": false,
+        "rightsConclusion": "unknown",
+        "live": "unknown",
+        "replay": "unknown",
+        "highlights": "unknown",
+        "audio": "unknown",
+        "platformServiceAvailability": "unknown",
+        "accountPackage": "unknown",
+        "territoryExceptions": "unknown",
+        "legalPlaybackValidity": "unknown",
+        "proof": "unknown",
+        "verifiedDestinationUrl": null
+      }
+    }
+  ],
+  "stateDefinitions": {
+    "registered": "Parent explicitly bound to mandatory target set and watch contract; not country research completion",
+    "not_researched": "No watch-rights research claimed for this parent by this sidecar",
+    "unknown": "No reviewed exact-scope consumer entitlement conclusion",
+    "provisional": "Existing producer95/QA95 leads referenced without promotion",
+    "verified": "Requires reviewed exact-subject content/territory/service/package/destination/window proof; none registered as verified here"
+  },
+  "requiredContracts": [
+    {
+      "id": "WATCH100-REQUIRED",
+      "producerContractRef": "docs/atlas-viewer-watch-markets-94.json#/recordContract",
+      "independentContractQARef": "docs/atlas-viewer-watch-markets-validation-94.json#/contractChecks",
+      "perTargetRequired": [
+        "exact parent subject/edition and content scope",
+        "live/replay/highlights/audio separately",
+        "official broadcaster and exact destination role/URL",
+        "separate country platform/service availability",
+        "account/cost/package/region and language/feed",
+        "source-defined country and subnational coverage/exceptions/blackouts",
+        "legal rights versus event and playback validity windows",
+        "proof locator/hash/observation dates/reviewer and correction lineage"
+      ],
+      "unknownMeansUnavailable": false,
+      "sharedRegionalAgreementAndDestinationRefsAllowed": true,
+      "politicalMembershipGrantsRights": false,
+      "worldwideRightsProvesServiceAvailability": false,
+      "identicalDestinationLinksAllowed": true
+    }
+  ],
+  "parents": [
+    {
+      "observationIdentity": "FISTBALL78-01",
+      "identityType": "existing_observation_key",
+      "subject": {
+        "kind": "edition",
+        "name": "EFA Men’s & Women’s Champions Cup indoor",
+        "startDate": "2027-03-05",
+        "endDate": "2027-03-06",
+        "datePrecision": "date_only_parent_edition",
+        "endDateInclusive": null
+      },
+      "parentRef": "docs/data/atlas-reviewed-event-capsules-84.json#/observations/0",
+      "producerRef": "docs/atlas-fistball-78.json#/calendar/rows/0",
+      "sourceRefs": [
+        "docs/atlas-fistball-78.json#/sources/2"
+      ],
+      "qaRefs": [
+        "docs/atlas-fistball-validation-78.json#/calendarChecks/0",
+        "docs/atlas-reviewed-event-capsules-validation-84.json#/acceptedParents"
+      ],
+      "sourceIdentity": "atlas-url-4084c9a72428f633c4fa",
+      "sourceProofLocators": {
+        "producer": "Events lines54–64",
+        "qa": "Events lines54–64"
+      },
+      "watchResearchState": "not_researched",
+      "watchRights": {
+        "registrationState": "registered",
+        "targetSetRef": "G20-SOVEREIGN-19",
+        "requiredContractRef": "WATCH100-REQUIRED",
+        "state": "unknown",
+        "countryResearchCompletion": "not_completed_by_registration",
+        "contentKinds": {
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown"
+        },
+        "platformServiceAvailability": "unknown",
+        "broadcaster": "unknown",
+        "approvedDestinationUrl": null,
+        "accountRequirement": "unknown",
+        "accessCost": "unknown",
+        "packageName": null,
+        "packageRegion": null,
+        "languageFeed": "unknown",
+        "territoryCoverage": "unknown",
+        "territoryExceptions": "unknown",
+        "subnationalRestrictions": "unknown",
+        "blackoutStatus": "unknown",
+        "legalRightsStart": null,
+        "legalRightsEnd": null,
+        "playbackWindow": null,
+        "lastSuccessfulWatchObservationAt": null,
+        "playbackVerified": false,
+        "playbackVerifiedAt": null,
+        "watchProofState": "unknown",
+        "watchProofRefs": [],
+        "parentDateProofRefs": [
+          "docs/atlas-fistball-78.json#/sources/2"
+        ],
+        "correctionRefs": [],
+        "nextReviewTrigger": "Reviewed exact-subject official territorial guide, separate service/package proof and destination/content/window proof; no automatic timer",
+        "canonicalEventId": null,
+        "canonicalProviderId": null,
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false,
+        "promotionEligible": false
+      }
+    },
+    {
+      "observationIdentity": "FISTBALL78-02",
+      "identityType": "existing_observation_key",
+      "subject": {
+        "kind": "edition",
+        "name": "IFA World Tour Finals 2027",
+        "startDate": "2027-07-22",
+        "endDate": "2027-07-25",
+        "datePrecision": "date_only_parent_edition",
+        "endDateInclusive": null
+      },
+      "parentRef": "docs/data/atlas-reviewed-event-capsules-84.json#/observations/1",
+      "producerRef": "docs/atlas-fistball-78.json#/calendar/rows/1",
+      "sourceRefs": [
+        "docs/atlas-fistball-78.json#/sources/2"
+      ],
+      "qaRefs": [
+        "docs/atlas-fistball-validation-78.json#/calendarChecks/1",
+        "docs/atlas-reviewed-event-capsules-validation-84.json#/acceptedParents"
+      ],
+      "sourceIdentity": "atlas-url-4084c9a72428f633c4fa",
+      "sourceProofLocators": {
+        "producer": "Events lines66–74, year explicit in title; 11 December decision line61 preserves 2027 Finals",
+        "qa": "Events lines66–74; year explicit in title"
+      },
+      "watchResearchState": "not_researched",
+      "watchRights": {
+        "registrationState": "registered",
+        "targetSetRef": "G20-SOVEREIGN-19",
+        "requiredContractRef": "WATCH100-REQUIRED",
+        "state": "unknown",
+        "countryResearchCompletion": "not_completed_by_registration",
+        "contentKinds": {
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown"
+        },
+        "platformServiceAvailability": "unknown",
+        "broadcaster": "unknown",
+        "approvedDestinationUrl": null,
+        "accountRequirement": "unknown",
+        "accessCost": "unknown",
+        "packageName": null,
+        "packageRegion": null,
+        "languageFeed": "unknown",
+        "territoryCoverage": "unknown",
+        "territoryExceptions": "unknown",
+        "subnationalRestrictions": "unknown",
+        "blackoutStatus": "unknown",
+        "legalRightsStart": null,
+        "legalRightsEnd": null,
+        "playbackWindow": null,
+        "lastSuccessfulWatchObservationAt": null,
+        "playbackVerified": false,
+        "playbackVerifiedAt": null,
+        "watchProofState": "unknown",
+        "watchProofRefs": [],
+        "parentDateProofRefs": [
+          "docs/atlas-fistball-78.json#/sources/2"
+        ],
+        "correctionRefs": [],
+        "nextReviewTrigger": "Reviewed exact-subject official territorial guide, separate service/package proof and destination/content/window proof; no automatic timer",
+        "canonicalEventId": null,
+        "canonicalProviderId": null,
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false,
+        "promotionEligible": false
+      }
+    },
+    {
+      "observationIdentity": "FISTBALL78-03",
+      "identityType": "existing_observation_key",
+      "subject": {
+        "kind": "edition",
+        "name": "IFA 2027 Men’s World Championship",
+        "startDate": "2027-10-12",
+        "endDate": "2027-10-17",
+        "datePrecision": "date_only_parent_edition",
+        "endDateInclusive": null
+      },
+      "parentRef": "docs/data/atlas-reviewed-event-capsules-84.json#/observations/2",
+      "producerRef": "docs/atlas-fistball-78.json#/calendar/rows/2",
+      "sourceRefs": [
+        "docs/atlas-fistball-78.json#/sources/2"
+      ],
+      "qaRefs": [
+        "docs/atlas-fistball-validation-78.json#/calendarChecks/2",
+        "docs/atlas-reviewed-event-capsules-validation-84.json#/acceptedParents"
+      ],
+      "sourceIdentity": "atlas-url-4084c9a72428f633c4fa",
+      "sourceProofLocators": {
+        "producer": "Events lines134–144; homepage lines126–136",
+        "qa": "Events lines138–147"
+      },
+      "watchResearchState": "not_researched",
+      "watchRights": {
+        "registrationState": "registered",
+        "targetSetRef": "G20-SOVEREIGN-19",
+        "requiredContractRef": "WATCH100-REQUIRED",
+        "state": "unknown",
+        "countryResearchCompletion": "not_completed_by_registration",
+        "contentKinds": {
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown"
+        },
+        "platformServiceAvailability": "unknown",
+        "broadcaster": "unknown",
+        "approvedDestinationUrl": null,
+        "accountRequirement": "unknown",
+        "accessCost": "unknown",
+        "packageName": null,
+        "packageRegion": null,
+        "languageFeed": "unknown",
+        "territoryCoverage": "unknown",
+        "territoryExceptions": "unknown",
+        "subnationalRestrictions": "unknown",
+        "blackoutStatus": "unknown",
+        "legalRightsStart": null,
+        "legalRightsEnd": null,
+        "playbackWindow": null,
+        "lastSuccessfulWatchObservationAt": null,
+        "playbackVerified": false,
+        "playbackVerifiedAt": null,
+        "watchProofState": "unknown",
+        "watchProofRefs": [],
+        "parentDateProofRefs": [
+          "docs/atlas-fistball-78.json#/sources/2"
+        ],
+        "correctionRefs": [],
+        "nextReviewTrigger": "Reviewed exact-subject official territorial guide, separate service/package proof and destination/content/window proof; no automatic timer",
+        "canonicalEventId": null,
+        "canonicalProviderId": null,
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false,
+        "promotionEligible": false
+      }
+    },
+    {
+      "observationIdentity": "FISTBALL78-04",
+      "identityType": "existing_observation_key",
+      "subject": {
+        "kind": "edition",
+        "name": "IFA Masters World Cup 2027",
+        "startDate": "2027-10-21",
+        "endDate": "2027-10-24",
+        "datePrecision": "date_only_parent_edition",
+        "endDateInclusive": null
+      },
+      "parentRef": "docs/data/atlas-reviewed-event-capsules-84.json#/observations/3",
+      "producerRef": "docs/atlas-fistball-78.json#/calendar/rows/3",
+      "sourceRefs": [
+        "docs/atlas-fistball-78.json#/sources/2"
+      ],
+      "qaRefs": [
+        "docs/atlas-fistball-validation-78.json#/calendarChecks/3",
+        "docs/atlas-reviewed-event-capsules-validation-84.json#/acceptedParents"
+      ],
+      "sourceIdentity": "atlas-url-4084c9a72428f633c4fa",
+      "sourceProofLocators": {
+        "producer": "Events lines145–155; Masters age thresholds unspecified",
+        "qa": "Events lines149–159"
+      },
+      "watchResearchState": "not_researched",
+      "watchRights": {
+        "registrationState": "registered",
+        "targetSetRef": "G20-SOVEREIGN-19",
+        "requiredContractRef": "WATCH100-REQUIRED",
+        "state": "unknown",
+        "countryResearchCompletion": "not_completed_by_registration",
+        "contentKinds": {
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown"
+        },
+        "platformServiceAvailability": "unknown",
+        "broadcaster": "unknown",
+        "approvedDestinationUrl": null,
+        "accountRequirement": "unknown",
+        "accessCost": "unknown",
+        "packageName": null,
+        "packageRegion": null,
+        "languageFeed": "unknown",
+        "territoryCoverage": "unknown",
+        "territoryExceptions": "unknown",
+        "subnationalRestrictions": "unknown",
+        "blackoutStatus": "unknown",
+        "legalRightsStart": null,
+        "legalRightsEnd": null,
+        "playbackWindow": null,
+        "lastSuccessfulWatchObservationAt": null,
+        "playbackVerified": false,
+        "playbackVerifiedAt": null,
+        "watchProofState": "unknown",
+        "watchProofRefs": [],
+        "parentDateProofRefs": [
+          "docs/atlas-fistball-78.json#/sources/2"
+        ],
+        "correctionRefs": [],
+        "nextReviewTrigger": "Reviewed exact-subject official territorial guide, separate service/package proof and destination/content/window proof; no automatic timer",
+        "canonicalEventId": null,
+        "canonicalProviderId": null,
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false,
+        "promotionEligible": false
+      }
+    },
+    {
+      "observationIdentity": "research82-cmas-elite-2027",
+      "identityType": "existing_observation_key",
+      "subject": {
+        "kind": "edition",
+        "name": "2027 CMAS World Championships Underwater Hockey | Elite",
+        "startDate": "2027-04-14",
+        "endDate": "2027-04-24",
+        "datePrecision": "date_only_parent_range",
+        "endDateInclusive": null
+      },
+      "parentRef": "docs/data/atlas-reviewed-event-capsules-84.json#/observations/4",
+      "producerRef": "docs/atlas-underwater-hockey-82.json#/parentWindows/0",
+      "sourceRefs": [
+        "docs/atlas-underwater-hockey-82.json#/sources/3"
+      ],
+      "qaRefs": [
+        "docs/atlas-underwater-hockey-validation-82.json#/primaryChecks/0",
+        "docs/atlas-reviewed-event-capsules-validation-84.json#/acceptedParents"
+      ],
+      "sourceIdentity": "atlas-url-0017c049a90cef2f802d",
+      "sourceProofLocators": {
+        "producer": "heading; Event Information lines18-22",
+        "qa": "heading line9; Event Information lines18-21"
+      },
+      "watchResearchState": "not_researched",
+      "watchRights": {
+        "registrationState": "registered",
+        "targetSetRef": "G20-SOVEREIGN-19",
+        "requiredContractRef": "WATCH100-REQUIRED",
+        "state": "unknown",
+        "countryResearchCompletion": "not_completed_by_registration",
+        "contentKinds": {
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown"
+        },
+        "platformServiceAvailability": "unknown",
+        "broadcaster": "unknown",
+        "approvedDestinationUrl": null,
+        "accountRequirement": "unknown",
+        "accessCost": "unknown",
+        "packageName": null,
+        "packageRegion": null,
+        "languageFeed": "unknown",
+        "territoryCoverage": "unknown",
+        "territoryExceptions": "unknown",
+        "subnationalRestrictions": "unknown",
+        "blackoutStatus": "unknown",
+        "legalRightsStart": null,
+        "legalRightsEnd": null,
+        "playbackWindow": null,
+        "lastSuccessfulWatchObservationAt": null,
+        "playbackVerified": false,
+        "playbackVerifiedAt": null,
+        "watchProofState": "unknown",
+        "watchProofRefs": [],
+        "parentDateProofRefs": [
+          "docs/atlas-underwater-hockey-82.json#/sources/3"
+        ],
+        "correctionRefs": [],
+        "nextReviewTrigger": "Reviewed exact-subject official territorial guide, separate service/package proof and destination/content/window proof; no automatic timer",
+        "canonicalEventId": null,
+        "canonicalProviderId": null,
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false,
+        "promotionEligible": false
+      }
+    },
+    {
+      "observationIdentity": "docs/atlas-robot-combat-90.json#/parentWindows/0",
+      "identityType": "existing_pointer_identity_no_new_observation_id",
+      "subject": {
+        "kind": "event",
+        "name": "BattleBots Destruct-A-Thon: Sunday, 12/20 @ 2pm",
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "datePrecision": "published_local_window",
+        "publishedStartTime": "2:00 pm",
+        "publishedEndTime": "3:20 pm",
+        "publishedZone": "PST",
+        "ianaTimeZone": null,
+        "utcStart": null
+      },
+      "parentRef": "docs/atlas-robot-combat-90.json#/parentWindows/0",
+      "producerRef": "docs/atlas-robot-combat-90.json#/parentWindows/0",
+      "sourceRefs": [
+        "docs/atlas-robot-combat-90.json#/sourceAttempts/1"
+      ],
+      "qaRefs": [
+        "docs/atlas-robot-combat-validation-90.json#/parentWindows/0",
+        "docs/atlas-robot-combat-validation-90.json#/sources/0"
+      ],
+      "sourceProofLocators": {
+        "producer": "lines251-259; year lines92,175",
+        "qa": "sources/0/nativeGet; retrieval proves observed calendar text, not occurrence"
+      },
+      "currentOccurrenceConfirmed": false,
+      "watchResearchState": "not_researched",
+      "watchRights": {
+        "registrationState": "registered",
+        "targetSetRef": "G20-SOVEREIGN-19",
+        "requiredContractRef": "WATCH100-REQUIRED",
+        "state": "unknown",
+        "countryResearchCompletion": "not_completed_by_registration",
+        "contentKinds": {
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown"
+        },
+        "platformServiceAvailability": "unknown",
+        "broadcaster": "unknown",
+        "approvedDestinationUrl": null,
+        "accountRequirement": "unknown",
+        "accessCost": "unknown",
+        "packageName": null,
+        "packageRegion": null,
+        "languageFeed": "unknown",
+        "territoryCoverage": "unknown",
+        "territoryExceptions": "unknown",
+        "subnationalRestrictions": "unknown",
+        "blackoutStatus": "unknown",
+        "legalRightsStart": null,
+        "legalRightsEnd": null,
+        "playbackWindow": null,
+        "lastSuccessfulWatchObservationAt": null,
+        "playbackVerified": false,
+        "playbackVerifiedAt": null,
+        "watchProofState": "unknown",
+        "watchProofRefs": [],
+        "parentDateProofRefs": [
+          "docs/atlas-robot-combat-90.json#/sourceAttempts/1"
+        ],
+        "correctionRefs": [],
+        "nextReviewTrigger": "Reviewed exact-subject official territorial guide, separate service/package proof and destination/content/window proof; no automatic timer",
+        "canonicalEventId": null,
+        "canonicalProviderId": null,
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false,
+        "promotionEligible": false
+      }
+    },
+    {
+      "observationIdentity": "docs/atlas-robot-combat-90.json#/parentWindows/1",
+      "identityType": "existing_pointer_identity_no_new_observation_id",
+      "subject": {
+        "kind": "event",
+        "name": "BattleBots Destruct-A-Thon: Monday, 12/21 @ 6pm",
+        "startDate": "2026-12-21",
+        "endDate": "2026-12-21",
+        "datePrecision": "published_local_window",
+        "publishedStartTime": "6:00 pm",
+        "publishedEndTime": "7:20 pm",
+        "publishedZone": "PST",
+        "ianaTimeZone": null,
+        "utcStart": null
+      },
+      "parentRef": "docs/atlas-robot-combat-90.json#/parentWindows/1",
+      "producerRef": "docs/atlas-robot-combat-90.json#/parentWindows/1",
+      "sourceRefs": [
+        "docs/atlas-robot-combat-90.json#/sourceAttempts/1"
+      ],
+      "qaRefs": [
+        "docs/atlas-robot-combat-validation-90.json#/parentWindows/1",
+        "docs/atlas-robot-combat-validation-90.json#/sources/0"
+      ],
+      "sourceProofLocators": {
+        "producer": "lines261-268; year lines92,175",
+        "qa": "sources/0/nativeGet; retrieval proves observed calendar text, not occurrence"
+      },
+      "currentOccurrenceConfirmed": false,
+      "watchResearchState": "not_researched",
+      "watchRights": {
+        "registrationState": "registered",
+        "targetSetRef": "G20-SOVEREIGN-19",
+        "requiredContractRef": "WATCH100-REQUIRED",
+        "state": "unknown",
+        "countryResearchCompletion": "not_completed_by_registration",
+        "contentKinds": {
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown"
+        },
+        "platformServiceAvailability": "unknown",
+        "broadcaster": "unknown",
+        "approvedDestinationUrl": null,
+        "accountRequirement": "unknown",
+        "accessCost": "unknown",
+        "packageName": null,
+        "packageRegion": null,
+        "languageFeed": "unknown",
+        "territoryCoverage": "unknown",
+        "territoryExceptions": "unknown",
+        "subnationalRestrictions": "unknown",
+        "blackoutStatus": "unknown",
+        "legalRightsStart": null,
+        "legalRightsEnd": null,
+        "playbackWindow": null,
+        "lastSuccessfulWatchObservationAt": null,
+        "playbackVerified": false,
+        "playbackVerifiedAt": null,
+        "watchProofState": "unknown",
+        "watchProofRefs": [],
+        "parentDateProofRefs": [
+          "docs/atlas-robot-combat-90.json#/sourceAttempts/1"
+        ],
+        "correctionRefs": [],
+        "nextReviewTrigger": "Reviewed exact-subject official territorial guide, separate service/package proof and destination/content/window proof; no automatic timer",
+        "canonicalEventId": null,
+        "canonicalProviderId": null,
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false,
+        "promotionEligible": false
+      }
+    },
+    {
+      "observationIdentity": "docs/atlas-gateball-83.json#/parentEvents/0",
+      "identityType": "existing_pointer_identity_no_new_observation_id",
+      "subject": {
+        "kind": "edition",
+        "name": "13th World Gateball Championship",
+        "startDate": "2027-03-12",
+        "endDate": "2027-03-14",
+        "datePrecision": "day",
+        "timeZone": null
+      },
+      "parentRef": "docs/atlas-gateball-83.json#/parentEvents/0",
+      "producerRef": "docs/atlas-gateball-83.json#/parentEvents/0",
+      "sourceRefs": [
+        "docs/atlas-gateball-83.json#/sources/2"
+      ],
+      "qaRefs": [
+        "docs/atlas-gateball-validation-83.json#/primaryChecks/1"
+      ],
+      "sourceIdentity": "atlas-url-85491c82e561ad5d09f7",
+      "sourceProofLocators": {
+        "producer": "world2027 lines61-105",
+        "qa": "world2027 lines61-78"
+      },
+      "watchResearchState": "not_researched",
+      "watchRights": {
+        "registrationState": "registered",
+        "targetSetRef": "G20-SOVEREIGN-19",
+        "requiredContractRef": "WATCH100-REQUIRED",
+        "state": "unknown",
+        "countryResearchCompletion": "not_completed_by_registration",
+        "contentKinds": {
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown"
+        },
+        "platformServiceAvailability": "unknown",
+        "broadcaster": "unknown",
+        "approvedDestinationUrl": null,
+        "accountRequirement": "unknown",
+        "accessCost": "unknown",
+        "packageName": null,
+        "packageRegion": null,
+        "languageFeed": "unknown",
+        "territoryCoverage": "unknown",
+        "territoryExceptions": "unknown",
+        "subnationalRestrictions": "unknown",
+        "blackoutStatus": "unknown",
+        "legalRightsStart": null,
+        "legalRightsEnd": null,
+        "playbackWindow": null,
+        "lastSuccessfulWatchObservationAt": null,
+        "playbackVerified": false,
+        "playbackVerifiedAt": null,
+        "watchProofState": "unknown",
+        "watchProofRefs": [],
+        "parentDateProofRefs": [
+          "docs/atlas-gateball-83.json#/sources/2"
+        ],
+        "correctionRefs": [],
+        "nextReviewTrigger": "Reviewed exact-subject official territorial guide, separate service/package proof and destination/content/window proof; no automatic timer",
+        "canonicalEventId": null,
+        "canonicalProviderId": null,
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false,
+        "promotionEligible": false
+      }
+    },
+    {
+      "observationIdentity": "R95-PDC-WDC-2026-27",
+      "identityType": "existing_research_ref",
+      "subject": {
+        "kind": "edition",
+        "name": "2026/27 Paddy Power World Darts Championship",
+        "alternateEditionLabel": "2027 PDC World Darts Championship",
+        "startDate": "2026-12-11",
+        "endDate": "2027-01-03",
+        "datePrecision": "local_calendar_date",
+        "timeZone": "Europe/London"
+      },
+      "parentRef": "docs/atlas-darts-g20-watch-95.json#/subject",
+      "producerRef": "docs/atlas-darts-g20-watch-95.json#/subject",
+      "sourceRefs": [
+        "docs/atlas-darts-g20-watch-95.json#/sources/0",
+        "docs/atlas-darts-g20-watch-95.json#/sources/1",
+        "docs/atlas-darts-g20-watch-95.json#/sources/2",
+        "docs/atlas-darts-g20-watch-95.json#/sources/3",
+        "docs/atlas-darts-g20-watch-95.json#/sources/4"
+      ],
+      "qaRefs": [
+        "docs/atlas-darts-g20-watch-validation-95.json#/passport",
+        "docs/atlas-darts-g20-watch-validation-95.json#/edition",
+        "docs/atlas-darts-g20-watch-validation-95.json#/sourceChecks",
+        "docs/atlas-darts-g20-watch-validation-95.json#/findings"
+      ],
+      "watchResearchState": "provisional",
+      "provisionalLeadRefs": {
+        "providers": "docs/atlas-darts-g20-watch-95.json#/providers",
+        "destinations": "docs/atlas-darts-g20-watch-95.json#/destinations",
+        "agreements": "docs/atlas-darts-g20-watch-95.json#/agreements",
+        "markets": "docs/atlas-darts-g20-watch-95.json#/markets",
+        "qaMarkets": "docs/atlas-darts-g20-watch-validation-95.json#/markets"
+      },
+      "leadBoundary": "References preserve producer95/QA95 leads only; no agreement facts, destination confirmation, country entitlement or date freshness promoted by registration.",
+      "watchRights": {
+        "registrationState": "registered",
+        "targetSetRef": "G20-SOVEREIGN-19",
+        "requiredContractRef": "WATCH100-REQUIRED",
+        "state": "unknown",
+        "countryResearchCompletion": "not_completed_by_registration",
+        "contentKinds": {
+          "live": "unknown",
+          "replay": "unknown",
+          "highlights": "unknown",
+          "audio": "unknown"
+        },
+        "platformServiceAvailability": "unknown",
+        "broadcaster": "unknown",
+        "approvedDestinationUrl": null,
+        "accountRequirement": "unknown",
+        "accessCost": "unknown",
+        "packageName": null,
+        "packageRegion": null,
+        "languageFeed": "unknown",
+        "territoryCoverage": "unknown",
+        "territoryExceptions": "unknown",
+        "subnationalRestrictions": "unknown",
+        "blackoutStatus": "unknown",
+        "legalRightsStart": null,
+        "legalRightsEnd": null,
+        "playbackWindow": null,
+        "lastSuccessfulWatchObservationAt": null,
+        "playbackVerified": false,
+        "playbackVerifiedAt": null,
+        "watchProofState": "unknown",
+        "watchProofRefs": [],
+        "parentDateProofRefs": [
+          "docs/atlas-darts-g20-watch-95.json#/sources/0",
+          "docs/atlas-darts-g20-watch-95.json#/sources/1",
+          "docs/atlas-darts-g20-watch-95.json#/sources/2",
+          "docs/atlas-darts-g20-watch-95.json#/sources/3",
+          "docs/atlas-darts-g20-watch-95.json#/sources/4"
+        ],
+        "correctionRefs": [],
+        "nextReviewTrigger": "Reviewed exact-subject official territorial guide, separate service/package proof and destination/content/window proof; no automatic timer",
+        "canonicalEventId": null,
+        "canonicalProviderId": null,
+        "productionEligible": false,
+        "importEligible": false,
+        "publicationEligible": false,
+        "promotionEligible": false
+      }
+    }
+  ],
+  "counts": {
+    "boundParents": 9,
+    "uniqueCountryTargets": 19,
+    "parentCountryResearchTargets": 171,
+    "registeredParentCountryTargets": 171,
+    "rightsCountryResearchCompletedByRegistration": 0,
+    "notResearchedParents": 8,
+    "provisionalLeadParents": 1,
+    "verifiedLinks": 0,
+    "verifiedParentCountryConclusions": 0,
+    "unavailableConclusions": 0,
+    "newObservationIdentities": 0,
+    "newCanonicalEntities": 0,
+    "duplicateEventCredit": 0
+  },
+  "remainingResearchPlan": {
+    "objectiveMapRef": "docs/atlas-viewer-watch-markets-94.json#/batches/4",
+    "existingObjectives": [
+      "V03",
+      "V04",
+      "V05",
+      "V06",
+      "V07",
+      "V08"
+    ],
+    "status": "planned_only_not_earned",
+    "estimateMinutes": [
+      60,
+      120
+    ],
+    "estimateBasis": "Bounded subset of WM94-05 existing 60-120 minute envelope, not additive to94 total or comprehensive country completion",
+    "groups": [
+      {
+        "parentIdentityRefs": [
+          "FISTBALL78-01",
+          "FISTBALL78-02",
+          "FISTBALL78-03",
+          "FISTBALL78-04"
+        ],
+        "minutes": [
+          15,
+          30
+        ],
+        "task": "One official fistball competition/edition guide and applicable shared terms snapshot; bind each exact edition separately; only explicitly supported country exceptions, service/package and content windows."
+      },
+      {
+        "parentIdentityRefs": [
+          "research82-cmas-elite-2027"
+        ],
+        "minutes": [
+          15,
+          30
+        ],
+        "task": "One CMAS Elite exact-edition watch guide/source version; service/package and destination verification separate from organizer/video provenance."
+      },
+      {
+        "parentIdentityRefs": [
+          "docs/atlas-robot-combat-90.json#/parentWindows/0",
+          "docs/atlas-robot-combat-90.json#/parentWindows/1"
+        ],
+        "minutes": [
+          10,
+          20
+        ],
+        "task": "One organizer live-show versus broadcast scope check shared across the two dated parents; no event occurrence or TV-series rights inferred; elapsed live never becomes replay."
+      },
+      {
+        "parentIdentityRefs": [
+          "docs/atlas-gateball-83.json#/parentEvents/0",
+          "R95-PDC-WDC-2026-27"
+        ],
+        "minutes": [
+          20,
+          40
+        ],
+        "task": "Gateball exact2027 edition guide and darts95 direct-source gap review, kept distinct; reuse95 leads without re-credit; resolve PDCTV exception discrepancy and Canada exact-event service/package before any conclusion."
+      }
+    ],
+    "requestStrategy": "Partition by unique agreement/edition/source version, fetch shared guides once, then missing service/package and country exceptions only; no19-country Cartesian fetch plan. Wider markets follow explicit evidence and owner need.",
+    "approvedNetworkBudget": null,
+    "newTimersApproved": false,
+    "hardStopUtc": "2026-12-20T15:07:59Z"
+  },
+  "immutability": "Only registration100 md/json authored; source/producer/QA snapshots immutable. No code, index, status, Git, UI, media, DB or spending changes.",
+  "references": [
+    {
+      "path": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "pointer": "/observations/0",
+      "sha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c"
+    },
+    {
+      "path": "docs/atlas-fistball-78.json",
+      "pointer": "/calendar/rows/0",
+      "sha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+    },
+    {
+      "path": "docs/atlas-fistball-78.json",
+      "pointer": "/sources/2",
+      "sha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+    },
+    {
+      "path": "docs/atlas-fistball-validation-78.json",
+      "pointer": "/calendarChecks/0",
+      "sha256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d"
+    },
+    {
+      "path": "docs/atlas-reviewed-event-capsules-validation-84.json",
+      "pointer": "/acceptedParents",
+      "sha256": "78d01483a50f34b2bf5deffa487b9c9fa113d63c4dec944ba686982dce49d90f"
+    },
+    {
+      "path": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "pointer": "/observations/1",
+      "sha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c"
+    },
+    {
+      "path": "docs/atlas-fistball-78.json",
+      "pointer": "/calendar/rows/1",
+      "sha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+    },
+    {
+      "path": "docs/atlas-fistball-validation-78.json",
+      "pointer": "/calendarChecks/1",
+      "sha256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d"
+    },
+    {
+      "path": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "pointer": "/observations/2",
+      "sha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c"
+    },
+    {
+      "path": "docs/atlas-fistball-78.json",
+      "pointer": "/calendar/rows/2",
+      "sha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+    },
+    {
+      "path": "docs/atlas-fistball-validation-78.json",
+      "pointer": "/calendarChecks/2",
+      "sha256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d"
+    },
+    {
+      "path": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "pointer": "/observations/3",
+      "sha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c"
+    },
+    {
+      "path": "docs/atlas-fistball-78.json",
+      "pointer": "/calendar/rows/3",
+      "sha256": "23209a941f15d19e29ca3fca7242454de459bca35980193dd46a7910cb4db78e"
+    },
+    {
+      "path": "docs/atlas-fistball-validation-78.json",
+      "pointer": "/calendarChecks/3",
+      "sha256": "cca52c1498b39118bd2e900e85c64641ac7d04d3764e535d2c8e2484bb057f3d"
+    },
+    {
+      "path": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "pointer": "/observations/4",
+      "sha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c"
+    },
+    {
+      "path": "docs/atlas-underwater-hockey-82.json",
+      "pointer": "/parentWindows/0",
+      "sha256": "37a5fcd08b0317a08a8733a8ccaf942b06eb135e17a0aa24bac749eb5157a026"
+    },
+    {
+      "path": "docs/atlas-underwater-hockey-82.json",
+      "pointer": "/sources/3",
+      "sha256": "37a5fcd08b0317a08a8733a8ccaf942b06eb135e17a0aa24bac749eb5157a026"
+    },
+    {
+      "path": "docs/atlas-underwater-hockey-validation-82.json",
+      "pointer": "/primaryChecks/0",
+      "sha256": "1d383e1e77f098b57e25d9f2575e5e741e72cc357f74cbca530e4e4759bf3ce5"
+    },
+    {
+      "path": "docs/atlas-robot-combat-90.json",
+      "pointer": "/parentWindows/0",
+      "sha256": "4193b28b4b7f4f59970e2d451abd354f6d821fc4824cc43136cccb47c4c61b44"
+    },
+    {
+      "path": "docs/atlas-robot-combat-90.json",
+      "pointer": "/sourceAttempts/1",
+      "sha256": "4193b28b4b7f4f59970e2d451abd354f6d821fc4824cc43136cccb47c4c61b44"
+    },
+    {
+      "path": "docs/atlas-robot-combat-validation-90.json",
+      "pointer": "/parentWindows/0",
+      "sha256": "37f6085b701009bb03fb07c85720e17e637a1a2d660541a83004b615d021feaf"
+    },
+    {
+      "path": "docs/atlas-robot-combat-validation-90.json",
+      "pointer": "/sources/0",
+      "sha256": "37f6085b701009bb03fb07c85720e17e637a1a2d660541a83004b615d021feaf"
+    },
+    {
+      "path": "docs/atlas-robot-combat-90.json",
+      "pointer": "/parentWindows/1",
+      "sha256": "4193b28b4b7f4f59970e2d451abd354f6d821fc4824cc43136cccb47c4c61b44"
+    },
+    {
+      "path": "docs/atlas-robot-combat-validation-90.json",
+      "pointer": "/parentWindows/1",
+      "sha256": "37f6085b701009bb03fb07c85720e17e637a1a2d660541a83004b615d021feaf"
+    },
+    {
+      "path": "docs/atlas-gateball-83.json",
+      "pointer": "/parentEvents/0",
+      "sha256": "bf04309ac17c44b78124bcb107c544e5032b5201cc02c601fac7de18d3a3aa3c"
+    },
+    {
+      "path": "docs/atlas-gateball-83.json",
+      "pointer": "/sources/2",
+      "sha256": "bf04309ac17c44b78124bcb107c544e5032b5201cc02c601fac7de18d3a3aa3c"
+    },
+    {
+      "path": "docs/atlas-gateball-validation-83.json",
+      "pointer": "/primaryChecks/1",
+      "sha256": "f7a547d6d3fb2f516d27061171fefd3c2965df0c8ab1c8a77e8884855e8e4196"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/subject",
+      "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/sources/0",
+      "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/sources/1",
+      "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/sources/2",
+      "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/sources/3",
+      "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/sources/4",
+      "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-validation-95.json",
+      "pointer": "/passport",
+      "sha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-validation-95.json",
+      "pointer": "/edition",
+      "sha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-validation-95.json",
+      "pointer": "/sourceChecks",
+      "sha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-validation-95.json",
+      "pointer": "/findings",
+      "sha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/providers",
+      "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/destinations",
+      "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/agreements",
+      "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-95.json",
+      "pointer": "/markets",
+      "sha256": "2be455b2b873cd08a7b23c4b8540ce1a8e280434c179417675d70c53a27389fb"
+    },
+    {
+      "path": "docs/atlas-darts-g20-watch-validation-95.json",
+      "pointer": "/markets",
+      "sha256": "c4d05cffa0a36b510f2d87d800c5459cc93ddfee8cb1a896eec6ff1a3d9f9e9d"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "pointer": "",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc"
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-94.json",
+      "pointer": "/recordContract",
+      "sha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c"
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-validation-94.json",
+      "pointer": "/contractChecks",
+      "sha256": "eefd4c1412cb49cfb47520d451ea88df5ba8d7cc0e17abc34837809543bd0554"
+    },
+    {
+      "path": "docs/atlas-viewer-watch-markets-94.json",
+      "pointer": "/batches/4",
+      "sha256": "43e6d23d67004a8c4066471c05aa8072e8d1c5fefe8d68fa011f619f6237214c"
+    }
+  ],
+  "localChecks": {
+    "status": "pass_offline_author_checks_not_independent_QA",
+    "referenceCount": 46,
+    "allPointersResolve": true,
+    "allSnapshotHashesMatch": true,
+    "policyCountrySetExact": true,
+    "countryCount": 19,
+    "parentIdentityCount": 9,
+    "noDuplicateExistingIdentities": true,
+    "allParentsBoundToSameTargetSet": true,
+    "parentTargetCount": 171,
+    "verifiedLinks": 0,
+    "sourceFilesWritten": false
+  }
+}

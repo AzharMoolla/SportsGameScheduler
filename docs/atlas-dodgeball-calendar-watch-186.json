@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "batch": 186,
+  "observedAt": "2026-12-20T13:38:46.199Z",
+  "status": "bounded_research_pending_independent_qa",
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "objectivesCompleted": 0,
+  "countryBaselinesCompleted": 0,
+  "publicOriginalMetadataGitEligible": true,
+  "publicationEligible": false,
+  "productEligible": false,
+  "productionEligible": false,
+  "importEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "canonicalIds": null,
+  "preflight": {
+    "sourceIndexFile": "docs/data/atlas-research-source-index.json",
+    "sourceIndexPins": {
+      "schemaVersion": 1,
+      "sourceIndexSha256": "ef6340d5ce073c0144551c38eb51789b64bc0d4b10b0b62c59ec47be12465a9f",
+      "references": [
+        {
+          "sourceId": "atlas-url-c68976ed583990c4ec7d",
+          "pointer": "/sources/1147"
+        },
+        {
+          "sourceId": "atlas-url-20a73ebe1691410d2213",
+          "pointer": "/sources/1091"
+        }
+      ]
+    },
+    "inputSnapshots": [
+      {
+        "path": "docs/data/atlas-taxonomy-review.json",
+        "sha256": "0de9882cc04c5bde317919d2987d951d92b332f88f7c73231cf64aa7ea92771b",
+        "dodgeballLiteralMentions": 0
+      },
+      {
+        "path": "docs/atlas-taxonomy-rules-review-02.json",
+        "sha256": "b496377bcb0140864459b3d34aa01017e3024dc8806ce24316f26b3c14f21077",
+        "dodgeballLiteralMentions": 0
+      },
+      {
+        "path": "docs/atlas-guide-research-02.json",
+        "sha256": "e7736a3ad503d7a16187a7e4324203bf92066e3719798966a397e23cd84a4dd2",
+        "dodgeballLiteralMentions": 0
+      },
+      {
+        "path": "docs/data/atlas-coverage-2026-12-17.json",
+        "sha256": "e569a140a2be4db87e2c0cfcc9cd00a537eb5da87e37bc3bbd55930b5a04ec3a",
+        "dodgeballLiteralMentions": 0
+      },
+      {
+        "path": "docs/data/atlas-media-watch-coverage-2026-12-17.json",
+        "sha256": "21732c6d09694ab1bcdc6e8edbd632595e4682581c86f5e3ed020a9ec033d9b0",
+        "dodgeballLiteralMentions": 0
+      },
+      {
+        "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+        "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+        "dodgeballLiteralMentions": 0
+      },
+      {
+        "path": "docs/atlas-watch-rollout-methodology-167.json",
+        "sha256": "32c70884bb1ddd820ad2d3b1ea6db22a8482383980557d81b9af780876ea5b76",
+        "dodgeballLiteralMentions": 0
+      },
+      {
+        "path": "docs/data/atlas-sources-reconciled.json",
+        "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a",
+        "dodgeballLiteralMentions": 8
+      }
+    ],
+    "retainedOriginalSource": "NOR-SRC-015",
+    "retainedNationalOriginalSource": "P3-SRC-0105",
+    "retainedSportCandidate": null,
+    "retainedGuideId": null,
+    "identityFinding": "No Dodgeball literal in selected taxonomy, guide, schedule-coverage or media-watch inputs. This bounded lookup does not prove absence in production. No identities created or merged; original World Dodgeball label is source-local, not World Dodgeball Association.",
+    "sourcePolicyFinding": "Existing source reconciliation permissions unreviewed; no redistribution grant. Public receipt retains minimal original metadata, locators and gaps only. No source bodies, tables, booklet, images or media retained. No explicit acquisition restriction encountered in readable representations; reuse remains unknown.",
+    "urlIdentityLookups": [
+      {
+        "url": "https://worlddodgeballfederation.com/events/",
+        "existingSourceIds": [
+          "atlas-url-c68976ed583990c4ec7d"
+        ],
+        "registrationPerformed": false
+      },
+      {
+        "url": "https://www.dodgeballeurope.org/edf/world-dodgeball/",
+        "existingSourceIds": [],
+        "registrationPerformed": false
+      },
+      {
+        "url": "https://www.irishdodgeball.ie/national-squad",
+        "existingSourceIds": [],
+        "registrationPerformed": false
+      },
+      {
+        "url": "https://www.dodgeballeurope.org/championships/european-championships-euros/",
+        "existingSourceIds": [],
+        "registrationPerformed": false
+      },
+      {
+        "url": "https://worlddodgeballfederation.com/rules/",
+        "existingSourceIds": [],
+        "registrationPerformed": false
+      }
+    ],
+    "sameBufferHashAndPointer": true
+  },
+  "attemptBudget": {
+    "searchEntryLimit": 2,
+    "searchEntriesUsed": 2,
+    "officialTextOpenAttemptLimit": 5,
+    "officialTextOpenAttemptsUsed": 5,
+    "readable": 4,
+    "failed": 1,
+    "otherNetworkAttempts": 0,
+    "budgetExhausted": true
+  },
+  "searchAttempts": [
+    {
+      "ordinal": 1,
+      "query": "site.worlddodgeballfederation.com 2027 events calendar",
+      "outcome": "Returned WDBF/EDF and other discovery leads; query retained verbatim including period typo."
+    },
+    {
+      "ordinal": 2,
+      "query": "site:worlddodgeballfederation.com 2027 championships",
+      "outcome": "Returned WDBF historical/2026 leads and EDF/national federation 2027 leads. Search snippets do not establish current viewing access."
+    }
+  ],
+  "sourceObservations": [
+    {
+      "attempt": 1,
+      "url": "https://worlddodgeballfederation.com/events/",
+      "authority": "World Dodgeball Federation",
+      "locator": "Events lines41-44",
+      "outcome": "readable_calendar_shell",
+      "finding": "Official page describes a partner event directory; readable text contains no dated 2027 entry.",
+      "sourcePublicationDate": null,
+      "sourceRevisionDate": null,
+      "reuseStatus": "unknown"
+    },
+    {
+      "attempt": 2,
+      "url": "https://www.dodgeballeurope.org/edf/world-dodgeball/",
+      "authority": "European Dodgeball Federation",
+      "locator": "World Dodgeball lines31,34-42,51",
+      "outcome": "readable",
+      "sourceRevisionDateVisible": "2025-10-17T10:55:01+02:00",
+      "finding": "EDF lists its 2027 European Championships in Zaragoza, Spain. Category policy lists cloth and foam for Euros; the page separates junior and regional scopes.",
+      "reuseStatus": "unknown"
+    },
+    {
+      "attempt": 3,
+      "url": "https://www.irishdodgeball.ie/national-squad",
+      "authority": "Irish Dodgeball Association national federation",
+      "locator": "National Squad, European Championships2027 lines131-142",
+      "outcome": "readable",
+      "sourcePublicationDate": null,
+      "sourceRevisionDate": null,
+      "finding": "National federation gives 4–8 August2027 in Utebo, Zaragoza, Spain, with cloth and foam.",
+      "reuseStatus": "unknown"
+    },
+    {
+      "attempt": 4,
+      "url": "https://www.dodgeballeurope.org/championships/european-championships-euros/",
+      "authority": "European Dodgeball Federation",
+      "locator": "linked European Championships detail",
+      "outcome": "failed_tool_inaccessible",
+      "finding": "No event detail accepted from failed representation. Failure does not indicate cancellation or unavailable viewing.",
+      "reuseStatus": "unknown"
+    },
+    {
+      "attempt": 5,
+      "url": "https://worlddodgeballfederation.com/rules/",
+      "authority": "World Dodgeball Federation",
+      "locator": "Rules lines41-80",
+      "outcome": "readable_index_only",
+      "finding": "Separate foam and cloth rules show May2026 revisions; youth and grassroots adaptations show June2026. WDBF Rules Committee credited. Booklets not opened.",
+      "reuseStatus": "unknown"
+    }
+  ],
+  "eventWindows": [
+    {
+      "researchReference": "D186-EUROS-2027",
+      "canonicalEventId": null,
+      "competition": "EDF European Championships",
+      "edition": 2027,
+      "scope": "European national-team championship parent only; no junior, regional, club or individual fixture claim",
+      "governingCalendarUrl": "https://www.dodgeballeurope.org/edf/world-dodgeball/",
+      "governingCalendarLocator": "line51; category policy lines40-42",
+      "governingCalendarPrecision": "year_only",
+      "dateCorroborationUrl": "https://www.irishdodgeball.ie/national-squad",
+      "dateCorroborationLocator": "lines131-142",
+      "dateAuthority": "national_federation_corroboration_not_readable_organizer_detail",
+      "startsOn": "2027-08-04",
+      "endsOn": "2027-08-08",
+      "datePrecision": "date_only",
+      "eventTimezone": null,
+      "startTime": null,
+      "endTime": null,
+      "location": "Utebo, Zaragoza, Spain",
+      "ballCategories": [
+        "cloth",
+        "foam"
+      ],
+      "genderDivisions": null,
+      "mixedDivision": null,
+      "clubScope": false,
+      "status": "research_window_pending_exact_organizer_detail",
+      "fixtureInventory": null,
+      "watchGuideUrl": null
+    }
+  ],
+  "rulesVersionMetadata": {
+    "indexUrl": "https://worlddodgeballfederation.com/rules/",
+    "foam": {
+      "dateLastRevised": "2026-05",
+      "author": "WDBF Rules Committee"
+    },
+    "cloth": {
+      "dateLastRevised": "2026-05",
+      "author": "WDBF Rules Committee"
+    },
+    "youthAndGrassrootsAdaptations": {
+      "dateLastRevised": "2026-06"
+    },
+    "applicability": "Index metadata only; exact2027 championship regulations and event-specific amendments unverified.",
+    "fullBookletsOpened": false
+  },
+  "viewing": {
+    "subjectResearchReference": "D186-EUROS-2027",
+    "requiredTargetSetRef": "docs/data/atlas-watch-coverage-policy-20261220.json#/countryMarketBase",
+    "requirementRef": "WATCH100-REQUIRED",
+    "targetCountryCount": 19,
+    "sharedUnknownDefaults": {
+      "rights": "unknown",
+      "live": "unknown",
+      "replay": "unknown",
+      "highlights": "unknown",
+      "audio": "unknown",
+      "exactEventGuide": "unknown",
+      "officialBroadcaster": "unknown",
+      "destinationUrl": null,
+      "territory": "unknown",
+      "serviceAvailability": "unknown",
+      "package": "unknown",
+      "account": "unknown",
+      "inventory": "unknown",
+      "legalValidityWindow": "unknown",
+      "destinationValidityWindow": "unknown",
+      "playbackObservedAt": null
+    },
+    "evidencedCountryOverrides": [],
+    "countryBaselineCompletion": 0,
+    "genericWdbfTvFaqDiscovery": "A generic FAQ appeared in search; not opened or accepted as exact2027 Euros service, package, account, territory or inventory evidence.",
+    "rightsAccessPlaybackSeparated": true
+  },
+  "exclusions": [
+    "No2027 WDBF Worlds inferred from2026 or periodicity.",
+    "World Dodgeball Federation and World Dodgeball Association remain separate.",
+    "Cloth, foam, mixed, gender, junior, regional, club and championship scope are not universal aliases.",
+    "A readable calendar is not a watch entitlement or playback observation."
+  ],
+  "nextMeaningfulTriggers": [
+    "Readable EDF2027 Euros detail or dated organizer bulletin confirming the exact event window, divisions and regulations.",
+    "Official exact2027 Euros watch guide naming destination, content inventory, territory, service/package/account and validity.",
+    "Applicable source permission change or qualified review before redistributing source payload."
+  ],
+  "stopConditions": "Five text-open attempts used; failed EDF detail parked. Do not repeat unchanged failed/shell pages or infer unavailability. No automatic jobs created.",
+  "sideEffects": {
+    "code": false,
+    "ui": false,
+    "git": false,
+    "database": false,
+    "import": false,
+    "deploy": false,
+    "canonicalIdCreation": false,
+    "media": false,
+    "player": false,
+    "download": false,
+    "login": false,
+    "spoof": false,
+    "contact": false,
+    "spend": false,
+    "posts": false,
+    "jobs": false
+  },
+  "localAuthorChecks": {
+    "jsonParsed": true,
+    "sourcePointersPinnedFromSameBytes": true,
+    "oneResearchEventOnly": true,
+    "noEarnedCredit": true,
+    "independentQaRequired": true
+  }
+}

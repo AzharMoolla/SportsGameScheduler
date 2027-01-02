@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "batch": "atlas-shinty-season-validation-67",
+  "producer": "docs/atlas-shinty-season-67.json",
+  "producerSha256": "4a784e13681095c21a10d4f81421bb33c90f2049a1c451dfff80cff11639cf87",
+  "producerMarkdownSha256": "e1edc9bb70497abdbbfe073c6b8bffe4f229f19cc5dfb63fba23750317140427",
+  "asOf": "2026-12-17T21:28:01.649Z",
+  "verdict": "pass_bounded_evidence_partial_hold",
+  "proposalId": "NEXT36-22",
+  "completed": false,
+  "currentPublicAuthorityDocument": null,
+  "checks": {
+    "freshPrecedenceVerified": true,
+    "freshSampleVerified": true,
+    "noRescheduleOrPlayedInference": true,
+    "pointsSharedPreserved": true,
+    "inputHashesMatchSnapshot": true,
+    "sharedNormalizerIdentitiesMatch": true,
+    "indexPointersValid": true,
+    "currentIndexCount": 1707,
+    "actualCurrentIndexSources": 1707,
+    "allSourceCanonicalsNull": true,
+    "allSourceGatesFalse": true,
+    "allTopLevelGatesFalse": true,
+    "allEventCanonicalsNull": true,
+    "canonicalSportId": null,
+    "canonicalEntityIds": null
+  },
+  "freshEvidence": [
+    {
+      "url": "https://matches.shinty.com/",
+      "evidenceRef": "turn768view0",
+      "lines": "4",
+      "finding": "Website may lag; distributed season list plus subsequent weekly manager updates take precedence."
+    },
+    {
+      "url": "https://matches.shinty.com/team/skye/",
+      "evidenceRef": "turn768view1",
+      "lines": "25-45,74-102",
+      "finding": "2026 Skye home rows against Kyles Athletic: October 24 P-P, unplayable field; November 28 P-P, Points Shared. Fort William: October 10 p-P, unplayable field; November 21 P-P, Points Shared. Date/status variation proves neither reschedule identity nor actual play."
+    }
+  ],
+  "limits": [
+    "Only two primary pages independently opened; producer support/news/fixtures paths and query outcomes not rerun.",
+    "Public authority document remains unknown; this QA does not prove no public document exists.",
+    "Absence from 1707-source index is not novelty or absence of sport; Scotland is not whole-UK coverage.",
+    "Input hash checks compare current bytes to producer as-of snapshot, not historical source-page content.",
+    "Producer remains immutable; no objective closure or awarded points."
+  ],
+  "inputInventoryChecks": [
+    {
+      "path": "docs/atlas-next-research-batches-36.json",
+      "sha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "snapshotAtUtc": "2026-12-17T21:26:42.331Z",
+      "currentSha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "docs/atlas-global-expansion-19b.json",
+      "sha256": "b1e12626c48dcfab7fdd7526e2126326cba982557736a6712419244f7c41b3f4",
+      "snapshotAtUtc": "2026-12-17T21:26:42.331Z",
+      "currentSha256": "b1e12626c48dcfab7fdd7526e2126326cba982557736a6712419244f7c41b3f4",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "docs/atlas-global-validation-19.json",
+      "sha256": "e88a9d1ed0b0b5f7e261cb97b569a25bafc7c93041850724e352882702cc5da1",
+      "snapshotAtUtc": "2026-12-17T21:26:42.331Z",
+      "currentSha256": "e88a9d1ed0b0b5f7e261cb97b569a25bafc7c93041850724e352882702cc5da1",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "docs/data/atlas-research-source-index.json",
+      "sha256": "793d3adb048986b5828327ade73c43a7ebe41614ac1a0b7478a5da2576f5dd64",
+      "snapshotAtUtc": "2026-12-17T21:26:42.331Z",
+      "currentSha256": "793d3adb048986b5828327ade73c43a7ebe41614ac1a0b7478a5da2576f5dd64",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "docs/data/atlas-sources-reconciled.json",
+      "sha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a",
+      "snapshotAtUtc": "2026-12-17T21:26:42.331Z",
+      "currentSha256": "6866149c7452ba24a211f0b4f88b1ab7147a2e0ab8077c149e2b0ef695d7307a",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "snapshotAtUtc": "2026-12-17T21:26:42.331Z",
+      "currentSha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "matchesSnapshot": true
+    }
+  ],
+  "sourceIdentityChecks": [
+    {
+      "ref": "hub",
+      "normalizedUrl": "https://matches.shinty.com/",
+      "stagingSourceId": "atlas-url-65bc4ea177ea139f9be2",
+      "producerIdentityMatches": true,
+      "presentInCurrentIndex": true,
+      "indexIdentityMatches": true,
+      "canonicalProviderId": null,
+      "gatesFalse": true,
+      "pointersValid": true
+    },
+    {
+      "ref": "publisher",
+      "normalizedUrl": "https://shinty.com/",
+      "stagingSourceId": "atlas-url-1a6c5332e179da795ce7",
+      "producerIdentityMatches": true,
+      "presentInCurrentIndex": true,
+      "indexIdentityMatches": true,
+      "canonicalProviderId": null,
+      "gatesFalse": true,
+      "pointersValid": true
+    },
+    {
+      "ref": "support",
+      "normalizedUrl": "https://shinty.com/support/",
+      "stagingSourceId": "atlas-url-b8f0f3a33bf139bb965d",
+      "producerIdentityMatches": true,
+      "presentInCurrentIndex": false,
+      "indexIdentityMatches": null,
+      "canonicalProviderId": null,
+      "gatesFalse": true,
+      "pointersValid": true
+    },
+    {
+      "ref": "fixtures",
+      "normalizedUrl": "https://matches.shinty.com/fixtures/",
+      "stagingSourceId": "atlas-url-346481c302d61f648599",
+      "producerIdentityMatches": true,
+      "presentInCurrentIndex": true,
+      "indexIdentityMatches": true,
+      "canonicalProviderId": null,
+      "gatesFalse": true,
+      "pointersValid": true
+    },
+    {
+      "ref": "latest",
+      "normalizedUrl": "https://matches.shinty.com/latest-results-and-fixtures/",
+      "stagingSourceId": "atlas-url-1f760efb6777e51e8645",
+      "producerIdentityMatches": true,
+      "presentInCurrentIndex": true,
+      "indexIdentityMatches": true,
+      "canonicalProviderId": null,
+      "gatesFalse": true,
+      "pointersValid": true
+    },
+    {
+      "ref": "skye",
+      "normalizedUrl": "https://matches.shinty.com/team/skye/",
+      "stagingSourceId": "atlas-url-b5c6d29d23c3c99ee0d9",
+      "producerIdentityMatches": true,
+      "presentInCurrentIndex": false,
+      "indexIdentityMatches": null,
+      "canonicalProviderId": null,
+      "gatesFalse": true,
+      "pointersValid": true
+    },
+    {
+      "ref": "about",
+      "normalizedUrl": "https://shinty.com/about-us/",
+      "stagingSourceId": "atlas-url-6cd177d91def8cb482c1",
+      "producerIdentityMatches": true,
+      "presentInCurrentIndex": true,
+      "indexIdentityMatches": true,
+      "canonicalProviderId": null,
+      "gatesFalse": true,
+      "pointersValid": true
+    },
+    {
+      "ref": "news",
+      "normalizedUrl": "https://shinty.com/news/",
+      "stagingSourceId": "atlas-url-3e672f9f419a4729dd01",
+      "producerIdentityMatches": true,
+      "presentInCurrentIndex": false,
+      "indexIdentityMatches": null,
+      "canonicalProviderId": null,
+      "gatesFalse": true,
+      "pointersValid": true
+    }
+  ],
+  "budget": {
+    "maxPrimaryTextOpens": 2,
+    "actualPrimaryTextOpens": 2,
+    "maxQueries": 1,
+    "actualQueries": 0,
+    "binaryFetches": 0,
+    "mediaFetches": 0,
+    "scriptedNetworkFetches": 0,
+    "spend": 0,
+    "tokenCount": null,
+    "exactToolCost": null
+  },
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "promotionEligible": false,
+  "pollingApproved": false,
+  "countryCoverageComplete": false,
+  "nextStep": "Keep NEXT36-22 open; resume only on publisher-linked public season list or amendment trigger."
+}

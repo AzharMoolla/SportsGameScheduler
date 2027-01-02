@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "batch": 268,
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "observedAtUtc": "2026-12-20T21:26:46Z",
+  "status": "bounded_qa_supported_candidates_destination_and_current_rule_holds_preserved",
+  "inputs": [
+    {"path":"docs/atlas-france-watch-destination-265.json","sha256":"374d6b27ca781535cc45461ff4ccf1de780f83f3c022c0681c7f1897a1a7c2dc"},
+    {"path":"docs/atlas-france-watch-destination-265.md","sha256":"6ce35930524b6a61ab3d85924d45bf7aa3954758311f22766017e6022b18e194"},
+    {"path":"docs/atlas-tchoukball-guide-facts-267.json","sha256":"5d2d8e211ab3b427183882b5041dcafb7d91483fb4da518c57cc3eae694ec7cd"},
+    {"path":"docs/atlas-tchoukball-guide-facts-267.md","sha256":"61ff920db1523586357b027329b5bc842cfba52c704d761fbd52209903f9d2e3"}
+  ],
+  "franceDestination": {
+    "verdict": "265 bounded unresolved conclusion supported",
+    "sourceUrl": "https://www.fftt.com/actualites/competitions/la-coupe-du-monde-individuelle-ittf-de-tennis-de-table-2027-se-jouera-a-montpellier/",
+    "locator": "Rendered line 215; returned numbered links 0–107",
+    "finding": "Coverage announcement names broadcaster channels and site/app TV space, without exposing a broadcaster href in that returned representation. This is not proof the entire HTML or DOM lacks one.",
+    "benefitsCandidate": "https://www.lequipe.fr/mes-avantages",
+    "candidateStatus": "Unverified member-benefits lead from producer only; not an accepted TV service or event destination. Not retried.",
+    "verifiedTvServiceUrl": null,
+    "eventStreamUrl": null,
+    "accountRequirement": null,
+    "countryEligibility": null,
+    "package": null,
+    "httpStatus": null,
+    "playbackVerified": false,
+    "other18G20Cases": "unknown; unchanged"
+  },
+  "tchoukballGuide": {
+    "verdict": "All six candidates supported as concise original secondary-source descriptions; no current official rule certification",
+    "candidateCount": 6,
+    "candidateWordCount": 65,
+    "wordCountMethod": "Independent whitespace split of facts[].text",
+    "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Tchoukball&oldid=1385814457",
+    "revision": "1385814457",
+    "lastEditedUtc": "2026-11-15T09:33:00Z",
+    "revisionLocators": "Exact-revision rendered header 154, retrieved revision 534, footer 546–548",
+    "candidateLocatorsInQaExactRevision": [
+      {"id":"TC267-01","locator":"190; also 172","result":"supported general indoor on-court count"},
+      {"id":"TC267-02","locator":"207","result":"supported either-end objective"},
+      {"id":"TC267-03","locator":"173, 196–197, 208–209","result":"supported one scoring route only; exact exceptions held"},
+      {"id":"TC267-04","locator":"191","result":"supported general contact and passing description"},
+      {"id":"TC267-05","locator":"177","result":"supported origin description without exact founding date"},
+      {"id":"TC267-06","locator":"183","result":"supported name explanation"}
+    ],
+    "attributionReview": "Producer names Wikipedia contributors, article, exact revision, history and licence links, identifies condensation/rewording and designates adapted notes CC BY-SA 4.0. Adequate research attribution candidate; eventual public placement and share-alike compliance remain held.",
+    "licence": "CC BY-SA 4.0",
+    "licenceScope": "Article text only, additional terms may apply; not images, logos, flags, media, linked sites or FITB rulebooks",
+    "officialLandingUrl": "https://fitb.org/rules/",
+    "officialLandingLocators": "106–129; copyright footer 131",
+    "officialLandingFinding": "Indoor/standard seven-a-side, beach five-a-side and wheelchair seven-a-side are distinguished, with separate rules and interpretations. Visible metadata does not establish edition, effective date or 2027 competition adoption.",
+    "currentEditionVerified": false,
+    "effectiveDate": null,
+    "competition2027AdoptionVerified": false,
+    "verifiedCurrentRuleFacts": 0
+  },
+  "defects": [
+    {"severity":"minor_locator_precision","finding":"267 locators describe its current-page rendering, which differs from this exact-revision rendering. Candidate content and revision/date/licence agree; QA correction map above supplies reproducible exact-revision positions. Do not treat line numbers as stable identifiers.","producerEdited":false}
+  ],
+  "requestLedger": {
+    "opens": [
+      {"url":"https://www.fftt.com/actualites/competitions/la-coupe-du-monde-individuelle-ittf-de-tennis-de-table-2027-se-jouera-a-montpellier/","result":"readable"},
+      {"url":"https://fitb.org/rules/","result":"readable landing only"},
+      {"url":"https://en.wikipedia.org/w/index.php?title=Tchoukball&oldid=1385814457","result":"readable exact revision"},
+      {"url":"https://en.wikipedia.org/w/index.php?title=Tchoukball&oldid=1385814457","line":530,"result":"readable revision/footer"}
+    ],
+    "finds":[{"url":"https://www.fftt.com/actualites/competitions/la-coupe-du-monde-individuelle-ittf-de-tennis-de-table-2027-se-jouera-a-montpellier/","pattern":"Équipe","result":"returned representation includes coverage at line 215"}],
+    "openCount":4,
+    "maximumOpens":4,
+    "queryCount":0,
+    "findCount":1,
+    "retryFailedPublisherCount":0,
+    "meaning":"Declared web tool operations, not underlying HTTP requests, billing or tokens"
+  },
+  "remainingHolds":["France actual official TV-space href and reachability","Event player, programme inventory, package/account/country eligibility, live/replay and playback","Native identity/canonical dedup and reuse/publication clearance","All other 18 G20 cases unknown","Current official Tchoukball edition/effective date, exact infringements and competition adoption","Eventual guide attribution/share-alike presentation and final editorial approval"],
+  "productionEligible":false,
+  "importEligible":false,
+  "publicationEligible":false,
+  "consumerPromotionEligible":false,
+  "wholeQuestionClosure":false,
+  "producerFilesUnchanged":true,
+  "retention":"Only original minimal QA findings and locators retained; no full body, images, media, rulebooks or press releases. No site-wide asset licence inheritance.",
+  "verifiedConsumerWatchLinks":0,
+  "completeCountryBaselines":0,
+  "canonicalImports":0,
+  "databaseWrites":0,
+  "schemaChanges":0,
+  "codeChanges":0,
+  "mediaFetches":0,
+  "jobsCreated":0,
+  "spend":0
+}

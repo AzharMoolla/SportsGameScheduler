@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "batch": "131-independent-review",
+  "reviewedAt": "2026-12-20T11:33:13.157Z",
+  "hardStopAt": "2026-12-20T15:07:59Z",
+  "status": "bounded_PASS_activation_HOLD",
+  "proposalExecuted": "NEXT36-07",
+  "scope": "Independent narrow factual and receipt QA; no producer edits or canonical novelty approval.",
+  "producer": {
+    "file": "docs/atlas-takraw-league-depth-131.json",
+    "sha256": "cb6ad8a18a280089ba26ddd104c4c67e025b25eb85093bb5b771ff5c324c475e",
+    "document": "docs/atlas-takraw-league-depth-131.md",
+    "documentSha256": "9da147b60cd7a4c1cb9ab8922ea96e4885875fe7b7fa3e396a545e78fd23bb14"
+  },
+  "budget": {
+    "maximumOfficialPublicTextOpens": 3,
+    "officialPublicTextOpens": 3,
+    "uniqueOpenedUrls": 3,
+    "searchQueries": 0,
+    "textFindCalls": 9,
+    "failedFinds": 1,
+    "failedOpens": 0,
+    "retries": 0,
+    "mediaFetches": 0,
+    "downloads": 0,
+    "mediaPreviews": 0,
+    "playerOperations": 0,
+    "logins": 0,
+    "contacts": 0,
+    "spend": 0
+  },
+  "producerCounters": {
+    "officialPublicTextOpens": 5,
+    "searchQueries": 1,
+    "textFindCalls": 8,
+    "status": "producer_reported_receipt_internally_consistent_not_independent_network_log_replay",
+    "emptyQueryDoesNotProveUnavailable": true
+  },
+  "sourcesChecked": [
+    {
+      "url": "https://www.takrawthailandleague.com/about/guide",
+      "status": "readable_official_text",
+      "locator": "lines27-30,152-154,215-228,288-293,299-325",
+      "finding": "Edition-specific Men’s Regu; three on court; minimum age18 at each roster confirmation deadline. Organizer sets programme. Numberless delay amendment listed; complete current rules held. TrueVisions NOW is a named live-platform lead only."
+    },
+    {
+      "url": "https://www.takrawthailandleague.com/about/format",
+      "status": "readable_official_text",
+      "locator": "lines272-319,340-346,398,498-549",
+      "finding": "Five first-leg windows match prior38; C6 is second-leg April30–May2 2027 window only. Rank slots do not name fixture pairs."
+    },
+    {
+      "url": "https://www.takrawthailandleague.com/competition?tab=fixtures",
+      "status": "readable_official_text",
+      "locator": "lines12-39,90-96",
+      "finding": "Explicit December2569 qualifiers coexist with2027 season heading. Both retained historical participant pairs, court and clock texts match; no timezone or home/away inference."
+    }
+  ],
+  "checks": {
+    "edition": {
+      "status": "PASS_bounded",
+      "producerPointer": "/edition",
+      "context": "TTL2027 club Men’s Regu; age measured at each roster confirmation closing date, not universal takraw eligibility.",
+      "guideIsCompleteCurrentRules": false,
+      "languageSpecialistReviewed": false
+    },
+    "authority": {
+      "status": "PASS_bounded",
+      "producerPointer": "/authorityAndRules",
+      "scheduleAuthority": "organizing department",
+      "scheduleChangeRequestByClubAllowed": false,
+      "associationRemitFreshlyReopened": false,
+      "associationRemitBasis": "Prior38QA and131 producer receipt only; not upgraded by this review.",
+      "amendmentLandingFreshlyReopened": false,
+      "documentCodeIsEventUid": false,
+      "currentCompleteRules": "HOLD_numberless_delay_amendment_content_and_effective_date_unreconciled",
+      "freshDatedCalendarRevisionVerified": false
+    },
+    "historicalFixtureSample": {
+      "status": "PASS_bounded",
+      "producerPointer": "/historicalFixtureSample",
+      "rowsChecked": 2,
+      "sourceDates": [
+        "2026-12-04",
+        "2026-12-07"
+      ],
+      "calendarEraMethod": "Modern Thai Buddhist Era minus543:2569→2026;2570→2027.",
+      "participantsExactThaiTextMatches": true,
+      "sourceLocalClockTextsMatch": true,
+      "sourceCourtTextsMatch": true,
+      "scoresCopied": false,
+      "timezoneInferred": false,
+      "homeAwayAssigned": false,
+      "tableOrdinalsAreStableUids": false,
+      "futureMainLeaguePairsVerified": 0,
+      "actualOccurrenceIndependentlyVerified": false
+    },
+    "rounds": {
+      "status": "PASS_bounded",
+      "priorPointer": "docs/atlas-takraw-research-38.json#/roundObservations",
+      "sameKnownSeasonPointer": "docs/atlas-takraw-research-38.json#/priorSeasonReference",
+      "firstLegWindowsUnchanged": true,
+      "firstLegWindowCount": 5,
+      "secondLegSpotCheck": {
+        "label": "Knockout Circuit 6",
+        "startDate": "2027-04-30",
+        "endDate": "2027-05-02",
+        "precision": "inclusive_day_window",
+        "teams": null,
+        "localClock": null,
+        "timezone": null,
+        "startsAtUtc": null,
+        "canonicalRoundId": null
+      },
+      "individualFixtureCreated": false
+    },
+    "watch": {
+      "status": "HOLD_all_consumer_rights_unknown",
+      "producerPointer": "/watchPassport",
+      "providerNamingOnly": true,
+      "destinationVerified": false,
+      "countryMarketSetMatchesPolicy": true,
+      "all19CountriesUnknown": true,
+      "countryCount": 19,
+      "consumerApprovals": 0,
+      "territoryInferred": false,
+      "unknownDoesNotMeanUnavailable": true
+    },
+    "offline": {
+      "status": "PASS",
+      "lineage": [
+        {
+          "file": "docs/atlas-next-research-batches-36.json",
+          "pointer": "/definitions/6",
+          "id": "NEXT36-07",
+          "expectedSha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+          "observedSha256": "d6d21ebd9454bdfe3f4dcb9e6b1464960ca014b74af89ed03ae49b6068b316f5",
+          "hashMatches": true,
+          "pointerResolves": true
+        },
+        {
+          "file": "docs/atlas-global-expansion-14a.json",
+          "pointer": "/leads/2",
+          "id": "EXP14A-003",
+          "expectedSha256": "17f56e5163fa443f27edb15c61ee42cf2caffb2fb750ce6ed93149ce87b45397",
+          "observedSha256": "17f56e5163fa443f27edb15c61ee42cf2caffb2fb750ce6ed93149ce87b45397",
+          "hashMatches": true,
+          "pointerResolves": true
+        },
+        {
+          "file": "docs/atlas-takraw-research-38.json",
+          "pointer": "/roundObservations",
+          "id": "38",
+          "expectedSha256": "c18445f21545336e7574b7ca505d9dca8208873ec1902afd0ee779cc83ceb5d9",
+          "observedSha256": "c18445f21545336e7574b7ca505d9dca8208873ec1902afd0ee779cc83ceb5d9",
+          "hashMatches": true,
+          "pointerResolves": true
+        },
+        {
+          "file": "docs/atlas-takraw-validation-38.json",
+          "pointer": "/recommendation",
+          "id": "38-independent-review",
+          "expectedSha256": "37396d9a0035e8988b0de25236603a979722d6966df8f12645e6adf5789ed003",
+          "observedSha256": "37396d9a0035e8988b0de25236603a979722d6966df8f12645e6adf5789ed003",
+          "hashMatches": true,
+          "pointerResolves": true
+        },
+        {
+          "file": "docs/data/atlas-watch-coverage-policy-20261220.json",
+          "pointer": "/countryMarketBase",
+          "id": "G20-policy",
+          "expectedSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+          "observedSha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+          "hashMatches": true,
+          "pointerResolves": true
+        }
+      ],
+      "sourceIds": [
+        {
+          "id": "TTL131-FORMAT",
+          "stagingSourceId": "atlas-url-a7541001f2692762dffc",
+          "urlHashMatches": true,
+          "priorSourceIdResolves": true
+        },
+        {
+          "id": "TTL131-FIXTURES",
+          "stagingSourceId": "atlas-url-224e423d83562cc9dcbc",
+          "urlHashMatches": true,
+          "priorSourceIdResolves": true
+        },
+        {
+          "id": "TTL131-GUIDE",
+          "stagingSourceId": "atlas-url-a241b7183ee9c3f15d33",
+          "urlHashMatches": true,
+          "priorSourceIdResolves": true
+        },
+        {
+          "id": "TTL131-AMENDMENT-LANDING",
+          "stagingSourceId": "atlas-url-cb9ba3883ce9a02405c6",
+          "urlHashMatches": true,
+          "priorSourceIdResolves": true
+        },
+        {
+          "id": "TTL131-ASSOCIATION",
+          "stagingSourceId": "atlas-url-c94b8fc7de865552c291",
+          "urlHashMatches": true,
+          "priorSourceIdResolves": true
+        }
+      ],
+      "sourceIdUniqueness": true,
+      "allSourceReferencesResolve": true,
+      "thaiUtf8NoReplacementCharacter": true,
+      "canonicalAndGateExceptions": [],
+      "allCanonicalIdsNullAndActivationFlagsFalse": true,
+      "knownSeasonParentPointerResolves": true
+    }
+  },
+  "publicExport": {
+    "status": "PASS_narrow_facts_and_public_URLs_only",
+    "sourceBodyArchiveCreated": false,
+    "restrictedCorpusCopied": false,
+    "fullTableCopied": false,
+    "mediaCopied": false,
+    "permissionOrReuseClearanceGranted": false,
+    "limitation": "Local capsule review only; lead must run required actual staged public-export guard before any push. Historical public history is outside this QA."
+  },
+  "recommendation": "Accept bounded factual depth and conservative holds under existing season. Hold full current rules, current revision authority, future named main-league fixtures, exact viewing destination and all country rights. No import, publication, social or canonical creation approval.",
+  "earnedPoints": 0,
+  "completedObjectivesAdded": 0,
+  "imports": 0,
+  "newCanonicalEventsClaimed": 0,
+  "canonicalEntityIds": null,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "socialActivationEligible": false,
+  "automaticMergeApproved": false,
+  "newPollingJobsApproved": false,
+  "canonicalCreationApproved": false,
+  "producerEdited": false
+}

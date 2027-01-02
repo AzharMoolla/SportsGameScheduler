@@ -61,6 +61,9 @@ function parseArgs(argv) {
   if (!['events', 'daily', 'weekly', 'monthly'].includes(opts.mode)) throw new Error('Invalid bot mode.')
   if (!['landscape', 'portrait', 'story'].includes(opts.format)) throw new Error('Invalid graphic format.')
   if (!['dry-run', 'draft', 'schedule', 'now'].includes(opts.publishMode)) throw new Error('Invalid publishing mode.')
+  if (opts.auditSnapshot && (opts.mode !== 'daily' || opts.format !== 'portrait')) {
+    throw new Error('The snapshot audit requires a daily portrait roundup.')
+  }
   return opts
 }
 

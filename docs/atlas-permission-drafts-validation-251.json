@@ -1,0 +1,34 @@
+{
+  "schemaVersion":1,
+  "batch":251,
+  "producerBatch":245,
+  "status":"pass_bounded_offline_permission_draft_review",
+  "reviewedAtUtc":"2026-12-20T20:56:58Z",
+  "estimatedSizePoints":1,
+  "earnedPoints":0,
+  "inputs":[
+    {"path":"docs/atlas-permission-clarification-drafts-245.json","sha256":"7f9950c0b00f826464d04904698309651483bd546339ce367c45ad8d70f7924b"},
+    {"path":"docs/atlas-permission-clarification-drafts-245.md","sha256":"965d6dad3bcbf86a10723f7cc6efbe8946bd50800e0166bfc997017742f501fb"}
+  ],
+  "checks":[
+    {"area":"input_integrity","result":"All six producer input hashes match current local files. Both producer JSON/MD are separately pinned here and unchanged."},
+    {"area":"nonredundancy","result":"Five unique draft IDs and five source-specific question sets. Targeted name review found none of these publishers in the existing permission template. Common limited-scope request is reused, with ten distinct questions rather than five duplicated letters. Not an all-repository overlap audit."},
+    {"area":"policy_traceability","result":"All five policy URLs and all five locator sets occur in their referenced producer packets. Netball recheck uncertainty, Curling provider/broadcaster origin separation, Viaplay press-service versus newsroom applicability and ASC default versus dataset-specific licence uncertainty remain explicit."},
+    {"area":"request_scope","result":"Questions separately cover private research storage and later original factual summaries/official links; source-specific audience methodology, country service conditions, factual calendar scope and participation-proxy limitations are retained. Access rates, attribution, retention, territories, revisions and removal are requested rather than assumed."},
+    {"area":"delivery_boundary","result":"Across five drafts, recipient and verified route are null, delivery is not_sent and permissionGranted is false: twenty field controls pass. No invented address, sender signature, legal entity or grant found in the selected files. Described Silbo service context matches the existing template."},
+    {"area":"holds_and_export","result":"S06 remains blocked; owner database authorization is explicitly distinct from publisher permission. Selected files retain questions, policy references and minimal scope notes, with zero provider payload values and no report/table/media bodies. This is selected-file review, not all-repository DLP or legal clearance."}
+  ],
+  "offlineCheckCounts":{"producerInputHashes":6,"producerFilesPinned":2,"uniqueDrafts":5,"policyUrlAndLocatorSets":5,"deliveryBoundaryFieldControls":20,"sourceSpecificTemplateOverlaps":0},
+  "webRequests":0,
+  "messagesSent":0,
+  "formsSubmitted":0,
+  "contactVerificationPerformed":false,
+  "producerUnchanged":true,
+  "remainingHolds":["Explicit owner outreach authorization","Verified appropriate public rights/policy recipients","Current source applicability and policy review","Publisher permission with exact field/use conditions"],
+  "s06Status":"blocked_permission_not_obtained_no_outreach_authorized",
+  "canonicalImports":0,
+  "databaseWrites":0,
+  "productionEligible":false,
+  "publicationEligible":false,
+  "limitations":"Offline draft review only. No policy revalidation, dataset acquisition, delivery, contact verification, legal determination or permission grant."
+}

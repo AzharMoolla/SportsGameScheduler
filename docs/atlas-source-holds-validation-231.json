@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "batch": 231,
+  "status": "pass_bounded_identity_and_conservative_source_holds",
+  "reviewedAtUtc": "2026-12-20T20:28:46.431Z",
+  "estimatedSizePoints": 2,
+  "earnedPoints": 0,
+  "productionEligible": false,
+  "producerUnchanged": true,
+  "inputs": [
+    {
+      "path": "docs/atlas-interest-identity-interval-223.json",
+      "sha256": "74844199f519aa0320c06a7bddb09504148498abebca79037a8d9a062167cf03"
+    },
+    {
+      "path": "docs/atlas-interest-identity-interval-223.md",
+      "sha256": "c10e07e01f8a6e5089439053b589235cf204860db83e0565c63906f47247b317"
+    },
+    {
+      "path": "docs/atlas-curling-watch-delta-224.json",
+      "sha256": "49f77814ebae4df43bfe68720ebeea6a079d37490f1a70072ba3475b3189d355"
+    },
+    {
+      "path": "docs/atlas-curling-watch-delta-224.md",
+      "sha256": "ab707e968942ddb546d4a4c64b6a4c945b27cf083d313a8f40778308288550e0"
+    },
+    {
+      "path": "docs/atlas-oceania-calendar-delta-225.json",
+      "sha256": "c2e56af4b3cbabc599f6480883e9a2995ed1ff42ba1067cba56d070bb5ba73a6"
+    },
+    {
+      "path": "docs/atlas-oceania-calendar-delta-225.md",
+      "sha256": "3365a7d460d34b15740d6b1a83d6d0c7eceff23580d9704ff218ab76a99f6cf7"
+    }
+  ],
+  "checks": [
+    {
+      "producer": 223,
+      "result": "Official identity API confirms current Korfball page16824, namespace0, revision1390502813, with no redirect mapping returned. Current exact title only: no historical-window or alternate-title identity proof. Wikimedia-hosted waxer client documentation describes inclusive first/last dates and month-start labels; exact REST UTC boundaries/completeness remain held."
+    },
+    {
+      "producer": 224,
+      "result": "Provider terms route readable; policy section locators4.6.2/4.6.7 independently confirmed. Conservative permission park retained. Selected producer JSON/MD carry only URL/status/policy locators, empty provider/country/event observation arrays and zero retainedProviderPayloadValues. No FAQ/home or entitlement payload acquired by QA. Prior175 origin/pointer separation is a local producer inspection, not independently replayed here; no retroactive legal conclusion."
+    },
+    {
+      "producer": 225,
+      "result": "Exact edition page independently displays TEST SITE and date-only16–23January2027/Lake Karaapiro candidate fields. Production authority remains held. Different lookup2305 not opened or merged; rules landing/version labels not independently reopened in this budget. No confirmed schedule, native durable identity or viewing entitlement follows."
+    },
+    {
+      "producer": "all",
+      "result": "Six selected producer files reviewed for bounded export: concise metadata/locators only, no raw bodies/media or explicit private payload markers. Producer request-array counts agree with declared2234opens1search,2245opens3searches,2253opens1search. Historical request execution not replayed. All country/playback/import/ranking holds preserved; not all-repository DLP or semantic dedup."
+    }
+  ],
+  "qaRequests": [
+    {
+      "url": "https://en.wikipedia.org/w/api.php?action=query&titles=Korfball&prop=info&redirects=1&format=json",
+      "result": "readable_current_identity",
+      "locators": "single JSON response fields only"
+    },
+    {
+      "url": "https://wikimedia.github.io/waxer/reference/wx_page_views.html",
+      "result": "readable_client_documentation",
+      "locators": "21–24,47,55–58"
+    },
+    {
+      "url": "https://www.wakaama.co.nz/racecalendar/lookup/2413",
+      "result": "readable_test_site_hold",
+      "locators": "0,8–24,74"
+    },
+    {
+      "url": "https://curlingchannel.tv/terms-and-conditions",
+      "result": "readable_policy_park_confirmed_no_provider_payload_retained",
+      "locators": "4.6.2,4.6.7"
+    }
+  ],
+  "requestCounts": {
+    "openAttempts": 4,
+    "readableOpens": 4,
+    "searchQueries": 0,
+    "retries": 0,
+    "budgetMaxOpens": 4,
+    "dispatch": "One web-tool call listed four opens; actual transport headers and sequencing not visible",
+    "meaning": "Tool request declarations, not HTTP requests, tokens or cost"
+  },
+  "remainingHolds": [
+    "Exact REST monthly UTC semantics/completeness and historical article binding",
+    "Provider acquisition/retention permission",
+    "Waka production authority and duplicate-route identity",
+    "Rules adoption and country-specific viewing evidence"
+  ],
+  "canonicalImports": 0,
+  "verifiedConsumerWatchLinks": 0,
+  "completeCountryBaselines": 0,
+  "baselineEligible": false,
+  "rankingEligible": false,
+  "mediaFetches": 0,
+  "rawSourceBodiesArchived": false
+}

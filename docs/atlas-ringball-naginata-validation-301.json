@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "batch": 301,
+  "createdAtUtc": "2026-12-20T22:31:44.911Z",
+  "status": "bounded_source_and_metadata_QA_pass_with_holds",
+  "earnedPoints": 0,
+  "rootProductionEligible": false,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "viewing": {
+    "scopeCount": 19,
+    "status": "unknown",
+    "verified": 0
+  },
+  "inputs": [
+    {
+      "path": "docs/atlas-ringball-guide-facts-299.json",
+      "sha256": "7a5a2c7826b2ce89e7d28ef3b496447731c5a1bd59847d23026cd080f53f5f80"
+    },
+    {
+      "path": "docs/atlas-ringball-guide-facts-299.md",
+      "sha256": "378f0bf7d262115531d31cb8499e0b97476fda88671edd72818d415bd72ceddc"
+    },
+    {
+      "path": "docs/atlas-naginata-photo-metadata-300.json",
+      "sha256": "6e7a73f92e4faef7bd5e21e2ad0192eb03807cd387607173d42640326b2d94f6"
+    },
+    {
+      "path": "docs/atlas-naginata-photo-metadata-300.md",
+      "sha256": "63e840769cc67aa6820ce62ade78e389a55576ebc7754d49c77d2d172078ec11"
+    },
+    {
+      "path": "docs/data/atlas-benchmark-80-clock-overlay.json",
+      "sha256": "61d87a1c432dc9af0b5ea7c355a0cf85a9860509312b8194500d257fecb82070"
+    }
+  ],
+  "ringball": {
+    "batch": 299,
+    "noteCount": 5,
+    "noteWordCount": 61,
+    "notesFingerprintVerified": true,
+    "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Ringball&oldid=1380039480",
+    "exactRevisionVerified": true,
+    "revisionEditedUtcVerified": "2026-10-13T12:04:00Z",
+    "bodyChecks": [
+      {
+        "notes": [
+          "ringball-299-01"
+        ],
+        "lines": "123,135",
+        "result": "supported"
+      },
+      {
+        "notes": [
+          "ringball-299-02"
+        ],
+        "lines": "140",
+        "result": "supported"
+      },
+      {
+        "notes": [
+          "ringball-299-03"
+        ],
+        "lines": "144,148,189",
+        "result": "supported"
+      },
+      {
+        "notes": [
+          "ringball-299-04"
+        ],
+        "lines": "144,150",
+        "result": "supported"
+      },
+      {
+        "notes": [
+          "ringball-299-05"
+        ],
+        "lines": "164,173-175,180",
+        "result": "supported"
+      }
+    ],
+    "articleTextLicense": "CC BY-SA 4.0; additional terms may apply",
+    "licenseLocator": "Exact-revision footer line 290",
+    "historyAndChanges": "Producer retains Wikipedia-contributor attribution and contributor-history link; five condensed paraphrases declared. Exact revision header identifies SchlurcherBot as latest editor, not sole author. History page not independently reopened under this cap.",
+    "identity": "Ringball remains distinct from Korfball and Netball; comparisons and historical terminology do not establish synonyms.",
+    "limits": "Secondary spectator orientation only; no current official rules or 2027 adoption verified. No media rights inferred."
+  },
+  "naginata": {
+    "batch": 300,
+    "candidateId": "PHOTO300-NAGINATA-01",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naginata_shiai.jpg",
+    "pageRevisionId": 1228060992,
+    "revisionVerifiedVia": "Current file-page retrieved-from footer line 213; exact-oldid open failed before fallback current text open.",
+    "lastEditedDeclaredVerified": "2026-06-08T18:57:00Z",
+    "fileSpecificLicenseVerified": "CC0 1.0 Universal Public Domain Dedication, Licensing block lines 129-131; not footer/category clearance.",
+    "authorDeclaredVerified": "Jaimelopezchile",
+    "sourceDeclaredVerified": "Own work",
+    "declaredContext": "Title/caption/description Naginata shiai; Atarashii naginata category. Modern-sport candidate context only.",
+    "dimensionsVerified": {
+      "width": 741,
+      "height": 600
+    },
+    "fileSizeDeclaredBytesVerified": 343604,
+    "mimeTypeVerified": "image/jpeg",
+    "sceneVerified": false,
+    "visualQualityVerified": false,
+    "assetBytesObtained": false,
+    "ownershipVerified": false,
+    "personalityRightsReviewed": false,
+    "rightsReviewed": false,
+    "designApproved": false,
+    "intendedUseApproved": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false
+  },
+  "requestLedger": [
+    {
+      "type": "text_open",
+      "url": "https://en.wikipedia.org/w/index.php?title=Ringball&oldid=1380039480",
+      "result": "Exact revision body/header/footer retrieved."
+    },
+    {
+      "type": "text_open",
+      "url": "https://commons.wikimedia.org/w/index.php?title=File:Naginata_shiai.jpg&oldid=1228060992",
+      "result": "Tool inaccessible; no metadata obtained from this request."
+    },
+    {
+      "type": "text_open",
+      "url": "https://commons.wikimedia.org/wiki/File:Naginata_shiai.jpg",
+      "result": "File-specific metadata/footer retrieved; no media opened."
+    }
+  ],
+  "requestCounts": {
+    "searchQueries": 0,
+    "textOpens": 3,
+    "find": 0,
+    "media": 0
+  },
+  "producerHistoryUnchanged": true,
+  "overlayUnchanged": true,
+  "writeScope": "Only docs/atlas-ringball-naginata-validation-301.json and .md; writes frozen on return.",
+  "remainingHolds": [
+    "No current primary Ringball rules or 2027 competition adoption acceptance",
+    "Naginata scene, visual quality, ownership, personality rights, intended use and Design/owner-use review",
+    "All production, import, publication and media-retrieval gates remain closed"
+  ],
+  "checks": {
+    "producerHashesUnchanged": true,
+    "overlayHashUnchanged": true,
+    "allRelevantEligibilityFlagsFalse": true
+  },
+  "actions": {
+    "databaseWrites": 0,
+    "gitActions": 0,
+    "indexChanges": 0,
+    "tests": 0,
+    "uiChanges": 0,
+    "mediaFetches": 0,
+    "spend": 0,
+    "outreach": 0,
+    "jobChanges": 0
+  }
+}

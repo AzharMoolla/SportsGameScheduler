@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "observedAtUtc": "2026-12-20T23:25:36.467Z",
+  "reason": "Initial cached diff check caught generated HTML blank-line indentation and one Markdown blank line at EOF before commit. No passing check was weakened.",
+  "semanticChanges": false,
+  "payloadCopies": 0,
+  "files": [
+    {
+      "path": "docs/atlas-dashboard.html",
+      "beforeSha256": "8a72ce8c642c71260422633becfb9e2e7e0869db4814bc7f552e31929af7f4bd",
+      "afterSha256": "48a73579b2882f00d0bf6e4b055d11ae955205ef39ca6226e9c86abfde3a3cdf",
+      "beforeBytes": 642171,
+      "afterBytes": 642169,
+      "inverse": {
+        "insertWhitespaceAtUtf16": 427642,
+        "whitespace": "  ",
+        "line": 447
+      }
+    },
+    {
+      "path": "docs/atlas-trugo-calendar-delta-306.md",
+      "beforeSha256": "4747d0844e632128db48c4cd690defc0f4c11fd83dbbab8264f4382de94fedbc",
+      "afterSha256": "9f8ca590666bcd659353fb69f5a02ec3d33102a2b90b912994dd97a54e20cf62",
+      "beforeBytes": 1838,
+      "afterBytes": 1837,
+      "inverse": {
+        "replaceFinalWhitespace": "\n",
+        "withOriginalFinalWhitespace": "\n\n"
+      },
+      "historicalQa": "308MDhash remains historical original snapshot; this exact whitespace inverse reconstructs its bytes."
+    }
+  ],
+  "verification": "Exact inverse bytes verified; only a whitespace-only HTML line and Markdown EOF whitespace changed. Fixture JSON, facts, source/QA hashes and rendered counts unchanged."
+}

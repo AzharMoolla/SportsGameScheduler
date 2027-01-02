@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "authoredKey": "atlas-noc-html-pilot-01",
+  "keyKind": "authored_fixture_annotation_not_source_uid",
+  "importEligible": false,
+  "publicationEligible": false,
+  "provenance": {
+    "requestedUrl": "https://olympic.kz/ru/event/world-judo-masters-2026",
+    "resolvedUrl": "https://olympic.kz/ru/event/world-judo-masters-2026",
+    "retrievedAt": "2026-12-17T08:28:39.750Z",
+    "httpStatus": 200,
+    "etag": null,
+    "lastModified": null,
+    "creator": "National Olympic Committee of the Republic of Kazakhstan",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "National Olympic Committee of the Republic of Kazakhstan, World Judo Masters 2026, olympic.kz, CC BY 4.0; excerpts retained for offline parsing research.",
+    "wholeResponseUtf8Sha256": "a1543fc30c3bc5ae1f1a9ff53be100929e6287d54ca86881c843b082cff6bf70",
+    "hashScope": "Entire HTTP response decoded as UTF-8; not the reduced fixture",
+    "sourceCountry": "Kazakhstan",
+    "organizerCorroboration": {
+      "url": "https://ijf.org/events/masters_2026",
+      "status": "Lead independently verified dates/city; not fetched by this parser agent"
+    },
+    "excerptBundleSha256": "961b18f80fee470ff97a38689ddabef0671eed6bdd11c33bb029ffee8156b72e",
+    "excerptHashScope": "JSON.stringify(excerpts), distinct from wholeResponseUtf8Sha256"
+  },
+  "excerpts": {
+    "headingHtml": "<div class=\"title-primary dependent-title\">World Judo Masters 2026</div>",
+    "dateLocationHtml": "<p>18-20 декабря (Душанбе, Таджикистан)</p>",
+    "licenseHtml": "<div class=\"copyright\">Все материалы сайта доступны по лицензии: Creative Commons Attribution 4.0 International.</div>"
+  },
+  "extractionStatus": "minimal_body_leaf_elements_captured",
+  "attempts": [
+    {
+      "attempt": 1,
+      "provenance": {
+        "requestedUrl": "https://olympic.kz/ru/event/world-judo-masters-2026",
+        "resolvedUrl": "https://olympic.kz/ru/event/world-judo-masters-2026",
+        "retrievedAt": "2026-12-17T08:27:51.675Z",
+        "httpStatus": 200,
+        "etag": null,
+        "lastModified": null,
+        "creator": "National Olympic Committee of the Republic of Kazakhstan",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "National Olympic Committee of the Republic of Kazakhstan, World Judo Masters 2026, olympic.kz, CC BY 4.0; excerpts retained for offline parsing research.",
+        "wholeResponseUtf8Sha256": "0bd5b416ec8bee4f45c16d309ab449844a12833e4c2fb800059a7496431c05d3",
+        "hashScope": "Entire HTTP response decoded as UTF-8; not the reduced fixture",
+        "sourceCountry": "Kazakhstan",
+        "organizerCorroboration": {
+          "url": "https://ijf.org/events/masters_2026",
+          "status": "Lead independently verified dates/city; not fetched by this parser agent"
+        }
+      },
+      "result": "hold_initial_selector_found_truncated_metadata_not_body",
+      "correction": "Initial h1 selector absent and first date occurrence metadata truncated; discarded broad fragment, no full body retained"
+    },
+    {
+      "attempt": 2,
+      "requestedAt": "2026-12-17T08:28:39.748Z",
+      "result": "minimal_body_leaf_elements_captured"
+    }
+  ],
+  "sourceHttpGetCount": 2,
+  "researchSourceReference": {
+    "expansionLead": "GE04A-03",
+    "sourceUrl": "https://olympic.kz/ru/event/world-judo-masters-2026",
+    "scope": "New expansion source, not a source UID or canonical join"
+  }
+}

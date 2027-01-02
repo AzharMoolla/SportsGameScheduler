@@ -1,0 +1,1260 @@
+{
+  "schemaVersion": 1,
+  "batch": 145,
+  "sizeEstimate": 3,
+  "title": "UEFA Champions League 2026/27 India destination and access followup",
+  "asOf": "2026-12-20T11:59:02.554Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "status": "bounded_country_gap_unresolved_pending_independent_QA",
+  "canonicalIds": null,
+  "canonicalSportId": null,
+  "canonicalCompetitionId": null,
+  "canonicalSeasonId": null,
+  "canonicalEditionId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "earnedPoints": 0,
+  "newSourceCredit": 0,
+  "newEventCredit": 0,
+  "completedObjectivesAdded": 0,
+  "completedCountryBaselines": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "newPollingJobsApproved": false,
+  "gates": {
+    "researchComplete": false,
+    "independentQaAccepted": false,
+    "rightsApproved": false,
+    "canonicalApproved": false,
+    "viewingApproved": false,
+    "productionEligible": false,
+    "importEligible": false,
+    "publicationEligible": false,
+    "socialActivationEligible": false
+  },
+  "independentReviewRequired": true,
+  "independentReviewStatus": "pending",
+  "scope": {
+    "subjectRef": "UEFA-UCL-2026-27-104",
+    "competition": "UEFA Champions League",
+    "edition": "2026/27",
+    "deepCountry": "IN",
+    "other18": "unchanged baseline only; no fresh fetch or research",
+    "countryGapResolved": false,
+    "rollForwardApproved": false
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4d7fb504a23eba64af2958cb58945e6ec48d63912291e9df10715be708a802b1",
+      "observedAt": "2026-12-20T11:59:02.554Z"
+    },
+    {
+      "path": "docs/atlas-six-hour-run-20261220.md",
+      "sha256": "93cfc2d062bfc9ba106586987143d0ddcb59e06fdeb6987542392234614f4585",
+      "observedAt": "2026-12-20T11:59:02.554Z"
+    },
+    {
+      "path": "docs/data/atlas-watch-coverage-policy-20261220.json",
+      "sha256": "2e44138180d808baf34b22744940d0b079ad803edadc5f4a06fe2442b33b8fbc",
+      "observedAt": "2026-12-20T11:59:02.554Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.md",
+      "sha256": "4feed793c49d72b12c88c064438d95f59a968f84d09d74cbe367f1640e6b6eac",
+      "observedAt": "2026-12-20T11:59:02.554Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-104.json",
+      "sha256": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+      "observedAt": "2026-12-20T11:59:02.554Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.md",
+      "sha256": "7bcaaa135f214a18521144113d417d23199514cd95aec5efd78380644874ca36",
+      "observedAt": "2026-12-20T11:59:02.554Z"
+    },
+    {
+      "path": "docs/atlas-uefa-g20-watch-validation-104.json",
+      "sha256": "92a7387bb63ba9515e51321390bc4d9f5e541c28da3987d682baec866d83e6d8",
+      "observedAt": "2026-12-20T11:59:02.554Z"
+    },
+    {
+      "path": "scripts/atlas/reconcile-sources.mjs",
+      "sha256": "bb3a9812711e7a4d3d5e0fc646e9513c139da29c068c90521c98a71208f51a4e",
+      "observedAt": "2026-12-20T11:59:02.554Z"
+    }
+  ],
+  "lineage": {
+    "baselineBatch": 104,
+    "baselineMarketsPointer": "/markets",
+    "baselineIndiaPointer": "/markets/7",
+    "qa": "docs/atlas-uefa-g20-watch-validation-104.json",
+    "subjectRef": "UEFA-UCL-2026-27-104",
+    "baselineHash": "00586c67e687aed21631a7a9ed9e8a8c5dc4b90db23bc414fad02db593017731",
+    "marketOrder": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "regionalAgreementCountryList": null,
+    "reasonNoCountryExpansion": "Indian-subcontinent geographic membership is not an explicit rights-country list; no country expansion inferred."
+  },
+  "sources": [
+    {
+      "id": "S145-SPNI",
+      "url": "https://www.sonypicturesnetworks.com/press-releases",
+      "evidenceRef": "turn1012view0",
+      "locator": "tool inaccessible error",
+      "status": "failed_once_no_retry",
+      "finding": "No usable rights text; constructed official press-release path, not a discovered release.",
+      "normalizedUrl": "https://www.sonypicturesnetworks.com/press-releases",
+      "sourceId": "atlas-url-8859f4e92c328865dbc4",
+      "observedAt": "2026-12-20T11:59:02.554Z",
+      "publishedAt": null,
+      "updatedAt": null,
+      "rawPageSha256": null,
+      "provesIndiaRights": false,
+      "provesPlayback": false
+    },
+    {
+      "id": "S145-EDITION",
+      "url": "https://www.sonyliv.com/sports/football-uefa-champions-league-2026-27-1590016457",
+      "evidenceRef": "turn1012view1",
+      "locator": "L2-L10",
+      "status": "official_readable_text",
+      "finding": "Exact UEFA Champions League 2026-27 page promotes season action on Sony LIV; English metadata. No explicit India country statement or match inventory.",
+      "normalizedUrl": "https://www.sonyliv.com/sports/football-uefa-champions-league-2026-27-1590016457",
+      "sourceId": "atlas-url-cdfc2505a37ec40b4fdb",
+      "observedAt": "2026-12-20T11:59:02.554Z",
+      "publishedAt": null,
+      "updatedAt": null,
+      "rawPageSha256": null,
+      "provesIndiaRights": false,
+      "provesPlayback": false
+    },
+    {
+      "id": "S145-HELP",
+      "url": "https://help.sonyliv.com/",
+      "evidenceRef": "turn1012view2",
+      "locator": "L27-L35;L50-L55",
+      "status": "official_readable_text",
+      "finding": "Helpdesk provides official account-country and live-sports help links.",
+      "normalizedUrl": "https://help.sonyliv.com/",
+      "sourceId": "atlas-url-d3f3e304b823a92fbe23",
+      "observedAt": "2026-12-20T11:59:02.554Z",
+      "publishedAt": null,
+      "updatedAt": null,
+      "rawPageSha256": null,
+      "provesIndiaRights": false,
+      "provesPlayback": false
+    },
+    {
+      "id": "S145-ACCOUNT",
+      "url": "https://help.sonyliv.com/categories/account-and-login-issues/articles/will-my-account-work-outside-my-country",
+      "evidenceRef": "turn1013view0",
+      "locator": "L11-L13",
+      "status": "official_readable_text",
+      "finding": "Account is limited to its registration country. Does not identify countries where registration or the exact edition is available.",
+      "normalizedUrl": "https://help.sonyliv.com/categories/account-and-login-issues/articles/will-my-account-work-outside-my-country",
+      "sourceId": "atlas-url-b2b3c34a73477ee9bf68",
+      "observedAt": "2026-12-20T11:59:02.554Z",
+      "publishedAt": null,
+      "updatedAt": null,
+      "rawPageSha256": null,
+      "provesIndiaRights": false,
+      "provesPlayback": false
+    },
+    {
+      "id": "S145-PACK",
+      "url": "https://help.sonyliv.com/categories/cat-subscription/articles/where-can-i-watch-sony-sports-live",
+      "evidenceRef": "turn1013view1",
+      "locator": "L11-L13",
+      "status": "official_readable_text",
+      "finding": "General live-sports access requires LIV Premium or Mobile Only subscription. No exact-edition India entitlement or price proof.",
+      "normalizedUrl": "https://help.sonyliv.com/categories/cat-subscription/articles/where-can-i-watch-sony-sports-live",
+      "sourceId": "atlas-url-0d23953888f3c00e9492",
+      "observedAt": "2026-12-20T11:59:02.554Z",
+      "publishedAt": null,
+      "updatedAt": null,
+      "rawPageSha256": null,
+      "provesIndiaRights": false,
+      "provesPlayback": false
+    }
+  ],
+  "markets": [
+    {
+      "country": "AR",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "official_current_edition_country_partner_listing",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-AR-1",
+          "destinationRef": "D104-AR-1",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        },
+        {
+          "providerRef": "P104-AR-2",
+          "destinationRef": "D104-AR-2",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line75",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "UNKNOWN",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Official edition-specific partner naming does not establish event inventory, service/package availability or playback",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    },
+    {
+      "country": "AU",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "official_current_edition_country_partner_listing",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-AU-1",
+          "destinationRef": "D104-AU-1",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line87",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "UNKNOWN",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Official edition-specific partner naming does not establish event inventory, service/package availability or playback",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    },
+    {
+      "country": "BR",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "official_current_edition_country_partner_listing",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-BR-1",
+          "destinationRef": "D104-BR-1",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        },
+        {
+          "providerRef": "P104-BR-2",
+          "destinationRef": "D104-BR-2",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line76",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "UNKNOWN",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Official edition-specific partner naming does not establish event inventory, service/package availability or playback",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    },
+    {
+      "country": "CA",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "official_current_edition_country_partner_listing",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-CA-1",
+          "destinationRef": "D104-CA-1",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        },
+        {
+          "providerRef": "P104-CA-2",
+          "destinationRef": "D104-CA-2",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line77",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "UNKNOWN",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Official edition-specific partner naming does not establish event inventory, service/package availability or playback",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    },
+    {
+      "country": "CN",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "official_current_edition_country_partner_listing",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-CN-1",
+          "destinationRef": "D104-CN-1",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line91",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "UNKNOWN",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Official edition-specific partner naming does not establish event inventory, service/package availability or playback",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    },
+    {
+      "country": "FR",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "official_current_edition_country_partner_listing",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-FR-1",
+          "destinationRef": "D104-FR-1",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line31",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "UNKNOWN",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Official edition-specific partner naming does not establish event inventory, service/package availability or playback",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    },
+    {
+      "country": "DE",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "official_current_edition_country_partner_listing",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-DE-1",
+          "destinationRef": "D104-DE-1",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        },
+        {
+          "providerRef": "P104-DE-2",
+          "destinationRef": "D104-DE-2",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        },
+        {
+          "providerRef": "P104-DE-3",
+          "destinationRef": "D104-DE-3",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "highlights_only",
+          "live": "not_granted_by_this_highlights_listing",
+          "replay": "UNKNOWN",
+          "highlights": "official_guide_highlights_allocation",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line33",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "some_named_highlights_only_partner",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Official edition-specific partner naming does not establish event inventory, service/package availability or playback",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    },
+    {
+      "country": "IN",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "regional_lead_only_country_not_confirmed",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-IN-1",
+          "destinationRef": "D104-IN-1",
+          "allocation": "regional_lead_not_country_confirmed",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line93",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "UNKNOWN",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Regional wording alone does not establish exact country allocation or service entitlement",
+      "research145Status": "one_country_followup",
+      "followup145": {
+        "rightsAnnouncementState": "regional_lead_only_country_not_confirmed",
+        "announcedRouteUrl": "https://www.sonyliv.com/sports/football-uefa-champions-league-2026-27-1590016457",
+        "routeRole": "official_exact_edition_destination_lead_country_allocation_unknown",
+        "routeEvidenceRef": "S145-EDITION",
+        "providerLabel": "Sony LIV",
+        "canonicalProviderId": null,
+        "live": "promotional_season_action_claim_no_match_inventory_or_IN_entitlement",
+        "replay": "UNKNOWN",
+        "highlights": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "languageMetadata": "English",
+        "languageAvailabilityInIndia": "UNKNOWN",
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequiredForExactIndiaEdition": "UNKNOWN",
+        "accountCountryRule": "registration_country_only_general_help",
+        "generalLiveSportsPackages": [
+          "LIV Premium",
+          "Mobile Only"
+        ],
+        "exactIndiaEditionPackage": "UNKNOWN",
+        "price": null,
+        "currency": null,
+        "blackouts": "UNKNOWN",
+        "subnationalRestrictions": "UNKNOWN",
+        "exactLegalStart": null,
+        "exactLegalEnd": null,
+        "playbackObservedAt": null,
+        "approvedDestinationUrl": null,
+        "evidenceRefs": [
+          "S145-EDITION",
+          "S145-ACCOUNT",
+          "S145-PACK"
+        ],
+        "conclusion": "More precise official destination and generic access dependencies found; explicit India rights and country service remain unresolved."
+      }
+    },
+    {
+      "country": "ID",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "official_current_edition_country_partner_listing",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-ID-1",
+          "destinationRef": "D104-ID-1",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        },
+        {
+          "providerRef": "P104-ID-2",
+          "destinationRef": "D104-ID-2",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line94",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "UNKNOWN",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Official edition-specific partner naming does not establish event inventory, service/package availability or playback",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    },
+    {
+      "country": "IT",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "official_current_edition_country_partner_listing",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-IT-1",
+          "destinationRef": "D104-IT-1",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        },
+        {
+          "providerRef": "P104-IT-2",
+          "destinationRef": "D104-IT-2",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line39",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "UNKNOWN",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Official edition-specific partner naming does not establish event inventory, service/package availability or playback",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    },
+    {
+      "country": "JP",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "official_current_edition_country_partner_listing",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-JP-1",
+          "destinationRef": "D104-JP-1",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        },
+        {
+          "providerRef": "P104-JP-2",
+          "destinationRef": "D104-JP-2",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "highlights_only",
+          "live": "not_granted_by_this_highlights_listing",
+          "replay": "UNKNOWN",
+          "highlights": "official_guide_highlights_allocation",
+          "audio": "UNKNOWN"
+        },
+        {
+          "providerRef": "P104-JP-3",
+          "destinationRef": "D104-JP-3",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "highlights_only",
+          "live": "not_granted_by_this_highlights_listing",
+          "replay": "UNKNOWN",
+          "highlights": "official_guide_highlights_allocation",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line95",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "some_named_highlights_only_partner",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Official edition-specific partner naming does not establish event inventory, service/package availability or playback",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    },
+    {
+      "country": "MX",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "official_current_edition_country_partner_listing",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-MX-1",
+          "destinationRef": "D104-MX-1",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        },
+        {
+          "providerRef": "P104-MX-2",
+          "destinationRef": "D104-MX-2",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line82",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "UNKNOWN",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Official edition-specific partner naming does not establish event inventory, service/package availability or playback",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    },
+    {
+      "country": "KR",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "official_current_edition_country_partner_listing",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-KR-1",
+          "destinationRef": "D104-KR-1",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line107",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "UNKNOWN",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Official edition-specific partner naming does not establish event inventory, service/package availability or playback",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    },
+    {
+      "country": "RU",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "official_current_edition_country_partner_listing",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-RU-1",
+          "destinationRef": "D104-RU-1",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line55",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "UNKNOWN",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Official edition-specific partner naming does not establish event inventory, service/package availability or playback",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    },
+    {
+      "country": "SA",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "regional_lead_only_country_not_confirmed",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-SA-1",
+          "destinationRef": "D104-SA-1",
+          "allocation": "regional_lead_not_country_confirmed",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line69",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "UNKNOWN",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Regional wording alone does not establish exact country allocation or service entitlement",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    },
+    {
+      "country": "ZA",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "official_current_edition_country_partner_listing",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-ZA-1",
+          "destinationRef": "D104-ZA-1",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line72",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "UNKNOWN",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Official edition-specific partner naming does not establish event inventory, service/package availability or playback",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    },
+    {
+      "country": "TR",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "official_current_edition_country_partner_listing",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-TR-1",
+          "destinationRef": "D104-TR-1",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line62",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "UNKNOWN",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Official edition-specific partner naming does not establish event inventory, service/package availability or playback",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    },
+    {
+      "country": "GB",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "official_current_edition_country_partner_listing",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-GB-1",
+          "destinationRef": "D104-GB-1",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        },
+        {
+          "providerRef": "P104-GB-2",
+          "destinationRef": "D104-GB-2",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        },
+        {
+          "providerRef": "P104-GB-3",
+          "destinationRef": "D104-GB-3",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "highlights_only",
+          "live": "not_granted_by_this_highlights_listing",
+          "replay": "UNKNOWN",
+          "highlights": "official_guide_highlights_allocation",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line64",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "some_named_highlights_only_partner",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Official edition-specific partner naming does not establish event inventory, service/package availability or playback",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    },
+    {
+      "country": "US",
+      "subjectRef": "UEFA-UCL-2026-27-104",
+      "availabilityState": "UNKNOWN",
+      "rightsAnnouncementState": "official_current_edition_country_partner_listing",
+      "providerAssertions": [
+        {
+          "providerRef": "P104-US-1",
+          "destinationRef": "D104-US-1",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        },
+        {
+          "providerRef": "P104-US-2",
+          "destinationRef": "D104-US-2",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        },
+        {
+          "providerRef": "P104-US-3",
+          "destinationRef": "D104-US-3",
+          "allocation": "official_guide_country_partner",
+          "contentScope": "broadcast_partner_listing_live_inventory_unknown",
+          "live": "UNKNOWN",
+          "replay": "UNKNOWN",
+          "highlights": "UNKNOWN",
+          "audio": "UNKNOWN"
+        }
+      ],
+      "evidenceRefs": [
+        "S104-GUIDE"
+      ],
+      "locator": "line85",
+      "live": "UNKNOWN",
+      "replay": "UNKNOWN",
+      "highlights": "UNKNOWN",
+      "audio": "UNKNOWN",
+      "access": {
+        "serviceAvailableInCountry": "UNKNOWN",
+        "accountRequired": "UNKNOWN",
+        "packageName": null,
+        "costModel": "UNKNOWN",
+        "price": null
+      },
+      "subnationalContext": null,
+      "blackouts": "UNKNOWN",
+      "playbackObservedAt": null,
+      "approvedDestinationUrl": null,
+      "exactLegalStart": null,
+      "exactLegalEnd": null,
+      "coverageCompleteness": "not_established",
+      "productionEligible": false,
+      "reason": "Official edition-specific partner naming does not establish event inventory, service/package availability or playback",
+      "research145Status": "unchanged_baseline_not_researched_145"
+    }
+  ],
+  "budget": {
+    "maxQueries": 2,
+    "queriesUsed": 2,
+    "maxPublicTextOpens": 5,
+    "publicTextOpensUsed": 5,
+    "failedOpens": 1,
+    "retries": 0,
+    "otherCountryFetches": 0,
+    "mediaDownloads": 0,
+    "playerActions": 0,
+    "loginActions": 0,
+    "contactActions": 0,
+    "spendingActions": 0,
+    "totalTokenCost": "unknown"
+  },
+  "queries": [
+    {
+      "query": "site.sonypicturesnetworks.com UEFA 2031 India Sony 2026 2027 Champions League rights",
+      "usedFor": "official discovery only; no adequate Sony rights release returned"
+    },
+    {
+      "query": "site.sonyliv.com UEFA Champions League 2026 2027 India subscription",
+      "usedFor": "official exact edition SonyLIV destination discovery"
+    }
+  ],
+  "excludedEvidence": {
+    "nonOfficialSourcesUsed": false,
+    "searchOnlySonyFactSheet": "Not opened; broad portfolio mention cannot allocate exact 2026/27 India rights.",
+    "searchOnlyUEFA": "Regional Sony listing corroborates prior baseline only; no new India allocation.",
+    "searchOnlyMediaResults": "No YouTube/player/trailer/media opened; no audience values retained."
+  },
+  "publicExport": {
+    "payload": "narrow facts and official URLs only",
+    "rawPagesStored": false,
+    "restrictedPayloadStored": false,
+    "privateArchive": null,
+    "republicationLicense": "unknown",
+    "automatedCollectionPermission": "not_established",
+    "mediaUseApproved": false
+  },
+  "refreshTriggers": [
+    "Separately bounded official Sony or UEFA exact 2026/27 rights announcement explicitly naming India; no repeat failed path in this task.",
+    "Exact-edition India service, account, applicable package and geographic restrictions evidence.",
+    "Match-specific live/replay/highlights inventory, language availability and retention windows.",
+    "Official source revision, season boundary or destination change; do not carry 2026/27 rights into another season."
+  ],
+  "validation": {
+    "baselineTargets": 19,
+    "uniqueTargets": 19,
+    "deepResearchedCountries": 1,
+    "unchangedCountries": 18,
+    "allConsumerAvailabilityUnknown": true,
+    "verifiedPlaybackDestinations": 0,
+    "approvedDestinations": 0,
+    "canonicalImports": 0,
+    "fullSuiteOrProductionAcceptanceClaimed": false
+  },
+  "ownedPaths": [
+    "docs/atlas-ucl-india-watch-145.md",
+    "docs/atlas-ucl-india-watch-145.json"
+  ]
+}

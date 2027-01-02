@@ -1,0 +1,1562 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "stage": "season_calendar_and_territorial_rights_research",
+  "sourceRevision": "1392518512",
+  "reviewedAt": "2026-12-27",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "edition": {
+    "key": "formula-e:s13",
+    "seriesRef": "fia-formula-e",
+    "candidateId": "WIKI-2c27361b486703f3",
+    "parentCandidateId": "WIKI-6548d041f1ac8667",
+    "name": "2027 ABB FIA Formula E World Championship",
+    "season": 13,
+    "canonicalEditionId": null,
+    "identityPolicy": "Use season, stable venue key and ordinal race at the venue. Date and championship round are mutable."
+  },
+  "counts": {
+    "races": 21,
+    "stops": 13,
+    "countries": 11,
+    "racesWithScheduledMinute": 4,
+    "scheduledSessions": 18,
+    "panelMarkets": 40,
+    "marketsWithConfirmedSeason13": 8,
+    "panelMarketsWithExactRaceListings": 21,
+    "marketsWithTestedPlayback": 0
+  },
+  "sources": {
+    "calendar": "https://www.fiaformulae.com/en/calendar",
+    "edition": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+    "previous": "https://www.fiaformulae.com/en/news/races/the-202627-formula-e-calendar-is-here",
+    "move": "https://www.fiaformulae.com/en/news/races/formula-e-announce-2027-calendar-update-for-jeddah-and-sanya-e-prix",
+    "monacoMove": "https://www.fiaformulae.com/en/news/races/formula-e-updates-202627-calendar-and-secures-long-term-future-in-monaco",
+    "mx": "https://www.fiaformulae.com/en/mexicocity",
+    "sp": "https://www.fiaformulae.com/en/sao-paulo",
+    "monaco": "https://www.fiaformulae.com/en/monaco",
+    "madrid": "https://www.fiaformulae.com/en/madrid",
+    "kent": "https://www.fiaformulae.com/en/getting-there",
+    "austin": "https://www.fiaformulae.com/en/austin",
+    "miami": "https://www.fiaformulae.com/en/miami",
+    "austinHosp": "https://hospitality-tickets.fiaformulae.com/en/austin/hospitality-formula-e-cota",
+    "miamiHosp": "https://hospitality-tickets.fiaformulae.com/en/miami/hospitality-formula-e-miami-autodrome",
+    "watch": "https://www.fiaformulae.com/en/watch-formula-e",
+    "intro": "https://www.fiaformulae.com/en/what-is-formula-e",
+    "results": "https://www.fiaformulae.com/en/results-and-standings",
+    "global": "https://www.fiaformulae.com/en/news/partners/disney-to-become-global-streaming-partner-of-formula-e",
+    "usMx": "https://press.disneyplus.com/news/next-on-disney-plus-january-2027",
+    "auNz": "https://www.disneyplus.com/en-au/explore/articles/formula-e-on-disney-plus",
+    "auMx": "https://www.disneyplus.com/en-au/explore/articles/racing-on-disney-plus",
+    "nzMx": "https://www.disneyplus.com/en-nz/explore/articles/racing-on-disney-plus",
+    "sgMx": "https://www.disneyplus.com/en-sg/explore/articles/racing-on-disney-plus",
+    "jp": "https://www.disneyplus.com/ja-jp/explore/articles/formula-e-on-disney-plus",
+    "ar": "https://latinamerica.espnpressroom.com/press-releases/2026/08/la-emocion-de-la-abb-formula-e-world-championship-llega-a-disney/",
+    "br": "https://brazil.espnpressroom.com/press-releases/2026/08/disney-amplia-oferta-esportiva-e-anuncia-acordo-para-transmitir-a-formula-e-no-brasil/",
+    "gb": "https://press.disney.co.uk/news/disney-plus-revs-up-as-the-global-streaming-home-of-formula-e",
+    "fr": "https://newsroom.disney.fr/actualites/disney-passe-a-la-vitesse-superieure-et-devient-le-nouveau-diffuseur-mondial-de-la-formula-e-fa27a-dc71f.html",
+    "de": "https://www.dwdl.de/sportsupdate/107504/kinderkommentare_in_der_ard_was_wird_aus_der_formel_e_bei_df1_/",
+    "mxLead": "https://race.mx/eventos/mexico-city-e-prix-2027/",
+    "photo": "https://commons.wikimedia.org/wiki/File:Formula_E_2018_Mexico_City_E_Prix.jpg",
+    "waysToWatch": "https://www.fiaformulae.com/en/ways-to-watch",
+    "itv": "https://www.itv.com/presscentre/media-releases/itv-agree-new-deal-formula-e",
+    "itvxHub": "https://www.itv.com/watch/formula-e-live/2a3252",
+    "disneyLocation": "https://help.disneyplus.com/en-US/article/disneyplus-en-us-location-availability",
+    "ruAvailability": "https://www.sony.ru/electronics/support/televisions-projectors-home-cinema/vpl-xw6100es/articles/00268158",
+    "mxConference": "https://www.excelsior.com.mx/deportes/formula-e-mexico-2027-circuito-completo-f1-mapa-oficial-anuncio-1",
+    "mxSecondaryListing": "https://www.futbolenvivomexico.com/deporte/automovilismo",
+    "mxFeedPractice1": "https://www.fiaformulae.com/api/formula-e/seasons/13/rounds/1-mexico-city/sessions/free-practice-1/broadcasts",
+    "mxFeedPractice2": "https://www.fiaformulae.com/api/formula-e/seasons/13/rounds/1-mexico-city/sessions/free-practice-2/broadcasts",
+    "mxFeedQualifying": "https://www.fiaformulae.com/api/formula-e/seasons/13/rounds/1-mexico-city/sessions/qualifying/broadcasts",
+    "mxFeedRace": "https://www.fiaformulae.com/api/formula-e/seasons/13/rounds/1-mexico-city/sessions/race/broadcasts"
+  },
+  "races": [
+    {
+      "key": "formula-e:s13:mexico-city:1",
+      "round": 1,
+      "venueRace": 1,
+      "venueKey": "mexico-city",
+      "eventBrand": "Mexico City",
+      "venue": "Autódromo Hermanos Rodríguez",
+      "location": "Mexico City",
+      "country": "MX",
+      "timezone": "America/Mexico_City",
+      "raceLocalDate": "2027-01-16",
+      "raceTimePrecision": "scheduled_minute",
+      "sessions": [
+        {
+          "kind": "practice-1",
+          "localDate": "2027-01-15",
+          "scheduledLocalStart": "16:15",
+          "scheduledStartUtc": "2027-01-15T22:15:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "mx"
+        },
+        {
+          "kind": "practice-2",
+          "localDate": "2027-01-16",
+          "scheduledLocalStart": "07:30",
+          "scheduledStartUtc": "2027-01-16T13:30:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "mx"
+        },
+        {
+          "kind": "qualifying",
+          "localDate": "2027-01-16",
+          "scheduledLocalStart": "10:00",
+          "scheduledStartUtc": "2027-01-16T16:00:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "mx"
+        },
+        {
+          "kind": "race",
+          "localDate": "2027-01-16",
+          "scheduledLocalStart": "15:05",
+          "scheduledStartUtc": "2027-01-16T21:05:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "mx"
+        }
+      ],
+      "sourceRefs": [
+        "calendar",
+        "edition",
+        "mx"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:austin:1",
+      "round": 2,
+      "venueRace": 1,
+      "venueKey": "austin",
+      "eventBrand": "Austin",
+      "venue": "Circuit of The Americas",
+      "location": "Austin",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "raceLocalDate": "2027-02-06",
+      "raceTimePrecision": "date",
+      "sessions": [],
+      "sourceRefs": [
+        "calendar",
+        "edition",
+        "austin",
+        "austinHosp"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:miami:1",
+      "round": 3,
+      "venueRace": 1,
+      "venueKey": "miami",
+      "eventBrand": "Miami",
+      "venue": "Miami International Autodrome",
+      "location": "Miami Gardens",
+      "country": "US",
+      "timezone": "America/New_York",
+      "raceLocalDate": "2027-02-20",
+      "raceTimePrecision": "date",
+      "sessions": [],
+      "sourceRefs": [
+        "calendar",
+        "edition",
+        "miami",
+        "miamiHosp"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:sao-paulo:1",
+      "round": 4,
+      "venueRace": 1,
+      "venueKey": "sao-paulo",
+      "eventBrand": "São Paulo",
+      "venue": "Anhembi Sambadrome Circuit",
+      "location": "São Paulo",
+      "country": "BR",
+      "timezone": "America/Sao_Paulo",
+      "raceLocalDate": "2027-03-13",
+      "raceTimePrecision": "scheduled_minute",
+      "sessions": [
+        {
+          "kind": "practice-1",
+          "localDate": "2027-03-12",
+          "scheduledLocalStart": "16:15",
+          "scheduledStartUtc": "2027-03-12T19:15:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "sp"
+        },
+        {
+          "kind": "practice-2",
+          "localDate": "2027-03-13",
+          "scheduledLocalStart": "07:30",
+          "scheduledStartUtc": "2027-03-13T10:30:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "sp"
+        },
+        {
+          "kind": "qualifying",
+          "localDate": "2027-03-13",
+          "scheduledLocalStart": "10:00",
+          "scheduledStartUtc": "2027-03-13T13:00:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "sp"
+        },
+        {
+          "kind": "race",
+          "localDate": "2027-03-13",
+          "scheduledLocalStart": "15:00",
+          "scheduledStartUtc": "2027-03-13T18:00:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "sp"
+        }
+      ],
+      "sourceRefs": [
+        "calendar",
+        "edition",
+        "sp"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:sanya:1",
+      "round": 5,
+      "venueRace": 1,
+      "venueKey": "sanya",
+      "eventBrand": "Sanya",
+      "venue": "Haitang Bay Circuit",
+      "location": "Sanya",
+      "country": "CN",
+      "timezone": "Asia/Shanghai",
+      "raceLocalDate": "2027-04-03",
+      "raceTimePrecision": "date",
+      "sessions": [],
+      "sourceRefs": [
+        "calendar",
+        "edition"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:jeddah:1",
+      "round": 6,
+      "venueRace": 1,
+      "venueKey": "jeddah",
+      "eventBrand": "Jeddah",
+      "venue": "Jeddah Corniche Circuit",
+      "location": "Jeddah",
+      "country": "SA",
+      "timezone": "Asia/Riyadh",
+      "raceLocalDate": "2027-04-16",
+      "raceTimePrecision": "date",
+      "sessions": [],
+      "sourceRefs": [
+        "calendar",
+        "edition"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:jeddah:2",
+      "round": 7,
+      "venueRace": 2,
+      "venueKey": "jeddah",
+      "eventBrand": "Jeddah",
+      "venue": "Jeddah Corniche Circuit",
+      "location": "Jeddah",
+      "country": "SA",
+      "timezone": "Asia/Riyadh",
+      "raceLocalDate": "2027-04-17",
+      "raceTimePrecision": "date",
+      "sessions": [],
+      "sourceRefs": [
+        "calendar",
+        "edition"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:monaco:1",
+      "round": 8,
+      "venueRace": 1,
+      "venueKey": "monaco",
+      "eventBrand": "Monaco",
+      "venue": "Circuit de Monaco",
+      "location": "Monaco",
+      "country": "MC",
+      "timezone": "Europe/Monaco",
+      "raceLocalDate": "2027-05-01",
+      "raceTimePrecision": "scheduled_minute",
+      "sessions": [
+        {
+          "kind": "practice-1",
+          "localDate": "2027-05-01",
+          "scheduledLocalStart": "07:30",
+          "scheduledStartUtc": "2027-05-01T05:30:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "monaco"
+        },
+        {
+          "kind": "qualifying",
+          "localDate": "2027-05-01",
+          "scheduledLocalStart": "10:00",
+          "scheduledStartUtc": "2027-05-01T08:00:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "monaco"
+        },
+        {
+          "kind": "race",
+          "localDate": "2027-05-01",
+          "scheduledLocalStart": "15:00",
+          "scheduledStartUtc": "2027-05-01T13:00:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "monaco"
+        }
+      ],
+      "sourceRefs": [
+        "calendar",
+        "edition",
+        "monaco"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:monaco:2",
+      "round": 9,
+      "venueRace": 2,
+      "venueKey": "monaco",
+      "eventBrand": "Monaco",
+      "venue": "Circuit de Monaco",
+      "location": "Monaco",
+      "country": "MC",
+      "timezone": "Europe/Monaco",
+      "raceLocalDate": "2027-05-02",
+      "raceTimePrecision": "date",
+      "sessions": [
+        {
+          "kind": "practice-2",
+          "localDate": "2027-05-02",
+          "scheduledLocalStart": "07:30",
+          "scheduledStartUtc": "2027-05-02T05:30:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "monaco"
+        },
+        {
+          "kind": "qualifying",
+          "localDate": "2027-05-02",
+          "scheduledLocalStart": "10:00",
+          "scheduledStartUtc": "2027-05-02T08:00:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "monaco"
+        }
+      ],
+      "sourceRefs": [
+        "calendar",
+        "edition",
+        "monaco"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:berlin:1",
+      "round": 10,
+      "venueRace": 1,
+      "venueKey": "berlin",
+      "eventBrand": "Berlin",
+      "venue": "Tempelhof Airport Street Circuit",
+      "location": "Berlin",
+      "country": "DE",
+      "timezone": "Europe/Berlin",
+      "raceLocalDate": "2027-05-08",
+      "raceTimePrecision": "date",
+      "sessions": [],
+      "sourceRefs": [
+        "calendar",
+        "edition"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:berlin:2",
+      "round": 11,
+      "venueRace": 2,
+      "venueKey": "berlin",
+      "eventBrand": "Berlin",
+      "venue": "Tempelhof Airport Street Circuit",
+      "location": "Berlin",
+      "country": "DE",
+      "timezone": "Europe/Berlin",
+      "raceLocalDate": "2027-05-09",
+      "raceTimePrecision": "date",
+      "sessions": [],
+      "sourceRefs": [
+        "calendar",
+        "edition"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:brands-hatch:1",
+      "round": 12,
+      "venueRace": 1,
+      "venueKey": "brands-hatch",
+      "eventBrand": "London",
+      "venue": "Brands Hatch",
+      "location": "Kent",
+      "country": "GB",
+      "timezone": "Europe/London",
+      "raceLocalDate": "2027-05-29",
+      "raceTimePrecision": "date",
+      "sessions": [],
+      "sourceRefs": [
+        "calendar",
+        "edition",
+        "kent"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:brands-hatch:2",
+      "round": 13,
+      "venueRace": 2,
+      "venueKey": "brands-hatch",
+      "eventBrand": "London",
+      "venue": "Brands Hatch",
+      "location": "Kent",
+      "country": "GB",
+      "timezone": "Europe/London",
+      "raceLocalDate": "2027-05-30",
+      "raceTimePrecision": "date",
+      "sessions": [],
+      "sourceRefs": [
+        "calendar",
+        "edition",
+        "kent"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:zandvoort:1",
+      "round": 14,
+      "venueRace": 1,
+      "venueKey": "zandvoort",
+      "eventBrand": "Zandvoort",
+      "venue": "MASCOT Zandvoort Circuit",
+      "location": "Zandvoort",
+      "country": "NL",
+      "timezone": "Europe/Amsterdam",
+      "raceLocalDate": "2027-06-18",
+      "raceTimePrecision": "date",
+      "sessions": [],
+      "sourceRefs": [
+        "calendar",
+        "edition"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:zandvoort:2",
+      "round": 15,
+      "venueRace": 2,
+      "venueKey": "zandvoort",
+      "eventBrand": "Zandvoort",
+      "venue": "MASCOT Zandvoort Circuit",
+      "location": "Zandvoort",
+      "country": "NL",
+      "timezone": "Europe/Amsterdam",
+      "raceLocalDate": "2027-06-19",
+      "raceTimePrecision": "date",
+      "sessions": [],
+      "sourceRefs": [
+        "calendar",
+        "edition"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:madrid:1",
+      "round": 16,
+      "venueRace": 1,
+      "venueKey": "madrid",
+      "eventBrand": "Madrid",
+      "venue": "Circuito de Madrid Jarama-RACE",
+      "location": "Madrid region",
+      "country": "ES",
+      "timezone": "Europe/Madrid",
+      "raceLocalDate": "2027-06-26",
+      "raceTimePrecision": "scheduled_minute",
+      "sessions": [
+        {
+          "kind": "practice-1",
+          "localDate": "2027-06-26",
+          "scheduledLocalStart": "09:30",
+          "scheduledStartUtc": "2027-06-26T07:30:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "madrid"
+        },
+        {
+          "kind": "qualifying",
+          "localDate": "2027-06-26",
+          "scheduledLocalStart": "12:00",
+          "scheduledStartUtc": "2027-06-26T10:00:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "madrid"
+        },
+        {
+          "kind": "race",
+          "localDate": "2027-06-26",
+          "scheduledLocalStart": "17:00",
+          "scheduledStartUtc": "2027-06-26T15:00:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "madrid"
+        }
+      ],
+      "sourceRefs": [
+        "calendar",
+        "edition",
+        "madrid"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:madrid:2",
+      "round": 17,
+      "venueRace": 2,
+      "venueKey": "madrid",
+      "eventBrand": "Madrid",
+      "venue": "Circuito de Madrid Jarama-RACE",
+      "location": "Madrid region",
+      "country": "ES",
+      "timezone": "Europe/Madrid",
+      "raceLocalDate": "2027-06-27",
+      "raceTimePrecision": "date",
+      "sessions": [
+        {
+          "kind": "practice-2",
+          "localDate": "2027-06-27",
+          "scheduledLocalStart": "09:30",
+          "scheduledStartUtc": "2027-06-27T07:30:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "madrid"
+        },
+        {
+          "kind": "qualifying",
+          "localDate": "2027-06-27",
+          "scheduledLocalStart": "12:00",
+          "scheduledStartUtc": "2027-06-27T10:00:00.000Z",
+          "actualStartUtc": null,
+          "sourceRef": "madrid"
+        }
+      ],
+      "sourceRefs": [
+        "calendar",
+        "edition",
+        "madrid"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:shanghai:1",
+      "round": 18,
+      "venueRace": 1,
+      "venueKey": "shanghai",
+      "eventBrand": "Shanghai",
+      "venue": "Shanghai International Circuit",
+      "location": "Shanghai",
+      "country": "CN",
+      "timezone": "Asia/Shanghai",
+      "raceLocalDate": "2027-07-10",
+      "raceTimePrecision": "date",
+      "sessions": [],
+      "sourceRefs": [
+        "calendar",
+        "edition"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:shanghai:2",
+      "round": 19,
+      "venueRace": 2,
+      "venueKey": "shanghai",
+      "eventBrand": "Shanghai",
+      "venue": "Shanghai International Circuit",
+      "location": "Shanghai",
+      "country": "CN",
+      "timezone": "Asia/Shanghai",
+      "raceLocalDate": "2027-07-11",
+      "raceTimePrecision": "date",
+      "sessions": [],
+      "sourceRefs": [
+        "calendar",
+        "edition"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:tokyo:1",
+      "round": 20,
+      "venueRace": 1,
+      "venueKey": "tokyo",
+      "eventBrand": "Tokyo",
+      "venue": "Tokyo Street Circuit",
+      "location": "Tokyo",
+      "country": "JP",
+      "timezone": "Asia/Tokyo",
+      "raceLocalDate": "2027-07-24",
+      "raceTimePrecision": "date",
+      "sessions": [],
+      "sourceRefs": [
+        "calendar",
+        "edition"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    },
+    {
+      "key": "formula-e:s13:tokyo:2",
+      "round": 21,
+      "venueRace": 2,
+      "venueKey": "tokyo",
+      "eventBrand": "Tokyo",
+      "venue": "Tokyo Street Circuit",
+      "location": "Tokyo",
+      "country": "JP",
+      "timezone": "Asia/Tokyo",
+      "raceLocalDate": "2027-07-25",
+      "raceTimePrecision": "date",
+      "sessions": [],
+      "sourceRefs": [
+        "calendar",
+        "edition"
+      ],
+      "canonicalEventId": null,
+      "result": null
+    }
+  ],
+  "marketMatrix": [
+    {
+      "market": "AE",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [],
+        "regionRefs": [
+          "mena"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "AR",
+      "confirmedSeason13": {
+        "service": "ESPN on Disney+ Premium",
+        "sourceRef": "ar",
+        "coverage": "practice_qualifying_race_live"
+      },
+      "historicalSeason12": {
+        "localServices": [],
+        "regionRefs": [
+          "latam"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "AT",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "Krone",
+          "BILD"
+        ],
+        "regionRefs": [
+          "eu"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "AU",
+      "confirmedSeason13": {
+        "service": "ESPN on Disney+",
+        "sourceRef": "auNz",
+        "coverage": "practice_qualifying_race_live"
+      },
+      "historicalSeason12": {
+        "localServices": [
+          "Stan Sport"
+        ],
+        "regionRefs": [],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "BE",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "Telenet"
+        ],
+        "regionRefs": [
+          "eu"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "BR",
+      "confirmedSeason13": {
+        "service": "Disney+",
+        "sourceRef": "br",
+        "coverage": "all_races_live"
+      },
+      "historicalSeason12": {
+        "localServices": [
+          "Band",
+          "Grande Prêmio"
+        ],
+        "regionRefs": [],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "CA",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "TVA",
+          "TSN"
+        ],
+        "regionRefs": [],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "CH",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "Blue TV",
+          "BILD"
+        ],
+        "regionRefs": [
+          "eu"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "CN",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "CCTV",
+          "Guangdong Sports",
+          "HUYA",
+          "Sina",
+          "Bilibili",
+          "Tencent",
+          "Youku"
+        ],
+        "regionRefs": [],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "DE",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "DF1",
+          "BILD"
+        ],
+        "regionRefs": [
+          "eu"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": {
+        "sourceRef": "de",
+        "scope": "German trade press explicitly names Germany for Disney+. Country-specific broadcaster confirmation remains open."
+      },
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "DK",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "6’eren"
+        ],
+        "regionRefs": [
+          "eu"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "EG",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [],
+        "regionRefs": [
+          "mena"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "ES",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "RTVE",
+          "MARCA",
+          "DMAX",
+          "SoyMotor"
+        ],
+        "regionRefs": [
+          "eu"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "FI",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "Kutonen"
+        ],
+        "regionRefs": [
+          "eu"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "FR",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "L’Équipe"
+        ],
+        "regionRefs": [
+          "eu"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": {
+        "sourceRef": "fr",
+        "scope": "French press release says most international markets, without naming France for Formula E."
+      },
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "GB",
+      "confirmedSeason13": {
+        "service": "ITV",
+        "sourceRef": "itv",
+        "coverage": "free_to_air_rights_announced_schedule_pending"
+      },
+      "historicalSeason12": {
+        "localServices": [
+          "ITV",
+          "TNT Sports",
+          "HBO Max"
+        ],
+        "regionRefs": [],
+        "sourceRef": "watch"
+      },
+      "furtherLead": {
+        "sourceRef": "itvxHub",
+        "scope": "Generic ITVX series page. Validate the Mexico City episode, channel allocation and playback. The organizer independently lists Disney+ for the exact opener."
+      },
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "GH",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [],
+        "regionRefs": [
+          "africa"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "ID",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "MNC"
+        ],
+        "regionRefs": [
+          "asia"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "IE",
+      "confirmedSeason13": {
+        "service": "ITV",
+        "sourceRef": "itv",
+        "coverage": "free_to_air_rights_announced_schedule_pending"
+      },
+      "historicalSeason12": {
+        "localServices": [
+          "ITV",
+          "Virgin Media Ireland"
+        ],
+        "regionRefs": [
+          "eu"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": {
+        "sourceRef": "waysToWatch",
+        "scope": "Formula E names Disney+ for the opener. Verify Ireland-specific ITV distribution and do not forward a United Kingdom-only web stream."
+      },
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "IN",
+      "confirmedSeason13": null,
+      "historicalSeason12": null,
+      "furtherLead": {
+        "sourceRef": "watch",
+        "scope": "The historical Sony country list omits India."
+      },
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "IT",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "Mediaset"
+        ],
+        "regionRefs": [
+          "eu"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "JP",
+      "confirmedSeason13": {
+        "service": "Disney+",
+        "sourceRef": "jp",
+        "coverage": "practice_qualifying_race_live"
+      },
+      "historicalSeason12": {
+        "localServices": [
+          "J SPORTS",
+          "BS Fuji",
+          "Fuji TV"
+        ],
+        "regionRefs": [],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "KE",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [],
+        "regionRefs": [
+          "africa"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "KR",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [],
+        "regionRefs": [
+          "asia"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "LU",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [],
+        "regionRefs": [
+          "eu"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "MA",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [],
+        "regionRefs": [
+          "mena"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "MX",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "TV Azteca",
+          "Claro"
+        ],
+        "regionRefs": [
+          "latam"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": {
+        "sourceRef": "mxConference",
+        "additionalSourceRefs": [
+          "mxSecondaryListing",
+          "mxLead"
+        ],
+        "scope": "Local reporting names ESPN and Disney+ Premium, with event-level Disney+ schedules from a secondary guide. A Mexico-specific broadcaster or organizer match link remains open. A+ carriage is a separate lead."
+      },
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "NG",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [],
+        "regionRefs": [
+          "africa"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "NL",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "Ziggo Sport"
+        ],
+        "regionRefs": [
+          "eu"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "NO",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "Max"
+        ],
+        "regionRefs": [
+          "eu"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "NZ",
+      "confirmedSeason13": {
+        "service": "ESPN on Disney+",
+        "sourceRef": "auNz",
+        "coverage": "practice_qualifying_race_live"
+      },
+      "historicalSeason12": {
+        "localServices": [
+          "Sky Sport New Zealand"
+        ],
+        "regionRefs": [],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "PL",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "Metro"
+        ],
+        "regionRefs": [
+          "eu"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "PT",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "DAZN"
+        ],
+        "regionRefs": [
+          "eu"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "QA",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [],
+        "regionRefs": [
+          "mena"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "RU",
+      "confirmedSeason13": null,
+      "historicalSeason12": null,
+      "furtherLead": {
+        "sourceRef": "mxFeedRace",
+        "additionalSourceRefs": [
+          "ruAvailability",
+          "disneyLocation"
+        ],
+        "scope": "Conflicting event listing and playback availability. No current route."
+      },
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "SA",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [],
+        "regionRefs": [
+          "mena"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "SE",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "Kanal 9"
+        ],
+        "regionRefs": [
+          "eu"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "TR",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "DMAX"
+        ],
+        "regionRefs": [
+          "eu"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "US",
+      "confirmedSeason13": {
+        "service": "Disney+ and ESPN+",
+        "sourceRef": "global",
+        "coverage": "practice_qualifying_race_live"
+      },
+      "historicalSeason12": {
+        "localServices": [
+          "CBS",
+          "Paramount+",
+          "Roku"
+        ],
+        "regionRefs": [],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "ZA",
+      "confirmedSeason13": null,
+      "historicalSeason12": {
+        "localServices": [
+          "e.tv"
+        ],
+        "regionRefs": [
+          "africa"
+        ],
+        "sourceRef": "watch"
+      },
+      "furtherLead": null,
+      "currentPlayback": "unverified"
+    }
+  ],
+  "historicalRegionalPackages": {
+    "edition": 12,
+    "packages": [
+      {
+        "key": "eu",
+        "service": "Eurosport and discovery+",
+        "markets": [
+          "AT",
+          "BE",
+          "CH",
+          "DE",
+          "DK",
+          "ES",
+          "FI",
+          "FR",
+          "IE",
+          "IT",
+          "LU",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "SE",
+          "TR"
+        ],
+        "sourceRef": "watch"
+      },
+      {
+        "key": "asia",
+        "service": "SPOTV",
+        "markets": [
+          "ID",
+          "KR",
+          "SG"
+        ],
+        "sourceRef": "watch"
+      },
+      {
+        "key": "latam",
+        "service": "Fox Sports and Tubi",
+        "markets": [
+          "AR",
+          "MX"
+        ],
+        "sourceRef": "watch"
+      },
+      {
+        "key": "africa",
+        "service": "SuperSport",
+        "markets": [
+          "GH",
+          "KE",
+          "NG",
+          "ZA"
+        ],
+        "sourceRef": "watch"
+      },
+      {
+        "key": "mena",
+        "service": "MBC",
+        "markets": [
+          "AE",
+          "EG",
+          "MA",
+          "QA",
+          "SA"
+        ],
+        "sourceRef": "watch"
+      }
+    ]
+  },
+  "globalRightsAnnouncement": {
+    "edition": 13,
+    "reportedTerritories": 144,
+    "sourceRef": "global",
+    "completeTerritoryListAvailable": false
+  },
+  "supplementalMarketEvidence": [
+    {
+      "market": "SG",
+      "service": "ESPN on Disney+",
+      "sourceRef": "sgMx",
+      "coverage": "practice_qualifying_race_live",
+      "countedInPanel": false
+    }
+  ],
+  "raceListings": [
+    {
+      "market": "US",
+      "raceKey": "formula-e:s13:mexico-city:1",
+      "service": "Disney+",
+      "sourceRef": "usMx",
+      "mode": "exact_race_live_listed",
+      "viewerLocalDate": "2027-01-16",
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "AU",
+      "raceKey": "formula-e:s13:mexico-city:1",
+      "service": "ESPN on Disney+",
+      "sourceRef": "auMx",
+      "mode": "exact_race_live_listed",
+      "viewerLocalDate": "2027-01-17",
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "NZ",
+      "raceKey": "formula-e:s13:mexico-city:1",
+      "service": "ESPN on Disney+",
+      "sourceRef": "nzMx",
+      "mode": "exact_race_live_listed",
+      "viewerLocalDate": "2027-01-17",
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "BR",
+      "raceKey": "formula-e:s13:sao-paulo:1",
+      "service": "ESPN linear",
+      "sourceRef": "br",
+      "mode": "exact_race_linear_announced",
+      "viewerLocalDate": "2027-03-13",
+      "currentPlayback": "unverified"
+    },
+    {
+      "market": "SG",
+      "raceKey": "formula-e:s13:mexico-city:1",
+      "service": "ESPN on Disney+",
+      "sourceRef": "sgMx",
+      "mode": "exact_race_live_listed",
+      "viewerLocalDate": "2027-01-17",
+      "currentPlayback": "unverified"
+    }
+  ],
+  "observedChanges": [
+    {
+      "raceKey": "formula-e:s13:jeddah:1",
+      "previousRound": 1,
+      "previousDate": "2026-12-18",
+      "sourceRef": "move"
+    },
+    {
+      "raceKey": "formula-e:s13:jeddah:2",
+      "previousRound": 2,
+      "previousDate": "2026-12-19",
+      "sourceRef": "move"
+    },
+    {
+      "raceKey": "formula-e:s13:sanya:1",
+      "previousRound": 7,
+      "previousDate": "2027-04-17",
+      "sourceRef": "move"
+    },
+    {
+      "raceKey": "formula-e:s13:mexico-city:1",
+      "previousRound": 3,
+      "previousDate": "2027-01-16",
+      "sourceRef": "edition"
+    },
+    {
+      "raceKey": "formula-e:s13:monaco:1",
+      "previousRound": 10,
+      "previousDate": "2027-05-15",
+      "sourceRef": "monacoMove"
+    },
+    {
+      "raceKey": "formula-e:s13:monaco:2",
+      "previousRound": 11,
+      "previousDate": "2027-05-16",
+      "sourceRef": "monacoMove"
+    }
+  ],
+  "evidenceBoundaries": [
+    "The November calendar supersedes the December Jeddah opener in provisional and some broadcaster notices. The notices still establish distinct, named rights scope.",
+    "Austin and Miami event pages list 15:00 race starts, while tentative hospitality pages list 14:05 and different practice and qualifying times. Dates agree. Times are held pending the race guide.",
+    "Monaco and Madrid published Saturday race starts and Sunday practice and qualifying starts. Sunday race starts remain date precision.",
+    "Singapore lists Mexico practice 2 on January 17. The organiser time converts to January 16 at 21:30 in Singapore. The January 17 race date in Singapore agrees.",
+    "Brazilian ESPN linear television has a confirmed São Paulo race. The network did not name a linear channel or assign the whole season to linear.",
+    "Historical broadcasters and a global agreement with an unpublished country list cannot establish a current route for an unnamed market.",
+    "The organiser session API returned an explicitly European list of 51 territories even in a clean session. Empty markets outside that response are unknown. A listed service hub is not a local playback link.",
+    "Mexico City has separate broadcaster airtimes and track starts. The paid Disney+ stream is listed 35 minutes before the 21:05 UTC race start.",
+    "The ITV season announcement explicitly names the UK and Ireland. The exact race, linear channel allocation and Ireland playback route remain open."
+  ],
+  "photoLead": {
+    "scene": "On-track Formula E action at the 2018 Mexico City E-Prix",
+    "creator": "Rivera0997",
+    "sourceRef": "photo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attributionRequired": true,
+    "depicts2027Edition": false
+  },
+  "nextReview": {
+    "calendar": "Recheck at guide publication and race week. Attach proven changes to the existing race key.",
+    "rights": "Recheck the organizer session feed and broadcaster guides 7 days and 24 hours before each event. Use a targeted availability check where a listed hub is generic or conflicting.",
+    "results": "Store official results after each race. Record actual start separately when the timing report gives one."
+  },
+  "organizerRaceBroadcastListings": [
+    {
+      "raceKey": "formula-e:s13:mexico-city:1",
+      "observedOn": "2026-12-27",
+      "organizerGuideSourceRef": "waysToWatch",
+      "regionLabel": "Europe",
+      "service": "Disney+",
+      "access": "paid_stream",
+      "listedBroadcasterUrl": "https://www.disneyplus.com/en-gb",
+      "urlPrecision": "shared_service_hub",
+      "eligibleForLocalWatchLink": false,
+      "currentPlayback": "unverified",
+      "rawTerritoryCount": 51,
+      "reviewedPanelMarkets": [
+        "AT",
+        "BE",
+        "CH",
+        "DE",
+        "DK",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "IE",
+        "IT",
+        "LU",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "SE"
+      ],
+      "marketHolds": [
+        {
+          "market": "RU",
+          "reason": "The organiser lists Disney+ and links to the UK brand hub. Separate service-availability evidence conflicts. Preserve the observation without a local viewing route.",
+          "conflictingSourceRefs": [
+            "disneyLocation",
+            "ruAvailability"
+          ]
+        }
+      ],
+      "outOfPanelTerritoryCount": 33,
+      "sessions": [
+        {
+          "kind": "practice-1",
+          "sourceRef": "mxFeedPractice1",
+          "broadcasterAirtimeUtc": "2027-01-15T22:00:00.000Z",
+          "scheduledTrackStartUtc": "2027-01-15T22:15:00.000Z",
+          "coverage": "live"
+        },
+        {
+          "kind": "practice-2",
+          "sourceRef": "mxFeedPractice2",
+          "broadcasterAirtimeUtc": "2027-01-16T13:20:00.000Z",
+          "scheduledTrackStartUtc": "2027-01-16T13:30:00.000Z",
+          "coverage": "live"
+        },
+        {
+          "kind": "qualifying",
+          "sourceRef": "mxFeedQualifying",
+          "broadcasterAirtimeUtc": "2027-01-16T15:50:00.000Z",
+          "scheduledTrackStartUtc": "2027-01-16T16:00:00.000Z",
+          "coverage": "live"
+        },
+        {
+          "kind": "race",
+          "sourceRef": "mxFeedRace",
+          "broadcasterAirtimeUtc": "2027-01-16T20:30:00.000Z",
+          "scheduledTrackStartUtc": "2027-01-16T21:05:00.000Z",
+          "coverage": "live"
+        }
+      ]
+    }
+  ]
+}

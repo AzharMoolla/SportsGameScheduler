@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I042",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:00:41.666Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "wall": "https://www.uspaddleballassociation.com/rules.shtml",
+    "rackets": "https://www.tennisandrackets.com/rackets/how-to-play/laws-of-rackets",
+    "racq": "https://www.internationalracquetball.com/rules/",
+    "round": "https://www.roundnetfederation.org/official-rules",
+    "squash": "https://worldsquashofficiating.com/rules-of-squash/",
+    "hard": "https://ussquash.org/wp-content/uploads/2025/11/2025-Hardball-Squash-Doubles-Rules.pdf",
+    "history": "https://ussquash.org/about/history/",
+    "sten": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Official_handbook%2C_National_squash_tennis_association%2C_1911-12-_%28IA_officialhandbook02nati%29.pdf#page=26",
+    "tch": "https://fitb.org/governance/",
+    "ukwall": "https://ukwallball.co.uk/wp-content/uploads/sites/7/2020/10/Introduction-to-Wallball-Coaching-Pack.pdf#page=6",
+    "usha": "https://www.ushandball.org/four-wall-rulebook/",
+    "aus": "https://handballaustralia.com.au/rules",
+    "down": "https://handballaustralia.com.au/Victorian-School-Downball-Rules.pdf#page=1",
+    "eton": "https://etonfives.com/season-archive/2023-24/3575-efa-centenary-artefacts-laws-of-the-game-poster",
+    "rug": "https://therfa.uk/wp-content/uploads/2022/10/Rugby-Fives-Rules-11-July-FINAL-Version.pdf#page=1",
+    "gaa": "https://www.gaahandball.ie/about/governance/regulations",
+    "one": "https://gaelicgameseurope.com/downloads/gaa-handball-irish-one-wall-playing-rules-2019/",
+    "pat": "https://www.streetgames.uk/games/ball/patball",
+    "val": "https://www.uv.es/catedra-pilota-valenciana/ca/mon-pilota/espai-materials/fronto.html"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-f2a4f9acf743ac73",
+      "sourceLabel": "One wall paddleball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0991",
+        "WIKI-OCC-1106"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "wall"
+      ],
+      "note": "US Paddleball Association provides one-wall-specific rules. Preserve equipment and classification separate from racquetball and other wall games.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9acd16ff9a8875c4",
+      "sourceLabel": "Rackets",
+      "sourceOccurrences": [
+        "WIKI-OCC-0992",
+        "WIKI-OCC-1084"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "rackets"
+      ],
+      "note": "The Tennis and Rackets Association publishes laws of the named independent sport. Do not treat this as a generic equipment label.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b9dcaca59f5921b4",
+      "sourceLabel": "Racquetball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0993",
+        "WIKI-OCC-1085"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0073"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "racq"
+      ],
+      "note": "International federation publishes rules and policies. Attach each result to its court and division.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-502b966a8e019615",
+      "sourceLabel": "Roundnet",
+      "sourceOccurrences": [
+        "WIKI-OCC-0994",
+        "WIKI-OCC-1069"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0112"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "round"
+      ],
+      "note": "International federation issues official rules. Preserve national body and tournament differentials.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4ec15f01d0c9e88a",
+      "sourceLabel": "Squash",
+      "sourceOccurrences": [
+        "WIKI-OCC-0995",
+        "WIKI-OCC-1090"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0071"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "squash"
+      ],
+      "note": "Governing rules give sport scope. Maintain scoring, tour and recognized match code.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e332a07874f2b006",
+      "sourceLabel": "Squash Doubles",
+      "sourceOccurrences": [
+        "WIKI-OCC-0996"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "squash",
+        "hard"
+      ],
+      "note": "There are distinct doubles and hardball variants. Preserve rules edition and court scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-56111fde02cae5c0",
+      "sourceLabel": "Hardball squash",
+      "sourceOccurrences": [
+        "WIKI-OCC-0997",
+        "WIKI-OCC-1091"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "hard",
+        "history"
+      ],
+      "note": "US Squash records distinct hardball rules and history. Keep singles and doubles scopes separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f397baac16a124d3",
+      "sourceLabel": "Squash tennis",
+      "sourceOccurrences": [
+        "WIKI-OCC-0998",
+        "WIKI-OCC-1092"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "sten"
+      ],
+      "note": "Historical National Squash Tennis Association handbook verifies the named rules. Current program is unverified.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-36487588d33f73c8",
+      "sourceLabel": "Women squash",
+      "sourceOccurrences": [
+        "WIKI-OCC-0999"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "squash"
+      ],
+      "note": "Participation scope across tour, federation, doubles and other classes. Preserve their separate fixtures and results.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7b16aa08af4a4126",
+      "sourceLabel": "Tchoukball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1000",
+        "WIKI-OCC-2482"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0110"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "tch"
+      ],
+      "note": "International federation publishes governing documents. Preserve match date and rules scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-191e940f5a42ea47",
+      "sourceLabel": "Wallball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1001"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0092"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "ukwall",
+        "usha"
+      ],
+      "note": "A name used by specific governed one-wall organizers and broader wall-play activities. Resolve each by region and rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-80f9e82ea295511e",
+      "sourceLabel": "American handball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1002",
+        "WIKI-OCC-1044"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0091"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "usha"
+      ],
+      "note": "US Handball publishes four-wall rules for a wall sport. Keep distinctions from team handball and other court sizes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-eb32ebcab4f478e9",
+      "sourceLabel": "Australian handball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1003",
+        "WIKI-OCC-1045"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "aus"
+      ],
+      "note": "National school programme defines an Australian ball game. Keep separate from wallball and Olympic team handball.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a10db93f8c73e05e",
+      "sourceLabel": "Butts Up",
+      "sourceOccurrences": [
+        "WIKI-OCC-1004"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Need a school programme or qualified heritage source for the exact named activity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f7dcc43e75a2dc4c",
+      "sourceLabel": "Chinese handball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1005"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Need authoritative locality and rules sources for the school or wall-game sense.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-418e8462aca9e5ce",
+      "sourceLabel": "Downball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1006",
+        "WIKI-OCC-1049"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "down"
+      ],
+      "note": "Victoria school rules provide a specific documented scope. Be explicit about variants elsewhere.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-72eb76e956c3b2fe",
+      "sourceLabel": "Fives",
+      "sourceOccurrences": [
+        "WIKI-OCC-1007",
+        "WIKI-OCC-1050"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0094"
+      ],
+      "decision": "family_context",
+      "evidenceIds": [
+        "eton",
+        "rug"
+      ],
+      "note": "Family of separate hand-and-wall codes. Keep the named governing associations and courts separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-760b85576f650071",
+      "sourceLabel": "Eton fives",
+      "sourceOccurrences": [
+        "WIKI-OCC-1008",
+        "WIKI-OCC-1051"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "eton"
+      ],
+      "note": "Specific association rule exhibit establishes independent scope and history.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-927847b3ab2a842e",
+      "sourceLabel": "Rugby fives",
+      "sourceOccurrences": [
+        "WIKI-OCC-1009",
+        "WIKI-OCC-1052"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "rug"
+      ],
+      "note": "The Rugby Fives Association publishes exact rules. Preserve competition schedule independently.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6ff95be926701cab",
+      "sourceLabel": "Gaelic handball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1010",
+        "WIKI-OCC-1055"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "gaa"
+      ],
+      "note": "GAA provides a governed programme, with separately named court formats. Preserve each rules set and league source.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-47d7fdfc367bf873",
+      "sourceLabel": "One-wall handball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1011",
+        "WIKI-OCC-1063",
+        "WIKI-OCC-2214"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "one",
+        "ukwall"
+      ],
+      "note": "Evidence supports several established programmes. Preserve exact code and organizer rather than treating all one-wall rules as interchangeable.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8879430b9f85fe93",
+      "sourceLabel": "Patball",
+      "sourceOccurrences": [
+        "WIKI-OCC-1012",
+        "WIKI-OCC-1068",
+        "WIKI-OCC-2587"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "pat"
+      ],
+      "note": "UK activity resource documents a named game. Current competitions need formal evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-25895c560668ab52",
+      "sourceLabel": "Suicide (game)",
+      "sourceOccurrences": [
+        "WIKI-OCC-1013"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Verify exact ball-game rules and context before indexing the school-game name.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-06b10a1f5826130e",
+      "sourceLabel": "Valencian frontó",
+      "sourceOccurrences": [
+        "WIKI-OCC-1014",
+        "WIKI-OCC-1075"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "val"
+      ],
+      "note": "University sport chair documents distinct frontó culture and court setup. Confirm exact rules and fixtures with competition organizers.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c3f26345e4c75232",
+      "sourceLabel": "Wallball (children's game)",
+      "sourceOccurrences": [
+        "WIKI-OCC-1015",
+        "WIKI-OCC-2601"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0092"
+      ],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "ukwall"
+      ],
+      "note": "Formal UK Wallball materials establish a related governed sport. Require exact school-game evidence before connecting the children’s variant.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Eton fives",
+      "pageUrl": "https://etonfives.com/season-archive/2023-24/3575-efa-centenary-artefacts-laws-of-the-game-poster",
+      "creator": null,
+      "description": "Eton Fives Association archive can identify an exact match photo. Verify author and right to reuse.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

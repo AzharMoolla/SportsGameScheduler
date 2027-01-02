@@ -1,0 +1,56 @@
+{
+  "reviewDate": "2026-12-17",
+  "scope": "Independent offline research intake v2 code and data-contract review",
+  "recommendation": "fix_negative_collection_override_before_general_contract_acceptance",
+  "currentArchivedBatchUsableAsHeldReviewAid": true,
+  "findings": [
+    {
+      "id": "INTAKE-V2-01",
+      "severity": "medium",
+      "file": "scripts/atlas/research-intake.mjs",
+      "lines": [35, 36, 38, 39],
+      "title": "Explicit positive evidence bypasses negative collection tier",
+      "reproInput": {"held_checks": [{"url": "https://example.test", "status": "readable"}]},
+      "actual": {"tier": "readable", "issues": []},
+      "expected": "Conservative collection tier or unknown with conflict issue; raw claims retained",
+      "alsoReproducedCollections": ["held_or_failed_checks", "failed_destination_checks", "failedExploratoryAttempts", "unopenedPathways", "unopened_search_only", "unopened_direct_links"],
+      "affectsCurrentArchivedSupplementalRows": false,
+      "productionFlagsRemainFalse": true
+    }
+  ],
+  "verification": {
+    "focusedNodeTests": {"passed": 8, "failed": 0},
+    "producerSyntaxPassed": true,
+    "testSyntaxPassed": true,
+    "actualRawShapesInspected": ["04a", "05c", "07b"],
+    "schemaValidationPassed": true,
+    "schemaValidationFormatsEnabled": false,
+    "reversedDocumentOrderIdentical": true,
+    "normalizedIdentityIndexPriorityAndOriginalIdsPassed": true,
+    "allObservationSafetyConstantsPassed": true,
+    "counts": {"observations": 189, "urlGroups": 189, "primaryLeadRows": 168, "supplementalPathways": 21, "rejectedMissingUrlPathways": 3},
+    "currentReadableOrInspectedSupplementalRows": 0,
+    "completedInputParts": ["04a", "04b", "04c", "05a", "05b", "05c", "06a", "06b", "06c", "07a", "07b", "07c"],
+    "part08Included": false
+  },
+  "limits": ["Archived bytes and selected in-memory fixtures only", "No source truth, freshness, authority, rights, novelty or event coverage verification", "No production acceptance implied", "No network, database, application, index, ledger, queue, package or Git mutation", "No combined projection dataset saved", "Only review Markdown and JSON files written"],
+  "resolutionAddendum": {
+    "date": "2026-12-17",
+    "resolvedFinding": "INTAKE-V2-01",
+    "status": "resolved_independently_rechecked",
+    "finalRecommendation": "accept_local_offline_intake_contract_within_documented_held_prototype_boundaries",
+    "sevenNegativeCollectionReproductionsConservative": true,
+    "rawPositiveClaimRetained": true,
+    "conflictIssueEmitted": "evidence_collection_conflict",
+    "initialCorrectionSchemaIssue": "New issue code was absent from schema enum; lead corrected it before final acceptance",
+    "sevenCorrectedConflictOutputsSchemaValid": true,
+    "focusedNodeTests": {"passed": 9, "failed": 0},
+    "bothSyntaxChecksPassed": true,
+    "fullArchivedProjectionSchemaValid": true,
+    "reversedInputDeterminismPassed": true,
+    "countsUnchanged": {"observations": 189, "urlGroups": 189, "primaryLeadRows": 168, "supplementalPathways": 21, "missingUrlIssues": 3},
+    "all189ObservationSafetyConstantsPassed": true,
+    "originalFindingPreservedAsPreFixHistory": true,
+    "productionAcceptanceImplied": false
+  }
+}

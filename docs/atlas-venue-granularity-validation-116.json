@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "batch": 116,
+  "status": "bounded_independent_QA_PASS_with_placement_and_evidence_HOLD",
+  "asOf": "2026-12-20T10:51:51.886Z",
+  "hardStopUtc": "2026-12-20T15:07:59Z",
+  "scope": "Existing held parent references and venue granularity only; no canonical identity, coordinate, occurrence or viewing entitlement acceptance",
+  "independentQaPassed": true,
+  "producerImmutable": true,
+  "producerFiles": [
+    {
+      "file": "docs/atlas-venue-granularity-116.md",
+      "sha256": "91dca6b2371c2ec00f65ca028ec58f85b448a51abd12334051f820c2dd63d923"
+    },
+    {
+      "file": "docs/atlas-venue-granularity-116.json",
+      "sha256": "ee6c51bf49d7f0af281545bd6e3f90bef53acd49df1df5bc82d2c0a2a1624925"
+    }
+  ],
+  "inputSnapshotChecks": [
+    {
+      "file": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "expectedSha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+      "observedSha256": "04966f4b4d448f671c7e316f50948ab1efb116a672341229d6519eb127a8949c",
+      "matches": true,
+      "phase": "post_collection_reconciliation_not_prediscovery_snapshot"
+    },
+    {
+      "file": "docs/atlas-gateball-83.json",
+      "expectedSha256": "bf04309ac17c44b78124bcb107c544e5032b5201cc02c601fac7de18d3a3aa3c",
+      "observedSha256": "bf04309ac17c44b78124bcb107c544e5032b5201cc02c601fac7de18d3a3aa3c",
+      "matches": true,
+      "phase": "post_collection_reconciliation_not_prediscovery_snapshot"
+    },
+    {
+      "file": "docs/atlas-gateball-validation-83.json",
+      "expectedSha256": "f7a547d6d3fb2f516d27061171fefd3c2965df0c8ab1c8a77e8884855e8e4196",
+      "observedSha256": "f7a547d6d3fb2f516d27061171fefd3c2965df0c8ab1c8a77e8884855e8e4196",
+      "matches": true,
+      "phase": "post_collection_reconciliation_not_prediscovery_snapshot"
+    },
+    {
+      "file": "docs/atlas-fistball-watch-107.json",
+      "expectedSha256": "62deaedcd89afc090cdf34f6bb1a50e5da4ec6206a8aee7e77050ea3d36c47e7",
+      "observedSha256": "62deaedcd89afc090cdf34f6bb1a50e5da4ec6206a8aee7e77050ea3d36c47e7",
+      "matches": true,
+      "phase": "post_collection_reconciliation_not_prediscovery_snapshot"
+    },
+    {
+      "file": "docs/data/atlas-venue-coordinates-01.json",
+      "expectedSha256": "ab05cb5d1d19cb93f884c9cfbd44635f445f5fbdff9f874b0d33f09489bf2228",
+      "observedSha256": "ab05cb5d1d19cb93f884c9cfbd44635f445f5fbdff9f874b0d33f09489bf2228",
+      "matches": true,
+      "phase": "post_collection_reconciliation_not_prediscovery_snapshot"
+    },
+    {
+      "file": "docs/data/atlas-venue-validation-01.json",
+      "expectedSha256": "dbaf5da7d4a6e66d085f9ebd5e3dea4a4f43f7b7f9d7de3e336f81011c9829cf",
+      "observedSha256": "dbaf5da7d4a6e66d085f9ebd5e3dea4a4f43f7b7f9d7de3e336f81011c9829cf",
+      "matches": true,
+      "phase": "post_collection_reconciliation_not_prediscovery_snapshot"
+    },
+    {
+      "file": "docs/data/atlas-research-source-index.json",
+      "expectedSha256": "cd5610a63c401cfa32e7f20ea7c36cd26e26e6ca23aec44aa0f51018f2e81602",
+      "observedSha256": "cd5610a63c401cfa32e7f20ea7c36cd26e26e6ca23aec44aa0f51018f2e81602",
+      "matches": true,
+      "phase": "post_collection_reconciliation_not_prediscovery_snapshot"
+    }
+  ],
+  "inputSnapshotConclusion": "All seven exact byte hashes match at QA collection. Producer explicitly labels these post_collection_reconciliation_not_prediscovery_snapshot; no pre-discovery snapshot claim accepted.",
+  "sourceIdentityChecks": [
+    {
+      "id": "S116-CLUB",
+      "url": "https://sgnh.com.br/contato/",
+      "urlSha256Matches": true,
+      "summarySha256Matches": true,
+      "normalizedUrl": "https://sgnh.com.br/contato/",
+      "derivedStagingSourceId": "atlas-url-abf962d2bfcd5f316670",
+      "currentIndexMatches": [],
+      "note": "S116 IDs are packet-local references; derived URL IDs are research identifiers, not canonical provider/event IDs."
+    },
+    {
+      "id": "S116-IFA",
+      "url": "https://ifa.fistball.sport/novo-hamburgo-2027/",
+      "urlSha256Matches": true,
+      "summarySha256Matches": true,
+      "normalizedUrl": "https://ifa.fistball.sport/novo-hamburgo-2027/",
+      "derivedStagingSourceId": "atlas-url-8b713e094ea1e484f75b",
+      "currentIndexMatches": [
+        "atlas-url-8b713e094ea1e484f75b"
+      ],
+      "note": "S116 IDs are packet-local references; derived URL IDs are research identifiers, not canonical provider/event IDs."
+    },
+    {
+      "id": "S116-WGU",
+      "url": "https://gateball.or.jp/wgu/game/world/news/detail/?pid=17724",
+      "urlSha256Matches": true,
+      "summarySha256Matches": true,
+      "normalizedUrl": "https://gateball.or.jp/wgu/game/world/news/detail/?pid=17724",
+      "derivedStagingSourceId": "atlas-url-85491c82e561ad5d09f7",
+      "currentIndexMatches": [
+        "atlas-url-85491c82e561ad5d09f7"
+      ],
+      "note": "S116 IDs are packet-local references; derived URL IDs are research identifiers, not canonical provider/event IDs."
+    },
+    {
+      "id": "S116-MASTERS",
+      "url": "https://gateball.or.jp/wp/wp-content/uploads/2000/11/26Thai_Particulars.pdf",
+      "urlSha256Matches": true,
+      "summarySha256Matches": true,
+      "normalizedUrl": "https://gateball.or.jp/wp/wp-content/uploads/2000/11/26Thai_Particulars.pdf",
+      "derivedStagingSourceId": "atlas-url-ad0a5842da35521d2f57",
+      "currentIndexMatches": [],
+      "note": "S116 IDs are packet-local references; derived URL IDs are research identifiers, not canonical provider/event IDs."
+    },
+    {
+      "id": "S116-QID",
+      "url": "https://www.wikidata.org/wiki/Q122834533",
+      "urlSha256Matches": true,
+      "summarySha256Matches": true,
+      "normalizedUrl": "https://www.wikidata.org/wiki/Q122834533",
+      "derivedStagingSourceId": "atlas-url-ef33b00e2f94878dbdcd",
+      "currentIndexMatches": [],
+      "note": "S116 IDs are packet-local references; derived URL IDs are research identifiers, not canonical provider/event IDs."
+    }
+  ],
+  "currentIndex": {
+    "sha256": "cd5610a63c401cfa32e7f20ea7c36cd26e26e6ca23aec44aa0f51018f2e81602",
+    "counts": {
+      "originalUrlGroups": 457,
+      "totalUrlGroups": 1894,
+      "newResearchUrls": 1437,
+      "referencedExistingUrls": 72
+    },
+    "note": "Current as read; no index rewrite or novelty/source credit."
+  },
+  "parentChecks": [
+    {
+      "file": "docs/data/atlas-reviewed-event-capsules-84.json",
+      "pointer": "/observations/2",
+      "observationKey": "FISTBALL78-03",
+      "title": "IFA 2027 Men’s World Championship",
+      "startDate": "2027-10-12",
+      "endDate": "2027-10-17",
+      "pointerCorrect": true,
+      "result": "PASS: existing held men national-team parent, 2027-10-12 through 2027-10-17; official venue enhancement is a campus/address observation only; parent venueText remains null and unchanged.",
+      "canonicalEventId": null,
+      "coordinate": null,
+      "courtGeometry": null,
+      "globePlacementApproved": false
+    },
+    {
+      "file": "docs/atlas-gateball-83.json",
+      "pointer": "/parentEvents/0",
+      "title": "13th World Gateball Championship",
+      "startDate": "2027-03-12",
+      "endDate": "2027-03-14",
+      "pointerCorrect": true,
+      "result": "PASS: existing held 2027-03-12 through 2027-03-14 parent; announced stadium/natural grass corroborated, actual event court/field unverified.",
+      "canonicalEventId": null,
+      "coordinate": null,
+      "courtGeometry": null,
+      "globePlacementApproved": false
+    }
+  ],
+  "primaryChecks": [
+    {
+      "sourceRef": "S116-WGU",
+      "evidenceRef": "turn919view0",
+      "tier": "independent_official_HTML",
+      "locator": "lines61-74,96-98",
+      "result": "2026-06-05 announcement explicitly gives 2027-03-12 through 2027-03-14, Supachalasai National Stadium, Bangkok, natural grass. Navigation 2026 does not override body. Caption is no field geometry or media reuse clearance."
+    },
+    {
+      "sourceRef": "S116-IFA",
+      "evidenceRef": "turn919view2",
+      "tier": "independent_official_HTML",
+      "locator": "lines46-65,90-95,108-117",
+      "result": "2027-10-12 through 2027-10-17 men national-team edition at Sociedade Ginastica Novo Hamburgo; club street address and two match courts but no court geometry. Masters 2027-10-21 through 2027-10-24 is separate."
+    },
+    {
+      "sourceRef": "S116-MASTERS",
+      "evidenceRef": "turn919view1",
+      "tier": "independent_open_failed_producer_detail_only",
+      "result": "Exact PDF open failed Internal Error. Producer attributes November 2025 invitation, January 2026 Masters dates and Jindarak venue to this document; not independently reread by QA. No retry or alternate fetch. Even if accurate, different 2026 edition cannot refine 2027 world venue."
+    }
+  ],
+  "communityCheck": {
+    "sourceRef": "S116-QID",
+    "qid": "Q122834533",
+    "tier": "producer_attributed_cached_rendered_revision_not_independently_reopened",
+    "renderedRevision": 2317964065,
+    "renderedModified": "2025-02-28T02:30:00Z",
+    "reportedP625ReferenceCount": 0,
+    "apiCurrentRevisionVerified": false,
+    "statementPrecisionVerified": false,
+    "derivedDecimal": null,
+    "coordinate": null,
+    "fieldIdentityAccepted": false,
+    "license": "Producer reports CC0 structured-data declaration only; no media license inferred.",
+    "result": "HOLD: reported cached 2025 revision and zero P625 references are source-attributed observations, not current API verification. No community coordinate promoted."
+  },
+  "counterChecks": {
+    "producerReported": {
+      "queries": 2,
+      "opens": 5,
+      "readable": 4,
+      "failed": 1,
+      "retries": 0,
+      "nativeApiRequests": 0,
+      "mediaRequests": 0,
+      "downloads": 0
+    },
+    "producerArithmeticConsistent": true,
+    "producerSourceCount": 5,
+    "producerCounterTier": "Reported provenance; historical search/open operations not independently replayed.",
+    "qa": {
+      "searchQueries": 0,
+      "textOpenCap": 3,
+      "textOpenOperations": 3,
+      "readableOfficialHTML": 2,
+      "failedExactPDF": 1,
+      "retries": 0,
+      "nativeApiRequests": 0,
+      "geocoderRequests": 0,
+      "mapTileRequests": 0,
+      "mediaRequests": 0,
+      "binaryDownloads": 0,
+      "screenshots": 0,
+      "dbWrites": 0,
+      "imports": 0,
+      "spend": 0
+    }
+  },
+  "holds": [
+    "Exact Thai Masters PDF body not independently readable; dates/Jindarak retain producer-only attribution.",
+    "No fresh club body corroboration; SGNH failure not retried.",
+    "Community item is cached-revision producer evidence; current API statement, precision and actual event-field match unverified.",
+    "No licensed precise court geometry or approved coordinates.",
+    "Announced venue/date windows do not establish occurrence, individual matches, media permission or country viewing entitlement."
+  ],
+  "canonicalSportId": null,
+  "canonicalEventId": null,
+  "canonicalProviderId": null,
+  "canonicalVenueIds": null,
+  "canonicalNovelty": null,
+  "earnedPoints": 0,
+  "newEventCredit": 0,
+  "newSourceCredit": 0,
+  "completedObjectivesAdded": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "promotionEligible": false,
+  "socialActivationEligible": false,
+  "rightsApproved": false,
+  "mediaApproved": false,
+  "viewingApproved": false,
+  "canonicalApproved": false,
+  "globePlacementApproved": false,
+  "automaticAliasMerge": false
+}

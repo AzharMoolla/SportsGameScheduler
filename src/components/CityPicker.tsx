@@ -1,3 +1,4 @@
+import { WatchTerritoryPicker } from './WatchTerritoryPicker'
 import { Clock3, Globe2 } from 'lucide-react'
 import { useAppState } from '../app/state-context'
 import { TimezonePicker } from './TimezonePicker'
@@ -24,7 +25,7 @@ export function CityPicker({ compact = false }: { compact?: boolean }) {
           value={prefs.regionCode}
           onChange={(event) => setPrefs({ ...prefs, regionCode: event.target.value, broadcastRegion: event.target.value })}
           aria-label="Region"
-          title="Viewing region for broadcast coverage. Event times use your selected time zone."
+          title="Default region. Viewing links can be overridden separately."
           className="min-w-0 flex-1 bg-transparent text-sm font-medium outline-none"
         >
           {regionOptions.map((region) => (
@@ -67,6 +68,7 @@ export function CityPicker({ compact = false }: { compact?: boolean }) {
           <option value="24">24h</option>
         </select>
       </label>
+      <WatchTerritoryPicker defaultRegion={prefs.broadcastRegion || prefs.regionCode} />
     </div>
   )
 }

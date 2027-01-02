@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I034",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:51:58.795Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "afl": "https://www.afl.com.au/news/55/laws-of-the-game",
+    "aus": "https://play.afl/play/auskick",
+    "nine": "https://www.aflinternational.com/world9s/regulations/",
+    "vict": "https://play.afl/victoria/vwfl",
+    "aflw": "https://www.afl.com.au/aflw/about-AFLW/rules",
+    "gaa": "https://www.gaa.ie/the-gaa/games/our-games",
+    "lgfa": "https://ladiesgaelic.ie/wp-content/uploads/2018/03/LGFA-Playing-Rules-2024.pdf#page=3",
+    "g7": "https://kilmacudcrokes.com/adult/football-adult/football-all-ireland-7s?page=1",
+    "cro": "https://crokepark.ie/special-events/international-rules",
+    "muse": "https://www.nma.gov.au/defining-moments/resources/australian-rules-football",
+    "mcg": "https://www.mcgill.ca/archives/archives/accessing-archives/online-resources/virtual-exhibits/campus-life/football",
+    "full": "https://officialfullball.com/",
+    "kr": "https://www.youtube.com/channel/UCYCVFkN3-q5cny-O5zJKBjw",
+    "swe": "https://miso.se/om-oss/sa-kom-idrotten-till-malmo/fotboll/",
+    "vol": "https://fondazionedivagno.archiui.com/oggetti/20349-primo-torneo-di-volata-nello-stadio-del-partito-nazionale-fascista-di-roma",
+    "cz": "https://www.svaznarodnihazene.cz/dokumenty"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-c30da7c8a82fc17c",
+      "sourceLabel": "Kick-to-kick",
+      "sourceOccurrences": [
+        "WIKI-OCC-0786"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "aus"
+      ],
+      "note": "Shared passing activity within Australian football. Determine an exact named variant if there is an organized event.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3c3b72fd2dd5c1ff",
+      "sourceLabel": "Lightning football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0787"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "muse"
+      ],
+      "note": "Historical game and present-day shortened tournaments may use overlapping names. Find exact source and rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-edbfb980a5b1cabd",
+      "sourceLabel": "Metro footy",
+      "sourceOccurrences": [
+        "WIKI-OCC-0788"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "afl"
+      ],
+      "note": "Preserve the modified Australian football context. Verify the US program and actual rulebook.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2aafce9ba51fc7e7",
+      "sourceLabel": "Nine-a-side footy",
+      "sourceOccurrences": [
+        "WIKI-OCC-0789"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "nine"
+      ],
+      "note": "Generic playing count with named nine-player formats. Merge only source-matched rules and preserve separate competitions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-da0514b81c4b83a7",
+      "sourceLabel": "Rec footy",
+      "sourceOccurrences": [
+        "WIKI-OCC-0790"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "aus"
+      ],
+      "note": "Check exact programme name, region and current rules before mapping to any other recreational AFL activity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ac516acce2cc4c2e",
+      "sourceLabel": "Wheelchair Australian rules football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0791",
+        "WIKI-OCC-2286"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "vict"
+      ],
+      "note": "AFL lists a named Victorian league and modified rules. Scope classifications and events to the league.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e74abb64c72849e5",
+      "sourceLabel": "Women's Australian rules football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0792"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "aflw"
+      ],
+      "note": "AFLW has a named league and separate game rules. Preserve the broader participation grouping and individual competitions.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-41403dedb5d7b400",
+      "sourceLabel": "Gaelic football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0793"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0010"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "gaa"
+      ],
+      "note": "GAA documents a distinct code. Preserve county, club and competition level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d2ecea485bfb1c2d",
+      "sourceLabel": "Ladies' Gaelic football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0794"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "lgfa"
+      ],
+      "note": "National association publishes independent playing rules. Keep its leagues, teams and competition identities explicit.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-64f9e365c45464d5",
+      "sourceLabel": "Sevens",
+      "sourceOccurrences": [
+        "WIKI-OCC-0795"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "g7"
+      ],
+      "note": "The branch is Gaelic football. Kilmacud competition verifies a named seven-a-side format, independently from rugby or other Sevens.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c8a2455ba6ab04f0",
+      "sourceLabel": "Hybrid codes",
+      "sourceOccurrences": [
+        "WIKI-OCC-0796"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "cro",
+        "mcg"
+      ],
+      "note": "Editorial grouping for historic or contemporary codes. Preserve the exact source rule lineage.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-506901dcb6e714d4",
+      "sourceLabel": "Austus",
+      "sourceOccurrences": [
+        "WIKI-OCC-0797"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "muse"
+      ],
+      "note": "Need exact archival evidence on the wartime Australian-American game and its name.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ea7a07d192f6397c",
+      "sourceLabel": "Boston game",
+      "sourceOccurrences": [
+        "WIKI-OCC-0798"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "mcg"
+      ],
+      "note": "University archive supplies early North American football context. Document the Harvard game and match sequence conservatively.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-92d83ca333e2668d",
+      "sourceLabel": "Forceback",
+      "sourceOccurrences": [
+        "WIKI-OCC-0799"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find exact school or local rules for the source label and distinguish it from similarly named drills.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8d7cbd8e5dc40fc6",
+      "sourceLabel": "Freeflyball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0800"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "An exact organizer, rulebook or dated fixture is still needed.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-3505e3c991fa7086",
+      "sourceLabel": "Fullball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0801"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "full"
+      ],
+      "note": "The Indonesian promoter identifies its named game. Verify event and participation claims separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-90247f084ad0c7a1",
+      "sourceLabel": "International rules football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0802",
+        "WIKI-OCC-2213"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0016"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "cro"
+      ],
+      "note": "Croke Park documents a named GAA/AFL hybrid and series. Keep its results independent of both parent codes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-892b7c4897137e08",
+      "sourceLabel": "Kronum",
+      "sourceOccurrences": [
+        "WIKI-OCC-0803"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "kr"
+      ],
+      "note": "Historical organizer channel identifies a named game and rule demonstrations. Current league operation remains unverified.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c4a6647ef7b1ebb9",
+      "sourceLabel": "Samoa rules",
+      "sourceOccurrences": [
+        "WIKI-OCC-0804"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find exact organizer or archival material on the Samoan Australian football variant.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0cb719666b6afa1c",
+      "sourceLabel": "Speedball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0805"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "The label can mean several distinct sports. Confirm the exact historical or institutional source before fixing the identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-dc5fd7cf4684936d",
+      "sourceLabel": "Swedish football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0806"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "swe"
+      ],
+      "note": "Malmö sports archive records regional football history. Keep the historic Swedish code in its dated context.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4e9d04ced68308ce",
+      "sourceLabel": "Universal football",
+      "sourceOccurrences": [
+        "WIKI-OCC-0807"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "muse"
+      ],
+      "note": "Require a dated original discussion or rules proposal to separate this historical hybrid from other similar names.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-be753c480cb2cec6",
+      "sourceLabel": "Vertiball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0808"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Find primary or archival guidance for the exact named variant.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2a336f85be391263",
+      "sourceLabel": "Volata",
+      "sourceOccurrences": [
+        "WIKI-OCC-0809"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "vol"
+      ],
+      "note": "Italian archive records the named historical tournament. Preserve dated context and archive provenance.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-94a9584957e63d5b",
+      "sourceLabel": "Czech handball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0810"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "cz"
+      ],
+      "note": "National handball association documents národní házená. Preserve independent rules and scope from IHF indoor handball.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "International rules football",
+      "pageUrl": "https://crokepark.ie/special-events/international-rules",
+      "creator": null,
+      "description": "Official venue series page may contain competition imagery. Verify exact credit and reusable rights before production use.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

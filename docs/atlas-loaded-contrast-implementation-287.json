@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "batch": 287,
+  "status": "source-ready; validation pending coordinated repository write freeze",
+  "scope": "tests/e2e/loaded-contrast.spec.ts and this implementation receipt pair",
+  "implementation": {
+    "fixedTimeUtc": "2026-12-13T17:00:00.000Z",
+    "fixtureStartUtc": "2026-12-14T18:00:00Z",
+    "cases": "soccer and motorsport in broadcast and program themes",
+    "restRoute": "**/rest/v1/**, installed only for the four loaded-fixture cases before navigation",
+    "leagues": "Sport-filtered league with id/name/country/logo_url and nested sports.key",
+    "upcoming": "Sport-filtered events query with starts_at=gte.<fixed now> receives one future scheduled fixture with nested league/sport/venue shape",
+    "recent": "The starts_at=lt.<fixed now> query receives an empty array; the future fixture is not duplicated into recent results",
+    "participants": "event_competitors filtered to the fixture ID receives nested home/away soccer competitors; motorsport receives an empty array",
+    "optionalReads": "Other public REST reads receive empty arrays"
+  },
+  "preserved": [
+    "Original loaded-row and race-weekend visibility preconditions",
+    "Font readiness wait and full-page Axe color-contrast assertion",
+    "Both themes and both sport routes",
+    "Independent Telemundo badge checks unchanged",
+    "Existing timeout/retry/skip policy"
+  ],
+  "sourceReview": [
+    "src/data/liveSport.ts: useSportSchedule and loadEventParticipants",
+    "src/lib/eventLifecycle.ts: recentVisibilityClauses",
+    "src/lib/raceWeekends.ts: race title grouping",
+    "src/pages/SportPage.tsx: race-weekend readiness text",
+    "Existing programme, schedule-regressions and event-identity fixed-clock/REST interception patterns"
+  ],
+  "validation": { "testsRun": false, "reason": "Parent coordinates all repository writes freezing before browser execution", "productionChanges": false, "gitMutations": false },
+  "limitations": [
+    "This isolates fixture rendering and contrast from live schedule availability; it does not validate production reads or RLS",
+    "Optional public data is intentionally empty; exhaustive provider and fixture variants are outside scope",
+    "Exact fixed-date upcoming query matching intentionally requires fixture maintenance if query semantics change",
+    "Automated contrast may report incomplete results over artwork and is not AA certification"
+  ],
+  "earnedPoints": 0
+}

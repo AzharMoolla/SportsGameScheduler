@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I087",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:36:09.262Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "basque": "https://www.etxepare.eus/en/basque-rural-sports",
+    "cross": "https://games.crossfit.com/article/2026-crossfit-games-season-dates-and-details-division",
+    "highland": "https://www.visitscotland.com/things-to-do/events/highland-games",
+    "kettle": "https://giri-iukl.com/news/2026/world-championships-2026-in-new-delhi",
+    "iwf": "https://iwf.sport/events/calendar-2026/",
+    "body": "https://ifbb.com/events/list/",
+    "strong": "https://www.theworldsstrongestman.com/2026-information/",
+    "swiss": "https://esv.ch/downloads/2020_05_20_Reglement_Steinstossen_ESAF_Pratteln_im_Baselbiet.pdf"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-f2e67d8b0d954545",
+      "sourceLabel": "Basque traditional weightlifting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1966"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "basque"
+      ],
+      "note": "Basque cultural institute documents named traditional strength competitions. Verify individual Basque terms and event dates.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e40860f200847663",
+      "sourceLabel": "CrossFit",
+      "sourceOccurrences": [
+        "WIKI-OCC-1967",
+        "WIKI-OCC-2366"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "cross"
+      ],
+      "note": "The Games operator publishes divisions and season dates. Separate authorized competitions from the training method.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f53291dad916556a",
+      "sourceLabel": "Highland games",
+      "sourceOccurrences": [
+        "WIKI-OCC-1968",
+        "WIKI-OCC-2368"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "highland"
+      ],
+      "note": "The official tourism calendar supplies named regional Games with several athletic events. Dedupe event editions from discipline records.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f229fecb7a68b5b5",
+      "sourceLabel": "Kettlebell lifting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1969"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "kettle"
+      ],
+      "note": "IUKL publishes a 2026 world championship. Preserve federation scope and competition format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cf03bac6262c9688",
+      "sourceLabel": "Olympic weightlifting",
+      "sourceOccurrences": [
+        "WIKI-OCC-1970",
+        "WIKI-OCC-2373"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0518"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "iwf"
+      ],
+      "note": "IWF calendar supplies the same governing context as the earlier Weightlifting label. Review alias consolidation before creating IDs.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6ee9cca7c117cc44",
+      "sourceLabel": "Bodybuilding",
+      "sourceOccurrences": [
+        "WIKI-OCC-1972"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0528"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "body"
+      ],
+      "note": "IFBB publishes a competition calendar. Individual independent circuits need separate organizer review.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-04d52f9d717619ba",
+      "sourceLabel": "Strength athletics (strongman)",
+      "sourceOccurrences": [
+        "WIKI-OCC-1973"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "strong"
+      ],
+      "note": "The governing competition example also supports Strongman. Keep the two frozen records connected pending identity acceptance.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2d716089fe523087",
+      "sourceLabel": "Steinstossen",
+      "sourceOccurrences": [
+        "WIKI-OCC-1974"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "swiss"
+      ],
+      "note": "The Swiss association documents a named festival competition. Maintain distinction from carrying and lifting forms.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

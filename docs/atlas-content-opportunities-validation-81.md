@@ -1,0 +1,17 @@
+# Independent content-opportunity synthesis QA81
+
+17 December 2026. **Pass for bounded precommissioning review only; not publishable.** [Machine receipt](atlas-content-opportunities-validation-81.json) records14/14 matching pinned input hashes and12/12 resolved evidence pointers. Producer81 and producer/QA54,77,78 remain unchanged. This is offline synthesis validation, not a new source-currentness check.
+
+| Brief | Independent fact-combination and programme check | Remaining boundary |
+| --- | --- | --- |
+| CONTENT81-01 | P07 already covers material calendar-change posts. Decision/QA78 preserves2027 Finals after the series ends after2026; separate calendar/QA supplies22–25July2027, Vöcklabruck, men and women. E08/H08 support correction provenance and dated context. | Parent dates only. Proposed2028 Club World Cup is a commissioned concept, not a confirmed edition. Fresh edition/permission review remains due. No cancellation or watch promise. |
+| CONTENT81-02 | H08 already covers guide versioning; H05/Q03 cover ruleset boundaries and reproducible provenance. Hub2020 heading, effective6August2025 and assembly2July2025 differ from PDF title2025 and Rev.E18March2026at15:30. | Not globally latest or competition-adopted. Portuguese editorial/reuse review remains held; no scoring guide, copied rules, translation or community authority. Peteca/Indiaca/badminton stay distinct. Producer77 budget overrun remains disclosed. |
+| CONTENT81-03 | X05 already covers event-tied spectator notes; E07/H06 support containment and event linkage. Sailing Week8–11April2027 versus STIR9–11April; explicit2027 wingfoiling Friday–Sunday maps to9–11April. | Announced programme/class days are not NOR eligibility or start clocks. Current2027 NOR/amendments, equipment, spectator access and watch remain unresolved. No IC24/rental-kit transfer or new ledger22 credit. |
+
+The full programme contains133 unique objective IDs; all primary and supporting IDs exist. These are specific examples for existing outcomes, not three new objectives. Generic primers, itineraries, globe/random and calendar-change products already have rows. This selected synthesis is not exhaustive51–79 research or proof of source/event novelty.
+
+All52 producer gate fields remain false and all six brief canonical fields remain null. Independent synthesis review passed only within this receipt; it does not open or mutate producer approval gates. Original factual angles avoid copied rule text, diagrams, translations, images or invented emoji. Audience size remains unknown; no least-popular claim. Public reading establishes no reuse, streaming or media permission.
+
+Retain every producer81 missing-proof, refresh and retirement trigger: recheck official decisions/calendars/rules/NOR and edition adoption before use; check schedules near season start and before recommendation, including the stated14-day window; retire upcoming framing after the relevant window or official withdrawal/correction. Peteca interpretation expires on supersession or unsupported interpretation. Zero fresh network observations were made here.
+
+No public copy, commissioning, UI/art, pages, posts, imports, production or social activation is approved. A later commissioned Design handoff may convey hierarchy and credits underD05; Design owns UI/art. Zero earned points, new objectives, source/event credit or spending; actual cost/effort unknown. Planning size estimates are not measured effort. Only these two validation files were written.

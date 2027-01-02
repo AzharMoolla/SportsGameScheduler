@@ -1,0 +1,552 @@
+{
+  "researchOnly": true,
+  "publicationEligible": false,
+  "schemaVersion": 1,
+  "id": "atlas-dec28-watch-france-ligue-butagaz-january-2027",
+  "canonicalImportEligible": false,
+  "productionEligible": false,
+  "authenticatedSurfaceUsed": false,
+  "mediaRetrieved": false,
+  "playbackVerified": false,
+  "edition": {
+    "sport": "indoor handball",
+    "competition": "Ligue Butagaz Énergie",
+    "classification": "French women's first-division league (D1F)",
+    "organizer": "Ligue Féminine de Handball",
+    "season": "2026–27",
+    "round": 12,
+    "scope": "Complete opening January weekend, six games on Jan 2–3",
+    "hostCountry": "FR",
+    "timezone": "Europe/Paris",
+    "sourceUrls": [
+      "https://ligue-feminine-handball.fr/calendrier/",
+      "https://ligue-feminine-handball.fr/ou-regarder-les-rencontres-de-ligue-butagaz-energie-cette-saison/"
+    ]
+  },
+  "sourceIndex": [
+    {
+      "role": "primary_organizer_fixture_schedule_and_native_ids",
+      "url": "https://ligue-feminine-handball.fr/calendrier/",
+      "detail": "Six J12 games in current calendar, with programme-independent local fixtures. The public HTML fixture data-match-id fields expose the six native match IDs."
+    },
+    {
+      "role": "primary_organizer_same_season_coverage",
+      "url": "https://ligue-feminine-handball.fr/ou-regarder-les-rencontres-de-ligue-butagaz-energie-cette-saison/",
+      "detail": "Confirms current HandballTV league coverage and beIN top match per round, alongside occasional local rights. The first-round examples are historical context only."
+    },
+    {
+      "role": "primary_exact_current_provider_cards",
+      "url": "https://www.handballtv.fr/calendar",
+      "detail": "Displays six Jan 2–3 titles and clock labels. The first-party public OTT feed resolves those exact labels as UTC and supplies event identifiers."
+    },
+    {
+      "role": "primary_exact_current_provider_card_corroboration",
+      "url": "https://www.handballtv.fr/",
+      "detail": "Indexed home displays the same upcoming January 2027 matches."
+    },
+    {
+      "role": "primary_provider_public_event_feed",
+      "url": "https://api-gateway.onrewind.tv/cms-service-api/ott/v2/events?status=future&sort=startDate&limit=30&competitionId=509ea638-e2cc-4573-9757-c99cdaedc711",
+      "detail": "The public HandballTV website catalogue lists stable OTT event identifiers, absolute start and end times, event share links and product assignments. The six public player pages were independently matched to their event UUID and title."
+    },
+    {
+      "role": "provider_public_frontend_clock_metadata",
+      "url": "https://www.handballtv.fr/_next/static/chunks/pages/calendar-f96b9ac006446027.js",
+      "detail": "Public calendar client uses a card date/time formatter. It does not by itself resolve the captured search render’s absolute timezone or establish any media URL."
+    },
+    {
+      "role": "provider_season_package",
+      "url": "https://www.handballtv.fr/subscribe",
+      "detail": "Markets the professional women's club subscription and HandballTV MAX as paid plans. The event catalogue independently assigns products to individual matches."
+    },
+    {
+      "role": "provider_help_general",
+      "url": "https://handballtvsupport.zendesk.com/hc/fr/articles/20572424199826-Quels-seront-les-matchs-diffus%C3%A9s-en-direct-sur-HandballTV",
+      "detail": "Current help text explains free highlighted fixture and paid tier in general. Scope cannot be mapped to a specific January match based on that fact."
+    },
+    {
+      "role": "exact_french_independent_epg",
+      "url": "https://tv-sports.fr/strasbourg-achenheim-truchtersheim-brest-tv-x1186764",
+      "detail": "Identifies Strasbourg–Brest on beIN SPORTS 1 at 15:00 French time, Jan 3."
+    },
+    {
+      "role": "exact_french_independent_epg_pregame",
+      "url": "https://www.linternaute.com/television/programme-tv-dimanche-3-janvier-2027/hand/",
+      "detail": "French EPG separately lists a 14:45 pregame and the 15:00 match programme on Jan 3."
+    },
+    {
+      "role": "first_party_fr_carrier_season_coverage",
+      "url": "https://lemagtv.orange.fr/sport/bein-sports-la-chaine-du-handball.html",
+      "detail": "French carrier confirms season coverage of one LBE match per round on beIN."
+    },
+    {
+      "role": "public_platform_terms_without_edition_market_guarantee",
+      "url": "https://www.handballtv.fr/cgv",
+      "detail": "Generic public terms without exact rights by country for these fixtures."
+    },
+    {
+      "role": "publisher_local_app_listing_general_competition_only",
+      "url": "https://apps.apple.com/us/app/handball-tv/id6450954952",
+      "detail": "The US storefront description names this league as part of HandballTV product. No current round-12 country entitlement is stated."
+    },
+    {
+      "role": "publisher_local_app_listing_general_competition_only",
+      "url": "https://apps.apple.com/ca/app/handball-tv/id6450954952",
+      "detail": "The CA storefront description names this league as part of HandballTV product. No current round-12 country entitlement is stated."
+    },
+    {
+      "role": "publisher_local_app_listing_general_competition_only",
+      "url": "https://apps.apple.com/gb/app/handball-tv/id6450954952",
+      "detail": "The GB storefront description names this league as part of HandballTV product. No current round-12 country entitlement is stated."
+    },
+    {
+      "role": "publisher_local_app_listing_general_competition_only",
+      "url": "https://apps.apple.com/be/app/handball-tv/id6450954952?platform=tv",
+      "detail": "The BE storefront description names this league as part of HandballTV product. No current round-12 country entitlement is stated."
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "fr-lfh-d1f-2026-27-2625186",
+      "idKind": "organizer_native_id_key",
+      "nativeId": "2625186",
+      "nativeIdNamespace": "LFH public fixture data-match-id",
+      "round": 12,
+      "home": "Paris 92",
+      "away": "Saint-Amand Handball – Porte du Hainaut",
+      "venue": "Palais des sports Robert-Charpentier",
+      "venueSourceLabel": "ROBERT-CHARPENTIER",
+      "city": "Issy-les-Moulineaux",
+      "timezone": "Europe/Paris",
+      "startLocal": "2027-01-02T19:00:00+01:00",
+      "startUtc": "2027-01-02T18:00:00Z",
+      "precision": "minute",
+      "sourceUrls": [
+        "https://ligue-feminine-handball.fr/calendrier/"
+      ],
+      "organizerCalendar": "https://ligue-feminine-handball.fr/calendrier/",
+      "programmes": [
+        {
+          "market": "FR",
+          "provider": "HandballTV",
+          "state": "verified_exact_primary_scheduled_event_card",
+          "programmeTitle": "J12 - Paris 92/ Saint-Amand, Ligue Butagaz Energie 26-27",
+          "programmeId": "b6ef4bb1-b2b2-4634-9c5c-08bf979867a9",
+          "programmeListingDate": "2027-01-02",
+          "programmeDisplayClock": "17:50",
+          "programmeDisplayTimezone": "UTC",
+          "programmeStartLocal": "2027-01-02T18:50:00+01:00",
+          "programmeStartUtc": "2027-01-02T17:50:00Z",
+          "watchRoute": "https://www.handballtv.fr/player/events/b6ef4bb1-b2b2-4634-9c5c-08bf979867a9",
+          "watchRouteKind": "first_party_event_card",
+          "sourceUrls": [
+            "https://www.handballtv.fr/player/events/b6ef4bb1-b2b2-4634-9c5c-08bf979867a9",
+            "https://api-gateway.onrewind.tv/cms-service-api/ott/v2/events?status=future&sort=startDate&limit=30&competitionId=509ea638-e2cc-4573-9757-c99cdaedc711",
+            "https://www.handballtv.fr/calendar",
+            "https://ligue-feminine-handball.fr/ou-regarder-les-rencontres-de-ligue-butagaz-energie-cette-saison/"
+          ],
+          "note": "The public provider catalogue supplied the absolute scheduled window. The programme opens ten minutes before the league's fixture time. Product labels describe catalogue assignment. In-market playback and account eligibility remain unverified.",
+          "programmeIdNamespace": "HandballTV / On Rewind OTT event UUID",
+          "programmeEndLocal": "2027-01-02T21:50:00+01:00",
+          "programmeEndUtc": "2027-01-02T20:50:00Z",
+          "providerProductRefs": [
+            "max",
+            "professionalWomensClubs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-lfh-d1f-2026-27-2625183",
+      "idKind": "organizer_native_id_key",
+      "nativeId": "2625183",
+      "nativeIdNamespace": "LFH public fixture data-match-id",
+      "round": 12,
+      "home": "JDA Bourgogne Dijon Handball",
+      "away": "Handball Plan-de-Cuques",
+      "venue": "Palais des sports Jean-Michel Geoffroy",
+      "venueSourceLabel": "PALAIS DES SPORTS JEAN-MICHEL GEOFFROY",
+      "city": "Dijon",
+      "timezone": "Europe/Paris",
+      "startLocal": "2027-01-02T19:30:00+01:00",
+      "startUtc": "2027-01-02T18:30:00Z",
+      "precision": "minute",
+      "sourceUrls": [
+        "https://ligue-feminine-handball.fr/calendrier/"
+      ],
+      "organizerCalendar": "https://ligue-feminine-handball.fr/calendrier/",
+      "programmes": [
+        {
+          "market": "FR",
+          "provider": "HandballTV",
+          "state": "verified_exact_primary_scheduled_event_card",
+          "programmeTitle": "J12 - JDA Dijon / Plan-de-Cuques, Ligue Butagaz Energie 26-27",
+          "programmeId": "0db7025a-e90c-44c5-9fba-271f4cb030c5",
+          "programmeListingDate": "2027-01-02",
+          "programmeDisplayClock": "18:20",
+          "programmeDisplayTimezone": "UTC",
+          "programmeStartLocal": "2027-01-02T19:20:00+01:00",
+          "programmeStartUtc": "2027-01-02T18:20:00Z",
+          "watchRoute": "https://www.handballtv.fr/player/events/0db7025a-e90c-44c5-9fba-271f4cb030c5",
+          "watchRouteKind": "first_party_event_card",
+          "sourceUrls": [
+            "https://www.handballtv.fr/player/events/0db7025a-e90c-44c5-9fba-271f4cb030c5",
+            "https://api-gateway.onrewind.tv/cms-service-api/ott/v2/events?status=future&sort=startDate&limit=30&competitionId=509ea638-e2cc-4573-9757-c99cdaedc711",
+            "https://www.handballtv.fr/calendar",
+            "https://ligue-feminine-handball.fr/ou-regarder-les-rencontres-de-ligue-butagaz-energie-cette-saison/"
+          ],
+          "note": "The public provider catalogue supplied the absolute scheduled window. The programme opens ten minutes before the league's fixture time. Product labels describe catalogue assignment. In-market playback and account eligibility remain unverified.",
+          "programmeIdNamespace": "HandballTV / On Rewind OTT event UUID",
+          "programmeEndLocal": "2027-01-02T22:20:00+01:00",
+          "programmeEndUtc": "2027-01-02T21:20:00Z",
+          "providerProductRefs": [
+            "max",
+            "professionalWomensClubs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-lfh-d1f-2026-27-2625182",
+      "idKind": "organizer_native_id_key",
+      "nativeId": "2625182",
+      "nativeIdNamespace": "LFH public fixture data-match-id",
+      "round": 12,
+      "home": "Chambray Touraine Handball",
+      "away": "Stella Saint-Maur Handball",
+      "venue": "Gymnase de la Fontaine Blanche",
+      "venueSourceLabel": "GYMNASE DE LA FONTAINE BLANCHE",
+      "city": "Chambray-lès-Tours",
+      "timezone": "Europe/Paris",
+      "startLocal": "2027-01-02T20:00:00+01:00",
+      "startUtc": "2027-01-02T19:00:00Z",
+      "precision": "minute",
+      "sourceUrls": [
+        "https://ligue-feminine-handball.fr/calendrier/"
+      ],
+      "organizerCalendar": "https://ligue-feminine-handball.fr/calendrier/",
+      "programmes": [
+        {
+          "market": "FR",
+          "provider": "HandballTV",
+          "state": "verified_exact_primary_scheduled_event_card",
+          "programmeTitle": "J12 - Chambray / Stella, Ligue Butagaz Energie 26-27",
+          "programmeId": "3ebe96b3-57e7-4b16-8f7c-d851718e084d",
+          "programmeListingDate": "2027-01-02",
+          "programmeDisplayClock": "18:50",
+          "programmeDisplayTimezone": "UTC",
+          "programmeStartLocal": "2027-01-02T19:50:00+01:00",
+          "programmeStartUtc": "2027-01-02T18:50:00Z",
+          "watchRoute": "https://www.handballtv.fr/player/events/3ebe96b3-57e7-4b16-8f7c-d851718e084d",
+          "watchRouteKind": "first_party_event_card",
+          "sourceUrls": [
+            "https://www.handballtv.fr/player/events/3ebe96b3-57e7-4b16-8f7c-d851718e084d",
+            "https://api-gateway.onrewind.tv/cms-service-api/ott/v2/events?status=future&sort=startDate&limit=30&competitionId=509ea638-e2cc-4573-9757-c99cdaedc711",
+            "https://www.handballtv.fr/calendar",
+            "https://ligue-feminine-handball.fr/ou-regarder-les-rencontres-de-ligue-butagaz-energie-cette-saison/"
+          ],
+          "note": "The public provider catalogue supplied the absolute scheduled window. The programme opens ten minutes before the league's fixture time. Product labels describe catalogue assignment. In-market playback and account eligibility remain unverified.",
+          "programmeIdNamespace": "HandballTV / On Rewind OTT event UUID",
+          "programmeEndLocal": "2027-01-02T22:50:00+01:00",
+          "programmeEndUtc": "2027-01-02T21:50:00Z",
+          "providerProductRefs": [
+            "max",
+            "professionalWomensClubs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-lfh-d1f-2026-27-2625185",
+      "idKind": "organizer_native_id_key",
+      "nativeId": "2625185",
+      "nativeIdNamespace": "LFH public fixture data-match-id",
+      "round": 12,
+      "home": "OGC Nice Côte d'Azur Handball",
+      "away": "Toulon Métropole Var Handball",
+      "venue": "Halle des sports Charles Ehrmann",
+      "venueSourceLabel": "HALLE DES SPORTS CHARLES EHRMANN",
+      "city": "Nice",
+      "timezone": "Europe/Paris",
+      "startLocal": "2027-01-02T20:00:00+01:00",
+      "startUtc": "2027-01-02T19:00:00Z",
+      "precision": "minute",
+      "sourceUrls": [
+        "https://ligue-feminine-handball.fr/calendrier/"
+      ],
+      "organizerCalendar": "https://ligue-feminine-handball.fr/calendrier/",
+      "programmes": [
+        {
+          "market": "FR",
+          "provider": "HandballTV",
+          "state": "verified_exact_primary_scheduled_event_card",
+          "programmeTitle": "J12 - OGC Nice / Toulon, Ligue Butagaz Energie 26-27",
+          "programmeId": "2b6c6185-1eb6-419d-9deb-e6060f2aa98b",
+          "programmeListingDate": "2027-01-02",
+          "programmeDisplayClock": "18:50",
+          "programmeDisplayTimezone": "UTC",
+          "programmeStartLocal": "2027-01-02T19:50:00+01:00",
+          "programmeStartUtc": "2027-01-02T18:50:00Z",
+          "watchRoute": "https://www.handballtv.fr/player/events/2b6c6185-1eb6-419d-9deb-e6060f2aa98b",
+          "watchRouteKind": "first_party_event_card",
+          "sourceUrls": [
+            "https://www.handballtv.fr/player/events/2b6c6185-1eb6-419d-9deb-e6060f2aa98b",
+            "https://api-gateway.onrewind.tv/cms-service-api/ott/v2/events?status=future&sort=startDate&limit=30&competitionId=509ea638-e2cc-4573-9757-c99cdaedc711",
+            "https://www.handballtv.fr/calendar",
+            "https://ligue-feminine-handball.fr/ou-regarder-les-rencontres-de-ligue-butagaz-energie-cette-saison/"
+          ],
+          "note": "The public provider catalogue supplied the absolute scheduled window. The programme opens ten minutes before the league's fixture time. Product labels describe catalogue assignment. In-market playback and account eligibility remain unverified.",
+          "programmeIdNamespace": "HandballTV / On Rewind OTT event UUID",
+          "programmeEndLocal": "2027-01-02T22:50:00+01:00",
+          "programmeEndUtc": "2027-01-02T21:50:00Z",
+          "providerProductRefs": [
+            "discovery"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-lfh-d1f-2026-27-2625184",
+      "idKind": "organizer_native_id_key",
+      "nativeId": "2625184",
+      "nativeIdNamespace": "LFH public fixture data-match-id",
+      "round": 12,
+      "home": "Metz Handball",
+      "away": "ES Besançon Féminin",
+      "venue": "Les Arènes",
+      "venueSourceLabel": "LES ARENES",
+      "city": "Metz",
+      "timezone": "Europe/Paris",
+      "startLocal": "2027-01-03T15:00:00+01:00",
+      "startUtc": "2027-01-03T14:00:00Z",
+      "precision": "minute",
+      "sourceUrls": [
+        "https://ligue-feminine-handball.fr/calendrier/"
+      ],
+      "organizerCalendar": "https://ligue-feminine-handball.fr/calendrier/",
+      "programmes": [
+        {
+          "market": "FR",
+          "provider": "HandballTV",
+          "state": "verified_exact_primary_scheduled_event_card",
+          "programmeTitle": "Choc Électrik J12 - Metz / Es Besançon, Ligue Butagaz Energie 26-27",
+          "programmeId": "a72dce0c-28f9-4e9a-bc5e-929bdad02dba",
+          "programmeListingDate": "2027-01-03",
+          "programmeDisplayClock": "13:50",
+          "programmeDisplayTimezone": "UTC",
+          "programmeStartLocal": "2027-01-03T14:50:00+01:00",
+          "programmeStartUtc": "2027-01-03T13:50:00Z",
+          "watchRoute": "https://www.handballtv.fr/player/events/a72dce0c-28f9-4e9a-bc5e-929bdad02dba",
+          "watchRouteKind": "first_party_event_card",
+          "sourceUrls": [
+            "https://www.handballtv.fr/player/events/a72dce0c-28f9-4e9a-bc5e-929bdad02dba",
+            "https://api-gateway.onrewind.tv/cms-service-api/ott/v2/events?status=future&sort=startDate&limit=30&competitionId=509ea638-e2cc-4573-9757-c99cdaedc711",
+            "https://www.handballtv.fr/calendar",
+            "https://ligue-feminine-handball.fr/ou-regarder-les-rencontres-de-ligue-butagaz-energie-cette-saison/"
+          ],
+          "note": "The public provider catalogue supplied the absolute scheduled window. The programme opens ten minutes before the league's fixture time. Product labels describe catalogue assignment. In-market playback and account eligibility remain unverified.",
+          "programmeIdNamespace": "HandballTV / On Rewind OTT event UUID",
+          "programmeEndLocal": "2027-01-03T17:50:00+01:00",
+          "programmeEndUtc": "2027-01-03T16:50:00Z",
+          "providerProductRefs": [
+            "max",
+            "professionalWomensClubs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-lfh-d1f-2026-27-2625187",
+      "idKind": "organizer_native_id_key",
+      "nativeId": "2625187",
+      "nativeIdNamespace": "LFH public fixture data-match-id",
+      "round": 12,
+      "home": "Strasbourg Achenheim Truchtersheim Handball",
+      "away": "Brest Bretagne Handball",
+      "venue": "Rhénus Sport",
+      "venueSourceLabel": "HALL RHENUS",
+      "city": "Strasbourg",
+      "timezone": "Europe/Paris",
+      "startLocal": "2027-01-03T15:00:00+01:00",
+      "startUtc": "2027-01-03T14:00:00Z",
+      "precision": "minute",
+      "sourceUrls": [
+        "https://ligue-feminine-handball.fr/calendrier/",
+        "https://brest-bretagnehandball.fr/calendrier-resultats",
+        "https://billetterie.auchan.fr/fr/manifestation/piraths-hb-vs-brest-bretagne-hb-billet/idmanif/679990"
+      ],
+      "organizerCalendar": "https://ligue-feminine-handball.fr/calendrier/",
+      "programmes": [
+        {
+          "market": "FR",
+          "provider": "HandballTV",
+          "state": "verified_exact_primary_scheduled_event_card",
+          "programmeTitle": "J12 - Strasbourg ATH / Brest, Ligue Butagaz Energie 26-27",
+          "programmeId": "040b3552-9370-4764-95ee-c1c07d725c44",
+          "programmeListingDate": "2027-01-03",
+          "programmeDisplayClock": "13:50",
+          "programmeDisplayTimezone": "UTC",
+          "programmeStartLocal": "2027-01-03T14:50:00+01:00",
+          "programmeStartUtc": "2027-01-03T13:50:00Z",
+          "watchRoute": "https://www.handballtv.fr/player/events/040b3552-9370-4764-95ee-c1c07d725c44",
+          "watchRouteKind": "first_party_event_card",
+          "sourceUrls": [
+            "https://www.handballtv.fr/player/events/040b3552-9370-4764-95ee-c1c07d725c44",
+            "https://api-gateway.onrewind.tv/cms-service-api/ott/v2/events?status=future&sort=startDate&limit=30&competitionId=509ea638-e2cc-4573-9757-c99cdaedc711",
+            "https://www.handballtv.fr/calendar",
+            "https://ligue-feminine-handball.fr/ou-regarder-les-rencontres-de-ligue-butagaz-energie-cette-saison/"
+          ],
+          "note": "The public provider catalogue supplied the absolute scheduled window. The programme opens ten minutes before the league's fixture time. Product labels describe catalogue assignment. In-market playback and account eligibility remain unverified.",
+          "programmeIdNamespace": "HandballTV / On Rewind OTT event UUID",
+          "programmeEndLocal": "2027-01-03T17:50:00+01:00",
+          "programmeEndUtc": "2027-01-03T16:50:00Z",
+          "providerProductRefs": [
+            "max",
+            "professionalWomensClubs"
+          ]
+        },
+        {
+          "market": "FR",
+          "provider": "beIN SPORTS 1",
+          "state": "exact_independent_french_epg_with_same_season_official_rights",
+          "programmeId": null,
+          "programmeStartLocal": "2027-01-03T15:00:00+01:00",
+          "programmeStartUtc": "2027-01-03T14:00:00Z",
+          "pregameLocal": "2027-01-03T14:45:00+01:00",
+          "pregameUtc": "2027-01-03T13:45:00Z",
+          "watchRoute": "https://sabonner.beinsports.com/",
+          "watchRouteKind": "official_fr_provider_access_landing",
+          "sourceUrls": [
+            "https://tv-sports.fr/strasbourg-achenheim-truchtersheim-brest-tv-x1186764",
+            "https://www.linternaute.com/television/programme-tv-dimanche-3-janvier-2027/hand/",
+            "https://ligue-feminine-handball.fr/ou-regarder-les-rencontres-de-ligue-butagaz-energie-cette-saison/",
+            "https://lemagtv.orange.fr/sport/bein-sports-la-chaine-du-handball.html"
+          ],
+          "note": "French EPG names the match and channel. Match slot and pregame slots are distinct. No direct broadcaster event identifier."
+        }
+      ]
+    }
+  ],
+  "marketEvidence": [
+    {
+      "market": "FR",
+      "provider": "HandballTV",
+      "state": "verified_exact_primary_scheduled_event_cards",
+      "detail": "Organizer-backed France coverage and six public event cards with stable programme IDs. Five cards carry two paid-plan catalogue groups and OGC Nice–Toulon carries Découverte. Actual access and playback remain unverified.",
+      "sources": [
+        "https://ligue-feminine-handball.fr/ou-regarder-les-rencontres-de-ligue-butagaz-energie-cette-saison/",
+        "https://www.handballtv.fr/calendar",
+        "https://www.handballtv.fr/",
+        "https://apps.apple.com/fr/app/handballtv/id6450954952",
+        "https://api-gateway.onrewind.tv/cms-service-api/ott/v2/events?status=future&sort=startDate&limit=30&competitionId=509ea638-e2cc-4573-9757-c99cdaedc711"
+      ]
+    },
+    {
+      "market": "FR",
+      "provider": "beIN SPORTS 1",
+      "state": "verified_exact_epg_with_current_rights",
+      "detail": "Jan 3 Strasbourg–Brest is identified by independent French EPG with primary current season rightsholder and French carrier confirmation. Match at 15:00, pregame at 14:45 CET.",
+      "sources": [
+        "https://tv-sports.fr/strasbourg-achenheim-truchtersheim-brest-tv-x1186764",
+        "https://www.linternaute.com/television/programme-tv-dimanche-3-janvier-2027/hand/",
+        "https://ligue-feminine-handball.fr/ou-regarder-les-rencontres-de-ligue-butagaz-energie-cette-saison/",
+        "https://lemagtv.orange.fr/sport/bein-sports-la-chaine-du-handball.html"
+      ]
+    },
+    {
+      "market": "US",
+      "provider": "HandballTV",
+      "state": "hold_exact_country_match_rights",
+      "detail": "The named-country app storefront markets this competition. Public January event pages are available as listings. No source establishes in-country playback entitlement for these games.",
+      "sources": [
+        "https://apps.apple.com/us/app/handball-tv/id6450954952",
+        "https://www.handballtv.fr/cgv",
+        "https://www.handballtv.fr/calendar"
+      ]
+    },
+    {
+      "market": "CA",
+      "provider": "HandballTV",
+      "state": "hold_exact_country_match_rights",
+      "detail": "The named-country app storefront markets this competition. Public January event pages are available as listings. No source establishes in-country playback entitlement for these games.",
+      "sources": [
+        "https://apps.apple.com/ca/app/handball-tv/id6450954952",
+        "https://www.handballtv.fr/cgv",
+        "https://www.handballtv.fr/calendar"
+      ]
+    },
+    {
+      "market": "GB",
+      "provider": "HandballTV",
+      "state": "hold_exact_country_match_rights",
+      "detail": "The named-country app storefront markets this competition. Public January event pages are available as listings. No source establishes in-country playback entitlement for these games.",
+      "sources": [
+        "https://apps.apple.com/gb/app/handball-tv/id6450954952",
+        "https://www.handballtv.fr/cgv",
+        "https://www.handballtv.fr/calendar"
+      ]
+    },
+    {
+      "market": "BE",
+      "provider": "HandballTV",
+      "state": "hold_exact_country_match_rights",
+      "detail": "The named-country app storefront markets this competition. Public January event pages are available as listings. No source establishes in-country playback entitlement for these games.",
+      "sources": [
+        "https://apps.apple.com/be/app/handball-tv/id6450954952?platform=tv",
+        "https://www.handballtv.fr/cgv",
+        "https://www.handballtv.fr/calendar"
+      ]
+    }
+  ],
+  "holds": [
+    "The six exact HandballTV programme clocks are UTC in the calendar display. Store France-local fixture time separately. Treat the provider end as scheduled metadata.",
+    "HandballTV Découverte is a verified catalogue label for Nice–Toulon only. Guest or signed-in access and in-market playback remain unverified for the six matches.",
+    "Exact market rights remain unverified outside France. The English-language player interface, generic terms, and local app descriptions do not establish territorial entitlement.",
+    "D2F, men's StarLigue, EHF club competitions and IHF men's Worlds are separate."
+  ],
+  "benchmark": {
+    "startedAtUtc": "2026-12-28T09:48:03Z",
+    "explicitSearchQueries": 46,
+    "directTextRequests": 14,
+    "method": "Checked dated benchmark, regulator/organizer website, HTML native fixture IDs, indexed primary provider schedule, exact linear EPG and local publisher storefronts. Counting explicit query phrases and public direct text GET attempts. Opens, finds, link following and local reads excluded.",
+    "finishedAtUtc": "2026-12-28T09:52:28Z",
+    "elapsedWallSeconds": 265
+  },
+  "validation": {
+    "status": "pass",
+    "checkedFixtures": 6,
+    "checkedUniqueNativeIds": 6,
+    "exactPrimaryHandballTVListings": 6,
+    "exactIndependentLinearListings": 1,
+    "territoryHolds": [
+      "US",
+      "CA",
+      "GB",
+      "BE"
+    ],
+    "exactPrimaryHandballTVEventCards": 6,
+    "uniqueHandballTVEventIds": 6,
+    "exactHandballTVAbsoluteProgrammeWindows": 6,
+    "handballTvPaidProductAssignments": 5,
+    "handballTvDiscoveryProductAssignments": 1
+  },
+  "handballTvCatalogueProducts": {
+    "namespace": "HandballTV / On Rewind OTT catalogue product UUID",
+    "professionalWomensClubs": {
+      "id": "6ff2e18b-f649-4fef-9bb4-90dd333ace42",
+      "label": "Compétitions clubs professionnels féminins",
+      "scope": "advertised_paid_subscription"
+    },
+    "max": {
+      "id": "7f01ce0a-91bd-46d0-b497-c253e6b4e843",
+      "label": "HandballTV MAX",
+      "scope": "advertised_paid_subscription"
+    },
+    "discovery": {
+      "id": "dce41bab-57a4-4d76-8938-5f7606818f2a",
+      "label": "Découverte",
+      "scope": "catalogue_assignment_only",
+      "detail": "Only OGC Nice–Toulon carries this label in round 12. Free access, sign-in requirements and successful playback were not tested."
+    }
+  }
+}

@@ -1,0 +1,692 @@
+{
+  "schema": "atlas-research-receipt-v1",
+  "batch": "atlas-dec28-watch-rolex24-2027",
+  "checkedAt": "2026-12-28T08:54:13.705Z",
+  "benchmark": {
+    "startedAt": "2026-12-28T08:49:34.545Z",
+    "finishedAt": "2026-12-28T08:54:13.705Z",
+    "wallSeconds": 279,
+    "method": "Primary series, venue, NBC and Ziggo evidence with targeted broadcaster and public timing checks.",
+    "counts": {
+      "provisionalTrackWindows": 10,
+      "gatesAndPreRace": 10,
+      "confirmedUSWindows": 4,
+      "confirmedDutchWindows": 2,
+      "heldNationalMarkets": 5
+    }
+  },
+  "event": {
+    "name": "65th Rolex 24 At Daytona",
+    "editionKey": "imsa:weathertech-sportscar-championship:2027:rolex-24-at-daytona",
+    "year": 2027,
+    "round": 1,
+    "series": "IMSA WeatherTech SportsCar Championship",
+    "venue": "Daytona International Speedway",
+    "course": "3.56-mile Speedway Road Course",
+    "address": "1801 W. International Speedway Blvd., Daytona Beach, FL 32114",
+    "market": "US",
+    "timezone": "America/New_York",
+    "raceStartDate": "2027-01-30",
+    "raceEndDate": "2027-01-31",
+    "officialMeetingStartDate": "2027-01-27",
+    "publicWeekendStartDate": "2027-01-28",
+    "publicWeekendEndDate": "2027-01-31",
+    "classes": [
+      "GTP",
+      "LMP2",
+      "GTD PRO",
+      "GTD"
+    ],
+    "sources": {
+      "event": "https://www.imsa.com/events/2027-rolex-24-at-daytona/",
+      "schedule": "https://www.imsa.com/events/2027-rolex-24-at-daytona?series=weathertech&tab=schedule",
+      "watch": "https://www.imsa.com/events/2027-rolex-24-at-daytona/?tab=watch",
+      "season": "https://www.imsa.com/2027/schedule",
+      "host": "https://www.daytonainternationalspeedway.com/events/rolex24-at-daytona/",
+      "hostSchedule": "https://www.daytonainternationalspeedway.com/weekend-schedule/",
+      "report": "https://www.imsa.com/news/2026/december/09/61-cars-and-plenty-of-all-stars-set-for-65th-rolex-24-at-daytona",
+      "provisionalSupplementaryRegulations": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf",
+      "competitors": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/"
+    },
+    "dateScopeNote": "IMSA event and competitor indexes begin on the 27th for support-series sessions. The public four-day weekend starts the 28th and the 24-hour race begins the 30th. The IMSA entry-list cover uses yet another administrative window, 29–31, and does not supersede the published track timetable.",
+    "marketGreenFlagConversions": [
+      {
+        "market": "US",
+        "zone": "America/New_York",
+        "local": "2027-01-30T13:40:00-05:00",
+        "utc": "2027-01-30T18:40:00Z",
+        "type": "scheduled green flag converted from organizer venue time, not a broadcast start"
+      },
+      {
+        "market": "CA",
+        "zone": "America/Toronto",
+        "local": "2027-01-30T13:40:00-05:00",
+        "utc": "2027-01-30T18:40:00Z",
+        "type": "scheduled green flag converted from organizer venue time, not a broadcast start"
+      },
+      {
+        "market": "GB",
+        "zone": "Europe/London",
+        "local": "2027-01-30T18:40:00+00:00",
+        "utc": "2027-01-30T18:40:00Z",
+        "type": "scheduled green flag converted from organizer venue time, not a broadcast start"
+      },
+      {
+        "market": "DE",
+        "zone": "Europe/Berlin",
+        "local": "2027-01-30T19:40:00+01:00",
+        "utc": "2027-01-30T18:40:00Z",
+        "type": "scheduled green flag converted from organizer venue time, not a broadcast start"
+      },
+      {
+        "market": "FR",
+        "zone": "Europe/Paris",
+        "local": "2027-01-30T19:40:00+01:00",
+        "utc": "2027-01-30T18:40:00Z",
+        "type": "scheduled green flag converted from organizer venue time, not a broadcast start"
+      },
+      {
+        "market": "AU",
+        "zone": "Australia/Sydney",
+        "local": "2027-01-31T05:40:00+11:00",
+        "utc": "2027-01-30T18:40:00Z",
+        "type": "scheduled green flag converted from organizer venue time, not a broadcast start"
+      },
+      {
+        "market": "NL",
+        "zone": "Europe/Amsterdam",
+        "local": "2027-01-30T19:40:00+01:00",
+        "utc": "2027-01-30T18:40:00Z",
+        "type": "scheduled green flag converted from organizer venue time, not a broadcast start"
+      }
+    ]
+  },
+  "timelineRefs": {
+    "officialEventSlug": "2027-rolex-24-at-daytona",
+    "officialTimingLanding": "https://www.imsa.com/leaderboard",
+    "timingArchive": "https://imsa.results.alkamelcloud.com/index.php",
+    "timingArchiveDecision": "The 27_2027 season selector currently exposes only 00_Daytona International Speedway with session files from December 10–11, 2026 preseason testing. No Rolex 24 timing-provider event or session id confirmed. The named session keys in this receipt are Atlas references linked to the official timetable and PDF pages.",
+    "officialRoundReference": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-SPORTING-REGULATIONS-and-SSR-IWSC-Blackline-111826.pdf#page=82",
+    "officialRoundCode": 1,
+    "officialRoundCodeScope": "Championship round, independent of a timing-provider event ID."
+  },
+  "raceSessions": [
+    {
+      "sessionKey": "imsa:weathertech-sportscar-championship:2027:rolex-24-at-daytona:practice-1",
+      "name": "Practice 1, all classes",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-28T09:55:00-05:00",
+        "utc": "2027-01-28T14:55:00Z"
+      },
+      "end": {
+        "zone": "America/New_York",
+        "local": "2027-01-28T11:25:00-05:00",
+        "utc": "2027-01-28T16:25:00Z"
+      },
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=3",
+      "status": "provisional organizer timetable",
+      "secondaryOfficialSource": "https://www.imsa.com/events/2027-rolex-24-at-daytona?series=weathertech&tab=schedule"
+    },
+    {
+      "sessionKey": "imsa:weathertech-sportscar-championship:2027:rolex-24-at-daytona:qualifying-gtd",
+      "name": "GTD qualifying",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-28T14:10:00-05:00",
+        "utc": "2027-01-28T19:10:00Z"
+      },
+      "end": {
+        "zone": "America/New_York",
+        "local": "2027-01-28T14:25:00-05:00",
+        "utc": "2027-01-28T19:25:00Z"
+      },
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=3",
+      "status": "provisional organizer timetable",
+      "secondaryOfficialSource": "https://www.imsa.com/events/2027-rolex-24-at-daytona?series=weathertech&tab=schedule"
+    },
+    {
+      "sessionKey": "imsa:weathertech-sportscar-championship:2027:rolex-24-at-daytona:qualifying-gtd-pro",
+      "name": "GTD PRO qualifying",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-28T14:30:00-05:00",
+        "utc": "2027-01-28T19:30:00Z"
+      },
+      "end": {
+        "zone": "America/New_York",
+        "local": "2027-01-28T14:45:00-05:00",
+        "utc": "2027-01-28T19:45:00Z"
+      },
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=3",
+      "status": "provisional organizer timetable"
+    },
+    {
+      "sessionKey": "imsa:weathertech-sportscar-championship:2027:rolex-24-at-daytona:qualifying-lmp2",
+      "name": "LMP2 qualifying, Bronze drivers",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-28T14:50:00-05:00",
+        "utc": "2027-01-28T19:50:00Z"
+      },
+      "end": {
+        "zone": "America/New_York",
+        "local": "2027-01-28T15:05:00-05:00",
+        "utc": "2027-01-28T20:05:00Z"
+      },
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=3",
+      "status": "provisional organizer timetable"
+    },
+    {
+      "sessionKey": "imsa:weathertech-sportscar-championship:2027:rolex-24-at-daytona:qualifying-gtp",
+      "name": "GTP qualifying",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-28T15:10:00-05:00",
+        "utc": "2027-01-28T20:10:00Z"
+      },
+      "end": {
+        "zone": "America/New_York",
+        "local": "2027-01-28T15:25:00-05:00",
+        "utc": "2027-01-28T20:25:00Z"
+      },
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=3",
+      "status": "provisional organizer timetable"
+    },
+    {
+      "sessionKey": "imsa:weathertech-sportscar-championship:2027:rolex-24-at-daytona:practice-2",
+      "name": "Practice 2, night practice, all classes",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-28T18:15:00-05:00",
+        "utc": "2027-01-28T23:15:00Z"
+      },
+      "end": {
+        "zone": "America/New_York",
+        "local": "2027-01-28T19:45:00-05:00",
+        "utc": "2027-01-29T00:45:00Z"
+      },
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=3",
+      "status": "provisional organizer timetable",
+      "secondaryOfficialSource": "https://www.imsa.com/events/2027-rolex-24-at-daytona?series=weathertech&tab=schedule"
+    },
+    {
+      "sessionKey": "imsa:weathertech-sportscar-championship:2027:rolex-24-at-daytona:practice-3-bronze",
+      "name": "Practice 3 opening segment, Bronze drivers",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-29T11:05:00-05:00",
+        "utc": "2027-01-29T16:05:00Z"
+      },
+      "end": {
+        "zone": "America/New_York",
+        "local": "2027-01-29T11:20:00-05:00",
+        "utc": "2027-01-29T16:20:00Z"
+      },
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=4",
+      "status": "provisional organizer timetable",
+      "secondaryOfficialSource": "https://www.imsa.com/events/2027-rolex-24-at-daytona?series=weathertech&tab=schedule"
+    },
+    {
+      "sessionKey": "imsa:weathertech-sportscar-championship:2027:rolex-24-at-daytona:practice-3-all",
+      "name": "Practice 3 continuation, all classes",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-29T11:20:00-05:00",
+        "utc": "2027-01-29T16:20:00Z"
+      },
+      "end": {
+        "zone": "America/New_York",
+        "local": "2027-01-29T12:20:00-05:00",
+        "utc": "2027-01-29T17:20:00Z"
+      },
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=4",
+      "status": "provisional organizer timetable"
+    },
+    {
+      "sessionKey": "imsa:weathertech-sportscar-championship:2027:rolex-24-at-daytona:formation-laps",
+      "name": "Race formation laps",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-30T13:30:00-05:00",
+        "utc": "2027-01-30T18:30:00Z"
+      },
+      "end": {
+        "zone": "America/New_York",
+        "local": "2027-01-30T13:40:00-05:00",
+        "utc": "2027-01-30T18:40:00Z"
+      },
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=4",
+      "status": "provisional organizer timetable"
+    },
+    {
+      "sessionKey": "imsa:weathertech-sportscar-championship:2027:rolex-24-at-daytona:race",
+      "name": "Rolex 24 scheduled green flag and scheduled finish",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-30T13:40:00-05:00",
+        "utc": "2027-01-30T18:40:00Z"
+      },
+      "end": {
+        "zone": "America/New_York",
+        "local": "2027-01-31T13:40:00-05:00",
+        "utc": "2027-01-31T18:40:00Z"
+      },
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=4",
+      "status": "provisional organizer timetable",
+      "secondaryOfficialSource": "https://www.imsa.com/events/2027-rolex-24-at-daytona?series=weathertech&tab=schedule"
+    }
+  ],
+  "gatesAndPreRace": [
+    {
+      "name": "Thursday garage and pit lane gates open",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-28T07:00:00-05:00",
+        "utc": "2027-01-28T12:00:00Z"
+      },
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=3",
+      "scope": "track operations or spectator access"
+    },
+    {
+      "name": "Friday garages open",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-29T07:30:00-05:00",
+        "utc": "2027-01-29T12:30:00Z"
+      },
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=4",
+      "scope": "track operations or spectator access"
+    },
+    {
+      "name": "Friday pit lane gates open",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-29T08:00:00-05:00",
+        "utc": "2027-01-29T13:00:00Z"
+      },
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=4",
+      "scope": "track operations or spectator access"
+    },
+    {
+      "name": "Friday spectator injector gates open",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-29T09:00:00-05:00",
+        "utc": "2027-01-29T14:00:00Z"
+      },
+      "sourceUrl": "https://www.daytonainternationalspeedway.com/weekend-schedule/",
+      "scope": "track operations or spectator access"
+    },
+    {
+      "name": "Saturday garages and pit lane gates open",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-30T07:30:00-05:00",
+        "utc": "2027-01-30T12:30:00Z"
+      },
+      "sourceUrl": "https://www.daytonainternationalspeedway.com/weekend-schedule/",
+      "scope": "track operations or spectator access"
+    },
+    {
+      "name": "Saturday official grid publication",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-30T11:00:00-05:00",
+        "utc": "2027-01-30T16:00:00Z"
+      },
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=5",
+      "scope": "track operations or spectator access"
+    },
+    {
+      "name": "Saturday track access and driver introductions",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-30T11:15:00-05:00",
+        "utc": "2027-01-30T16:15:00Z"
+      },
+      "end": {
+        "zone": "America/New_York",
+        "local": "2027-01-30T13:15:00-05:00",
+        "utc": "2027-01-30T18:15:00Z"
+      },
+      "sourceUrl": "https://www.daytonainternationalspeedway.com/weekend-schedule/",
+      "scope": "track operations or spectator access"
+    },
+    {
+      "name": "Saturday open grid and fan walk",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-30T12:15:00-05:00",
+        "utc": "2027-01-30T17:15:00Z"
+      },
+      "end": {
+        "zone": "America/New_York",
+        "local": "2027-01-30T13:15:00-05:00",
+        "utc": "2027-01-30T18:15:00Z"
+      },
+      "sourceUrl": "https://www.daytonainternationalspeedway.com/weekend-schedule/",
+      "scope": "track operations or spectator access"
+    },
+    {
+      "name": "Sunday pit lane gates close",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-31T18:00:00-05:00",
+        "utc": "2027-01-31T23:00:00Z"
+      },
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=4",
+      "scope": "track operations or spectator access"
+    },
+    {
+      "name": "Sunday garages close",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-31T19:00:00-05:00",
+        "utc": "2027-02-01T00:00:00Z"
+      },
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=4",
+      "scope": "track operations or spectator access"
+    }
+  ],
+  "relatedDifferentSeries": [
+    {
+      "name": "Roar Before The Rolex 24",
+      "dates": [
+        "2027-01-22",
+        "2027-01-24"
+      ],
+      "scope": "Separate pre-event test",
+      "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/"
+    },
+    {
+      "name": "BMW M Endurance Challenge at Daytona",
+      "series": "IMSA Michelin Pilot Challenge",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-29T13:45:00-05:00",
+        "utc": "2027-01-29T18:45:00Z"
+      },
+      "end": {
+        "zone": "America/New_York",
+        "local": "2027-01-29T17:45:00-05:00",
+        "utc": "2027-01-29T22:45:00Z"
+      },
+      "scope": "Separate support race",
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=4"
+    },
+    {
+      "name": "Porsche Carrera Cup North America race 1",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-28T17:15:00-05:00",
+        "utc": "2027-01-28T22:15:00Z"
+      },
+      "end": {
+        "zone": "America/New_York",
+        "local": "2027-01-28T17:55:00-05:00",
+        "utc": "2027-01-28T22:55:00Z"
+      },
+      "scope": "Separate support race",
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=3"
+    },
+    {
+      "name": "Porsche Carrera Cup North America race 2",
+      "start": {
+        "zone": "America/New_York",
+        "local": "2027-01-29T10:05:00-05:00",
+        "utc": "2027-01-29T15:05:00Z"
+      },
+      "end": {
+        "zone": "America/New_York",
+        "local": "2027-01-29T10:45:00-05:00",
+        "utc": "2027-01-29T15:45:00Z"
+      },
+      "scope": "Separate support race",
+      "sourceUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/11/18/2027-IMSA-Provisional-Schedule-and-SR-Daytona-24H-111826.pdf#page=4"
+    }
+  ],
+  "viewing": {
+    "domesticUSA": {
+      "territory": "US",
+      "sources": [
+        "https://www.nbcsports.com/pressbox/press-releases/nbc-sports-to-present-comprehensive-2027-imsa-coverage-across-nbc-peacock-and-nbcsn",
+        "https://www.imsa.com/news/2026/december/09/61-cars-and-plenty-of-all-stars-set-for-65th-rolex-24-at-daytona",
+        "https://www.imsa.com/events/2027-rolex-24-at-daytona/?tab=watch"
+      ],
+      "broadcasterScope": "Peacock covers the full race and pre-race show in the U.S. NBC provides the opening and closing live windows. NBCSN is confirmed for selected portions, with handoff clocks pending. Coverage on NBC, Peacock and NBCSN in this announcement applies to the U.S.",
+      "programmeWindows": [
+        {
+          "market": "US",
+          "provider": [
+            "NBC",
+            "Peacock"
+          ],
+          "name": "Live pre-race show",
+          "scope": "live programme",
+          "start": {
+            "zone": "America/New_York",
+            "local": "2027-01-30T13:00:00-05:00",
+            "utc": "2027-01-30T18:00:00Z"
+          },
+          "end": {
+            "zone": "America/New_York",
+            "local": "2027-01-30T13:30:00-05:00",
+            "utc": "2027-01-30T18:30:00Z"
+          },
+          "sourceUrl": "https://www.imsa.com/news/2026/december/09/61-cars-and-plenty-of-all-stars-set-for-65th-rolex-24-at-daytona"
+        },
+        {
+          "market": "US",
+          "provider": [
+            "NBC"
+          ],
+          "name": "Opening race window",
+          "scope": "live programme",
+          "start": {
+            "zone": "America/New_York",
+            "local": "2027-01-30T13:30:00-05:00",
+            "utc": "2027-01-30T18:30:00Z"
+          },
+          "end": {
+            "zone": "America/New_York",
+            "local": "2027-01-30T16:30:00-05:00",
+            "utc": "2027-01-30T21:30:00Z"
+          },
+          "sourceUrl": "https://www.imsa.com/news/2026/december/09/61-cars-and-plenty-of-all-stars-set-for-65th-rolex-24-at-daytona"
+        },
+        {
+          "market": "US",
+          "provider": [
+            "Peacock"
+          ],
+          "name": "Flag-to-flag scheduled race programme",
+          "scope": "live coverage, announced programme start and flag-to-flag scope; end clock unpublished",
+          "start": {
+            "zone": "America/New_York",
+            "local": "2027-01-30T13:30:00-05:00",
+            "utc": "2027-01-30T18:30:00Z"
+          },
+          "sourceUrl": "https://www.nbcsports.com/pressbox/press-releases/nbc-sports-to-present-comprehensive-2027-imsa-coverage-across-nbc-peacock-and-nbcsn"
+        },
+        {
+          "market": "US",
+          "provider": [
+            "NBC"
+          ],
+          "name": "Closing race window",
+          "scope": "live programme",
+          "start": {
+            "zone": "America/New_York",
+            "local": "2027-01-31T12:00:00-05:00",
+            "utc": "2027-01-31T17:00:00Z"
+          },
+          "end": {
+            "zone": "America/New_York",
+            "local": "2027-01-31T14:00:00-05:00",
+            "utc": "2027-01-31T19:00:00Z"
+          },
+          "sourceUrl": "https://www.imsa.com/news/2026/december/09/61-cars-and-plenty-of-all-stars-set-for-65th-rolex-24-at-daytona"
+        }
+      ],
+      "qualifying": {
+        "provider": "Peacock",
+        "date": "2027-01-28",
+        "officialRightsBasis": "https://www.nbcsports.com/pressbox/press-releases/nbc-sports-to-present-comprehensive-2027-imsa-coverage-across-nbc-peacock-and-nbcsn",
+        "status": "2027 qualifying rights confirmed; separate coverage start time held. IMSA 14:10 is the first on-track class start.",
+        "secondaryExactDateSourceUrl": "https://www.vitalthrills.com/peacock-january-2027/"
+      },
+      "secondaryListings": {
+        "sourceUrl": "https://whentostream.com/heres-whats-streaming-on-peacock-in-january-2027/",
+        "programmeTitlesByDate": {
+          "2027-01-30": [
+            "Part 1",
+            "Part 2"
+          ],
+          "2027-01-31": [
+            "Part 3",
+            "Part 4"
+          ]
+        },
+        "scope": "Secondary guide previews live sports lineup dates. No provider-published subpart start or replay duration verified."
+      }
+    },
+    "international": {
+      "scope": "IMSA confirms an uninterrupted international live race feed through its official YouTube channel in eligible territories. The current event Watch tab lists distinct exclusive-license markets. IMSA.TV is an official general international route subject to rights. Exact market playback and event asset clock are unverified.",
+      "sources": [
+        "https://www.imsa.com/events/2027-rolex-24-at-daytona/?tab=watch",
+        "https://www.imsa.com/news/2026/december/09/61-cars-and-plenty-of-all-stars-set-for-65th-rolex-24-at-daytona",
+        "https://www.imsa.com/imsa-101"
+      ],
+      "channelLandingUrl": "https://www.youtube.com/channel/UC58em84jwiyM20qR-iqBDZw",
+      "exclusiveLicenseMarkets": [
+        "DK",
+        "FI",
+        "IS",
+        "NL",
+        "NO",
+        "PR",
+        "SE"
+      ],
+      "note": "Exclusive markets exclude the generic YouTube route by default. Race-window offers still need broadcaster evidence. The US uses its domestic rights.",
+      "exactNetherlands": [
+        {
+          "market": "NL",
+          "provider": [
+            "Ziggo Sport 3"
+          ],
+          "name": "Saturday live race coverage",
+          "scope": "live linear and Ziggo Sport Totaal app",
+          "start": {
+            "zone": "Europe/Amsterdam",
+            "local": "2027-01-30T19:25:00+01:00",
+            "utc": "2027-01-30T18:25:00Z"
+          },
+          "end": {
+            "zone": "Europe/Amsterdam",
+            "local": "2027-01-31T00:00:00+01:00",
+            "utc": "2027-01-30T23:00:00Z"
+          },
+          "sourceUrl": "https://www.ziggo.nl/entertainment/sport/racing/24-uur-van-daytona/kijken"
+        },
+        {
+          "market": "NL",
+          "provider": [
+            "Ziggo Sport 3"
+          ],
+          "name": "Sunday live race coverage",
+          "scope": "live linear and Ziggo Sport Totaal app",
+          "start": {
+            "zone": "Europe/Amsterdam",
+            "local": "2027-01-31T00:00:00+01:00",
+            "utc": "2027-01-30T23:00:00Z"
+          },
+          "end": {
+            "zone": "Europe/Amsterdam",
+            "local": "2027-01-31T20:00:00+01:00",
+            "utc": "2027-01-31T19:00:00Z"
+          },
+          "sourceUrl": "https://www.ziggo.nl/entertainment/sport/racing/24-uur-van-daytona/kijken"
+        }
+      ],
+      "nationalLeads": [
+        {
+          "market": "CA",
+          "lead": "IMSA YouTube/IMSA.TV subject to current rights; REV TV lists IMSA and names Rolex 24",
+          "reason": "Canadian REV TV programme page has no exact 2027 race clock or mode in its schedule. Historic REV TV full-race listings and the generic organizer feed do not establish a current entitlement.",
+          "sources": [
+            "https://www.revtv.ca/watch/programs",
+            "https://www.revtv.ca/watch/schedule",
+            "https://www.imsa.com/events/2027-rolex-24-at-daytona/?tab=watch",
+            "https://www.revtv.ca/about/press-releases/rev-tv-gears-up-for-2025"
+          ],
+          "status": "country-specific entitlement or exact programme held"
+        },
+        {
+          "market": "GB",
+          "lead": "Organizer's conditional international feed, with GB expressly named historically",
+          "reason": "No current dated local programme or confirmed live asset in GB. Current edition has no named UK channel found.",
+          "sources": [
+            "https://www.imsa.com/events/2027-rolex-24-at-daytona/?tab=watch",
+            "https://www.imsa.com/news/2026/december/09/61-cars-and-plenty-of-all-stars-set-for-65th-rolex-24-at-daytona",
+            "https://www.imsa.com/news/2025/january/26/imsas-youtube-channel-exceeds-2-million-live-views-during-63rd-rolex-24/",
+            "https://rnt-motorsports.com/rolex-24-at-daytona-2027-start-times-how-to-watch/"
+          ],
+          "status": "country-specific entitlement or exact programme held"
+        },
+        {
+          "market": "DE",
+          "lead": "IMSA official YouTube eligibility lead plus undated Motorvision TV lead",
+          "reason": "Current German preview expects YouTube and notes Motorvision was a 2026 assignment without renewed confirmation. No current German TV slot is verified.",
+          "sources": [
+            "https://www.imsa.com/events/2027-rolex-24-at-daytona/?tab=watch",
+            "https://www.imsa.com/news/2025/january/26/imsas-youtube-channel-exceeds-2-million-live-views-during-63rd-rolex-24/",
+            "https://motorsport-kompakt.de/langstreckenrennen/24h-daytona/",
+            "https://motorvision.tv/motorsport-live/"
+          ],
+          "status": "country-specific entitlement or exact programme held"
+        },
+        {
+          "market": "FR",
+          "lead": "Organizer's conditional international feed; AutoMotoTV historical/undated",
+          "reason": "The 2025 race announcement explicitly named France for YouTube. No dated French TV offer or January 2027 exact local eligibility found.",
+          "sources": [
+            "https://www.imsa.com/events/2027-rolex-24-at-daytona/?tab=watch",
+            "https://www.imsa.com/news/2025/january/26/imsas-youtube-channel-exceeds-2-million-live-views-during-63rd-rolex-24/",
+            "https://rnt-motorsports.com/rolex-24-at-daytona-2027-start-times-how-to-watch/",
+            "https://www.imsa.com/news/2021/01/27/imsa-weathertech-sportscar-championships-global-reach-continues-to-grow/"
+          ],
+          "status": "country-specific entitlement or exact programme held"
+        },
+        {
+          "market": "AU",
+          "lead": "Organizer's conditional international feed, with Australia expressly named historically",
+          "reason": "No current Stan Sport, Fox Sports or Kayo listing, nor country-specific 2027 stream listing, verified.",
+          "sources": [
+            "https://www.imsa.com/events/2027-rolex-24-at-daytona/?tab=watch",
+            "https://www.imsa.com/news/2025/january/26/imsas-youtube-channel-exceeds-2-million-live-views-during-63rd-rolex-24/"
+          ],
+          "status": "country-specific entitlement or exact programme held"
+        }
+      ],
+      "channelListingNote": "Official catalogue banner says the Rolex 24 is next on January 30, 2027. No exact live asset ID or scheduled stream clock observed."
+    },
+    "delayAndReplay": {
+      "status": "edition held",
+      "scope": "No 2027 delayed telecast or replay release clock confirmed. NBC opening and closing windows and both Dutch windows are live. Historical full-event IMSA replays are a separate inventory and a prior-season Thursday release note cannot establish a specific 2027 date.",
+      "historicalPolicyUrl": "https://www.imsa.com/events/2026-rolex-24-at-daytona?tab=watch"
+    }
+  },
+  "exclusions": [
+    "2026 Rolex 24 January 24–25",
+    "December 2026 Daytona test stored under the 2027 season",
+    "2027 Daytona 500",
+    "Dakar rally and motocross"
+  ],
+  "researchOnly": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "playbackVerified": false,
+  "mediaRetrieved": false
+}

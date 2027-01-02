@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I026",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:42:35.698Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "disc": "https://www.pdga.com/rules/official-rules-disc-golf",
+    "farm": "https://boerengolf.nl/boerengolf/spelregels/",
+    "foot": "https://www.footgolf.sport/footgolf-rules/",
+    "four": "https://www.randa.org/rog/the-rules-of-golf/rule-23",
+    "fours": "https://www.randa.org/rog/the-rules-of-golf/rule-22",
+    "comp": "https://www.randa.org/rog/the-rules-of-golf/rule-3",
+    "para": "https://www.randa.org/rog/the-rules-of-golf/rule-21",
+    "cross": "https://www.golfcross.com/game/index",
+    "ground": "https://www.groundgolf.or.jp/about/about-groundgolf/",
+    "hick": "https://hickorygolfers.org/sohg-equipment-guidelines/",
+    "tgl": "https://tglgolf.com/info/official-rules?webview=1",
+    "drive": "https://www.worldlongdrive.com/rules",
+    "mini": "https://minigolf.dk/love-og-regler/",
+    "park": "https://www.parkgolf.or.jp/english/about/rule/index.html",
+    "pitch": "https://fippa.org/uploads/news/files/FIPPA_Rules_2020.pdf#page=3",
+    "power": "https://www.europeantour.com/dpworld-tour/news/articles/detail/powerplay-unveils-groundbreaking-global-plans/",
+    "skins": "https://apnews.com/article/a01a05125e63f3ab39e99f3190262c29",
+    "speed": "https://britishspeedgolf.co.uk/the-rules/",
+    "swin": "https://www.leswin.com/wp/wp-content/uploads/2026/06/Regles-Europeennes-SwinGolf-2026.pdf#page=2"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-04130accbda1c03e",
+      "sourceLabel": "Disc golf",
+      "sourceOccurrences": [
+        "WIKI-OCC-0583",
+        "WIKI-OCC-1427"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0236"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "disc"
+      ],
+      "note": "PDGA publishes a formal independent code. Preserve disc classes, tournament and division scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-42b25206e19b4164",
+      "sourceLabel": "Farmersgolf",
+      "sourceOccurrences": [
+        "WIKI-OCC-0584"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "farm"
+      ],
+      "note": "Dutch boerengolf promoter publishes named boerengolf rules. Verify local play and organized competition individually.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2d5e02fda350fd67",
+      "sourceLabel": "Footgolf",
+      "sourceOccurrences": [
+        "WIKI-OCC-0585"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "foot"
+      ],
+      "note": "International federation publishes rules. Preserve course and fixture scope separately from football and conventional golf.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cd547e2e52a10fb1",
+      "sourceLabel": "Four-ball golf",
+      "sourceOccurrences": [
+        "WIKI-OCC-0586"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "four"
+      ],
+      "note": "R&A defines a partner format. Attach to competition fixtures and keep scoring logic intact.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-133a7edb2f4ff898",
+      "sourceLabel": "Foursomes",
+      "sourceOccurrences": [
+        "WIKI-OCC-0587"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "fours"
+      ],
+      "note": "R&A defines the alternate-shot partner format. Preserve four-ball and singles separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8231a3ecaf83eb81",
+      "sourceLabel": "Fungo golf",
+      "sourceOccurrences": [
+        "WIKI-OCC-0588"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Confirm governing rules and organizer context for this baseball-linked practice or game.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4eaa305ae372160e",
+      "sourceLabel": "GolfCross",
+      "sourceOccurrences": [
+        "WIKI-OCC-0589"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "cross"
+      ],
+      "note": "The game’s publisher documents oval-ball equipment and scoring. Local schedule and competition status remain open.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-166f22a18f862a54",
+      "sourceLabel": "Ground golf",
+      "sourceOccurrences": [
+        "WIKI-OCC-0590"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0733"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ground"
+      ],
+      "note": "Japan’s association identifies a governed form. Keep independent of Park Golf.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-746bddcb18dfef23",
+      "sourceLabel": "Hickory golf",
+      "sourceOccurrences": [
+        "WIKI-OCC-0591"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "hick"
+      ],
+      "note": "Specialist society defines event equipment standards. Keep modern and historic era criteria individually scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6818bbb40f10b9bc",
+      "sourceLabel": "Indoor golf",
+      "sourceOccurrences": [
+        "WIKI-OCC-0592"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "tgl"
+      ],
+      "note": "Venue and competition family. TGL supplies one named code, while other simulator leagues need their own rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-cc1c2ac1d4878352",
+      "sourceLabel": "Long drive",
+      "sourceOccurrences": [
+        "WIKI-OCC-0593"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "drive"
+      ],
+      "note": "Promoter publishes exact competition rules. Keep the format and its circuit or individual events separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c71e07e26577264c",
+      "sourceLabel": "Match play",
+      "sourceOccurrences": [
+        "WIKI-OCC-0594"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "comp"
+      ],
+      "note": "A golf scoring format. Preserve hole-based scoring and combine only with the exact event and team format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8a9dba7f420b84b0",
+      "sourceLabel": "Miniature golf",
+      "sourceOccurrences": [
+        "WIKI-OCC-0595"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0293"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "mini"
+      ],
+      "note": "National federation documents rules and WMF links. Keep governed minigolf and informal courses separately scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-08f4a6a332822136",
+      "sourceLabel": "Park golf",
+      "sourceOccurrences": [
+        "WIKI-OCC-0596"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0724"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "park"
+      ],
+      "note": "Nippon Park Golf Association defines a distinct governed game. Preserve club, course and classification requirements.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5888078472596db5",
+      "sourceLabel": "Pitch and putt",
+      "sourceOccurrences": [
+        "WIKI-OCC-0597",
+        "WIKI-OCC-2440"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "pitch"
+      ],
+      "note": "International federation defines a compact-course code. Retain precise equipment and hole dimensions for the eligible variant.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-54a72c10d1aae7ac",
+      "sourceLabel": "PowerPlay Golf",
+      "sourceOccurrences": [
+        "WIKI-OCC-0598"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "power"
+      ],
+      "note": "DP World Tour archive identifies a historic named competition format. Confirm date and promoter before attaching specific results.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5eede0488c89d33c",
+      "sourceLabel": "Sholf",
+      "sourceOccurrences": [
+        "WIKI-OCC-0599"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Confirm exact shuffleboard-golf hybrid rules and the organizer associated with this title.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-40f5f49fe164aa4e",
+      "sourceLabel": "Shotgun start",
+      "sourceOccurrences": [
+        "WIKI-OCC-0600"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "comp"
+      ],
+      "note": "Starting protocol in golf competition metadata. Require an edition timetable to verify the use of staggered hole assignments.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-7cf653b0ad37cb3d",
+      "sourceLabel": "Skins game",
+      "sourceOccurrences": [
+        "WIKI-OCC-0601"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "skins"
+      ],
+      "note": "Dated reporting identifies the named revival event. Separate its competition from the wider scoring format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-12ae1dec9867920a",
+      "sourceLabel": "Snow golf",
+      "sourceOccurrences": [
+        "WIKI-OCC-0602",
+        "WIKI-OCC-2350"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Surface context is clear. Establish an authoritative named event or rulebook before classifying a sanctioned format.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-c9672e8939d102d8",
+      "sourceLabel": "Speed golf",
+      "sourceOccurrences": [
+        "WIKI-OCC-0603"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "speed"
+      ],
+      "note": "British organizer verifies a scored time-and-strokes format. Keep organiser-specific calculation and categories at edition level.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a66643c2f0cbbe72",
+      "sourceLabel": "Stableford",
+      "sourceOccurrences": [
+        "WIKI-OCC-0604"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "para"
+      ],
+      "note": "R&A identifies the points-based golf format. Preserve the exact points table and variations per competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5adfa8ad824750ec",
+      "sourceLabel": "Stroke play",
+      "sourceOccurrences": [
+        "WIKI-OCC-0605"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "comp"
+      ],
+      "note": "R&A defines the stroke-based format. Store competition classification and variants without separate sport identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5b98d847586d2ba2",
+      "sourceLabel": "Par",
+      "sourceOccurrences": [
+        "WIKI-OCC-0606"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "para"
+      ],
+      "note": "Scoring term and a component of Par/Bogey formats. Resolve the intended rules from the actual competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f12bdc84bb7305de",
+      "sourceLabel": "Swingolf",
+      "sourceOccurrences": [
+        "WIKI-OCC-0607"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "swin"
+      ],
+      "note": "French federation publishes European rules. Separate equipment and courses from conventional golf.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Park golf",
+      "pageUrl": "https://www.parkgolf.or.jp/english/about/rule/index.html",
+      "creator": null,
+      "description": "Governing source leads to the association’s named events and potential action photos. Verify image credit and permission.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

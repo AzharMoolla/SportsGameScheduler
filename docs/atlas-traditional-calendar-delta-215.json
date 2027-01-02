@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "batch": 215,
+  "status": "bounded_research_pending_independent_QA",
+  "estimatedSizePoints": 3,
+  "earnedPoints": 0,
+  "observedAtUtc": "2026-12-20T20:09:38Z",
+  "observationTimeMeaning": "Receipt assembly clock, not source revision or event state",
+  "sport": "Palla tamburello — provincial youth indoor variant",
+  "organizer": "Comitato Provinciale di Trento della Federazione Italiana di Palla Tamburello",
+  "delta": "Existing registry had organizer homepage, image and older national event leads. This selection adds directly readable2027 provincial indoor category/calendar/rules routes; not a new sport identity. Shinty was rejected after local67/112 overlap inspection.",
+  "sources": [
+    {
+      "url": "https://www.tamburellotrentino.it/indoor-2027/",
+      "status": "readable",
+      "locator": "lines54–65,73,95",
+      "claim": "Official provincial landing page links six youth category calendars and2027regulations.",
+      "permission": "Copyright reserved; no reuse licence established"
+    },
+    {
+      "url": "https://fiptverona.it/indoor-2027",
+      "status": "readable",
+      "locator": "lines4–6,28,50–75",
+      "claim": "Separate Verona provincial committee has2027indoor calendar/results links. Not merged with Trento edition.",
+      "permission": "Copyright reserved; no reuse licence established"
+    },
+    {
+      "url": "https://www.tamburellotrentino.it/wp-content/uploads/2026/12/CALENDARIO-GIOVANISSIMI-M.pdf",
+      "status": "pdf_text_inspected_not_saved",
+      "locator": "printedpages2–3, lines96–158",
+      "claim": "Giovanissimi Maschile2027calendar includes future matchday headings10,17,24January2027; season also contains November/December2026 fixtures. Edition year is not a universal event year."
+    },
+    {
+      "url": "https://www.tamburellotrentino.it/wp-content/uploads/2026/11/Regolamento-provinciale-giovanile-indoor-2027.pdf",
+      "status": "pdf_text_inspected_not_saved",
+      "locator": "printedpages1–2and4; premise,articles5–6,lastscopewarning",
+      "claim": "2027 provincial youth regulations; local deviations do not establish national/interregional rules. Three simultaneous players; fifty-minute or thirteen-game limit scoped to these rules."
+    }
+  ],
+  "calendarSample": [
+    {
+      "competition": "Campionato Indoor2027 — Giovanissimi Maschile, Trento",
+      "date": "2027-01-10",
+      "originalDate": "10/01/2027",
+      "originalTime": "Ore13.00",
+      "localTime": "13:00",
+      "timezone": null,
+      "utcStart": null,
+      "homeName": "ALDENO",
+      "awayName": "PATONE",
+      "venueName": "PALESTRA DI ALDENO",
+      "countryCode": "IT",
+      "countryBasis": "Organizer provincial identity and named Italian municipality; exact street/geocode not verified",
+      "city": "Aldeno",
+      "nativeEventId": null,
+      "precision": "source_local_wall_time_timezone_unverified",
+      "sourceLocator": "calendar printedpage2 lines96–102"
+    },
+    {
+      "competition": "Campionato Indoor2027 — Giovanissimi Maschile, Trento",
+      "date": "2027-01-10",
+      "originalDate": "10/01/2027",
+      "originalTime": "Ore14.00",
+      "localTime": "14:00",
+      "timezone": null,
+      "utcStart": null,
+      "homeName": "DRO",
+      "awayName": "SPORMINORE",
+      "venueName": "PALESTRA DI ALDENO",
+      "countryCode": "IT",
+      "city": "Aldeno",
+      "nativeEventId": null,
+      "precision": "source_local_wall_time_timezone_unverified",
+      "sourceLocator": "calendar printedpage2 lines96–103"
+    }
+  ],
+  "calendarLimits": [
+    "Only two minimal fixture examples retained, not a copied calendar",
+    "No fixture result or live-state inferred from blank result cells",
+    "No full season bound inferred from sampled matchdays",
+    "PDF address columns interleave; no street addresses/geocodes accepted",
+    "Native IDs, canonical identity and timezone mapping require review"
+  ],
+  "viewing": {
+    "countryTargets": [
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "FR",
+      "DE",
+      "IN",
+      "ID",
+      "IT",
+      "JP",
+      "MX",
+      "KR",
+      "RU",
+      "SA",
+      "ZA",
+      "TR",
+      "GB",
+      "US"
+    ],
+    "status": "all_unknown",
+    "lead": "Landing-page Tele Tamburello YouTube sidebar exists; no binding to selected2027 youth fixtures, territory, live inventory or playback verified",
+    "consumerLinks": []
+  },
+  "sourcePolicy": {
+    "checked": "Both landing footers reserve copyright; bounded third search found no applicable reuse licence. No specific commercial restriction declared or bypassed.",
+    "permissionStatus": "unknown",
+    "retained": "Minimal factual paraphrases, two fixture examples and URLs only; no full tables/source bodies/personal contacts retained",
+    "automationOrBulkAcquisitionEligible": false,
+    "publicationEligible": false
+  },
+  "requestLedger": {
+    "queries": [
+      "site.shinty.com 2027 calendar fixtures Camanachd",
+      "site.federtamburello.it 2027 calendario campionati indoor",
+      "site:tamburellotrentino.it \"termini\" \"utilizzo\" copyright"
+    ],
+    "openAttempts": [
+      "https://www.tamburellotrentino.it/indoor-2027/",
+      "https://fiptverona.it/indoor-2027",
+      "https://www.tamburellotrentino.it/wp-content/uploads/2026/12/CALENDARIO-GIOVANISSIMI-M.pdf",
+      "https://www.tamburellotrentino.it/wp-content/uploads/2026/11/Regolamento-provinciale-giovanile-indoor-2027.pdf"
+    ],
+    "searchQueries": 3,
+    "openAttemptCount": 4,
+    "maxSearchQueries": 3,
+    "maxOpenAttempts": 5,
+    "meaning": "Declared tool requests, not HTTP requests, tokens or billed cost"
+  },
+  "nextObjective": {
+    "estimatedSizePoints": 2,
+    "scope": "Independent two-source fixture/rules verification, identity dedup and timezone evidence; policy review before bulk extraction. Then separate official youth-event watch announcement and19country exceptions pass.",
+    "refreshTriggers": [
+      "Organizer calendar revision",
+      "Postponement/cancellation notice",
+      "New2027 provincial rules revision",
+      "Explicit fixture-specific viewing announcement"
+    ],
+    "jobsCreated": 0
+  },
+  "canonicalIds": null,
+  "canonicalImports": 0,
+  "completeCountryBaselines": 0,
+  "verifiedConsumerWatchLinks": 0,
+  "productionEligible": false,
+  "mediaFetches": 0
+}

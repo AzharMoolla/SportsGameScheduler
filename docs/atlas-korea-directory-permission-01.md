@@ -1,0 +1,15 @@
+# Korean association-directory permission clarification
+
+17 December 2026. Existing source **P3-SRC-0034 / atlas-url-6f04884641b6ed644606** remains research-only. The explicit unrestricted-use metadata is promising, but **exact commercial/service reuse conditions remain unresolved because the linked policy could not be read**. No directory file was downloaded and no permission status was promoted.
+
+The [official dataset metadata](https://www.data.go.kr/data/15147713/fileData.do) identifies the Korean Sport and Olympic Committee's member-association CSV, free access and “이용허락범위 제한 없음” (no restriction on permission scope). Its description counts 84 bodies across membership classes; that is not a verified file-row count or 84 distinct sports. Metadata was modified September 2026 and describes an ad hoc/one-off release, not a live schedule feed.
+
+The linked [portal policy](https://www.data.go.kr/ugs/selectPortalPolicyView.do) and an attempted official catalog metadata endpoint were inaccessible. The unrestricted label does not establish scraping permission, third-party media rights or all attribution/redistribution conditions. No unrelated dataset's terms were substituted and no alternate access mechanism was used to bypass the failed policy request. Exact commercial reuse is consequently held for lead review.
+
+An [Interior Ministry portal-usage description](https://www.data.go.kr/data/15076332/fileData.do) explicitly documents the general process: file data downloads need no login, whereas Open API use requires membership/login and an application. This supports the public-file route in principle. The directory's actual download control, final file URL and successful no-login download were **not verified**; no button was submitted, account created or API access requested.
+
+Conditional next collection: once dataset-specific policy and its public file route are reviewed, retain only organization name, membership category and public organizational homepage. Exclude officer names, every phone/fax/contact field, personal emails, office addresses and all media. Process any later authorized CSV transiently with a field allowlist; do not persist unsanitized files or log discarded values. Preserve a source/policy receipt, file hash, retrieval and source dates, parser version and sanitized provenance.
+
+Use the existing source ID and conservative homepage comparisons against staged organizations before proposing any new rows. Keep ambiguous aliases for review. Directory membership establishes neither current fixtures nor permission to extract a member's site. Review metadata quarterly or upon replacement notice; a one-off dataset does not justify daily polling.
+
+Bounded work: five primary-page operations and three search queries; zero data downloads, outreach, spend or DB writes. This is outside the frozen benchmark: its raw answers, scores and new-provider count remain unchanged. The paired JSON records the exact observations, blockers and proposed privacy boundary. Acceptance is partial: source metadata and general access documented; full policy and actual download process unresolved.

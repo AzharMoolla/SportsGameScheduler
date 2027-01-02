@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I024",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T07:40:12.384Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "roque": "https://www.olympedia.org/editions/3/sports/ROQ",
+    "gate": "https://gateball.or.jp/wgu/play/play_05.html",
+    "trucco": "https://www.domaine-saint-cloud.fr/decouvrir/parcours-sports-en-jeu-au-domaine-national-de-saint-cloud/le-carre-du-trou-madame",
+    "wood": "https://khelogandhinagar.com/uploads/khelogandhinagar_rules/Rules-of-woodball.pdf#page=2",
+    "bocce": "https://bocce.org/rules-of-bocce/",
+    "volo": "https://www.bocceaustralia.com.au/about-the-sport/volo-bocce/",
+    "boccia": "https://www.worldboccia.com/about-boccia/rules/",
+    "ve": "https://cov.com.ve/federaciones/",
+    "veLegacy": "https://bcdevenezuela.blogspot.com/2011/06/como-jugar-bolas-criollas.html",
+    "fip": "https://www.fipjp.org/",
+    "bowls": "https://www.worldbowls.com/laws-of-the-sport/",
+    "nz": "https://www.nzindoorbowls.co.nz/get-involved/how-to-play",
+    "curl": "https://worldcurling.org/rules/",
+    "crok": "https://www.publiccityarchitecture.com/crokicurl",
+    "ice": "https://www.icestock.sport/wp-content/uploads/2025/06/IFI-Official-Rules-Book_11_EN.pdf#page=3",
+    "prov": "https://fipjp.org/images/pdf/reglements/REGLEMENT-OFFICIEL-SPORT-JP.pdf#page=2",
+    "marb": "https://www.nationalmarblestournament.org/home",
+    "tai": "https://www.taistelupetankki.fi/page.php?menuid=22",
+    "raffa": "https://usbf.us/wp-content/uploads/2023/05/2023-CBI-PRV-English-Version-PDF-FINAL-051523.pdf",
+    "shuffle": "https://world-shuffleboard.org/handbook/",
+    "candle": "https://www.candlepin.org/icba-rules-regulations",
+    "duck": "https://www.ndbc.org/pdf/NDBC-Rule-Book.pdf#page=11",
+    "pins5": "https://canada55plusgames.com/wp-content/uploads/2018/09/12_CSGA_Master_Rules_Bowling_5Pin.pdf#page=3",
+    "pins9": "https://www.wnba-nbc.com/forms"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-6620516c4f363d6c",
+      "sourceLabel": "Roque",
+      "sourceOccurrences": [
+        "WIKI-OCC-0533"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "roque"
+      ],
+      "note": "Olympedia establishes a historical Olympic event. Keep historical rules and later recreational use distinct.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-48bb087dcc6fbadc",
+      "sourceLabel": "Gateball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0534",
+        "WIKI-OCC-2462"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0292"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "gate"
+      ],
+      "note": "World Gateball Union has an official rulebook. Preserve it independently from croquet and woodball.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-22940531e0340a4b",
+      "sourceLabel": "Trucco",
+      "sourceOccurrences": [
+        "WIKI-OCC-0535"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "trucco"
+      ],
+      "note": "French historical lawn-game museum material provides related context. Require exact-name support for trucco and its regional variants.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-08dd3d84f648b640",
+      "sourceLabel": "Woodball",
+      "sourceOccurrences": [
+        "WIKI-OCC-0536"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0729"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "wood"
+      ],
+      "note": "Competition-hosted copy of IWbF rules gives a governed scope. Verify canonical federation URLs and individual edition fixtures.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-35bfc077ff757354",
+      "sourceLabel": "Bocce",
+      "sourceOccurrences": [
+        "WIKI-OCC-0537"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "bocce",
+        "volo"
+      ],
+      "note": "A related family with different national and international playing codes. Preserve competition rules separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-45c9fac3bd6fb7ef",
+      "sourceLabel": "Bocce volo",
+      "sourceOccurrences": [
+        "WIKI-OCC-0538"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "volo"
+      ],
+      "note": "A national federation explains a separate throwing and shooting code. Keep rules version and governing event scope explicit.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bf7071d27792264d",
+      "sourceLabel": "Boccia",
+      "sourceOccurrences": [
+        "WIKI-OCC-0539",
+        "WIKI-OCC-2302"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0274"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "boccia"
+      ],
+      "note": "World Boccia publishes governing rules and classification resources. Keep it distinct from bocce and other precision games.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-1daec6eb58a7409f",
+      "sourceLabel": "Bolas criollas",
+      "sourceOccurrences": [
+        "WIKI-OCC-0540"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "ve",
+        "veLegacy"
+      ],
+      "note": "Venezuelan Olympic committee and legacy association materials anchor national scope. Confirm present rules and organizer status for each competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-4097bd3512ea7d58",
+      "sourceLabel": "Boules",
+      "sourceOccurrences": [
+        "WIKI-OCC-0541",
+        "WIKI-OCC-2420"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "fip",
+        "volo"
+      ],
+      "note": "Family name for several different precision games. Distinguish national terminology and formal codes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-346b81b9aaf2e64a",
+      "sourceLabel": "Bowls",
+      "sourceOccurrences": [
+        "WIKI-OCC-0542"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "bowls"
+      ],
+      "note": "World Bowls codifies lawn bowls. Keep indoor, short-mat and other spatial formats independently scoped.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d519ae1371477ea1",
+      "sourceLabel": "New Zealand Indoor Bowls",
+      "sourceOccurrences": [
+        "WIKI-OCC-0543"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "nz"
+      ],
+      "note": "National governing body publishes the local game. Preserve its specific equipment and rules from outdoor and other indoor bowls.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5a50601319465f75",
+      "sourceLabel": "Curling",
+      "sourceOccurrences": [
+        "WIKI-OCC-0544",
+        "WIKI-OCC-2268",
+        "WIKI-OCC-2426"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0512"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "curl"
+      ],
+      "note": "World Curling publishes umbrella rules and formats. Store team sizes and mixed disciplines separately.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f4c24b90dd409b97",
+      "sourceLabel": "Crokicurl",
+      "sourceOccurrences": [
+        "WIKI-OCC-0545",
+        "WIKI-OCC-2267"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "crok"
+      ],
+      "note": "Designer documents a Winnipeg hybrid installation. Verify each venue and date with its organizer and avoid assigning curling competition status.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-78bbeb037ba38eab",
+      "sourceLabel": "Wheelchair curling",
+      "sourceOccurrences": [
+        "WIKI-OCC-0546",
+        "WIKI-OCC-2288"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0514"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "curl"
+      ],
+      "note": "World Curling rules establish the adaptive discipline and its separately defined formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-240a69542ae290fd",
+      "sourceLabel": "Ice stock sport",
+      "sourceOccurrences": [
+        "WIKI-OCC-0547",
+        "WIKI-OCC-2269"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0515"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "ice"
+      ],
+      "note": "International federation rules establish a distinct precision sport. Distinguish target, distance and related forms.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-b39c9c5a0e5709e4",
+      "sourceLabel": "Jeu provençal",
+      "sourceOccurrences": [
+        "WIKI-OCC-0548"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0269"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "prov"
+      ],
+      "note": "Federation rules establish a separate formal code with its own throws and distances.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a2569dc65be208a8",
+      "sourceLabel": "Marbles",
+      "sourceOccurrences": [
+        "WIKI-OCC-0549"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "marb"
+      ],
+      "note": "National tournament provides a particular competition example. Preserve different games and playing fields under their own rules.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a6ea1ac1957cba57",
+      "sourceLabel": "Pétanque",
+      "sourceOccurrences": [
+        "WIKI-OCC-0550"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0268"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "fip"
+      ],
+      "note": "International federation supports a separately governed game. Match each competition to its current rules and class.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-0359515766d16646",
+      "sourceLabel": "Taistelupetankki",
+      "sourceOccurrences": [
+        "WIKI-OCC-0551"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "format_candidate",
+      "evidenceIds": [
+        "tai"
+      ],
+      "note": "Finnish organizer identifies a named local adaptation. Treat tournament and rules evidence as local to that organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a591c54e198bce4f",
+      "sourceLabel": "Raffa",
+      "sourceOccurrences": [
+        "WIKI-OCC-0552"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "raffa"
+      ],
+      "note": "International rules define the precise bocce discipline, independently from volo.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-ca76876d93b3f849",
+      "sourceLabel": "Shuffleboard",
+      "sourceOccurrences": [
+        "WIKI-OCC-0553",
+        "WIKI-OCC-2444"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0288"
+      ],
+      "decision": "sport_candidate",
+      "evidenceIds": [
+        "shuffle"
+      ],
+      "note": "International association documents court shuffleboard. Qualify table and deck variants by version and organizer.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e63cec3f7704e4aa",
+      "sourceLabel": "Candlepin bowling",
+      "sourceOccurrences": [
+        "WIKI-OCC-0554"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0279"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "candle"
+      ],
+      "note": "International association publishes named rules distinct from other pin codes.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-bf8262d4a8d3e87b",
+      "sourceLabel": "Duckpin bowling",
+      "sourceOccurrences": [
+        "WIKI-OCC-0555"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0280"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "duck"
+      ],
+      "note": "National Congress publishes rules for its code. Distinguish other duckpin venue formats.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a5af1ce9d60703b2",
+      "sourceLabel": "Five-pin bowling",
+      "sourceOccurrences": [
+        "WIKI-OCC-0556"
+      ],
+      "existingArchiveCandidateIds": [
+        "SP-0281"
+      ],
+      "decision": "discipline_candidate",
+      "evidenceIds": [
+        "pins5"
+      ],
+      "note": "Canadian Senior Games publishes defined rules for its programme. Verify national federation rules for broader results.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-9928b5bfa8fcbc18",
+      "sourceLabel": "Nine-pin bowling",
+      "sourceOccurrences": [
+        "WIKI-OCC-0557"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "pins9"
+      ],
+      "note": "WNBA-NBC documents Classic competition regulations. Preserve Classic, Schere, Bohle and regional labels separately.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": [
+    {
+      "sourceLabel": "Marbles",
+      "pageUrl": "https://www.nationalmarblestournament.org/home",
+      "creator": null,
+      "description": "National Marbles Tournament source provides a lead for real game photography. Confirm the precise image and usage terms.",
+      "reuse": "permission_unverified"
+    }
+  ]
+}

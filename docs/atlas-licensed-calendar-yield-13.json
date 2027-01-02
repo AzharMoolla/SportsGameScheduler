@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "batch": "yield13_separate_from_yield12",
+  "researchStartedAtUtc": "2026-12-17T09:52:01Z",
+  "researchCompletedAtUtc": "2026-12-17T09:54:00Z",
+  "hardStopUtc": "2026-12-17T13:05:38Z",
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "provenance": {
+    "url": "https://iberianapex.com/api/eventos.json",
+    "startedAtUtc": "2026-12-17T09:52:01.580Z",
+    "completedAtUtc": "2026-12-17T09:52:04.281Z",
+    "requestedRange": "bytes=0-524287",
+    "httpStatus": 206,
+    "responseHeaders": {
+      "date": "Thu, 17 Dec 2026 09:52:02 GMT",
+      "content-type": "application/json; charset=utf-8",
+      "content-length": "409816",
+      "last-modified": "Wed, 16 Dec 2026 23:21:17 GMT",
+      "content-range": "bytes 0-409815/409816"
+    },
+    "nodeBodyBytesReceived": 409816,
+    "retainedBodyBytes": 409816,
+    "stoppedAtCap": false,
+    "exitCode": 0,
+    "parseComplete": true,
+    "sha256": "21283dff34d285f99958c8d7f823ba86839a88b03a324859cdf027e0f8167be3",
+    "hashScope": "complete returned JSON representation body; raw discarded",
+    "transportError": null,
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "policyUrl": "https://iberianapex.com/en/terms/",
+    "attribution": "Iberian Apex (iberianapex.com), CC BY 4.0; filtered factual excerpts for offline research",
+    "sourceClass": "independent compilation, not official federation",
+    "tlsVerification": true
+  },
+  "counts": {
+    "bulkObjectsInspected": 377,
+    "futureDatedObjects": 301,
+    "selectedCandidates": 3,
+    "officialCorroborated": 3,
+    "researchCompetitiveCandidates": 3,
+    "totalCompetitiveEventsInFeed": null,
+    "humanReviewedCandidateObjects": 3,
+    "bulkCountMeaning": "Complete objects structurally parsed and filtered, not 377 individually verified competitions; futureDatedObjects is date-string filter only"
+  },
+  "schema": {
+    "topLevelKeys": [
+      "source",
+      "licence",
+      "generated",
+      "events"
+    ],
+    "eventKeys": [
+      "id",
+      "name",
+      "names",
+      "discipline",
+      "level",
+      "status",
+      "start",
+      "end",
+      "place",
+      "town",
+      "region",
+      "country",
+      "lat",
+      "lng",
+      "series",
+      "organiser",
+      "circuit",
+      "discipline_name",
+      "color",
+      "orgs",
+      "url"
+    ],
+    "generated": "2026-12-16",
+    "endInclusivity": "undocumented; do not transfer ICS semantics",
+    "sourceIdStability": "unknown; native id is resource key, not canonical identity"
+  },
+  "observations": [
+    {
+      "nativeSourceId": "c1-eurocup-24h-portimao-2026",
+      "canonicalId": null,
+      "eventName": "C1 Eurocup · 24 Horas de Portimão",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "venue": "Autódromo Internacional do Algarve",
+      "town": "Portimão",
+      "region": "Algarve",
+      "explicitCountry": "PT",
+      "sourceUrl": {
+        "pt": "https://iberianapex.com/eventos/2026/c1-eurocup-24h-portimao-2026/",
+        "en": "https://iberianapex.com/en/events/2026/c1-eurocup-24h-portimao-2026/",
+        "es": "https://iberianapex.com/es/eventos/2026/c1-eurocup-24h-portimao-2026/"
+      },
+      "importEligible": false,
+      "publicationEligible": false,
+      "officialCorroboration": "see officialChecks matched by nativeSourceId; source fields remain unchanged"
+    },
+    {
+      "nativeSourceId": "winter-endurance-jarama-2026",
+      "canonicalId": null,
+      "eventName": "Winter Endurance · 8 Horas do Jarama",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "venue": "Circuito del Jarama",
+      "town": "San Sebastián de los Reyes",
+      "region": "Madrid",
+      "explicitCountry": "ES",
+      "sourceUrl": {
+        "pt": "https://iberianapex.com/eventos/2026/winter-endurance-jarama-2026/",
+        "en": "https://iberianapex.com/en/events/2026/winter-endurance-jarama-2026/",
+        "es": "https://iberianapex.com/es/eventos/2026/winter-endurance-jarama-2026/"
+      },
+      "importEligible": false,
+      "publicationEligible": false,
+      "officialCorroboration": "see officialChecks matched by nativeSourceId; source fields remain unchanged"
+    },
+    {
+      "nativeSourceId": "xtrial-pamplona-2026",
+      "canonicalId": null,
+      "eventName": "X-Trial de Pamplona",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "venue": "Navarra Arena",
+      "town": "Pamplona",
+      "region": "Navarra",
+      "explicitCountry": "ES",
+      "sourceUrl": {
+        "pt": "https://iberianapex.com/eventos/2026/xtrial-pamplona-2026/",
+        "en": "https://iberianapex.com/en/events/2026/xtrial-pamplona-2026/",
+        "es": "https://iberianapex.com/es/eventos/2026/xtrial-pamplona-2026/"
+      },
+      "importEligible": false,
+      "publicationEligible": false,
+      "officialCorroboration": "see officialChecks matched by nativeSourceId; source fields remain unchanged"
+    }
+  ],
+  "excluded": "No descriptions/editorial/images/contact/people/coordinates/organizer data or raw payload retained",
+  "officialChecks": [
+    {"nativeSourceId":"c1-eurocup-24h-portimao-2026","url":"https://c1eurocup.com/en/horarios","sourceClass":"official organizer schedule","dateEvidence":"Race 19–20 December 2026; broader programme18–20December","competitionEvidence":"Explicit 24-hour race start and finish at Algarve International Circuit","localStart":"2026-12-19T16:00","localEnd":"2026-12-20T16:00","timezone":null,"utcInstant":null,"precision":"minute-local; timezone not explicitly established","permission":"corroboration only; official-page commercial reuse not inferred"},
+    {"nativeSourceId":"winter-endurance-jarama-2026","url":"https://www.jarama.org/competicion/winter-endurance-2","sourceClass":"official circuit page","dateEvidence":"19 December2026","competitionEvidence":"Eight-hour race with teams competing for podium positions","localStart":"2026-12-19T12:00","localEnd":null,"timezone":null,"utcInstant":null,"precision":"published noon local; no end clock calculated","permission":"corroboration only; official-page commercial reuse not inferred"},
+    {"nativeSourceId":"xtrial-pamplona-2026","url":"https://fim-xtrial.com/es/calendario/pamplona","sourceClass":"official championship calendar","dateEvidence":"27 December2026","competitionEvidence":"Second round of2027FIM X-Trial World Championship at Navarra Arena, Pamplona, Spain","localStart":"2026-12-27T17:30","localEnd":null,"timezone":null,"utcInstant":null,"precision":"minute explicitly local; no IANA zone or offset established","permission":"corroboration only; official-page commercial reuse not inferred"}
+  ],
+  "novelty": {
+    "status": "bounded local comparison completed; no canonical-new event claim",
+    "inputs": ["master-package/06_SPORTS_ATLAS/phase_2/data/SILBO_V02_EVENT_OBSERVATIONS.csv", "master-package/06_SPORTS_ATLAS/phase_3/data/SILBO_V03_EVENT_OBSERVATIONS.csv", "docs/atlas-event-research-01.json", "docs/atlas-event-research-02.json", "docs/atlas-country-bhutan-08c.json", "docs/data/atlas-iberian-ics-fixture-11.json", "all available docs/atlas-global-expansion-NN*.json, through12a/12b at comparison time"],
+    "method": "Read full input bytes; accentfolded case-insensitive searches for C1 Eurocup/c1-eurocup/24horas or hours ofPortimao, Winter Endurance/winter-endurance/Jarama and X-Trial/xtrial/Pamplona. No distinctive alias matches. Bare c1 produced hash substrings and was not accepted as identity evidence.",
+    "localObservationNovelty": "three candidates not found by distinctive aliases in compared snapshots; provisional only, no semantic/canonical reconciliation",
+    "productionDatabaseQueried": false,
+    "priorYield12": "Search leads already existed; no prior parsed observations retained there"
+  },
+  "budget": {
+    "feedGets": 1,
+    "officialOpens": 3,
+    "officialMaximum": 4
+  }
+}

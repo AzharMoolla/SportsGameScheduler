@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "scopeVersion": "wiki-v1",
+  "batchId": "WIKI-I102",
+  "stage": "provisional_first_review",
+  "reviewedAt": "2026-12-27T08:43:02.453Z",
+  "publicGitPublicationEligible": true,
+  "productionEligible": false,
+  "publicationEligible": false,
+  "importEligible": false,
+  "completedBatchCredit": 0,
+  "acceptedIdentityCredit": 0,
+  "researchProfileCredit": 0,
+  "sourceRevision": "1392518512",
+  "inputs": [
+    {
+      "file": "docs/data/atlas-wiki-baseline.json",
+      "sha256": "b1697fb4b7f3fcf08d2839fa34e1a91a2d67914c6442367f103ddae76a5b6319"
+    },
+    {
+      "file": "docs/data/atlas-wiki-research-plan.json",
+      "sha256": "879284818d79cdc24ecf627ef1e1064389dd3d41cde79e9fc9c60524acc8f928"
+    }
+  ],
+  "sources": {
+    "fil": "https://www.fil-luge.org/en/race-schedule-as-pdf",
+    "kite": "https://www.aka.kite.org/",
+    "mlb": "https://www.mlb.com/schedule",
+    "nfl": "https://www.nfl.com/schedules/",
+    "nhl": "https://www.nhl.com/schedule",
+    "gaa": "https://www.gaa.ie/article/our-games",
+    "ncaa": "https://www.ncaa.com/championships",
+    "quad": "https://www.iqasport.org/"
+  },
+  "records": [
+    {
+      "candidateId": "WIKI-f86eec37eb072a87",
+      "sourceLabel": "Sledding",
+      "sourceOccurrences": [
+        "WIKI-OCC-2501"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "fil"
+      ],
+      "note": "Generic activity grouping. Governing event names and sled disciplines require individual scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-53fad2bb711d8469",
+      "sourceLabel": "Kite flying",
+      "sourceOccurrences": [
+        "WIKI-OCC-2502"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "kite"
+      ],
+      "note": "Kite association documents multiple competition and recreational forms.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5ce4f0c78c0ada2c",
+      "sourceLabel": "Professional sports",
+      "sourceOccurrences": [
+        "WIKI-OCC-2506"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "mlb",
+        "nfl",
+        "nhl"
+      ],
+      "note": "Professional status is a property of the competition. It is not a distinct sport identity.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-19cb6d64575d90b1",
+      "sourceLabel": "Professional baseball",
+      "sourceOccurrences": [
+        "WIKI-OCC-2507"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "mlb"
+      ],
+      "note": "League schedules provide fixtures, with professional status attached to league and competition.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6667b489335d8712",
+      "sourceLabel": "Professional gridiron football",
+      "sourceOccurrences": [
+        "WIKI-OCC-2508"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "nfl"
+      ],
+      "note": "NFL schedule provides code-specific event scope. Professional status remains a competition attribute.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-03b787afa4afe403",
+      "sourceLabel": "Professional ice hockey",
+      "sourceOccurrences": [
+        "WIKI-OCC-2509"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "nhl"
+      ],
+      "note": "Ice hockey competition receives a league-level professional designation.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-5df62c3c2c75d9b8",
+      "sourceLabel": "Amateur sports",
+      "sourceOccurrences": [
+        "WIKI-OCC-2510"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "ncaa"
+      ],
+      "note": "Participant classification can span many sports. Governing criteria require source-specific review.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e6a40375ad7fd946",
+      "sourceLabel": "Gaelic games",
+      "sourceOccurrences": [
+        "WIKI-OCC-2514"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "family_context",
+      "evidenceIds": [
+        "gaa"
+      ],
+      "note": "GAA groups distinct games under a sporting family.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-eb6451807babca39",
+      "sourceLabel": "University and college sport",
+      "sourceOccurrences": [
+        "WIKI-OCC-2517"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "context_candidate",
+      "evidenceIds": [
+        "ncaa"
+      ],
+      "note": "Institutions and eligibility define a competition level. Keep regional organizations and sport IDs separate.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-e0f9dab4c0b4f2ef",
+      "sourceLabel": "43-Man Squamish",
+      "sourceOccurrences": [
+        "WIKI-OCC-2528"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Fictional or satirical reference requires a primary context source before closing its classification.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-d8882f6bcfe17c60",
+      "sourceLabel": "Calvinball",
+      "sourceOccurrences": [
+        "WIKI-OCC-2529"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Preserve the named fictional reference. A governed published event would require its own scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-6195e53f532b62a3",
+      "sourceLabel": "Quidditch (Harry Potter)",
+      "sourceOccurrences": [
+        "WIKI-OCC-2530"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [
+        "quad"
+      ],
+      "note": "The real-world Quadball governing source provides a related contrast. Leave the fictional reference distinct from organized real fixtures.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-36b52580de1e300d",
+      "sourceLabel": "Swiss Guyball",
+      "sourceOccurrences": [
+        "WIKI-OCC-2531"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Fictional reference and source remain open. Do not infer an organized event from the name.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-8214548fd675c2e4",
+      "sourceLabel": "BASEketball",
+      "sourceOccurrences": [
+        "WIKI-OCC-2532"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Preserve the title as a source reference. A real-world fixture requires independent evidence.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-97a1a89f5242ae85",
+      "sourceLabel": "Brockian Ultra-Cricket",
+      "sourceOccurrences": [
+        "WIKI-OCC-2533"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Preserve the fictional reference pending source confirmation.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-f384dec5ada4bc64",
+      "sourceLabel": "Hunger Games",
+      "sourceOccurrences": [
+        "WIKI-OCC-2534"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Fictional story title in the baseline. No event identity inferred.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-2c4e6b9c502ba0c8",
+      "sourceLabel": "Whack-bat",
+      "sourceOccurrences": [
+        "WIKI-OCC-2535"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Preserve fictional reference without claiming contemporary competition scope.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-379d906dc88a06a6",
+      "sourceLabel": "Blitzball",
+      "sourceOccurrences": [
+        "WIKI-OCC-2536"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "The term may identify fiction or a separate branded game. Resolve exact context before linking.",
+      "canonicalSportId": null
+    },
+    {
+      "candidateId": "WIKI-a10ecfc8aff16d65",
+      "sourceLabel": "Fictional Martial Arts",
+      "sourceOccurrences": [
+        "WIKI-OCC-2537"
+      ],
+      "existingArchiveCandidateIds": [],
+      "decision": "scope_hold",
+      "evidenceIds": [],
+      "note": "Editorial group for fictional techniques and systems. Governed competitions would require distinct named entries.",
+      "canonicalSportId": null
+    }
+  ],
+  "mediaLeads": []
+}

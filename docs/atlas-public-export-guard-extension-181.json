@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "batch": 181,
+  "role": "producer",
+  "status": "implemented_offline_pending_independent_qa_and_lead_integration",
+  "earnedPoints": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false,
+  "independentQaAccepted": false,
+  "rootPrivateResearchOnlyTrueRejected": true,
+  "existingRootPublicGitFalseRejected": true,
+  "contradictoryPublicTruePrivateTrueRejected": true,
+  "criticalReceiptPairs": 5,
+  "criticalPaths": 10,
+  "knownRestrictedOriginalHashes": 10,
+  "new114OriginalHashesVerifiedAgainstManifestMetadata": 4,
+  "focusedNodeTestGroupsPassed": 13,
+  "focusedNodeTestGroupsFailed": 0,
+  "allPreviousTenTestGroupsPass": true,
+  "boundedWorkingCriticalTemplatesCheck": "pass",
+  "actualWorkingAndIndexFullChecksExecuted": false,
+  "temporaryFixtureWorkingAndIndexChecksExecuted": true,
+  "actualRepositoryGitReadOrMutationPerformed": false,
+  "stagedByteSource": "git_index_including_policy_no_working_fallback",
+  "gitReadMaxBufferBytes": 33554432,
+  "transportBoundAndFailClosedBehaviorChanged": false,
+  "privateManifestMetadataRead": true,
+  "privateOriginalPayloadRead": false,
+  "externalActionsPerformed": false,
+  "fullProjectReleaseGatesExecuted": false,
+  "historicalGitErasureClaimed": false,
+  "allRepositoryDlpClaimed": false,
+  "reviewedFiles": [
+    {
+      "path": "scripts/atlas/public-export.mjs",
+      "sha256": "93d7becd02dfc4b9018e2160eb355b3abcbc39776875856f6a690841ff431b81"
+    },
+    {
+      "path": "scripts/atlas/public-export.node-test.mjs",
+      "sha256": "52499970203fe80cebd749fb201da8b9aa26e546f9ef70ecd2aa0f01577a7584"
+    },
+    {
+      "path": "docs/data/atlas-public-export-policy.json",
+      "sha256": "f497e24819d56a604850ad43f7420a957985d2ffc3bf78b454c3599ceb5427cc"
+    }
+  ],
+  "limitations": [
+    "Selected JSON and ten mandatory templates only; no all-repository DLP claim.",
+    "Root privateResearchOnly requires boolean true; nested markers and non-JSON material are outside scope.",
+    "Known restricted bytes are recognized only by exact decoded rawBase64 hashes; transformed or unknown material can pass.",
+    "Code and policy are review trust roots; coordinated allowed-field policy/template changes can pass.",
+    "Historical public commits remain reachable; no source permission or product acceptance follows.",
+    "Lead must verify final actual working and staged views after explicit reviewed staging."
+  ]
+}

@@ -1,0 +1,11 @@
+# Fiji manual trace66 — independent QA
+
+Accepted as bounded **partial research**, with zero earned points and no whole-objective closure. The completed 2020 games manual, its edition and its page-level games inventory remain unverified. Producer files are unchanged.
+
+Two primary text opens and zero queries independently confirmed the key distinction. The [government annual report](https://www.parliament.gov.fj/wp-content/uploads/2023/09/Ministry-of-Education-Heritage-and-Arts-Annual-Report-2019%E2%80%932020.pdf), printed76/PDF index76, lines4363–4370, describes a 23 March 2020 workshop and teachers preparing a manual, with further workshops dependent on restrictions lifting. This is preparation evidence; neither a completed manual nor a game inventory follows from it. The initiative slogan supplies no canonical event title.
+
+The [WIPO-hosted manual](https://www.wipo.int/documents/d/traditional-knowledge/creative-heritage-en-fiji_manual.pdf), cover/PDF index0, lines0–12, identifies a May2005 field-research methodology training manual for cultural-mapping officers, attributed to Sipiriano Nemani and the Institute of Fijian Language & Culture. The introduction concerns research ethics and protocol. Its date and subject distinguish it from the 2020 project. Printed20–22 were not independently reopened within this QA budget; their producer interpretation remains historical context only, with no finding about current law, reuse license or community permission.
+
+All six producer input hashes match the current files. The source index contains1707 entries; all four normalized URLs and staging IDs replay with the shared normalizer. The government report has one exact existing index record; the other three have none. Absence is neither semantic novelty nor nonexistence. All new canonical values remain null, all promotion/acquisition gates remain false, and game candidate/inventory arrays are empty. Fiji33 remains incomplete.
+
+No eLibrary retry, UI, media, accounts, spending, imports or outreach occurred. This QA accepts the limited evidence and stop decision, not permission, current law, country completion or publication eligibility. The producer's independentReviewComplete flag remains false in its immutable as-of receipt; this separate validation records the subsequent review.

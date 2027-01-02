@@ -1,0 +1,11 @@
+# Independent refresh plan QA120
+
+PASS for bounded offline planning only. Six unique groups resolve six exact `/sources` arrays (5/4/6/5/4/5 rows, 29 references); all nine producer-pinned hashes match. Nineteen unique targets exactly match the ordered G20 country policy. [JSON receipt](atlas-watch-refresh-plan-validation-120.json) pins all 16 reviewed local inputs, exact URLs, counters and ten passing checks.
+
+PDC unchanged shells remain parked; Canada catalogue/index and Poland exclusion contradictions need readable evidence. The Olympic 49-territory award remains allocation evidence, with elapsed Milano live and replay unknown. ICC June–July2026 is historical, with no active live polling or rollover; replay requires independent evidence. UEFA directory and Alpine season guides cannot approve exact-match/race inventory, service/package or playback. The out-of-scope SkiJumping row in110 remains excluded from Alpine conclusions.
+
+Shared guide/version reuse preserves semantic country and representation context. Agreement freshness cannot refresh service, inventory or playback ages. Existing105 offline default observation/playback gates, including48-hour limits, remain unchanged; this document review executes no resolver checks. Failed/empty attempts preserve observation age and unknowns. No comprehensive unavailable conclusion is supported.
+
+FIM Pamplona27Dec2026/review25Dec and Leeds23Jan2027/review21Jan exactly retain117's existing manual targets, with event-country unknowns. They are not new due jobs. The six source-specific trigger/stop dependencies specialize E06 without replacing its chronology or claiming implementation. Producer MD/JSON are consistent; no unsupported inference requiring HOLD found.
+
+Zero earned points, source/event/provider credit, canonical identities, completed country baselines, network, tests, code/producer/index edits, Git, DB, jobs, media or spend. All rights/viewing/canonical/production/import/publication/promotion/social/polling gates remain false. Only this validation pair was written. Review remains within the20December15:07:59UTC deadline. Acceptance covers the plan only; external truth, fresh consumer approval and implementation remain unverified. One failed local inspection parse made no changes; corrected read completed.

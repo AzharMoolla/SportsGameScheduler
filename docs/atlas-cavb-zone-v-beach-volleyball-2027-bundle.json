@@ -1,0 +1,319 @@
+{
+  "schema": "atlas-research-receipt-v1",
+  "asOf": "2026-12-30",
+  "atlasSubject": {
+    "name": "Beach volleyball",
+    "candidateId": "WIKI-01e756bd3e32037d",
+    "occurrenceIds": [
+      "WIKI-OCC-0965",
+      "WIKI-OCC-2207"
+    ]
+  },
+  "dedupe": "One Atlas edition keyed by the Dar es Salaam stage and its local start date. Keep the two native tournament IDs as divisions and VIS team IDs scoped to their tournaments. No shared native event ID was returned. Existing Atlas beach volleyball dossiers and the Khelo India edition are distinct. The May 2026 Sawa Sawa beach event and January 2027 Hoima indoor club championship are separate editions.",
+  "edition": {
+    "key": "cavb-zone-v-beach-volleyball-dar-es-salaam-2027-01-06",
+    "name": "2027 CAVB Zone V Beach Volleyball Championship, Dar es Salaam Tour",
+    "sourceName": "CAVB Zone V - Dar-Es Salaam",
+    "organizer": "CAVB Zone V",
+    "city": "Dar es Salaam",
+    "country": "TZ",
+    "venue": "Coco Beach, Oyster Bay, Msasani Ward, Kinondoni",
+    "timeZone": "Africa/Dar_es_Salaam",
+    "status": "scheduled",
+    "startDateLocal": "2027-01-06",
+    "endDateLocal": "2027-01-11",
+    "datePrecision": "day",
+    "startsAt": null,
+    "endsAt": null,
+    "source": "https://x.com/Zone5volleyball/status/2138042628751204497",
+    "sourceMirror": "https://www.teapawt.net/Zone5volleyball/status/2138042628751204497",
+    "earlierOrganizerAnnouncement": "https://x.com/Zone5volleyball/status/2129529282439295431",
+    "independentCorroboration": "https://citizen.digital/article/kenya-set-for-cavb-zone-v-beach-volleyball-tour-in-tanzania-n396138"
+  },
+  "provenanceNotes": [
+    {
+      "source": "https://www.newvision.co.ug/category/sports/uganda-to-host-2026-cavb-zone-v-beach-volleyb-NV_242408_122026",
+      "status": "superseded_timing",
+      "finding": "October 2026 reporting placed the Dar leg in December; the later organizer announcements and both FIVB VIS records place it in January 2027."
+    },
+    {
+      "source": "https://fivbeach.com/tournaments/8894",
+      "status": "mixed_edition_data_hold",
+      "finding": "The indexed men’s page pairs January 2027 headline dates with Sawa Sawa Beach, August match rows and a different team count. The later organizer names Coco Beach; direct FIVB VIS returned zero fixtures and six men’s pairs. Use the organizer for location and treat the aggregator's bracket and entries as unverified for this edition.",
+      "priorVenueSource": "https://www.bmt.go.tz/news/tvf-yajipanga-kuendeleza-mashindano-ya-mpira-wa-wavu-ufukweni"
+    }
+  ],
+  "venueReference": {
+    "latitude": -6.76886,
+    "longitude": 39.28289,
+    "precision": "approximate_public_beach",
+    "indicatedCourt": null,
+    "source": "https://mapcarta.com/W137119976",
+    "underlyingFeature": "https://www.openstreetmap.org/way/137119976",
+    "municipalAreaCrossCheck": "https://www.maji.go.tz/uploads/publications/sw1776151096-28.%20PT%20-%20COCO%20BEACH.pdf#page=13",
+    "scope": "The point represents Coco Beach as a mapped area. Spectator access, tournament courts, entrances and admission remain unverified."
+  },
+  "nativeSchedule": {
+    "endpoint": "https://www.fivb.org/vis2009/XmlRequest.asmx",
+    "requestMethod": "POST",
+    "requestDocumentation": "https://www.fivb.org/VisSDK/VisWebService/GetBeachTournament.html",
+    "matchDocumentation": "https://www.fivb.org/VisSDK/VisWebService/BeachMatch.html",
+    "teamDocumentation": "https://www.fivb.org/VisSDK/VisWebService/BeachTeam.html",
+    "requests": [
+      {
+        "lookup": "tournament",
+        "responseStatus": 200,
+        "requestBody": "<Requests><Request Type=\"GetBeachTournament\" No=\"8894\" Fields=\"No NoEvent Code Name Gender City CountryCode StartDateMainDraw EndDateMainDraw StartDateQualification EndDateQualification Status Type MainDrawNbTeams LastChangeDT\" /><Request Type=\"GetBeachTournament\" No=\"8895\" Fields=\"No NoEvent Code Name Gender City CountryCode StartDateMainDraw EndDateMainDraw StartDateQualification EndDateQualification Status Type MainDrawNbTeams LastChangeDT\" /></Requests>"
+      },
+      {
+        "lookup": "match_list",
+        "responseStatus": 200,
+        "requestBody": "<Requests><Request Type=\"GetBeachMatchList\" Fields=\"No NoRound NoTeamA NoTeamB LocalDate LocalTime Court Status\"><Filter NoTournament=\"8894\"/></Request><Request Type=\"GetBeachMatchList\" Fields=\"No NoRound NoTeamA NoTeamB LocalDate LocalTime Court Status\"><Filter NoTournament=\"8895\"/></Request></Requests>"
+      },
+      {
+        "lookup": "team_list",
+        "responseStatus": 200,
+        "requestBody": "<Requests><Request Type=\"GetBeachTeamList\" Fields=\"No Name NoPlayer1 NoPlayer2 FederationCode Status RankPosition\"><Filter NoTournament=\"8894\"/></Request><Request Type=\"GetBeachTeamList\" Fields=\"No Name NoPlayer1 NoPlayer2 FederationCode Status RankPosition\"><Filter NoTournament=\"8895\"/></Request></Requests>"
+      }
+    ],
+    "qualificationDateLocal": null,
+    "fixtureStatus": "no_rows_in_public_feed",
+    "exactFixtureCount": 0,
+    "fixtures": [],
+    "divisions": [
+      {
+        "name": "Men",
+        "nativeTournamentId": 8894,
+        "nativeCode": "MZT5DAR",
+        "nativeVersion": 116463,
+        "entryCountAtCheck": 6
+      },
+      {
+        "name": "Women",
+        "nativeTournamentId": 8895,
+        "nativeCode": "WZT5DAR",
+        "nativeVersion": 116464,
+        "entryCountAtCheck": 6
+      }
+    ]
+  },
+  "entries": {
+    "status": "partial_public_entries",
+    "count": 12,
+    "entryFederations": [
+      "BDI",
+      "UGA"
+    ],
+    "countryIntent": {
+      "country": "KE",
+      "source": "https://citizen.digital/article/kenya-set-for-cavb-zone-v-beach-volleyball-tour-in-tanzania-n396138",
+      "finding": "The Kenya Volleyball Federation beach commission chair confirmed plans to participate. The public VIS snapshot provided no Kenyan pair names."
+    },
+    "note": "The organizer promotes a 12-nation field. FIVB VIS exposed six pairs for each division at the check. Published team entries can change and do not establish the final draw.",
+    "pairs": [
+      {
+        "nativeTournamentId": 8894,
+        "nativeTeamId": 3178735,
+        "federationCode": "BDI",
+        "name": "MANARIYO/GAKIZA",
+        "nativePlayerIds": [
+          214062,
+          214061
+        ],
+        "nativeStatus": 0
+      },
+      {
+        "nativeTournamentId": 8894,
+        "nativeTeamId": 3178736,
+        "federationCode": "BDI",
+        "name": "ITERITEKA/MUKUNZI",
+        "nativePlayerIds": [
+          194231,
+          198156
+        ],
+        "nativeStatus": 0
+      },
+      {
+        "nativeTournamentId": 8894,
+        "nativeTeamId": 3178967,
+        "federationCode": "UGA",
+        "name": "AZIIZI/FLORENT",
+        "nativePlayerIds": [
+          227831,
+          227838
+        ],
+        "nativeStatus": 0
+      },
+      {
+        "nativeTournamentId": 8894,
+        "nativeTeamId": 3178968,
+        "federationCode": "UGA",
+        "name": "EMMANUEL/WILLIAMS",
+        "nativePlayerIds": [
+          227836,
+          227830
+        ],
+        "nativeStatus": 0
+      },
+      {
+        "nativeTournamentId": 8894,
+        "nativeTeamId": 3178969,
+        "federationCode": "UGA",
+        "name": "OGUSUL/OGIRE",
+        "nativePlayerIds": [
+          230619,
+          245745
+        ],
+        "nativeStatus": 0
+      },
+      {
+        "nativeTournamentId": 8894,
+        "nativeTeamId": 3178970,
+        "federationCode": "UGA",
+        "name": "DAVID/Silver",
+        "nativePlayerIds": [
+          227832,
+          241397
+        ],
+        "nativeStatus": 0
+      },
+      {
+        "nativeTournamentId": 8895,
+        "nativeTeamId": 3178737,
+        "federationCode": "BDI",
+        "name": "NDAYIKENGURUKIYE/Irakoze",
+        "nativePlayerIds": [
+          192742,
+          192200
+        ],
+        "nativeStatus": 0
+      },
+      {
+        "nativeTournamentId": 8895,
+        "nativeTeamId": 3178738,
+        "federationCode": "BDI",
+        "name": "BUNTUBWIMANA/KAZE",
+        "nativePlayerIds": [
+          194227,
+          191914
+        ],
+        "nativeStatus": 0
+      },
+      {
+        "nativeTournamentId": 8895,
+        "nativeTeamId": 3178971,
+        "federationCode": "UGA",
+        "name": "Najjuuko/Nalua",
+        "nativePlayerIds": [
+          220031,
+          220030
+        ],
+        "nativeStatus": 0
+      },
+      {
+        "nativeTournamentId": 8895,
+        "nativeTeamId": 3178972,
+        "federationCode": "UGA",
+        "name": "Namyalo/Amuron",
+        "nativePlayerIds": [
+          172142,
+          204274
+        ],
+        "nativeStatus": 0
+      },
+      {
+        "nativeTournamentId": 8895,
+        "nativeTeamId": 3178973,
+        "federationCode": "UGA",
+        "name": "Scovia/ULEA",
+        "nativePlayerIds": [
+          204275,
+          240159
+        ],
+        "nativeStatus": 0
+      },
+      {
+        "nativeTournamentId": 8895,
+        "nativeTeamId": 3178974,
+        "federationCode": "UGA",
+        "name": "GLONA/Kagoya",
+        "nativePlayerIds": [
+          230618,
+          172350
+        ],
+        "nativeStatus": 0
+      }
+    ]
+  },
+  "viewing": {
+    "status": "unverified",
+    "confirmedOffers": [],
+    "playbackVerified": false,
+    "territoryStatus": "unresolved",
+    "leads": [
+      {
+        "name": "CAVB Zone V organizer",
+        "source": "https://x.com/Zone5volleyball",
+        "checkedSurface": "Organizer announcements and indexed livestream-tab mirror",
+        "finding": "Organizer confirmed dates and venue. No event-specific channel, live card or territory statement surfaced."
+      },
+      {
+        "name": "Tanzania Volleyball Federation",
+        "source": "https://www.youtube.com/channel/UCkPBqAORWcCZvGgy2umTs2w/streams",
+        "checkedSurface": "Public channel index and livestream-tab attempt",
+        "finding": "Generic federation channel lead. The live tab was inaccessible to the research tool and indexed searches yielded no 2027 event card."
+      },
+      {
+        "name": "Citizen Digital",
+        "source": "https://citizen.digital/article/kenya-set-for-cavb-zone-v-beach-volleyball-tour-in-tanzania-n396138",
+        "checkedSurface": "Current report quoting the Kenya Volleyball Federation",
+        "finding": "News coverage and Kenya participation plans. The report gives no broadcast or replay offer."
+      },
+      {
+        "name": "Volleyball World / VBTV",
+        "source": "https://subscribe.volleyballworld.com/volleyball-tv-usa",
+        "checkedSurface": "Public catalogue search and generic service information",
+        "finding": "Service information describes other beach volleyball competitions. Searches found no 2027 Dar es Salaam listing."
+      }
+    ],
+    "scope": "Targeted public searches in priority markets returned no edition-specific offer. Complete territory checks are outstanding. Add a watch destination only after finding an event-specific carrier and explicit market evidence.",
+    "priorityCountriesSearched": [
+      "TZ",
+      "KE",
+      "UG",
+      "BI",
+      "CA",
+      "US",
+      "GB",
+      "NG",
+      "ZA"
+    ]
+  },
+  "images": [
+    {
+      "role": "sport_action_reference",
+      "source": "https://citizen.digital/article/kenya-set-for-cavb-zone-v-beach-volleyball-tour-in-tanzania-n396138",
+      "photoUrl": "https://assets.citizen.digital/178817/59b5a88a-24d5-4b9d-98f8-aff0c21c5241_IMG-20261222-WA0178.jpg",
+      "shownEventDateLocal": "2026-12-22",
+      "location": "Nyali Beach, Mombasa, Kenya",
+      "scope": "Actual beach volleyball during a separate FKF event. Editorial reference with no verified reuse grant.",
+      "reuse": "permission_unverified"
+    },
+    {
+      "role": "venue_reference",
+      "source": "https://commons.wikimedia.org/wiki/File:Coco_Beach_(34792614372).jpg",
+      "creator": "David Stanley",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "scope": "Historical photograph of Coco Beach. Attribution and modification disclosure are required if reused. This is venue context."
+    }
+  ],
+  "refresh": {
+    "firstRecheckLocal": "2027-01-04",
+    "trigger": "Fetch both exact match lists and check organizer/host announcements as the draw and stream information can arrive close to play. Repeat on opening day only if still unresolved. Track media rights independently from fixtures. After the final day, make one results/replay check and close unresolved watch research unless a new first-party item appears."
+  },
+  "researchOnly": true,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false
+}

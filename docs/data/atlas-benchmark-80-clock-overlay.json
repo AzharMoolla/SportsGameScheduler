@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-17T22:07:30.730Z",
+  "scope": "Append-only timing metadata repair for immutable benchmark80; not new throughput or full active-effort evidence",
+  "benchmarkFile": "docs/atlas-run-benchmark-80.json",
+  "benchmarkSha256": "b8a3d30d914be49b35902735aefe90ea87124b420d11390de293fac7d1ca1703",
+  "qaFile": "docs/atlas-run-benchmark-validation-80.json",
+  "qaSha256": "c29d355e1671008a91fe355ac78e71227d9c75f6f98b1c3c64a12403e089c567",
+  "corrections": [
+    {
+      "id": "CLOCK80-1",
+      "targetPointer": "/rows/7/producer/clock/end",
+      "sourceFile": "docs/atlas-maori-sport-59.json",
+      "sourcePointer": "/completedAt",
+      "sourceSha256": "f14c1b687faad3079a2ce62983375b519c3a5c01e29a4e77eef07e05ff2a7d6c",
+      "resolvedValue": "2026-12-17T21:12:43Z",
+      "reason": "Retained timestamp omitted from benchmark mapping."
+    },
+    {
+      "id": "CLOCK80-2",
+      "targetPointer": "/rows/7/qa/clock/end",
+      "sourceFile": "docs/atlas-maori-sport-validation-59.json",
+      "sourcePointer": "/completedAt",
+      "sourceSha256": "0c188bba481105c1923c4b23208e1f03194cf2ed2fb8f031dce0a83a852bb87e",
+      "resolvedValue": "2026-12-17T21:14:09.004Z",
+      "reason": "Retained timestamp omitted from benchmark mapping."
+    },
+    {
+      "id": "CLOCK80-3",
+      "targetPointer": "/rows/8/producer/clock/end",
+      "sourceFile": "docs/atlas-djibouti-games-60.json",
+      "sourcePointer": "/finishedAt",
+      "sourceSha256": "d9ce8824d30ff79c5a6132c4f6a4642864211dbfa9264d4d684d8dab9cc6305f",
+      "resolvedValue": "2026-12-17T21:12:06.308Z",
+      "reason": "Retained timestamp omitted from benchmark mapping."
+    },
+    {
+      "id": "CLOCK80-4",
+      "targetPointer": "/rows/9/producer/clock/end",
+      "sourceFile": "docs/atlas-limalama-research-61.json",
+      "sourcePointer": "/finishedAt",
+      "sourceSha256": "62f5d9332e3f4cb91462bcd38a733ccac6d99c53cb3836366880968984442300",
+      "resolvedValue": "2026-12-17T21:13:56.070Z",
+      "reason": "Retained timestamp omitted from benchmark mapping."
+    },
+    {
+      "id": "CLOCK80-5",
+      "targetPointer": "/rows/10/producer/clock/qualifier",
+      "sourceFile": "docs/atlas-senegal-watch-62.json",
+      "sourcePointer": "/startedAtMeaning",
+      "sourceSha256": "abada07888d2bab7a1f81e85ad0136a90fdaaeaef21b6618309e57e8e8ad2b5e",
+      "resolvedValue": "first measured UTC clock; preliminary local instruction reads precede this measurement",
+      "reason": "Specific start coverage caveat must accompany generic clock caution."
+    },
+    {
+      "id": "CLOCK80-6",
+      "targetPointer": "/rows/11/producer/clock/end",
+      "sourceFile": "docs/atlas-philippine-games-63.json",
+      "sourcePointer": "/finishedAt",
+      "sourceSha256": "b02b0ae8da0501b4ba46d592ce0075c0577ef2623497752b07a2d3bac10a975b",
+      "resolvedValue": "2026-12-17T21:21:29.495Z",
+      "reason": "Retained timestamp omitted from benchmark mapping."
+    },
+    {
+      "id": "CLOCK80-7",
+      "targetPointer": "/rows/12/producer/clock/end",
+      "sourceFile": "docs/atlas-bahrain-heritage-64.json",
+      "sourcePointer": "/finishedAtUtc",
+      "sourceSha256": "b9781313c85e8d3101dc5318f45cdb680c01a935422362db57f6d9cb4a06cb34",
+      "resolvedValue": "2026-12-17T21:20:59.273Z",
+      "reason": "Retained timestamp omitted from benchmark mapping."
+    },
+    {
+      "id": "CLOCK80-8",
+      "targetPointer": "/rows/12/producer/clock/qualifier",
+      "sourceFile": "docs/atlas-bahrain-heritage-64.json",
+      "sourcePointer": "/startedAtMeaning",
+      "sourceSha256": "b9781313c85e8d3101dc5318f45cdb680c01a935422362db57f6d9cb4a06cb34",
+      "resolvedValue": "first measured UTC clock after local reads; not total task start",
+      "reason": "Specific start coverage caveat must accompany generic clock caution."
+    },
+    {
+      "id": "CLOCK80-9",
+      "targetPointer": "/rows/13/producer/clock/end",
+      "sourceFile": "docs/atlas-turkish-wrestling-65.json",
+      "sourcePointer": "/completedAtUtc",
+      "sourceSha256": "885c41fe2346041ae272164b7f9d1140132051c66b6ada06505a322aa6b5676b",
+      "resolvedValue": "2026-12-17T21:21:01.316Z",
+      "reason": "Retained timestamp omitted from benchmark mapping."
+    },
+    {
+      "id": "CLOCK80-10",
+      "targetPointer": "/rows/22/producer/clock/end",
+      "sourceFile": "docs/atlas-americas-compilation-74.json",
+      "sourcePointer": "/finishedAt",
+      "sourceSha256": "a85baca541c0d759d9d9080d8afde8fe469fb71cb6d5f6be9673855c8f8435ae",
+      "resolvedValue": "2026-12-17T21:40:56.234Z",
+      "reason": "Retained timestamp omitted from benchmark mapping."
+    }
+  ],
+  "sourceValuesExactlyVerified": true,
+  "correctedClockCoverage": {
+    "producer": {
+      "starts": 16,
+      "ends": 16,
+      "paired": 15,
+      "denominator": 28
+    },
+    "qa": {
+      "starts": 7,
+      "ends": 6,
+      "paired": 6,
+      "denominator": 28
+    }
+  },
+  "qaExpectedClockCoverage": [
+    {
+      "role": "producer",
+      "startRecorded": 16,
+      "endRecorded": 16,
+      "bothRecorded": 15,
+      "denominator": 28,
+      "validActiveEffortDenominator": false
+    },
+    {
+      "role": "qa",
+      "startRecorded": 7,
+      "endRecorded": 6,
+      "bothRecorded": 6,
+      "denominator": 28,
+      "validActiveEffortDenominator": false
+    }
+  ],
+  "networkRequests": 0,
+  "earnedPoints": 0,
+  "productionEligible": false,
+  "importEligible": false,
+  "publicationEligible": false
+}
