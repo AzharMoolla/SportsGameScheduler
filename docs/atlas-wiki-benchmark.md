@@ -1075,3 +1075,5 @@ The second checkpoint reached **198 reviews, 101 fully verified, 97 with open re
 Sailing resolved an existing historical media and audience gap. Tonal and editorial changes to the subscription journey are handled in Silbo Design. [Review the work queue](atlas-dashboard.html#work) · [Review methodology](atlas-wiki-scope.md#fast-profile-review)
 
 Camogie and Shinty brought the checkpoint to **200 first reviews completed**, with **102 fully verified, 98 with open requirements, and 798 awaiting review**. Camogie has measured 2026 Finals Day attendance and exact Irish highlights. Shinty has dated BBC ALBA UK coverage and still needs a measured audience for the selected final.
+
+The billiards follow-up brought the queue to **203 first reviews, 102 fully verified, 101 open, and 795 awaiting review**. The Argentine federation provides the exact Five-pins world final replay and venue. The Dutch federation confirms the Artistic world final score. Three-cushion retains its provisional final clock separately from the official result.
